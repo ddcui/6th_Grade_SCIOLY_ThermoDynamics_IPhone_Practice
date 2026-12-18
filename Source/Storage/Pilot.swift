@@ -58,5 +58,5 @@ public struct Study: Sendable {
 }
 
 public enum Action: Sendable {
-    case load, finish, rate(Int, Int), answer(Int, Int, Int)
+    case load, finish, reset, rate(Int, Int), answer(Int, Int, Int)
 }

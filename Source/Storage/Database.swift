@@ -8,7 +8,7 @@ public enum StorageError: Error {
 public actor Database {
     private let handle: OpaquePointer
 
-    public static func open() throws -> Database {
+    static func open() throws -> Database {
         let base = try FileManager.default.url(for: .applicationSupportDirectory,
             in: .userDomainMask, appropriateFor: nil, create: true)
         let folder = base.appendingPathComponent("HeatLab", isDirectory: true)
@@ -106,7 +106,17 @@ extension Database {
         }
     }
 
-    public func study(_ action: Action, on date: Date = Date(), expectedDay: String? = nil) throws -> Study {
+    #if SWIFT_PACKAGE
+    package func study(_ action: Action, on date: Date = Date(), expectedDay: String? = nil) throws -> Study {
+        try transact(action, on: date, expectedDay: expectedDay)
+    }
+    #else
+    func study(_ action: Action, expectedDay: String? = nil) throws -> Study {
+        try transact(action, on: Date(), expectedDay: expectedDay)
+    }
+    #endif
+
+    private func transact(_ action: Action, on date: Date = Date(), expectedDay: String? = nil) throws -> Study {
         let calendar = Calendar(identifier: .gregorian)
         func day(_ offset: Int) -> String {
             let d = calendar.date(byAdding: .day, value: offset, to: date) ?? date
@@ -115,6 +125,9 @@ extension Database {
         }
         let today = day(0)
         let now = String(Int(date.timeIntervalSince1970))
+        if let expectedDay, expectedDay != today {
+            guard case .load = action else { throw StudyError.staleDay }
+        }
         try query("BEGIN IMMEDIATE")
         do {
             if try query("SELECT id FROM concept WHERE id='pilot'").isEmpty {
@@ -125,6 +138,11 @@ extension Database {
                     let choices = String(decoding: try JSONEncoder().encode(item.choices), as: UTF8.self)
                     try query("INSERT INTO problem(id,card_id,prompt,explanation,choices_json,correct_index) VALUES(?,?,?,?,?,?)",
                               [id,id,item.question,item.why,choices,String(item.answer)])
+                }
+            }
+            if case .reset = action {
+                for table in ["attempt", "daily_item", "review", "lesson_completion"] {
+                    try query("DELETE FROM " + table)
                 }
             }
             if try query("SELECT slot FROM daily_item WHERE day=?", [today]).isEmpty {
@@ -143,24 +161,29 @@ extension Database {
             }
             state.problems = try query("SELECT problem_id FROM daily_item WHERE day=? ORDER BY slot",[today]).map { try index($0[0]) }
             guard state.problems.count == 3 else { throw StorageError.invalidStore }
-            if expectedDay == nil || expectedDay == today {
-                switch action {
-                case .load: break
-                case .finish:
-                    try query("INSERT OR IGNORE INTO lesson_completion VALUES('pilot',?)",[now])
-                case let .rate(i, rating):
-                    guard deck.indices.contains(i), (0...2).contains(rating) else { throw StorageError.invalidStore }
-                    let id = "heat-\(i)"
-                    let previous = try query("SELECT step FROM review WHERE card_id=?", [id]).first.flatMap { Int($0[0]) } ?? 0
-                    let step = rating == 2 ? min(previous + 1, 5) : 0
-                    try query("INSERT OR REPLACE INTO review VALUES(?,?,?)",[id,day([1,1,3,7,14,30][step]),String(step)])
-                case let .answer(i, choice, attempt):
-                    guard let slot = state.problems.firstIndex(of: i), deck[i].choices.indices.contains(choice), attempt > 0 else { throw StorageError.invalidStore }
-                    let hit = deck[i].answer == choice
-                    try query("INSERT INTO attempt VALUES(?,?,?,?,?,?)",[today,String(slot+1),String(attempt),String(choice),hit ? "1":"0",now])
-                    if !hit && attempt == 1 {
-                        try query("INSERT INTO review VALUES(?,?,0) ON CONFLICT(card_id) DO UPDATE SET due_day=min(due_day,excluded.due_day),step=0",["heat-\(i)",day(1)])
-                    }
+            switch action {
+            case .load, .reset: break
+            case .finish:
+                try query("INSERT OR IGNORE INTO lesson_completion VALUES('pilot',?)",[now])
+            case let .rate(i, rating):
+                guard deck.indices.contains(i), (0...2).contains(rating) else { throw StudyError.invalidRequest }
+                let id = "heat-\(i)"
+                let previous = try query("SELECT step FROM review WHERE card_id=?", [id]).first.flatMap { Int($0[0]) } ?? 0
+                let step = rating == 2 ? min(previous + 1, 5) : 0
+                try query("INSERT OR REPLACE INTO review VALUES(?,?,?)",[id,day([1,1,3,7,14,30][step]),String(step)])
+            case let .answer(i, choice, attempt):
+                guard let slot = state.problems.firstIndex(of: i), deck[i].choices.indices.contains(choice), attempt > 0 else { throw StudyError.invalidRequest }
+                let history = try query("SELECT response,correct FROM attempt WHERE day=? AND slot=? ORDER BY try_no",
+                                        [today, String(slot+1)])
+                if attempt <= history.count {
+                    guard history[attempt-1][0] == String(choice) else { throw StudyError.conflict }
+                    break
+                }
+                guard attempt == history.count + 1, history.last?[1] != "1" else { throw StudyError.invalidRequest }
+                let hit = deck[i].answer == choice
+                try query("INSERT INTO attempt VALUES(?,?,?,?,?,?)",[today,String(slot+1),String(attempt),String(choice),hit ? "1":"0",now])
+                if !hit && attempt == 1 {
+                    try query("INSERT INTO review VALUES(?,?,0) ON CONFLICT(card_id) DO UPDATE SET due_day=min(due_day,excluded.due_day),step=0",["heat-\(i)",day(1)])
                 }
             }
             state.completed = try !query("SELECT 1 FROM lesson_completion WHERE concept_id='pilot'").isEmpty

@@ -12,4 +12,5 @@ GENERATE_INFOPLIST_FILE = YES
 INFOPLIST_KEY_UILaunchScreen_Generation = YES
 INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES
 OTHER_LDFLAGS = $(inherited) -lsqlite3
+INFOPLIST_KEY_NSFaceIDUsageDescription = Use Face ID to unlock HeatLab and confirm changes to your study data.
 #include? "Local.xcconfig"

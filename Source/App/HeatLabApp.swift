@@ -36,12 +36,17 @@ private extension View {
     }
 }
 
+@MainActor
 private struct StudyHome: View {
     @Environment(\.scenePhase) private var phase
     @Environment(\.colorScheme) private var scheme
     @Environment(\.dynamicTypeSize) private var size
     @State private var page = Page.today
-    @State private var db: Database?
+    @State private var api = StudyAPI()
+    @State private var ready = false
+    @State private var protected = false
+    @State private var confirmReset = false
+    @State private var message = ""
     @State private var data = Study()
     @State private var busy = false
     @State private var failed = false
@@ -60,14 +65,14 @@ private struct StudyHome: View {
 
     var body: some View {
         Group {
-            if db == nil {
-                if failed {
+            if !ready {
+                if !busy && (failed || protected) {
                     ContentUnavailableView {
-                        Label("Study data unavailable", systemImage: "externaldrive.badge.exclamationmark")
+                        Label(protected ? "HeatLab is locked" : "Study data unavailable", systemImage: "lock.fill")
                     } description: {
-                        Text("Check that your device is unlocked and try again.")
+                        Text(failed ? message : "Unlock to continue studying.")
                     } actions: {
-                        Button("Try again") { send(.load) }
+                        Button(protected ? "Unlock" : "Try again") { send(.load) }
                     }
                 } else { ProgressView("Opening HeatLab…") }
             } else {
@@ -95,15 +100,47 @@ private struct StudyHome: View {
                     }
                 }
                 .disabled(busy)
-                .alert("Couldn’t save or refresh your work", isPresented: $failed) {
+                .alert("HeatLab", isPresented: $failed) {
                     Button("Reload") { send(.load) }
-                } message: { Text("Reload your saved progress and try again.") }
+                } message: { Text(message) }
             }
         }
         .tint(accent)
-        .onAppear { send(.load) }
-        .onChange(of: phase) { _, value in if value == .active { send(.load) } }
-        .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged)) { _ in send(.load) }
+        .onAppear {
+            protected = api.requiresUnlock
+            if !protected && !ready { send(.load) }
+        }
+        .onChange(of: phase) { _, value in
+            if value == .background && api.requiresUnlock {
+                api.lock()
+                ready = false
+                protected = true
+                confirmReset = false
+                data = Study()
+                revealed = false
+                extra = []
+            } else if value == .active && ready {
+                send(.load)
+            }
+        }
+        .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged)) { _ in
+            if ready { send(.load) }
+        }
+    }
+
+    private func changeLock() {
+        guard !busy else { return }
+        busy = true
+        Task {
+            defer { busy = false }
+            do {
+                try await api.setAppLock(!protected)
+                protected = api.requiresUnlock
+            } catch {
+                message = "App lock is unchanged. Check your device passcode settings and try again."
+                failed = true
+            }
+        }
     }
 
     @MainActor private func send(_ action: Action) {
@@ -113,16 +150,21 @@ private struct StudyHome: View {
         Task {
             defer { busy = false }
             do {
-                let store: Database
-                if let db { store = db }
-                else { store = try await Task.detached { try Database.open() }.value }
-                let updated = try await store.study(action, expectedDay: data.day)
+                let updated: Study
+                if ready { updated = try await api.perform(action, day: data.day) }
+                else { updated = try await api.start() }
                 if updated.day != data.day {
                     extra = []
                     retry = false
                     slot = updated.problems.firstIndex { updated.responses[$0] == nil } ?? 0
                 } else {
                     switch action {
+                    case .reset:
+                        extra = []
+                        retry = false
+                        revealed = false
+                        slot = 0
+                        page = .today
                     case .finish: page = .cards
                     case let .rate(i, rating):
                         if data.cards.isEmpty { extra.removeAll { $0 == i } }
@@ -134,8 +176,16 @@ private struct StudyHome: View {
                 if data.cards.first != updated.cards.first { revealed = false }
                 if case .rate = action { revealed = false }
                 data = updated
-                db = store
-            } catch { failed = true }
+                ready = true
+            } catch StudyError.locked {
+                ready = false
+            } catch StudyError.staleDay {
+                message = "A new day has started. Reload to see today’s questions."
+                failed = true
+            } catch {
+                message = "Couldn’t complete the request. Check your device unlock settings or reload your progress."
+                failed = true
+            }
         }
     }
 
@@ -250,7 +300,7 @@ private struct StudyHome: View {
                 VStack(alignment: .leading, spacing: 10) {
                     Text(hit ? "Correct!" : "Let’s look closer").font(.headline)
                     Text(item.why)
-                    if !hit { Button("Try again") { retry = true }.buttonStyle(.bordered) }
+                    if !hit { Button(protected ? "Unlock" : "Try again") { retry = true }.buttonStyle(.bordered) }
                 }.panel()
                 if let next = data.problems.firstIndex(where: { data.responses[$0] == nil }) {
                     Button("Next problem") { slot = next }.primaryAction()
@@ -271,6 +321,17 @@ private struct StudyHome: View {
                     ProgressView(value: Double(data.correct), total: Double(data.total))
                 }
                 Text("Retries don’t change your score.").foregroundStyle(.secondary)
+            }.panel()
+            VStack(alignment: .leading, spacing: 12) {
+                Text("Privacy and data").font(.headline)
+                Button(protected ? "Turn off app lock" : "Enable app lock") { changeLock() }
+                Text("Use device authentication when you return to HeatLab.").font(.footnote)
+                Button("Reset study progress", role: .destructive) { confirmReset = true }
+                    .confirmationDialog("Delete all attempts, card schedules and lesson progress?",
+                                        isPresented: $confirmReset, titleVisibility: .visible) {
+                        Button("Delete progress", role: .destructive) { send(.reset) }
+                        Button("Cancel", role: .cancel) {}
+                    }
             }.panel()
             Text("Mistake notebook").font(.title2.bold())
             if data.mistakes.isEmpty { Text("Questions you miss will appear here.").panel() }
