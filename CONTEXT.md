@@ -4,11 +4,11 @@ Exported December 17, 2026
 
 ## Confirmed direction
 
-Build an iPhone app for a sixth grader preparing for Science Olympiad. Start with thermodynamics. Include flashcards and daily problems. The current task is to define scope, features and usage before implementation.
+Build an iPhone app for a sixth grader preparing for Science Olympiad. Start with thermodynamics. Include flashcards and daily problems. The first implementation milestone is the temperature pilot.
 
 ## Current state
 
-Working directory is ~/jamescui/gptdev/HeatLab. HeatLab is a placeholder name. Source/ and HeatLab.xcodeproj/ are empty directories. No code or usable Xcode project exists yet. Swift 6.3.3 is available. The active developer directory points to Command Line Tools and xcodebuild requires full Xcode.
+HeatLab has a SwiftUI startup screen and SQLite storage. See [setup](README.md) for build requirements and checks. No lessons or learning flows are installed yet.
 
 ## Competition context
 
@@ -50,4 +50,8 @@ Spend 3 minutes reviewing due flashcards, 5 learning a concept, 7 solving daily 
 
 ## Resume here
 
-Invite the user to describe their intended scope, features and usage. Clarify the intended audience (individual, team or public), preferred learning format, difficulty progression, source materials, AI tutoring, parent involvement and languages (English only or English and Chinese). Decide how much to cover the device challenge. Record decisions in a product requirements document before coding.
+Review the proposed pilot scope, target iPhone version, competition season and need for cross-device progress before implementation.
+
+## Product and engineering plan
+
+See [the proposed requirements, architecture, technology choices and database design](docs/PLAN.md) and [reference SQLite schema](Source/Storage/schema.sql).
