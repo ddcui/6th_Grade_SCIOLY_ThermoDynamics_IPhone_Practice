@@ -1,6 +1,13 @@
 # HeatLab
 
-Offline Science Olympiad practice for iPhone. The current build opens a local database and shows a lesson count or an empty state. See [the product plan](docs/PLAN.md) for upcoming features.
+Offline Science Olympiad practice for iPhone. The pilot includes a temperature lesson, six cards and six multiple-choice problems. Today links to Learn, Cards, Practice and Progress. Three problems rotate daily. Each set is saved locally. Progress counts first attempts and lists missed questions with solutions.
+
+## Check the interface
+
+- On a small iPhone, open Today, finish the lesson and reveal a card. Choose Again and check that the card returns at the end of the session.
+- Answer incorrectly, retry correctly, then reopen the app. Check the original score and notebook entry under Progress.
+- Rotate the device and increase text to an accessibility size. Check that study tiles and rating buttons stack, long prompts wrap, and all actions remain reachable by scrolling.
+- Check light and dark appearance and use VoiceOver to read the diagram and answer feedback.
 
 ## Run on iPhone Simulator
 

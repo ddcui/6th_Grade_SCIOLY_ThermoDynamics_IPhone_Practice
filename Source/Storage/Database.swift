@@ -81,3 +81,103 @@ public actor Database {
         return sqlite3_column_int(statement, 0)
     }
 }
+
+extension Database {
+    @discardableResult
+    private func query(_ sql: String, _ values: [String] = []) throws -> [[String]] {
+        var statement: OpaquePointer?
+        defer { sqlite3_finalize(statement) }
+        func failure() -> StorageError { .sqlite(String(cString: sqlite3_errmsg(handle))) }
+        guard sqlite3_prepare_v2(handle, sql, -1, &statement, nil) == SQLITE_OK else { throw failure() }
+        for (index, value) in values.enumerated() {
+            guard sqlite3_bind_text(statement, Int32(index + 1), value, -1,
+                unsafeBitCast(-1, to: sqlite3_destructor_type.self)) == SQLITE_OK else { throw failure() }
+        }
+        var rows: [[String]] = []
+        while true {
+            switch sqlite3_step(statement) {
+            case SQLITE_DONE: return rows
+            case SQLITE_ROW:
+                rows.append((0..<sqlite3_column_count(statement)).map { column in
+                    sqlite3_column_text(statement, column).map { String(cString: $0) } ?? ""
+                })
+            default: throw failure()
+            }
+        }
+    }
+
+    public func study(_ action: Action, on date: Date = Date(), expectedDay: String? = nil) throws -> Study {
+        let calendar = Calendar(identifier: .gregorian)
+        func day(_ offset: Int) -> String {
+            let d = calendar.date(byAdding: .day, value: offset, to: date) ?? date
+            return String(format: "%04d-%02d-%02d", calendar.component(.year, from: d),
+                          calendar.component(.month, from: d), calendar.component(.day, from: d))
+        }
+        let today = day(0)
+        let now = String(Int(date.timeIntervalSince1970))
+        try query("BEGIN IMMEDIATE")
+        do {
+            if try query("SELECT id FROM concept WHERE id='pilot'").isEmpty {
+                try query("INSERT INTO concept(id,title,position,lesson) VALUES('pilot','Temperature and thermal energy',(SELECT COALESCE(MAX(position),0)+1 FROM concept),?)", [lesson])
+                for (i, item) in deck.enumerated() {
+                    let id = "heat-\(i)"
+                    try query("INSERT INTO card(id,concept_id,front,back) VALUES(?,'pilot',?,?)", [id,item.front,item.back])
+                    let choices = String(decoding: try JSONEncoder().encode(item.choices), as: UTF8.self)
+                    try query("INSERT INTO problem(id,card_id,prompt,explanation,choices_json,correct_index) VALUES(?,?,?,?,?,?)",
+                              [id,id,item.question,item.why,choices,String(item.answer)])
+                }
+            }
+            if try query("SELECT slot FROM daily_item WHERE day=?", [today]).isEmpty {
+                try query("""
+                    INSERT INTO daily_item(day,slot,problem_id)
+                    SELECT ?,row_number() OVER (ORDER BY MAX(d.day),p.id),p.id
+                    FROM problem p JOIN card c ON c.id=p.card_id LEFT JOIN daily_item d ON d.problem_id=p.id
+                    WHERE c.concept_id='pilot' AND p.active=1 GROUP BY p.id ORDER BY MAX(d.day),p.id LIMIT 3
+                    """, [today])
+            }
+            var state = Study()
+            state.day = today
+            func index(_ id: String) throws -> Int {
+                guard let i = Int(id.dropFirst(5)), deck.indices.contains(i), id == "heat-\(i)" else { throw StorageError.invalidStore }
+                return i
+            }
+            state.problems = try query("SELECT problem_id FROM daily_item WHERE day=? ORDER BY slot",[today]).map { try index($0[0]) }
+            guard state.problems.count == 3 else { throw StorageError.invalidStore }
+            if expectedDay == nil || expectedDay == today {
+                switch action {
+                case .load: break
+                case .finish:
+                    try query("INSERT OR IGNORE INTO lesson_completion VALUES('pilot',?)",[now])
+                case let .rate(i, rating):
+                    guard deck.indices.contains(i), (0...2).contains(rating) else { throw StorageError.invalidStore }
+                    let id = "heat-\(i)"
+                    let previous = try query("SELECT step FROM review WHERE card_id=?", [id]).first.flatMap { Int($0[0]) } ?? 0
+                    let step = rating == 2 ? min(previous + 1, 5) : 0
+                    try query("INSERT OR REPLACE INTO review VALUES(?,?,?)",[id,day([1,1,3,7,14,30][step]),String(step)])
+                case let .answer(i, choice, attempt):
+                    guard let slot = state.problems.firstIndex(of: i), deck[i].choices.indices.contains(choice), attempt > 0 else { throw StorageError.invalidStore }
+                    let hit = deck[i].answer == choice
+                    try query("INSERT INTO attempt VALUES(?,?,?,?,?,?)",[today,String(slot+1),String(attempt),String(choice),hit ? "1":"0",now])
+                    if !hit && attempt == 1 {
+                        try query("INSERT INTO review VALUES(?,?,0) ON CONFLICT(card_id) DO UPDATE SET due_day=min(due_day,excluded.due_day),step=0",["heat-\(i)",day(1)])
+                    }
+                }
+            }
+            state.completed = try !query("SELECT 1 FROM lesson_completion WHERE concept_id='pilot'").isEmpty
+            state.cards = try query("SELECT c.id FROM card c LEFT JOIN review r ON c.id=r.card_id WHERE c.concept_id='pilot' AND (r.due_day IS NULL OR r.due_day<=?) ORDER BY r.due_day IS NULL,r.due_day,c.id",[today]).map { try index($0[0]) }
+            for row in try query("SELECT d.problem_id,a.response FROM daily_item d JOIN attempt a USING(day,slot) WHERE day=? ORDER BY a.try_no",[today]) {
+                guard let choice = Int(row[1]), (0...2).contains(choice) else { throw StorageError.invalidStore }
+                state.responses[try index(row[0]), default: []].append(choice)
+            }
+            state.mistakes = try query("SELECT problem_id FROM notebook WHERE concept_id='pilot' GROUP BY problem_id ORDER BY MAX(day) DESC").map { try index($0[0]) }
+            let stats = try query("SELECT count(*),coalesce(sum(correct),0) FROM first_result WHERE concept_id='pilot'")[0]
+            state.total = Int(stats[0]) ?? 0
+            state.correct = Int(stats[1]) ?? 0
+            try query("COMMIT")
+            return state
+        } catch {
+            _ = try? query("ROLLBACK")
+            throw error
+        }
+    }
+}

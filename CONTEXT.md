@@ -8,7 +8,7 @@ Build an iPhone app for a sixth grader preparing for Science Olympiad. Start wit
 
 ## Current state
 
-HeatLab has a SwiftUI startup screen and SQLite storage. See [setup](README.md) for build requirements and checks. No lessons or learning flows are installed yet.
+HeatLab has five SwiftUI tabs and SQLite storage. See [setup](README.md) for build requirements and checks. A temperature lesson, six cards and six practice questions are included. The UI still needs an iOS build and device testing.
 
 ## Competition context
 
