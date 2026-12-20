@@ -7,7 +7,7 @@ let package = Package(
     products: [.library(name: "HeatLabStorage", targets: ["HeatLabStorage"])],
     targets: [
         .target(name: "HeatLabStorage", path: "Source/Storage",
-                resources: [.copy("schema.sql")], linkerSettings: [.linkedLibrary("sqlite3")]),
+                resources: [.copy("schema.sql"), .copy("catalog.json")], linkerSettings: [.linkedLibrary("sqlite3")]),
         .executableTarget(name: "StorageChecks", dependencies: ["HeatLabStorage"], path: "Tests")
     ]
 )

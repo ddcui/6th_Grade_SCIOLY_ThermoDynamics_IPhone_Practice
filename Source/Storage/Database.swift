@@ -7,6 +7,7 @@ public enum StorageError: Error {
 
 public actor Database {
     private let handle: OpaquePointer
+    private var catalogImported = false
 
     static func open() throws -> Database {
         let base = try FileManager.default.url(for: .applicationSupportDirectory,
@@ -47,8 +48,19 @@ public actor Database {
                 guard let file = bundle.url(forResource: "schema", withExtension: "sql")
                 else { throw StorageError.missingSchema }
                 try Self.execute(db, String(contentsOf: file, encoding: .utf8))
-            case 1: break
+            case 1, 2: break
             case let version: throw StorageError.incompatibleVersion(version)
+            }
+            if try Self.integer(db, "PRAGMA user_version") == 1 {
+                try Self.execute(db, """
+                    BEGIN IMMEDIATE;
+                    CREATE TABLE IF NOT EXISTS daily_lesson (
+                        day TEXT PRIMARY KEY NOT NULL,
+                        concept_id TEXT NOT NULL REFERENCES concept
+                    );
+                    PRAGMA user_version=2;
+                    COMMIT;
+                    """)
             }
             _ = try Self.integer(db, "SELECT COUNT(*) FROM notebook")
             handle = db
@@ -116,6 +128,115 @@ extension Database {
     }
     #endif
 
+    private func importCatalog() throws {
+        #if SWIFT_PACKAGE
+        let bundle = Bundle.module
+        #else
+        let bundle = Bundle.main
+        #endif
+        guard let file = bundle.url(forResource: "catalog", withExtension: "json") else {
+            throw StorageError.invalidStore
+        }
+        let concepts = try JSONDecoder().decode([CatalogConcept].self, from: Data(contentsOf: file))
+        var conceptIDs = Set<String>()
+        var cardIDs = Set<String>()
+        var problemIDs = Set<String>()
+        for concept in concepts {
+            guard !concept.id.isEmpty, conceptIDs.insert(concept.id).inserted,
+                  !concept.title.isEmpty, !concept.lesson.isEmpty, !concept.cards.isEmpty else {
+                throw StorageError.invalidStore
+            }
+            try query("""
+                INSERT INTO concept(id,title,position,lesson)
+                VALUES(?,?,(SELECT COALESCE(MAX(position),0)+1 FROM concept),?)
+                ON CONFLICT(id) DO NOTHING
+                """, [concept.id, concept.title, concept.lesson])
+            for card in concept.cards {
+                guard !card.id.isEmpty, cardIDs.insert(card.id).inserted,
+                      !card.front.isEmpty, !card.back.isEmpty else { throw StorageError.invalidStore }
+                try query("INSERT INTO card(id,concept_id,front,back) VALUES(?,?,?,?) ON CONFLICT(id) DO NOTHING",
+                          [card.id, concept.id, card.front, card.back])
+                for problem in card.problems {
+                    guard !problem.id.isEmpty, problemIDs.insert(problem.id).inserted,
+                          !problem.prompt.isEmpty, !problem.explanation.isEmpty,
+                          problem.choices.count >= 2, problem.choices.allSatisfy({ !$0.isEmpty }),
+                          Set(problem.choices).count == problem.choices.count,
+                          problem.choices.indices.contains(problem.correctIndex) else {
+                        throw StorageError.invalidStore
+                    }
+                    let choices = String(decoding: try JSONEncoder().encode(problem.choices), as: UTF8.self)
+                    try query("""
+                        INSERT INTO problem(id,card_id,prompt,explanation,choices_json,correct_index)
+                        VALUES(?,?,?,?,?,?) ON CONFLICT(id) DO NOTHING
+                        """, [problem.id, card.id, problem.prompt, problem.explanation, choices, String(problem.correctIndex)])
+                }
+            }
+        }
+    }
+
+    private func lessons() throws -> [Lesson] {
+        try query("""
+            SELECT c.id,c.title,c.lesson,l.concept_id IS NOT NULL,
+                   COUNT(f.correct),COALESCE(SUM(f.correct),0)
+            FROM concept c LEFT JOIN lesson_completion l ON l.concept_id=c.id
+            LEFT JOIN first_result f ON f.concept_id=c.id
+            WHERE c.active=1 AND EXISTS (
+                SELECT 1 FROM card a JOIN problem p ON p.card_id=a.id
+                WHERE a.concept_id=c.id AND a.active=1 AND p.active=1 AND p.choices_json IS NOT NULL
+            )
+            GROUP BY c.id ORDER BY c.position
+            """).map { row in
+                Lesson(id: row[0], title: row[1], text: row[2], completed: row[3] == "1",
+                       correct: Int(row[5]) ?? 0, total: Int(row[4]) ?? 0)
+            }
+    }
+
+    private func createPlan(today: String, lessons: [Lesson]) throws -> String {
+        if let existing = try query("SELECT concept_id FROM daily_lesson WHERE day=?", [today]).first {
+            return existing[0]
+        }
+        // Existing version-one assignments retain their original lesson and questions.
+        let saved = try query("""
+            SELECT c.concept_id FROM daily_item d JOIN problem p ON p.id=d.problem_id
+            JOIN card c ON c.id=p.card_id WHERE d.day=? ORDER BY d.slot LIMIT 1
+            """, [today]).first?.first
+        let weak = lessons.filter { $0.total > 0 }.min {
+            Double($0.correct) / Double($0.total) < Double($1.correct) / Double($1.total)
+        }
+        guard let target = saved ?? lessons.first(where: { !$0.completed })?.id ?? weak?.id ?? lessons.first?.id
+        else { throw StorageError.invalidStore }
+        try query("INSERT INTO daily_lesson VALUES(?,?)", [today, target])
+        if saved != nil { return target }
+
+        let recent = try query("""
+            SELECT c.id FROM lesson_completion l JOIN concept c ON c.id=l.concept_id
+            WHERE c.active=1 ORDER BY l.completed_at DESC,c.position DESC LIMIT 1
+            """).first?.first
+        let eligible = Set(lessons.filter { $0.completed || $0.id == target || $0.total > 0 }.map(\.id))
+        let candidates = try query("""
+            SELECT p.id,c.concept_id
+            FROM problem p JOIN card c ON c.id=p.card_id JOIN concept t ON t.id=c.concept_id
+            LEFT JOIN daily_item d ON d.problem_id=p.id AND d.day<?
+            WHERE p.active=1 AND c.active=1 AND t.active=1 AND p.choices_json IS NOT NULL
+            GROUP BY p.id ORDER BY MAX(d.day),p.id
+            """, [today]).filter { eligible.contains($0[1]) }
+        var selected: [[String]] = []
+        // New lesson, weak area, then an older topic. Prefer unused questions within each area.
+        for preferred in [target, weak?.id ?? recent ?? target, recent ?? target] {
+            let remaining = candidates.filter { candidate in !selected.contains { $0[0] == candidate[0] } }
+            let covered = Set(selected.map { $0[1] })
+            let older = remaining.first { !covered.contains($0[1]) }
+            let choice = remaining.first { $0[1] == preferred && !covered.contains(preferred) }
+                ?? older ?? remaining.first { $0[1] == preferred } ?? remaining.first
+            guard let choice else { throw StorageError.invalidStore }
+            selected.append(choice)
+        }
+        for (index, row) in selected.enumerated() {
+            try query("INSERT INTO daily_item VALUES(?,?,?)", [today, String(index + 1), row[0]])
+        }
+        return target
+    }
+
     private func transact(_ action: Action, on date: Date = Date(), expectedDay: String? = nil) throws -> Study {
         let calendar = Calendar(identifier: .gregorian)
         func day(_ offset: Int) -> String {
@@ -130,73 +251,76 @@ extension Database {
         }
         try query("BEGIN IMMEDIATE")
         do {
-            if try query("SELECT id FROM concept WHERE id='pilot'").isEmpty {
-                try query("INSERT INTO concept(id,title,position,lesson) VALUES('pilot','Temperature and thermal energy',(SELECT COALESCE(MAX(position),0)+1 FROM concept),?)", [lesson])
-                for (i, item) in deck.enumerated() {
-                    let id = "heat-\(i)"
-                    try query("INSERT INTO card(id,concept_id,front,back) VALUES(?,'pilot',?,?)", [id,item.front,item.back])
-                    let choices = String(decoding: try JSONEncoder().encode(item.choices), as: UTF8.self)
-                    try query("INSERT INTO problem(id,card_id,prompt,explanation,choices_json,correct_index) VALUES(?,?,?,?,?,?)",
-                              [id,id,item.question,item.why,choices,String(item.answer)])
-                }
-            }
+            if !catalogImported { try importCatalog() }
             if case .reset = action {
-                for table in ["attempt", "daily_item", "review", "lesson_completion"] {
+                for table in ["attempt", "daily_item", "daily_lesson", "review", "lesson_completion"] {
                     try query("DELETE FROM " + table)
                 }
             }
-            if try query("SELECT slot FROM daily_item WHERE day=?", [today]).isEmpty {
-                try query("""
-                    INSERT INTO daily_item(day,slot,problem_id)
-                    SELECT ?,row_number() OVER (ORDER BY MAX(d.day),p.id),p.id
-                    FROM problem p JOIN card c ON c.id=p.card_id LEFT JOIN daily_item d ON d.problem_id=p.id
-                    WHERE c.concept_id='pilot' AND p.active=1 GROUP BY p.id ORDER BY MAX(d.day),p.id LIMIT 3
-                    """, [today])
-            }
             var state = Study()
             state.day = today
-            func index(_ id: String) throws -> Int {
-                guard let i = Int(id.dropFirst(5)), deck.indices.contains(i), id == "heat-\(i)" else { throw StorageError.invalidStore }
-                return i
-            }
-            state.problems = try query("SELECT problem_id FROM daily_item WHERE day=? ORDER BY slot",[today]).map { try index($0[0]) }
+            state.lessonID = try createPlan(today: today, lessons: lessons())
+            state.problems = try query("SELECT problem_id FROM daily_item WHERE day=? ORDER BY slot", [today]).map { $0[0] }
             guard state.problems.count == 3 else { throw StorageError.invalidStore }
+            state.cardCatalog = try query("""
+                SELECT c.id,c.concept_id,c.front,c.back FROM card c JOIN concept t ON t.id=c.concept_id
+                WHERE c.active=1 AND t.active=1 ORDER BY t.position,c.id
+                """).map { Card(id: $0[0], conceptID: $0[1], front: $0[2], back: $0[3]) }
+            for row in try query("""
+                SELECT p.id,p.card_id,c.concept_id,p.prompt,p.choices_json,p.correct_index,p.explanation
+                FROM problem p JOIN card c ON c.id=p.card_id WHERE p.choices_json IS NOT NULL
+                """) {
+                let choices = try JSONDecoder().decode([String].self, from: Data(row[4].utf8))
+                guard let answer = Int(row[5]), choices.indices.contains(answer) else { throw StorageError.invalidStore }
+                state.problemCatalog[row[0]] = Problem(id: row[0], cardID: row[1], conceptID: row[2],
+                    question: row[3], choices: choices, answer: answer, why: row[6])
+            }
+            guard state.problems.allSatisfy({ state.problemCatalog[$0] != nil }) else { throw StorageError.invalidStore }
             switch action {
             case .load, .reset: break
             case .finish:
-                try query("INSERT OR IGNORE INTO lesson_completion VALUES('pilot',?)",[now])
-            case let .rate(i, rating):
-                guard deck.indices.contains(i), (0...2).contains(rating) else { throw StudyError.invalidRequest }
-                let id = "heat-\(i)"
+                try query("INSERT OR IGNORE INTO lesson_completion VALUES(?,?)", [state.lessonID, now])
+            case let .rate(id, rating):
+                guard state.cardCatalog.contains(where: { $0.id == id }), (0...2).contains(rating) else { throw StudyError.invalidRequest }
                 let previous = try query("SELECT step FROM review WHERE card_id=?", [id]).first.flatMap { Int($0[0]) } ?? 0
                 let step = rating == 2 ? min(previous + 1, 5) : 0
-                try query("INSERT OR REPLACE INTO review VALUES(?,?,?)",[id,day([1,1,3,7,14,30][step]),String(step)])
-            case let .answer(i, choice, attempt):
-                guard let slot = state.problems.firstIndex(of: i), deck[i].choices.indices.contains(choice), attempt > 0 else { throw StudyError.invalidRequest }
+                try query("INSERT OR REPLACE INTO review VALUES(?,?,?)", [id, day([1,1,3,7,14,30][step]), String(step)])
+            case let .answer(id, choice, attempt):
+                guard let slot = state.problems.firstIndex(of: id), let problem = state.problemCatalog[id],
+                      problem.choices.indices.contains(choice), attempt > 0 else { throw StudyError.invalidRequest }
                 let history = try query("SELECT response,correct FROM attempt WHERE day=? AND slot=? ORDER BY try_no",
-                                        [today, String(slot+1)])
+                                        [today, String(slot + 1)])
                 if attempt <= history.count {
                     guard history[attempt-1][0] == String(choice) else { throw StudyError.conflict }
                     break
                 }
                 guard attempt == history.count + 1, history.last?[1] != "1" else { throw StudyError.invalidRequest }
-                let hit = deck[i].answer == choice
-                try query("INSERT INTO attempt VALUES(?,?,?,?,?,?)",[today,String(slot+1),String(attempt),String(choice),hit ? "1":"0",now])
+                let hit = problem.answer == choice
+                try query("INSERT INTO attempt VALUES(?,?,?,?,?,?)", [today,String(slot+1),String(attempt),String(choice),hit ? "1":"0",now])
                 if !hit && attempt == 1 {
-                    try query("INSERT INTO review VALUES(?,?,0) ON CONFLICT(card_id) DO UPDATE SET due_day=min(due_day,excluded.due_day),step=0",["heat-\(i)",day(1)])
+                    try query("INSERT INTO review VALUES(?,?,0) ON CONFLICT(card_id) DO UPDATE SET due_day=min(due_day,excluded.due_day),step=0",
+                              [problem.cardID, day(1)])
                 }
             }
-            state.completed = try !query("SELECT 1 FROM lesson_completion WHERE concept_id='pilot'").isEmpty
-            state.cards = try query("SELECT c.id FROM card c LEFT JOIN review r ON c.id=r.card_id WHERE c.concept_id='pilot' AND (r.due_day IS NULL OR r.due_day<=?) ORDER BY r.due_day IS NULL,r.due_day,c.id",[today]).map { try index($0[0]) }
-            for row in try query("SELECT d.problem_id,a.response FROM daily_item d JOIN attempt a USING(day,slot) WHERE day=? ORDER BY a.try_no",[today]) {
-                guard let choice = Int(row[1]), (0...2).contains(choice) else { throw StorageError.invalidStore }
-                state.responses[try index(row[0]), default: []].append(choice)
+            state.lessons = try lessons()
+            state.cards = try query("""
+                SELECT c.id FROM card c JOIN concept t ON t.id=c.concept_id
+                LEFT JOIN review r ON c.id=r.card_id LEFT JOIN lesson_completion l ON l.concept_id=t.id
+                WHERE c.active=1 AND t.active=1 AND
+                    (r.due_day<=? OR (r.card_id IS NULL AND (t.id=? OR l.concept_id IS NOT NULL)))
+                ORDER BY r.due_day IS NULL,r.due_day,t.position,c.id
+                """, [today, state.lessonID]).map { $0[0] }
+            for row in try query("SELECT d.problem_id,a.response FROM daily_item d JOIN attempt a USING(day,slot) WHERE day=? ORDER BY a.try_no", [today]) {
+                guard let choice = Int(row[1]), let problem = state.problemCatalog[row[0]],
+                      problem.choices.indices.contains(choice) else { throw StorageError.invalidStore }
+                state.responses[row[0], default: []].append(choice)
             }
-            state.mistakes = try query("SELECT problem_id FROM notebook WHERE concept_id='pilot' GROUP BY problem_id ORDER BY MAX(day) DESC").map { try index($0[0]) }
-            let stats = try query("SELECT count(*),coalesce(sum(correct),0) FROM first_result WHERE concept_id='pilot'")[0]
+            state.mistakes = try query("SELECT problem_id FROM notebook GROUP BY problem_id ORDER BY MAX(day) DESC,problem_id").map { $0[0] }
+            let stats = try query("SELECT count(*),coalesce(sum(correct),0) FROM first_result")[0]
             state.total = Int(stats[0]) ?? 0
             state.correct = Int(stats[1]) ?? 0
             try query("COMMIT")
+            catalogImported = true
             return state
         } catch {
             _ = try? query("ROLLBACK")

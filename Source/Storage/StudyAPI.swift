@@ -14,7 +14,7 @@ public final class StudyAPI {
     private let openStore: () async throws -> Database
     private var store: Database?
     private var generation = 0
-    private var again: Set<Int> = []
+    private var again: [String] = []
     private var current: Study?
     private var writing = false
     private let key = "HeatLab.requireDeviceOwner"
@@ -82,7 +82,7 @@ public final class StudyAPI {
         writing = true
         defer { writing = false }
         if case let .rate(index, _) = action {
-            guard current.cards.contains(index) || again.contains(index) else {
+            guard current.cards.contains(index) else {
                 throw StudyError.invalidRequest
             }
         }
@@ -90,16 +90,17 @@ public final class StudyAPI {
         if case .reset = action {
             try await verify("Confirm deletion of all your HeatLab progress.")
         }
-        let result = try await store.study(action, expectedDay: day)
+        var result = try await store.study(action, expectedDay: day)
         guard generation == ticket else { throw StudyError.locked }
         if result.day != current.day { again.removeAll() }
         switch action {
         case .reset: again.removeAll()
         case let .rate(index, rating):
-            if rating == 0 && current.cards.contains(index) { again.insert(index) }
-            else { again.remove(index) }
+            if again.contains(index) { again.removeAll { $0 == index } }
+            else if rating == 0 { again.append(index) }
         default: break
         }
+        result.cards.append(contentsOf: again)
         self.current = result
         return result
     }

@@ -1,0 +1,587 @@
+[
+  {
+    "id": "pilot",
+    "title": "Temperature and thermal energy",
+    "lesson": "Imagine a cup and a bucket of water, both at 40 °C. A thermometer gives the same reading in each. Temperature tells us about the average energy of particle motion.\n\nThe bucket contains many more water molecules. At the same temperature, the larger amount of water has more total thermal energy.\n\nNow put a cool spoon into the warm cup. Energy flows from the water to the spoon. We call energy transferred because of a temperature difference heat. When both reach the same temperature, the net transfer stops.",
+    "cards": [
+      {
+        "id": "heat-0",
+        "front": "What does a thermometer measure?",
+        "back": "Temperature, a measure related to average particle motion.",
+        "problems": [
+          {
+            "id": "heat-0",
+            "prompt": "A cup and a bucket of water are both at 40 °C. Which has a higher temperature?",
+            "choices": [
+              "The cup",
+              "The bucket",
+              "Neither"
+            ],
+            "correctIndex": 2,
+            "explanation": "Both read 40 °C. Having more water doesn’t make the bucket hotter."
+          }
+        ]
+      },
+      {
+        "id": "heat-1",
+        "front": "What is heat?",
+        "back": "Energy transferred because of a temperature difference.",
+        "problems": [
+          {
+            "id": "heat-1",
+            "prompt": "A cool spoon sits in warm soup. Which way does heat flow?",
+            "choices": [
+              "Soup to spoon",
+              "Spoon to soup",
+              "Neither way"
+            ],
+            "correctIndex": 0,
+            "explanation": "The soup is warmer, so it transfers energy to the spoon."
+          }
+        ]
+      },
+      {
+        "id": "heat-2",
+        "front": "Does the amount of water matter?",
+        "back": "Yes. At the same temperature, more water has more thermal energy.",
+        "problems": [
+          {
+            "id": "heat-2",
+            "prompt": "Two bottles of water are at 20 °C. Which holds more thermal energy?",
+            "choices": [
+              "The 250 mL bottle",
+              "The 1 L bottle",
+              "They’re equal"
+            ],
+            "correctIndex": 1,
+            "explanation": "One liter is 1,000 mL, so it contains four times as much water at the same temperature."
+          }
+        ]
+      },
+      {
+        "id": "heat-3",
+        "front": "What is thermal equilibrium?",
+        "back": "Equal temperatures with no net heat flow.",
+        "problems": [
+          {
+            "id": "heat-3",
+            "prompt": "Two touching blocks have reached the same temperature. What happens next?",
+            "choices": [
+              "Net heat flow stops",
+              "Both heat up",
+              "The larger block gets hotter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Without a temperature difference there is no net heat flow."
+          }
+        ]
+      },
+      {
+        "id": "heat-4",
+        "front": "What happens to particle motion when water warms?",
+        "back": "While water stays liquid, its particles move faster on average.",
+        "problems": [
+          {
+            "id": "heat-4",
+            "prompt": "Water warms from 10 °C to 30 °C. How does average molecular motion change?",
+            "choices": [
+              "It slows",
+              "It speeds up",
+              "It stops"
+            ],
+            "correctIndex": 1,
+            "explanation": "Higher temperature means more average kinetic energy."
+          }
+        ]
+      },
+      {
+        "id": "heat-5",
+        "front": "What is a temperature change?",
+        "back": "Subtract the starting temperature from the final temperature.",
+        "problems": [
+          {
+            "id": "heat-5",
+            "prompt": "A drink warms from 8 °C to 21 °C. How much did it warm?",
+            "choices": [
+              "29 °C",
+              "21 °C",
+              "13 °C"
+            ],
+            "correctIndex": 2,
+            "explanation": "Subtract the starting value from the final value. 21 − 8 = 13 °C."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scales",
+    "title": "Temperature scales",
+    "lesson": "Celsius and Kelvin use the same size degree. Kelvin is measured from absolute zero: K = °C + 273.15. Fahrenheit uses a different degree size: °F = (9/5 × °C) + 32. For a temperature difference, multiply by 9/5 without adding 32. For example, 20 °C is 68 °F and a rise of 10 °C equals a rise of 18 °F.",
+    "cards": [
+      {
+        "id": "scales-card-1",
+        "front": "How do you convert Celsius to Fahrenheit?",
+        "back": "Multiply by 9/5, then add 32.",
+        "problems": [
+          {
+            "id": "scales-card-1-q1",
+            "prompt": "What is 30 °C in Fahrenheit?",
+            "choices": [
+              "54 °F",
+              "86 °F",
+              "62 °F"
+            ],
+            "correctIndex": 1,
+            "explanation": "30 × 9/5 + 32 = 86 °F."
+          },
+          {
+            "id": "scales-card-1-q2",
+            "prompt": "What is 50 °F in Celsius?",
+            "choices": [
+              "10 °C",
+              "18 °C",
+              "32 °C"
+            ],
+            "correctIndex": 0,
+            "explanation": "(50 − 32) × 5/9 = 10 °C."
+          }
+        ]
+      },
+      {
+        "id": "scales-card-2",
+        "front": "How do you convert Celsius to Kelvin?",
+        "back": "Add 273.15. Kelvin has no degree symbol.",
+        "problems": [
+          {
+            "id": "scales-card-2-q1",
+            "prompt": "What is 0 °C in Kelvin?",
+            "choices": [
+              "0 K",
+              "273.15 K",
+              "32 K"
+            ],
+            "correctIndex": 1,
+            "explanation": "0 + 273.15 = 273.15 K."
+          },
+          {
+            "id": "scales-card-2-q2",
+            "prompt": "What is 293.15 K in Celsius?",
+            "choices": [
+              "20 °C",
+              "566.3 °C",
+              "293.15 °C"
+            ],
+            "correctIndex": 0,
+            "explanation": "293.15 − 273.15 = 20 °C."
+          }
+        ]
+      },
+      {
+        "id": "scales-card-3",
+        "front": "How do Celsius and Fahrenheit temperature changes compare?",
+        "back": "Multiply a Celsius change by 9/5 for the Fahrenheit change.",
+        "problems": [
+          {
+            "id": "scales-card-3-q1",
+            "prompt": "A sample warms by 5 °C. What is the change in Fahrenheit?",
+            "choices": [
+              "37 °F",
+              "5 °F",
+              "9 °F"
+            ],
+            "correctIndex": 2,
+            "explanation": "A difference uses only the scale factor: 5 × 9/5 = 9 °F."
+          },
+          {
+            "id": "scales-card-3-q2",
+            "prompt": "Water warms from 15 °C to 25 °C. What is the change in Kelvin?",
+            "choices": [
+              "283.15 K",
+              "10 K",
+              "18 K"
+            ],
+            "correctIndex": 1,
+            "explanation": "Celsius and Kelvin intervals have the same size, so the change is 10 K."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transfer",
+    "title": "Conduction, convection and radiation",
+    "lesson": "Heat travels in three ways. Conduction transfers energy through interactions between neighboring particles, such as through a metal handle. Convection carries thermal energy by the movement of fluids. Warmer, less dense fluid often rises while cooler fluid sinks. Radiation transfers energy by electromagnetic waves and can travel through empty space. All three can occur at once.",
+    "cards": [
+      {
+        "id": "transfer-card-1",
+        "front": "What is conduction?",
+        "back": "Heat transfer through interactions between neighboring particles.",
+        "problems": [
+          {
+            "id": "transfer-card-1-q1",
+            "prompt": "A metal spoon warms in hot soup. How does heat travel along its handle?",
+            "choices": [
+              "Radiation",
+              "Conduction",
+              "Convection"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy moves through the solid spoon by conduction."
+          },
+          {
+            "id": "transfer-card-1-q2",
+            "prompt": "Which same-size rod usually conducts heat fastest?",
+            "choices": [
+              "Copper",
+              "Wood",
+              "Plastic"
+            ],
+            "correctIndex": 0,
+            "explanation": "Copper is a much better thermal conductor than wood or plastic."
+          }
+        ]
+      },
+      {
+        "id": "transfer-card-2",
+        "front": "What is convection?",
+        "back": "Heat transfer by movement of a liquid or gas.",
+        "problems": [
+          {
+            "id": "transfer-card-2-q1",
+            "prompt": "Why does warm air often rise?",
+            "choices": [
+              "It becomes denser",
+              "It gains mass",
+              "It becomes less dense"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heated air expands at similar pressure, reducing its density."
+          },
+          {
+            "id": "transfer-card-2-q2",
+            "prompt": "Water circulating in a heated pot mainly illustrates what process?",
+            "choices": [
+              "Convection",
+              "Radiation",
+              "Freezing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Moving water carries thermal energy with it."
+          }
+        ]
+      },
+      {
+        "id": "transfer-card-3",
+        "front": "What is thermal radiation?",
+        "back": "Energy transfer by electromagnetic waves.",
+        "problems": [
+          {
+            "id": "transfer-card-3-q1",
+            "prompt": "How does sunlight warm Earth across space?",
+            "choices": [
+              "Conduction",
+              "Radiation",
+              "Convection"
+            ],
+            "correctIndex": 1,
+            "explanation": "Electromagnetic radiation needs no material medium."
+          },
+          {
+            "id": "transfer-card-3-q2",
+            "prompt": "Which surface usually absorbs more light from a heat lamp?",
+            "choices": [
+              "Shiny silver",
+              "Matte black",
+              "Both absorb none"
+            ],
+            "correctIndex": 1,
+            "explanation": "A matte black surface generally absorbs more incident radiation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "capacity",
+    "title": "Specific heat and calorimetry",
+    "lesson": "Specific heat capacity describes how much energy is needed to warm a unit mass by one degree. When there is no phase change, Q = mcΔT. With mass in grams and specific heat in J/(g·°C), energy is in joules. Water has a high specific heat of about 4.18 J/(g·°C). In an insulated mixture, heat lost by warmer material equals heat gained by cooler material.",
+    "cards": [
+      {
+        "id": "capacity-card-1",
+        "front": "What is the equation for sensible heat?",
+        "back": "Q = mcΔT, where m is mass, c is specific heat, and ΔT is temperature change.",
+        "problems": [
+          {
+            "id": "capacity-card-1-q1",
+            "prompt": "How much energy warms 100 g of water by 10 °C? Use c = 4.18 J/(g·°C).",
+            "choices": [
+              "418 J",
+              "4,180 J",
+              "41,800 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Q = 100 × 4.18 × 10 = 4,180 J."
+          },
+          {
+            "id": "capacity-card-1-q2",
+            "prompt": "A 50 g sample with c = 2 J/(g·°C) absorbs 500 J. How much does it warm?",
+            "choices": [
+              "5 °C",
+              "20 °C",
+              "50 °C"
+            ],
+            "correctIndex": 0,
+            "explanation": "ΔT = Q/(mc) = 500/(50 × 2) = 5 °C."
+          }
+        ]
+      },
+      {
+        "id": "capacity-card-2",
+        "front": "What does high specific heat mean?",
+        "back": "More energy is needed for the same mass and temperature change.",
+        "problems": [
+          {
+            "id": "capacity-card-2-q1",
+            "prompt": "Equal masses of water and metal absorb equal energy. Water has higher specific heat. Which warms more?",
+            "choices": [
+              "Water",
+              "Metal",
+              "Both equally"
+            ],
+            "correctIndex": 1,
+            "explanation": "The material with lower specific heat has a larger temperature rise."
+          },
+          {
+            "id": "capacity-card-2-q2",
+            "prompt": "If mass doubles while specific heat and temperature rise stay fixed, what happens to required energy?",
+            "choices": [
+              "It halves",
+              "It stays the same",
+              "It doubles"
+            ],
+            "correctIndex": 2,
+            "explanation": "Q is directly proportional to mass."
+          }
+        ]
+      },
+      {
+        "id": "capacity-card-3",
+        "front": "What happens to heat in an insulated mixture?",
+        "back": "Heat lost by the warmer material equals heat gained by the cooler material.",
+        "problems": [
+          {
+            "id": "capacity-card-3-q1",
+            "prompt": "Equal masses of water at 20 °C and 60 °C mix without heat loss. What is the final temperature?",
+            "choices": [
+              "20 °C",
+              "40 °C",
+              "60 °C"
+            ],
+            "correctIndex": 1,
+            "explanation": "Equal masses of the same substance reach the average temperature."
+          },
+          {
+            "id": "capacity-card-3-q2",
+            "prompt": "In an insulated mixture, hot water loses 800 J. How much does the cold water gain?",
+            "choices": [
+              "400 J",
+              "0 J",
+              "800 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Energy is conserved, so the cold water gains 800 J."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phases",
+    "title": "Phase changes and latent heat",
+    "lesson": "Matter can change between solid, liquid and gas. During melting or boiling of a pure substance at fixed pressure, added energy changes particle arrangements while temperature stays constant. Latent heat is energy per unit mass for a phase change. Use Q = mL with consistent units. Freezing and condensation release energy, while melting and vaporization absorb energy.",
+    "cards": [
+      {
+        "id": "phases-card-1",
+        "front": "What happens to temperature during melting at fixed pressure?",
+        "back": "It stays constant for a pure substance while the phase changes.",
+        "problems": [
+          {
+            "id": "phases-card-1-q1",
+            "prompt": "Ice at 0 °C melts at normal pressure. What happens to its temperature during melting?",
+            "choices": [
+              "It rises steadily",
+              "It stays at 0 °C",
+              "It falls"
+            ],
+            "correctIndex": 1,
+            "explanation": "Added energy changes the phase while the melting temperature stays constant."
+          },
+          {
+            "id": "phases-card-1-q2",
+            "prompt": "A flat section of a heating graph during boiling represents what?",
+            "choices": [
+              "A phase change",
+              "No energy entering",
+              "A falling temperature"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy continues entering while liquid becomes gas."
+          }
+        ]
+      },
+      {
+        "id": "phases-card-2",
+        "front": "How is latent heat calculated?",
+        "back": "Q = mL, using mass and latent heat per unit mass.",
+        "problems": [
+          {
+            "id": "phases-card-2-q1",
+            "prompt": "Melting ice requires 334 J/g. How much energy melts 10 g at 0 °C?",
+            "choices": [
+              "33.4 J",
+              "334 J",
+              "3,340 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Q = 10 × 334 = 3,340 J."
+          },
+          {
+            "id": "phases-card-2-q2",
+            "prompt": "How much ice melts using 668 J if L = 334 J/g?",
+            "choices": [
+              "2 g",
+              "334 g",
+              "668 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "m = Q/L = 668/334 = 2 g."
+          }
+        ]
+      },
+      {
+        "id": "phases-card-3",
+        "front": "Which changes release energy?",
+        "back": "Freezing and condensation release energy to the surroundings.",
+        "problems": [
+          {
+            "id": "phases-card-3-q1",
+            "prompt": "Which process releases thermal energy?",
+            "choices": [
+              "Melting",
+              "Condensation",
+              "Evaporation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Condensation transfers energy to the surroundings."
+          },
+          {
+            "id": "phases-card-3-q2",
+            "prompt": "Why can evaporation cool a surface?",
+            "choices": [
+              "Faster particles escape",
+              "The liquid gains heat from nowhere",
+              "The liquid becomes a solid"
+            ],
+            "correctIndex": 0,
+            "explanation": "Evaporation removes higher-energy particles and draws energy from the surface."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "experiment",
+    "title": "Heat collection and experiments",
+    "lesson": "A heat collection device absorbs radiant energy and transfers it to water. A dark absorbing surface and good thermal contact can improve transfer, while insulation can reduce unwanted heat loss. Test one design variable at a time, keep water mass, lamp distance and starting conditions consistent, record temperature over time, and repeat trials. Use the slope ΔT/Δt to compare heating rates and Q = mcΔT to estimate energy gained.",
+    "cards": [
+      {
+        "id": "experiment-card-1",
+        "front": "How do you make a fair test?",
+        "back": "Change one variable while keeping other conditions consistent.",
+        "problems": [
+          {
+            "id": "experiment-card-1-q1",
+            "prompt": "To compare two absorber colors, which condition should be identical?",
+            "choices": [
+              "Water mass and lamp distance",
+              "Absorber color",
+              "Final temperature"
+            ],
+            "correctIndex": 0,
+            "explanation": "Keep water mass and lamp distance fixed so color is the variable."
+          },
+          {
+            "id": "experiment-card-1-q2",
+            "prompt": "Why repeat each heat collection trial?",
+            "choices": [
+              "To increase the starting temperature",
+              "To estimate variability",
+              "To guarantee a perfect result"
+            ],
+            "correctIndex": 1,
+            "explanation": "Repeated trials help assess random variation."
+          }
+        ]
+      },
+      {
+        "id": "experiment-card-2",
+        "front": "How do you calculate average heating rate?",
+        "back": "Divide temperature change by elapsed time.",
+        "problems": [
+          {
+            "id": "experiment-card-2-q1",
+            "prompt": "Water warms from 20 °C to 32 °C in 6 minutes. What is its average heating rate?",
+            "choices": [
+              "12 °C/min",
+              "6 °C/min",
+              "2 °C/min"
+            ],
+            "correctIndex": 2,
+            "explanation": "(32 − 20)/6 = 2 °C/min."
+          },
+          {
+            "id": "experiment-card-2-q2",
+            "prompt": "Two equal water samples heat for 5 minutes. A rises 8 °C and B rises 10 °C. Which has a faster average heating rate?",
+            "choices": [
+              "A",
+              "B",
+              "Both equal"
+            ],
+            "correctIndex": 1,
+            "explanation": "B has a larger temperature rise over the same time."
+          }
+        ]
+      },
+      {
+        "id": "experiment-card-3",
+        "front": "Why use insulation in a heat collector?",
+        "back": "To reduce unwanted heat transfer to the surroundings.",
+        "problems": [
+          {
+            "id": "experiment-card-3-q1",
+            "prompt": "Which design feature reduces heat loss through container walls?",
+            "choices": [
+              "A layer of insulation",
+              "A conductive metal bridge to the table",
+              "More gaps in the walls"
+            ],
+            "correctIndex": 0,
+            "explanation": "Insulation slows heat transfer through walls."
+          },
+          {
+            "id": "experiment-card-3-q2",
+            "prompt": "What does a dark absorber mainly improve under a heat lamp?",
+            "choices": [
+              "Water specific heat",
+              "Absorption of radiation",
+              "Mass of the water"
+            ],
+            "correctIndex": 1,
+            "explanation": "A dark absorber typically absorbs more incident radiant energy."
+          }
+        ]
+      }
+    ]
+  }
+]

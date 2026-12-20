@@ -1,9 +1,28 @@
 import SwiftUI
+import UserNotifications
+
+final class ReminderRouter: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate, ObservableObject {
+    @Published var openPractice = false
+
+    func application(_ application: UIApplication,
+                     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
+        UNUserNotificationCenter.current().delegate = self
+        return true
+    }
+
+    nonisolated func userNotificationCenter(_ center: UNUserNotificationCenter,
+                                           didReceive response: UNNotificationResponse) async {
+        guard response.notification.request.identifier == Reminders.identifier,
+              response.actionIdentifier == UNNotificationDefaultActionIdentifier else { return }
+        await MainActor.run { self.openPractice = true }
+    }
+}
 
 @main
 struct HeatLabApp: App {
+    @UIApplicationDelegateAdaptor(ReminderRouter.self) private var router
     var body: some Scene {
-        WindowGroup { StudyHome() }
+        WindowGroup { StudyHome().environmentObject(router) }
     }
 }
 
@@ -51,12 +70,12 @@ private struct StudyHome: View {
     @State private var busy = false
     @State private var failed = false
     @State private var revealed = false
-    @State private var extra: [Int] = []
+    @EnvironmentObject private var router: ReminderRouter
     @State private var slot = 0
     @State private var retry = false
 
     private var accent: Color { scheme == .dark ? .mint : ocean }
-    private var queue: [Int] { data.cards + extra }
+    private var queue: [String] { data.cards }
 
     private func columns(_ minimum: CGFloat) -> [GridItem] {
         if size.isAccessibilitySize { return [GridItem(.flexible())] }
@@ -110,6 +129,9 @@ private struct StudyHome: View {
             protected = api.requiresUnlock
             if !protected && !ready { send(.load) }
         }
+        .onChange(of: router.openPractice, initial: true) { _, requested in
+            if requested && ready && !busy { showPractice() }
+        }
         .onChange(of: phase) { _, value in
             if value == .background && api.requiresUnlock {
                 api.lock()
@@ -118,7 +140,6 @@ private struct StudyHome: View {
                 confirmReset = false
                 data = Study()
                 revealed = false
-                extra = []
             } else if value == .active && ready {
                 send(.load)
             }
@@ -126,6 +147,13 @@ private struct StudyHome: View {
         .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged)) { _ in
             if ready { send(.load) }
         }
+    }
+
+    private func showPractice() {
+        page = .practice
+        retry = false
+        slot = data.problems.firstIndex { data.responses[$0] == nil } ?? 0
+        router.openPractice = false
     }
 
     private func changeLock() {
@@ -154,21 +182,17 @@ private struct StudyHome: View {
                 if ready { updated = try await api.perform(action, day: data.day) }
                 else { updated = try await api.start() }
                 if updated.day != data.day {
-                    extra = []
                     retry = false
                     slot = updated.problems.firstIndex { updated.responses[$0] == nil } ?? 0
                 } else {
                     switch action {
                     case .reset:
-                        extra = []
                         retry = false
                         revealed = false
                         slot = 0
                         page = .today
                     case .finish: page = .cards
-                    case let .rate(i, rating):
-                        if data.cards.isEmpty { extra.removeAll { $0 == i } }
-                        else if rating == 0 { extra.append(i) }
+                    case .rate: break
                     case .answer: retry = false
                     case .load: break
                     }
@@ -177,6 +201,7 @@ private struct StudyHome: View {
                 if case .rate = action { revealed = false }
                 data = updated
                 ready = true
+                if router.openPractice { showPractice() }
             } catch StudyError.locked {
                 ready = false
             } catch StudyError.staleDay {
@@ -192,10 +217,10 @@ private struct StudyHome: View {
     private var dashboard: some View {
         Group {
             VStack(alignment: .leading, spacing: 14) {
-                Label("HEATLAB  /  UNIT 01", systemImage: "flame.fill")
+                Label("HEATLAB", systemImage: "flame.fill")
                     .font(.caption.bold()).tracking(1.3).foregroundStyle(.mint)
-                Text("Temperature and thermal energy").font(.largeTitle.bold())
-                Text("What makes a bucket of warm water different from a cup at the same temperature?")
+                Text(data.currentLesson?.title ?? "Daily study").font(.largeTitle.bold())
+                Text(data.completed ? "Review today’s lesson and finish your practice." : "Learn today’s concept, review flashcards and solve three problems.")
                 Button(data.completed ? "Read again" : "Start lesson") { page = .learn }
                     .primaryAction().tint(.mint).foregroundStyle(ink)
             }
@@ -229,22 +254,36 @@ private struct StudyHome: View {
 
     private var learning: some View {
         Group {
-            Text("Temperature and thermal energy").font(.title.bold())
-            ThermalDiagram()
-            Text(lesson).lineSpacing(5).panel()
-            Button(data.completed ? "Review flashcards" : "Finish lesson and review") { send(.finish) }.primaryAction()
+            if let lesson = data.currentLesson {
+                Text(lesson.title).font(.title.bold())
+                if lesson.id == "pilot" { ThermalDiagram() }
+                Text(lesson.text).lineSpacing(5).panel()
+                Button(data.completed ? "Review flashcards" : "Finish lesson and review") { send(.finish) }.primaryAction()
+            }
+            Text("Curriculum").font(.title2.bold())
+            ForEach(data.lessons) { lesson in
+                if lesson.completed || lesson.id == data.lessonID {
+                    DisclosureGroup {
+                        Text(lesson.text).padding(.top, 8)
+                    } label: {
+                        Label(lesson.title, systemImage: lesson.completed ? "checkmark.circle.fill" : "book")
+                    }.panel()
+                } else {
+                    Label(lesson.title, systemImage: "book").foregroundStyle(.secondary).panel()
+                }
+            }
         }
     }
 
     @ViewBuilder private var flashcards: some View {
-        if let i = queue.first {
+        if let i = queue.first, let card = data.cardCatalog.first(where: { $0.id == i }) {
             Text("\(queue.count) remaining").font(.headline).foregroundStyle(.secondary)
             VStack(alignment: .leading, spacing: 24) {
                 Label("Recall", systemImage: "brain.head.profile").foregroundStyle(accent)
-                Text(deck[i].front).font(.title2.bold())
+                Text(card.front).font(.title2.bold())
                 if revealed {
                     Divider()
-                    Text(deck[i].back).font(.title3)
+                    Text(card.back).font(.title3)
                 } else {
                     Button("Show answer") { revealed = true }.primaryAction()
                 }
@@ -264,23 +303,23 @@ private struct StudyHome: View {
             Button("Go to daily practice") { page = .practice }.primaryAction()
         }
         Text("Browse all cards").font(.headline)
-        ForEach(deck.indices, id: \.self) { i in
-            DisclosureGroup(deck[i].front) {
-                Text(deck[i].back).padding(.top, 8)
+        ForEach(data.cardCatalog) { card in
+            DisclosureGroup(card.front) {
+                Text(card.back).padding(.top, 8)
             }.panel()
         }
     }
 
     @ViewBuilder private var practice: some View {
-        if data.problems.indices.contains(slot) {
-            let i = data.problems[slot]
-            let item = deck[i]
+        if data.problems.indices.contains(slot), let item = data.problemCatalog[data.problems[slot]] {
+            let i = item.id
             let history = data.responses[i] ?? []
             let answered = !history.isEmpty && !retry
             Text("Daily problems · \(data.responses.count) of 3 answered").font(.headline)
             Picker("Problem", selection: Binding(get: { slot }, set: { slot = $0; retry = false })) {
-                ForEach(0..<3) { n in Text("\(n+1)").tag(n) }
+                ForEach(data.problems.indices, id: \.self) { n in Text("\(n+1)").tag(n) }
             }.pickerStyle(.segmented)
+            Text(data.lessons.first { $0.id == item.conceptID }?.title ?? "Practice").font(.subheadline).foregroundStyle(.secondary)
             Text(item.question).font(.title2.bold())
             ForEach(item.choices.indices, id: \.self) { j in
                 Button { send(.answer(i, j, history.count + 1)) } label: {
@@ -300,7 +339,7 @@ private struct StudyHome: View {
                 VStack(alignment: .leading, spacing: 10) {
                     Text(hit ? "Correct!" : "Let’s look closer").font(.headline)
                     Text(item.why)
-                    if !hit { Button(protected ? "Unlock" : "Try again") { retry = true }.buttonStyle(.bordered) }
+                    if !hit { Button("Try again") { retry = true }.buttonStyle(.bordered) }
                 }.panel()
                 if let next = data.problems.firstIndex(where: { data.responses[$0] == nil }) {
                     Button("Next problem") { slot = next }.primaryAction()
@@ -322,6 +361,17 @@ private struct StudyHome: View {
                 }
                 Text("Retries don’t change your score.").foregroundStyle(.secondary)
             }.panel()
+            Text("Progress by concept").font(.title2.bold())
+            ForEach(data.lessons) { lesson in
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(lesson.title).font(.headline)
+                    Text(lesson.total == 0 ? "No attempts yet" : "\(lesson.correct) of \(lesson.total) first attempts correct")
+                        .foregroundStyle(.secondary)
+                    if lesson.total > 0 {
+                        ProgressView(value: Double(lesson.correct), total: Double(lesson.total))
+                    }
+                }.panel()
+            }
             VStack(alignment: .leading, spacing: 12) {
                 Text("Privacy and data").font(.headline)
                 Button(protected ? "Turn off app lock" : "Enable app lock") { changeLock() }
@@ -333,15 +383,18 @@ private struct StudyHome: View {
                         Button("Cancel", role: .cancel) {}
                     }
             }.panel()
+            ReminderSettings().panel()
             Text("Mistake notebook").font(.title2.bold())
             if data.mistakes.isEmpty { Text("Questions you miss will appear here.").panel() }
-            ForEach(data.mistakes, id: \.self) { i in
-                DisclosureGroup(deck[i].question) {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(deck[i].choices[deck[i].answer]).bold()
-                        Text(deck[i].why)
-                    }.padding(.top, 8)
-                }.panel()
+            ForEach(data.mistakes, id: \.self) { id in
+                if let problem = data.problemCatalog[id] {
+                    DisclosureGroup(problem.question) {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text(problem.choices[problem.answer]).bold()
+                            Text(problem.why)
+                        }.padding(.top, 8)
+                    }.panel()
+                }
             }
         }
     }
@@ -368,5 +421,66 @@ private struct ThermalDiagram: View {
             Text("Both are at 40 °C. The bucket holds more water particles.")
                 .font(.subheadline).multilineTextAlignment(.center)
         }.frame(maxWidth: .infinity).panel()
+    }
+}
+
+private struct ReminderSettings: View {
+    @Environment(\.scenePhase) private var phase
+    @Environment(\.openURL) private var openURL
+    @State private var time = Calendar.current.date(bySettingHour: 17, minute: 0, second: 0, of: Date()) ?? Date()
+    @State private var scheduled: ReminderTime?
+    @State private var blocked = false
+    @State private var saving = false
+    @State private var error = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Label("Daily reminder", systemImage: "bell").font(.headline)
+            if let scheduled {
+                Text("Scheduled for \(scheduled.date.formatted(date: .omitted, time: .shortened)) each day.")
+            }
+            if blocked {
+                Text("Notifications are off. Allow them in Settings to receive reminders.")
+                Button("Open Settings") {
+                    if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                }
+            } else {
+                DatePicker("Study time", selection: $time, displayedComponents: .hourAndMinute)
+                Button(scheduled == nil ? "Enable reminder" : "Update reminder") {
+                    saving = true
+                    error = false
+                    let requested = ReminderTime(time)
+                    Task {
+                        defer { saving = false }
+                        do {
+                            try await Reminders.schedule(requested)
+                            scheduled = requested
+                        } catch Reminders.Failure.permissionDenied {
+                            blocked = true
+                        } catch {
+                            self.error = true
+                        }
+                    }
+                }.disabled(scheduled == ReminderTime(time))
+            }
+            if scheduled != nil {
+                Button("Remove reminder", role: .destructive) {
+                    Reminders.cancel()
+                    scheduled = nil
+                    error = false
+                }
+            }
+            if error { Text("Couldn’t save your reminder. Please try again.").font(.footnote) }
+        }
+        .disabled(saving)
+        .task(id: phase) {
+            guard phase == .active, !saving else { return }
+            let pending = await Reminders.pending()
+            let denied = await Reminders.denied()
+            guard !Task.isCancelled, !saving else { return }
+            scheduled = pending
+            if let pending { time = pending.date }
+            blocked = denied
+        }
     }
 }
