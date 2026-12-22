@@ -18,7 +18,24 @@
               "Neither"
             ],
             "correctIndex": 2,
-            "explanation": "Both read 40 °C. Having more water doesn’t make the bucket hotter."
+            "explanation": "Both read 40 °C. Having more water doesn’t make the bucket hotter.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "sample-boyceville2018-5",
+            "prompt": "According to kinetic theory, which is true of the molecules of a gas at a given temperature?",
+            "choices": [
+              "All have the same speed",
+              "All have the same direction",
+              "All have the same kinetic energy",
+              "All have the same momentum",
+              "None of these"
+            ],
+            "correctIndex": 4,
+            "explanation": "Temperature describes average kinetic energy; individual particles can have different speeds and directions.",
+            "difficulty": 1,
+            "source": "boyceville2018"
           }
         ]
       },
@@ -36,7 +53,9 @@
               "Neither way"
             ],
             "correctIndex": 0,
-            "explanation": "The soup is warmer, so it transfers energy to the spoon."
+            "explanation": "The soup is warmer, so it transfers energy to the spoon.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -54,7 +73,9 @@
               "They’re equal"
             ],
             "correctIndex": 1,
-            "explanation": "One liter is 1,000 mL, so it contains four times as much water at the same temperature."
+            "explanation": "One liter is 1,000 mL, so it contains four times as much water at the same temperature.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -72,7 +93,9 @@
               "The larger block gets hotter"
             ],
             "correctIndex": 0,
-            "explanation": "Without a temperature difference there is no net heat flow."
+            "explanation": "Without a temperature difference there is no net heat flow.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -90,7 +113,9 @@
               "It stops"
             ],
             "correctIndex": 1,
-            "explanation": "Higher temperature means more average kinetic energy."
+            "explanation": "Higher temperature means more average kinetic energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -108,7 +133,9 @@
               "13 °C"
             ],
             "correctIndex": 2,
-            "explanation": "Subtract the starting value from the final value. 21 − 8 = 13 °C."
+            "explanation": "Subtract the starting value from the final value. 21 − 8 = 13 °C.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       }
@@ -133,7 +160,9 @@
               "62 °F"
             ],
             "correctIndex": 1,
-            "explanation": "30 × 9/5 + 32 = 86 °F."
+            "explanation": "30 × 9/5 + 32 = 86 °F.",
+            "difficulty": 1,
+            "source": "HeatLab"
           },
           {
             "id": "scales-card-1-q2",
@@ -144,7 +173,107 @@
               "32 °C"
             ],
             "correctIndex": 0,
-            "explanation": "(50 − 32) × 5/9 = 10 °C."
+            "explanation": "(50 − 32) × 5/9 = 10 °C.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "sample-boyceville2018-6",
+            "prompt": "A temperature change of 24 Celsius degrees is equivalent to what change in kelvins?",
+            "choices": [
+              "297 K",
+              "249 K",
+              "112 K",
+              "24 K"
+            ],
+            "correctIndex": 3,
+            "explanation": "Kelvin and Celsius increments have the same size.",
+            "difficulty": 1,
+            "source": "boyceville2018"
+          },
+          {
+            "id": "sample-boyceville2018-7",
+            "prompt": "The Celsius equivalent of 90 °F is approximately:",
+            "choices": [
+              "90 °C",
+              "32 °C",
+              "194 °C",
+              "45 °C"
+            ],
+            "correctIndex": 1,
+            "explanation": "(90 − 32) × 5/9 = 32.2 °C.",
+            "difficulty": 1,
+            "source": "boyceville2018"
+          },
+          {
+            "id": "sample-invite-5",
+            "prompt": "Convert 42.5 °C to Fahrenheit.",
+            "choices": [
+              "76.5 °F",
+              "109 °F",
+              "23.6 °F",
+              "74.5 °F"
+            ],
+            "correctIndex": 1,
+            "explanation": "42.5 × 9/5 + 32 = 108.5 °F, about 109 °F.",
+            "difficulty": 1,
+            "source": "invite"
+          },
+          {
+            "id": "sample-invite-6",
+            "prompt": "Convert 515 K to Celsius.",
+            "choices": [
+              "788 °C",
+              "515 °C",
+              "242 °C",
+              "−242 °C"
+            ],
+            "correctIndex": 2,
+            "explanation": "515 − 273.15 = 241.85 °C.",
+            "difficulty": 1,
+            "source": "invite"
+          },
+          {
+            "id": "sample-cobra2019-II2a",
+            "prompt": "Convert 32 °F to kelvin.",
+            "choices": [
+              "273 K",
+              "305 K",
+              "32 K",
+              "0 K"
+            ],
+            "correctIndex": 0,
+            "explanation": "32 °F = 0 °C = 273.15 K.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-II2b",
+            "prompt": "Convert 212 °F to kelvin.",
+            "choices": [
+              "100 K",
+              "212 K",
+              "373 K",
+              "485 K"
+            ],
+            "correctIndex": 2,
+            "explanation": "212 °F = 100 °C = 373.15 K.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-II2c",
+            "prompt": "Convert 4 °C to kelvin.",
+            "choices": [
+              "269 K",
+              "277 K",
+              "4 K",
+              "273 K"
+            ],
+            "correctIndex": 1,
+            "explanation": "4 + 273.15 = 277.15 K.",
+            "difficulty": 1,
+            "source": "cobra2019"
           }
         ]
       },
@@ -162,7 +291,9 @@
               "32 K"
             ],
             "correctIndex": 1,
-            "explanation": "0 + 273.15 = 273.15 K."
+            "explanation": "0 + 273.15 = 273.15 K.",
+            "difficulty": 1,
+            "source": "HeatLab"
           },
           {
             "id": "scales-card-2-q2",
@@ -173,7 +304,9 @@
               "293.15 °C"
             ],
             "correctIndex": 0,
-            "explanation": "293.15 − 273.15 = 20 °C."
+            "explanation": "293.15 − 273.15 = 20 °C.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -191,7 +324,9 @@
               "9 °F"
             ],
             "correctIndex": 2,
-            "explanation": "A difference uses only the scale factor: 5 × 9/5 = 9 °F."
+            "explanation": "A difference uses only the scale factor: 5 × 9/5 = 9 °F.",
+            "difficulty": 1,
+            "source": "HeatLab"
           },
           {
             "id": "scales-card-3-q2",
@@ -202,7 +337,9 @@
               "18 K"
             ],
             "correctIndex": 1,
-            "explanation": "Celsius and Kelvin intervals have the same size, so the change is 10 K."
+            "explanation": "Celsius and Kelvin intervals have the same size, so the change is 10 K.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       }
@@ -227,7 +364,9 @@
               "Convection"
             ],
             "correctIndex": 1,
-            "explanation": "Energy moves through the solid spoon by conduction."
+            "explanation": "Energy moves through the solid spoon by conduction.",
+            "difficulty": 1,
+            "source": "HeatLab"
           },
           {
             "id": "transfer-card-1-q2",
@@ -238,7 +377,51 @@
               "Plastic"
             ],
             "correctIndex": 0,
-            "explanation": "Copper is a much better thermal conductor than wood or plastic."
+            "explanation": "Copper is a much better thermal conductor than wood or plastic.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "sample-boyceville2018-10",
+            "prompt": "Can water boil at the top of a test tube while ice remains at the bottom? Why?",
+            "choices": [
+              "Yes, water has high heat of vaporization",
+              "No, low specific heat",
+              "Yes, water has low thermal conductivity",
+              "No, low heat of fusion"
+            ],
+            "correctIndex": 2,
+            "explanation": "Water conducts heat poorly, and heating at the top limits convection downward.",
+            "difficulty": 1,
+            "source": "boyceville2018"
+          },
+          {
+            "id": "sample-boyceville2018-14",
+            "prompt": "A vacuum between the walls of a thermos reduces which kind of heat transfer?",
+            "choices": [
+              "Conduction",
+              "Specific heat capacity",
+              "Radiation",
+              "Weight"
+            ],
+            "correctIndex": 0,
+            "explanation": "A vacuum has almost no particles to conduct heat; it also suppresses convection.",
+            "difficulty": 1,
+            "source": "boyceville2018"
+          },
+          {
+            "id": "sample-boyceville2018-15",
+            "prompt": "Which material has the highest thermal conductivity?",
+            "choices": [
+              "Wood",
+              "Water",
+              "Air",
+              "Gold"
+            ],
+            "correctIndex": 3,
+            "explanation": "Gold is a metal and conducts heat far more readily than wood, water or air.",
+            "difficulty": 1,
+            "source": "boyceville2018"
           }
         ]
       },
@@ -256,7 +439,9 @@
               "It becomes less dense"
             ],
             "correctIndex": 2,
-            "explanation": "Heated air expands at similar pressure, reducing its density."
+            "explanation": "Heated air expands at similar pressure, reducing its density.",
+            "difficulty": 1,
+            "source": "HeatLab"
           },
           {
             "id": "transfer-card-2-q2",
@@ -267,7 +452,9 @@
               "Freezing"
             ],
             "correctIndex": 0,
-            "explanation": "Moving water carries thermal energy with it."
+            "explanation": "Moving water carries thermal energy with it.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -285,7 +472,9 @@
               "Convection"
             ],
             "correctIndex": 1,
-            "explanation": "Electromagnetic radiation needs no material medium."
+            "explanation": "Electromagnetic radiation needs no material medium.",
+            "difficulty": 1,
+            "source": "HeatLab"
           },
           {
             "id": "transfer-card-3-q2",
@@ -296,7 +485,9 @@
               "Both absorb none"
             ],
             "correctIndex": 1,
-            "explanation": "A matte black surface generally absorbs more incident radiation."
+            "explanation": "A matte black surface generally absorbs more incident radiation.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       }
@@ -321,7 +512,9 @@
               "41,800 J"
             ],
             "correctIndex": 1,
-            "explanation": "Q = 100 × 4.18 × 10 = 4,180 J."
+            "explanation": "Q = 100 × 4.18 × 10 = 4,180 J.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "capacity-card-1-q2",
@@ -332,7 +525,64 @@
               "50 °C"
             ],
             "correctIndex": 0,
-            "explanation": "ΔT = Q/(mc) = 500/(50 × 2) = 5 °C."
+            "explanation": "ΔT = Q/(mc) = 500/(50 × 2) = 5 °C.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "sample-invite-10",
+            "prompt": "How would units of heat capacity differ from units of specific heat capacity in J/(g·°C)?",
+            "choices": [
+              "No change",
+              "Exclude J",
+              "Use Fahrenheit",
+              "Exclude grams"
+            ],
+            "correctIndex": 3,
+            "explanation": "Heat capacity describes an entire object, so it is measured in J/°C.",
+            "difficulty": 1,
+            "source": "invite"
+          },
+          {
+            "id": "sample-cobra2019-III6",
+            "prompt": "Compared to steel, is the specific heat of water higher, lower, or equal?",
+            "choices": [
+              "Higher",
+              "Lower",
+              "Equal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Water needs more energy per kilogram for the same temperature increase.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-IV1a",
+            "prompt": "A 100 g aluminum cube at 20 °C receives 100 J. Its specific heat is 897 J/(kg·°C). What is its final temperature?",
+            "choices": [
+              "21.1 °C",
+              "20.1 °C",
+              "31.1 °C",
+              "120 °C"
+            ],
+            "correctIndex": 0,
+            "explanation": "ΔT = 100/(0.100 × 897) = 1.11 °C; final temperature is 21.11 °C.",
+            "difficulty": 2,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-IV1b",
+            "prompt": "A 100 g copper cube at 20 °C receives 100 J. Its specific heat is 385 J/(kg·°C). What is its final temperature?",
+            "choices": [
+              "20.26 °C",
+              "22.60 °C",
+              "46 °C",
+              "120 °C"
+            ],
+            "correctIndex": 1,
+            "explanation": "ΔT = 100/(0.1 × 385) = 2.60 °C.",
+            "difficulty": 2,
+            "source": "cobra2019"
           }
         ]
       },
@@ -350,7 +600,9 @@
               "Both equally"
             ],
             "correctIndex": 1,
-            "explanation": "The material with lower specific heat has a larger temperature rise."
+            "explanation": "The material with lower specific heat has a larger temperature rise.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "capacity-card-2-q2",
@@ -361,7 +613,9 @@
               "It doubles"
             ],
             "correctIndex": 2,
-            "explanation": "Q is directly proportional to mass."
+            "explanation": "Q is directly proportional to mass.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -379,7 +633,9 @@
               "60 °C"
             ],
             "correctIndex": 1,
-            "explanation": "Equal masses of the same substance reach the average temperature."
+            "explanation": "Equal masses of the same substance reach the average temperature.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "capacity-card-3-q2",
@@ -390,7 +646,9 @@
               "800 J"
             ],
             "correctIndex": 2,
-            "explanation": "Energy is conserved, so the cold water gains 800 J."
+            "explanation": "Energy is conserved, so the cold water gains 800 J.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -415,7 +673,9 @@
               "It falls"
             ],
             "correctIndex": 1,
-            "explanation": "Added energy changes the phase while the melting temperature stays constant."
+            "explanation": "Added energy changes the phase while the melting temperature stays constant.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "phases-card-1-q2",
@@ -426,7 +686,93 @@
               "A falling temperature"
             ],
             "correctIndex": 0,
-            "explanation": "Energy continues entering while liquid becomes gas."
+            "explanation": "Energy continues entering while liquid becomes gas.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "sample-cobra2019-III1",
+            "prompt": "Which phase transition changes a gas directly into a solid?",
+            "choices": [
+              "Sublimation",
+              "Condensation",
+              "Deposition",
+              "Fusion"
+            ],
+            "correctIndex": 2,
+            "explanation": "Deposition skips the liquid phase, as frost can form from vapor.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-III2",
+            "prompt": "Which process changes a solid directly into a gas?",
+            "choices": [
+              "Sublimation",
+              "Deposition",
+              "Melting",
+              "Condensation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sublimation is solid to gas without first becoming liquid.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-III3",
+            "prompt": "What is the point of temperature and pressure where solid, liquid and gas coexist in equilibrium?",
+            "choices": [
+              "Critical point",
+              "Boiling point",
+              "Triple point",
+              "Freezing point"
+            ],
+            "correctIndex": 2,
+            "explanation": "At the triple point all three phases coexist.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-III4",
+            "prompt": "What is the endpoint of the liquid-vapor coexistence curve?",
+            "choices": [
+              "Triple point",
+              "Critical point",
+              "Absolute zero",
+              "Melting point"
+            ],
+            "correctIndex": 1,
+            "explanation": "Beyond the critical point liquid and gas are no longer distinct phases.",
+            "difficulty": 2,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-III5",
+            "prompt": "What is the energy absorbed or released when a substance changes state without changing temperature called?",
+            "choices": [
+              "Kinetic energy",
+              "Latent heat",
+              "Work",
+              "Specific heat"
+            ],
+            "correctIndex": 1,
+            "explanation": "Latent heat changes phase at constant temperature.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-III8",
+            "prompt": "How much energy warms 1 kg of ice at −10 °C to water at 20 °C? Use ice c = 2.2 kJ/(kg·°C), water c = 4.2 kJ/(kg·°C), fusion L = 330 kJ/kg.",
+            "choices": [
+              "330 kJ",
+              "352 kJ",
+              "436 kJ",
+              "414 kJ"
+            ],
+            "correctIndex": 2,
+            "explanation": "Warm ice: 22 kJ. Melt: 330 kJ. Warm water: 84 kJ. Total 436 kJ.",
+            "difficulty": 3,
+            "source": "cobra2019"
           }
         ]
       },
@@ -444,7 +790,9 @@
               "3,340 J"
             ],
             "correctIndex": 2,
-            "explanation": "Q = 10 × 334 = 3,340 J."
+            "explanation": "Q = 10 × 334 = 3,340 J.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "phases-card-2-q2",
@@ -455,7 +803,9 @@
               "668 g"
             ],
             "correctIndex": 0,
-            "explanation": "m = Q/L = 668/334 = 2 g."
+            "explanation": "m = Q/L = 668/334 = 2 g.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -473,7 +823,9 @@
               "Evaporation"
             ],
             "correctIndex": 1,
-            "explanation": "Condensation transfers energy to the surroundings."
+            "explanation": "Condensation transfers energy to the surroundings.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "phases-card-3-q2",
@@ -484,7 +836,9 @@
               "The liquid becomes a solid"
             ],
             "correctIndex": 0,
-            "explanation": "Evaporation removes higher-energy particles and draws energy from the surface."
+            "explanation": "Evaporation removes higher-energy particles and draws energy from the surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -509,7 +863,9 @@
               "Final temperature"
             ],
             "correctIndex": 0,
-            "explanation": "Keep water mass and lamp distance fixed so color is the variable."
+            "explanation": "Keep water mass and lamp distance fixed so color is the variable.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "experiment-card-1-q2",
@@ -520,7 +876,23 @@
               "To guarantee a perfect result"
             ],
             "correctIndex": 1,
-            "explanation": "Repeated trials help assess random variation."
+            "explanation": "Repeated trials help assess random variation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "sample-cobra2019-IV3",
+            "prompt": "A 1 m² furnace wall has 0.012 m steel (k = 19 W/m·K) and 0.05 m insulation (k = 0.7 W/m·K). Its surfaces are at 800 K and 350 K. Find the heat transfer rate.",
+            "choices": [
+              "6.25 kW",
+              "450 W",
+              "19 kW",
+              "0.7 kW"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thermal resistance per area = 0.012/19 + 0.05/0.7. Rate = 450 / resistance ≈ 6,245 W.",
+            "difficulty": 3,
+            "source": "cobra2019"
           }
         ]
       },
@@ -538,7 +910,9 @@
               "2 °C/min"
             ],
             "correctIndex": 2,
-            "explanation": "(32 − 20)/6 = 2 °C/min."
+            "explanation": "(32 − 20)/6 = 2 °C/min.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "experiment-card-2-q2",
@@ -549,7 +923,9 @@
               "Both equal"
             ],
             "correctIndex": 1,
-            "explanation": "B has a larger temperature rise over the same time."
+            "explanation": "B has a larger temperature rise over the same time.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -567,7 +943,9 @@
               "More gaps in the walls"
             ],
             "correctIndex": 0,
-            "explanation": "Insulation slows heat transfer through walls."
+            "explanation": "Insulation slows heat transfer through walls.",
+            "difficulty": 2,
+            "source": "HeatLab"
           },
           {
             "id": "experiment-card-3-q2",
@@ -578,7 +956,403 @@
               "Mass of the water"
             ],
             "correctIndex": 1,
-            "explanation": "A dark absorber typically absorbs more incident radiant energy."
+            "explanation": "A dark absorber typically absorbs more incident radiant energy.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "equilibrium",
+    "title": "Thermal equilibrium",
+    "lesson": "Imagine a warm spoon placed in a cool glass of water. Energy moves from the warmer object to the cooler one until they reach the same temperature. This is thermal equilibrium. The zeroth law says that if two objects are each in equilibrium with a third, they are in equilibrium with each other. In an insulated mixture, heat lost equals heat gained. Example: equal heat capacities at 20 °C and 80 °C meet at 50 °C.",
+    "cards": [
+      {
+        "id": "equilibrium-core",
+        "front": "What is thermal equilibrium?",
+        "back": "Objects are at the same temperature with no net heat transfer between them.",
+        "problems": [
+          {
+            "id": "sample-boyceville2018-16",
+            "prompt": "Two aluminum blocks of 1 kg and 2 kg are each in thermal equilibrium with brass at 100 °C. What are their temperatures?",
+            "choices": [
+              "100 °C and 50 °C",
+              "50 °C and 100 °C",
+              "100 °C and 100 °C",
+              "200 °C and 100 °C"
+            ],
+            "correctIndex": 2,
+            "explanation": "Equal temperature is the condition for thermal equilibrium regardless of mass.",
+            "difficulty": 1,
+            "source": "boyceville2018"
+          },
+          {
+            "id": "sample-cobra2019-IV2",
+            "prompt": "6 kg of gold at 20 °C contacts 2 kg of copper at 80 °C, with no loss to the environment. Their specific heats are 130 and 390 J/(kg·°C). What is the final temperature?",
+            "choices": [
+              "30 °C",
+              "50 °C",
+              "65 °C",
+              "80 °C"
+            ],
+            "correctIndex": 1,
+            "explanation": "Both heat capacities equal 780 J/°C, so the equilibrium temperature is the midpoint.",
+            "difficulty": 2,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-IV2concept",
+            "prompt": "When two objects reach thermal equilibrium, what becomes equal?",
+            "choices": [
+              "Their masses",
+              "Their temperatures",
+              "Their specific heats",
+              "Their total energies"
+            ],
+            "correctIndex": 1,
+            "explanation": "At equilibrium, temperatures match and net heat transfer ceases.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gas",
+    "title": "Gas laws and particles",
+    "lesson": "A gas is made of moving particles that collide with their container. Pressure comes from those collisions. Boyle’s law says P₁V₁ = P₂V₂ when temperature stays constant. When volume stays constant, pressure is proportional to absolute temperature. The ideal gas equation is PV = nRT. Use kelvin and matching units for R. Example: 2 L of gas at 3 atm expands to 6 L at 1 atm if temperature stays the same.",
+    "cards": [
+      {
+        "id": "gas-core",
+        "front": "What is the ideal gas law?",
+        "back": "PV = nRT, where P is pressure, V is volume, n is moles, R is the gas constant and T is kelvin.",
+        "problems": [
+          {
+            "id": "sample-boyceville2018-13",
+            "prompt": "An air bubble rises from 3 atm and 7 °C to 1 atm and 27 °C. What is the ratio Vsurface/Vbottom?",
+            "choices": [
+              "11.6",
+              "3.21",
+              "9.69",
+              "6.87"
+            ],
+            "correctIndex": 1,
+            "explanation": "V₂/V₁ = (P₁/P₂)(T₂/T₁) = 3(300.15/280.15) ≈ 3.21.",
+            "difficulty": 3,
+            "source": "boyceville2018"
+          },
+          {
+            "id": "sample-cobra2019-III7",
+            "prompt": "At STP, compared to 16 g oxygen gas (O₂), is the volume of 4 g helium higher, lower or equal?",
+            "choices": [
+              "Higher",
+              "Lower",
+              "Equal"
+            ],
+            "correctIndex": 0,
+            "explanation": "4 g helium is about 1 mol, while 16 g O₂ is 0.5 mol. At the same T and P, volume is proportional to moles.",
+            "difficulty": 2,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-invite-9",
+            "prompt": "A cylinder holds 13.78 mol gas at 72.0 °C and 2.7 atm. Find volume using R = 0.08206 L·atm/(mol·K).",
+            "choices": [
+              "35 L",
+              "145 L",
+              "390 L",
+              "1,450 L"
+            ],
+            "correctIndex": 1,
+            "explanation": "V = nRT/P = 13.78 × 0.08206 × 345.15 / 2.7 ≈ 145 L.",
+            "difficulty": 3,
+            "source": "invite"
+          },
+          {
+            "id": "sample-cobra2019-V3iii",
+            "prompt": "A closed rigid gas container is heated from 412 K and 474 kPa to 647 K. What is the new pressure?",
+            "choices": [
+              "302 kPa",
+              "474 kPa",
+              "744 kPa",
+              "1,121 kPa"
+            ],
+            "correctIndex": 2,
+            "explanation": "P₂ = 474 × 647/412 ≈ 744 kPa.",
+            "difficulty": 2,
+            "source": "cobra2019"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "laws",
+    "title": "Laws of thermodynamics",
+    "lesson": "The first law tracks energy: ΔU = Q − W, where Q is heat added and W is work done by the system. The second law explains why heat flows naturally from hot to cold and why real engines cannot convert all heat to work. Entropy describes how widely energy is spread. Isothermal means constant temperature; adiabatic means no heat exchange; isobaric means constant pressure; isochoric means constant volume.",
+    "cards": [
+      {
+        "id": "laws-core",
+        "front": "What does adiabatic mean?",
+        "back": "No heat flows into or out of the system.",
+        "problems": [
+          {
+            "id": "sample-invite-14",
+            "prompt": "If a process is isothermal, then which quantity has zero change?",
+            "choices": [
+              "ΔS",
+              "ΔT",
+              "ΔQ",
+              "ΔH"
+            ],
+            "correctIndex": 1,
+            "explanation": "Isothermal means constant temperature; ΔT = 0.",
+            "difficulty": 1,
+            "source": "invite"
+          },
+          {
+            "id": "sample-cobra2019-V1a",
+            "prompt": "What is a constant-volume process called?",
+            "choices": [
+              "Isobaric",
+              "Isothermal",
+              "Isochoric",
+              "Adiabatic"
+            ],
+            "correctIndex": 2,
+            "explanation": "Isochoric means the volume is fixed.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-V1b",
+            "prompt": "What is a constant-pressure process called?",
+            "choices": [
+              "Isochoric",
+              "Isobaric",
+              "Isentropic",
+              "Adiabatic"
+            ],
+            "correctIndex": 1,
+            "explanation": "Isobaric means pressure is fixed.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-V1f",
+            "prompt": "What is a process without heat exchange called?",
+            "choices": [
+              "Isobaric",
+              "Isothermal",
+              "Isenthalpic",
+              "Adiabatic"
+            ],
+            "correctIndex": 3,
+            "explanation": "An adiabatic process has Q = 0.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-boyceville2018-21",
+            "prompt": "A gas is compressed adiabatically by a force of 500 N acting through 5.0 cm. What is the change in internal energy?",
+            "choices": [
+              "+500 J",
+              "+25 J",
+              "−500 J",
+              "−25 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Work done on gas = 500 × 0.050 = 25 J. No heat escapes, so internal energy increases 25 J.",
+            "difficulty": 2,
+            "source": "boyceville2018"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engines",
+    "title": "Heat engines and efficiency",
+    "lesson": "A heat engine takes in heat from a hot source, converts some energy to work, and releases the rest to a cooler sink. Efficiency = useful work / heat input. The maximum ideal Carnot efficiency is 1 − Tcold/Thot, with both temperatures in kelvin. Example: 600 K and 300 K gives 50%. Power measures work per time in watts.",
+    "cards": [
+      {
+        "id": "engines-core",
+        "front": "How do you find maximum Carnot efficiency?",
+        "back": "1 − Tcold/Thot, using kelvin.",
+        "problems": [
+          {
+            "id": "sample-invite-15",
+            "prompt": "Carnot efficiency relates to which law of thermodynamics?",
+            "choices": [
+              "Zeroth",
+              "First",
+              "Second",
+              "Third"
+            ],
+            "correctIndex": 2,
+            "explanation": "The second law limits how much heat may be converted into work.",
+            "difficulty": 1,
+            "source": "invite"
+          },
+          {
+            "id": "sample-cobra2019-V2i",
+            "prompt": "An ideal heat engine operates between 750 K and 250 K. What is its maximum efficiency?",
+            "choices": [
+              "33%",
+              "50%",
+              "67%",
+              "100%"
+            ],
+            "correctIndex": 2,
+            "explanation": "η = 1 − 250/750 = 2/3 ≈ 67%.",
+            "difficulty": 2,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-belleville2019-20",
+            "prompt": "A Carnot engine has efficiency 30% and exhaust temperature 300 K. What is the hot temperature?",
+            "choices": [
+              "220 K",
+              "273 K",
+              "430 K",
+              "500 K",
+              "653 K"
+            ],
+            "correctIndex": 2,
+            "explanation": "0.30 = 1 − 300/Thot; Thot = 300/0.70 ≈ 429 K.",
+            "difficulty": 3,
+            "source": "belleville2019"
+          },
+          {
+            "id": "sample-belleville2019-21",
+            "prompt": "A steam engine has a boiler at 500 K and exhaust at 300 K. What is its maximum ideal efficiency?",
+            "choices": [
+              "40%",
+              "50%",
+              "60%",
+              "10%",
+              "20%"
+            ],
+            "correctIndex": 0,
+            "explanation": "1 − 300/500 = 0.40.",
+            "difficulty": 2,
+            "source": "belleville2019"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "title": "History, units and scientific reasoning",
+    "lesson": "James Prescott Joule connected mechanical work and heat; his name became the SI energy unit. Sadi Carnot studied steam engines and their efficiency. Robert Boyle studied gases. Gibbs developed ways to predict energy changes and equilibrium. SI pressure is measured in pascals, work in joules, power in watts, and conductivity in W/(m·K). A small calorie is about 4.184 J.",
+    "cards": [
+      {
+        "id": "history-core",
+        "front": "What is the SI unit for energy?",
+        "back": "The joule (J), named for James Prescott Joule.",
+        "problems": [
+          {
+            "id": "sample-boyceville2018-1",
+            "prompt": "The SI standard unit for heat and energy is named after whom?",
+            "choices": [
+              "Walther Nernst",
+              "James Clerk Maxwell",
+              "James Prescott Joule",
+              "Daniel Fahrenheit",
+              "Nicolas Carnot"
+            ],
+            "correctIndex": 2,
+            "explanation": "James Prescott Joule demonstrated the relationship between mechanical work and heat.",
+            "difficulty": 1,
+            "source": "boyceville2018"
+          },
+          {
+            "id": "sample-invite-2",
+            "prompt": "Sadi Carnot advanced thermodynamics through his work with what?",
+            "choices": [
+              "Steam engines",
+              "Freezing expansion",
+              "Celsius scale",
+              "Calorie standardization"
+            ],
+            "correctIndex": 0,
+            "explanation": "Carnot studied the limits of heat-engine efficiency.",
+            "difficulty": 1,
+            "source": "invite"
+          },
+          {
+            "id": "sample-invite-3",
+            "prompt": "J. Willard Gibbs contributed what to science?",
+            "choices": [
+              "Water-based temperature scale",
+              "Cylinder gas equation",
+              "Methods for determining energy changes and chemical equilibrium",
+              "The discovery of latent heat"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gibbs developed thermodynamic methods for chemical equilibrium and available energy.",
+            "difficulty": 1,
+            "source": "invite"
+          },
+          {
+            "id": "sample-cobra2019-II1a",
+            "prompt": "What is the SI unit of pressure?",
+            "choices": [
+              "Joule",
+              "Pascal",
+              "Watt",
+              "Kelvin"
+            ],
+            "correctIndex": 1,
+            "explanation": "The pascal is one newton per square meter.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-II1d",
+            "prompt": "What is the SI unit of power?",
+            "choices": [
+              "Joule",
+              "Pascal",
+              "Watt",
+              "Kelvin"
+            ],
+            "correctIndex": 2,
+            "explanation": "A watt is one joule per second.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-cobra2019-II3",
+            "prompt": "What unit of heat raises one gram of water by about one degree Celsius?",
+            "choices": [
+              "Watt",
+              "Pascal",
+              "Small calorie",
+              "Kelvin"
+            ],
+            "correctIndex": 2,
+            "explanation": "A small calorie is approximately 4.184 joules.",
+            "difficulty": 1,
+            "source": "cobra2019"
+          },
+          {
+            "id": "sample-invite-7",
+            "prompt": "Convert 1.21 Btu to kilocalories, using 1 Btu = 252 cal.",
+            "choices": [
+              "305 kcal",
+              "0.305 kcal",
+              "3.05 kcal",
+              "0.0048 kcal"
+            ],
+            "correctIndex": 1,
+            "explanation": "1.21 × 252 / 1000 = 0.30492 kcal.",
+            "difficulty": 2,
+            "source": "invite"
           }
         ]
       }

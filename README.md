@@ -1,6 +1,6 @@
 # HeatLab
 
-Offline Science Olympiad practice for iPhone. The bundled catalog includes six thermodynamics lessons, 21 flashcards and 36 original multiple-choice practice problems. Today links to Learn, Cards, Practice and Progress. Each day selects the next unfinished lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and three questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
+Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 81 multiple-choice problems, including 45 adapted from sample competition tests. Today links to Learn, Cards, Practice and Progress. Each day selects the next unfinished lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and three questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
 
 ## Check the interface
 
@@ -11,7 +11,7 @@ Offline Science Olympiad practice for iPhone. The bundled catalog includes six t
 
 ## Run on iPhone Simulator
 
-Open HeatLab.xcodeproj in full Xcode with an iOS 17 or newer simulator installed. Select the HeatLab scheme and an iPhone simulator, then press Command-R. The app compiles the storage source directly and bundles Source/Storage/schema.sql and catalog.json. SwiftUI, Foundation and SQLite3 come from the SDK. There are no package downloads, credentials or backend services.
+Open HeatLab.xcodeproj in full Xcode with an iOS 17 or newer simulator installed. Select the HeatLab scheme and an iPhone simulator, then press Command-R. The app compiles the storage source directly and bundles Source/Storage/schema.sql and catalog.json. SwiftUI, Foundation and SQLite3 come from the SDK. The bundled study experience requires no package downloads, credentials or backend services. Cloud AI uses an optional separate gateway.
 
 For a physical device, add an ignored Config/Local.xcconfig with your signing values.
 
@@ -25,7 +25,7 @@ From the repository root with Swift 5.9 or newer and Python 3, run
     swift run StorageChecks
     python3 docs/test_schema.py
 
-Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then upgrades to version 2 for saved daily lessons. Existing version-one progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
+Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then upgrades through versions 2 and 3 for saved daily lessons, personalized content and weekly tests. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
 
 ## Local backend
 
@@ -38,7 +38,7 @@ The iPhone calls [StudyAPI](Source/Storage/StudyAPI.swift) directly. One learner
 | perform(.finish, day:) | Record the first completion of the day’s assigned lesson. |
 | perform(.rate(card, rating), day:) | Schedule an available card. Ratings 0, 1 and 2 mean Again, Hard and Got it. Again allows one extra review per session. |
 | perform(.answer(problem, choice, attempt), day:) | Use stable string problem IDs, zero-based choice indices and one-based attempt numbers. Matching replays return saved progress. Conflicting replays and skipped attempts fail. |
-| perform(.reset, day:) | Require device authentication, clear all learner history in one transaction and create a fresh daily set. Keep content and app lock settings. |
+| perform(.reset, day:) | Require device authentication, clear all learner history in one transaction and create a fresh daily set. Clear personalized generated content and weekly assessments, retain bundled content and app lock settings. |
 | setAppLock(enabled) | Authenticate before changing the local lock preference. |
 | lock() | Drop the session and invalidate pending results. |
 
@@ -52,4 +52,24 @@ StorageChecks uses isolated databases and simulated authentication outcomes. On 
 
 Edit [catalog.json](Source/Storage/catalog.json) to add concepts in curriculum order, each with a stable ID, title, lesson, cards, and problems linked to those cards. Each multiple-choice problem includes its own ID, prompt, choices, zero-based correctIndex and explanation. The app validates and imports content transactionally into SQLite. Keep existing IDs and their content immutable because saved answers refer to those IDs. Use new IDs for new material.
 
-Daily selection prioritizes the assigned lesson, the weakest attempted concept by first-attempt accuracy, and another studied concept. Within a concept, unseen problems are preferred, followed by the least recently assigned. The selection and lesson stay fixed throughout the day. Due flashcards are shown before unseen cards from the current or completed lessons. After the curriculum is completed, the planner assigns review lessons based on performance.
+Daily selection prioritizes the assigned lesson, the weakest attempted concept by first-attempt accuracy, and another studied concept. Within a concept, difficulty adjusts based on prior accuracy after at least three attempts. Unseen problems are preferred within the target difficulty. A generated lesson and question can be added before the student finishes the lesson or answers a question that day, then the assigned set stays fixed. Due flashcards are shown before unseen cards from the current or completed lessons. After the curriculum is completed, the planner assigns review lessons based on performance.
+
+
+## Cloud AI setup
+
+The bundled curriculum works immediately. To enable personalized generation, deploy the [gateway](server/main.py) as a private HTTPS service (the [Dockerfile](server/Dockerfile) is in the `server` directory). Set these environment variables using the host's secret settings.
+
+- `OPENAI_API_KEY` — your OpenAI API key, held by the gateway.
+- `HEATLAB_TOKEN` — a long random access token for your family’s gateway.
+- `OPENAI_MODEL` — optional model override, defaults to `gpt-6.3-astra`.
+- `PORT` — optional HTTP port behind the host’s HTTPS proxy, defaults to 8080.
+
+On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoint ending in `/daily` and the gateway access token, and tap **Save cloud connection**. The keychain stores the access token on the device. API generation requires an OpenAI API account with billing enabled. The gateway uses the [Responses API](https://developers.openai.com/api/docs/guides/structured-outputs) with structured output and storage disabled. Requests contain the selected curriculum text, example prompts, and aggregate scores for relevant concepts. No student name or full answer history is required.
+
+The first opening of a new study day requests one age-appropriate lesson and one original practice question, adapted to the student's level. The finished lesson and practice progress are saved locally. If the cloud service is unavailable, the app uses the bundled curriculum. The gateway checks response structure and the app verifies topic, difficulty, uniqueness of choices, and answer bounds. Generated explanations and scientific answers may still need review.
+
+## Competition practice and weekly assessments
+
+The sample question bank includes self-contained multiple-choice and adapted calculation questions from Cobra Invitational Division B (January 2019), Boyceville Invitational (December 2018), the supplied Boyceville Invite Word test, and Belleville Division B (2019). Diagram-dependent questions require their original figures and are not included. Calculation answers use the provided constants and rounded values, with obvious inconsistencies in the source keys corrected or omitted. Stable sample IDs identify the source. The curriculum map records completed units, shows difficulty and first-attempt accuracy per concept, and keeps a mistake notebook.
+
+Weekly challenge is available from Today or Practice. It selects up to ten questions across studied concepts, saves the current week's assignment and answer selections, and shows correct answers and worked explanations after submission. Submitted scores remain in Progress. Weekly tests are untimed in this release. Use a deployed gateway and a disposable study database to verify cloud generation end-to-end on a device.

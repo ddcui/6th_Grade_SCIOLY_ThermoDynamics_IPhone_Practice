@@ -1,5 +1,6 @@
 import SwiftUI
 import UserNotifications
+import Security
 
 final class ReminderRouter: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate, ObservableObject {
     @Published var openPractice = false
@@ -39,8 +40,9 @@ private enum Page: String, CaseIterable {
     }
 }
 
-private let ocean = Color(red: 0.04, green: 0.41, blue: 0.43)
-private let ink = Color(red: 0.05, green: 0.16, blue: 0.24)
+private let ocean = Color(red: 0.66, green: 0.23, blue: 0.10)
+private let ink = Color(red: 0.12, green: 0.13, blue: 0.18)
+private let heat = Color(red: 1, green: 0.70, blue: 0.28)
 
 private extension View {
     func panel() -> some View {
@@ -73,8 +75,15 @@ private struct StudyHome: View {
     @EnvironmentObject private var router: ReminderRouter
     @State private var slot = 0
     @State private var retry = false
+    @AppStorage("HeatLab.cloudEndpoint") private var cloudEndpoint = ""
+    @State private var cloudToken = CloudAccess.read()
+    @State private var cloudWorking = false
+    @State private var cloudMessage = ""
+    @State private var attemptedCloudDay = ""
+    @State private var showWeekly = false
+    @State private var weeklySlot = 0
 
-    private var accent: Color { scheme == .dark ? .mint : ocean }
+    private var accent: Color { scheme == .dark ? heat : ocean }
     private var queue: [String] { data.cards }
 
     private func columns(_ minimum: CGFloat) -> [GridItem] {
@@ -104,7 +113,7 @@ private struct StudyHome: View {
                                     case .today: dashboard
                                     case .learn: learning
                                     case .cards: flashcards
-                                    case .practice: practice
+                                    case .practice: if showWeekly { weeklyPractice } else { practice }
                                     case .stats: progress
                                     }
                                 }
@@ -125,6 +134,11 @@ private struct StudyHome: View {
             }
         }
         .tint(accent)
+        .task(id: data.day) {
+            if ready && !cloudEndpoint.isEmpty && !cloudToken.isEmpty && attemptedCloudDay != data.day {
+                await generateDaily()
+            }
+        }
         .onAppear {
             protected = api.requiresUnlock
             if !protected && !ready { send(.load) }
@@ -151,6 +165,7 @@ private struct StudyHome: View {
 
     private func showPractice() {
         page = .practice
+        showWeekly = false
         retry = false
         slot = data.problems.firstIndex { data.responses[$0] == nil } ?? 0
         router.openPractice = false
@@ -190,11 +205,14 @@ private struct StudyHome: View {
                         retry = false
                         revealed = false
                         slot = 0
+                        showWeekly = false
+                        weeklySlot = 0
+                        attemptedCloudDay = ""
                         page = .today
                     case .finish: page = .cards
                     case .rate: break
                     case .answer: retry = false
-                    case .load: break
+                    case .load, .installDaily, .startWeekly, .answerWeekly, .submitWeekly: break
                     }
                 }
                 if data.cards.first != updated.cards.first { revealed = false }
@@ -214,31 +232,89 @@ private struct StudyHome: View {
         }
     }
 
+    private func generateDaily() async {
+        guard !cloudWorking, ready, let request = data.generationRequest,
+              !cloudToken.isEmpty, !cloudEndpoint.isEmpty else { return }
+        let endpoint = cloudEndpoint
+        let token = cloudToken
+        cloudWorking = true
+        attemptedCloudDay = request.day
+        cloudMessage = "Preparing your personalized lesson…"
+        defer { cloudWorking = false }
+        do {
+            let generated = try await CloudStudyClient(endpoint: endpoint).generate(request, token: token)
+            guard endpoint == cloudEndpoint, token == cloudToken else { return }
+            guard ready, data.day == request.day, !busy, data.generationRequest != nil, page != .learn, page != .practice else {
+                cloudMessage = "Today’s existing plan is saved. AI will prepare the next day’s lesson."
+                return
+            }
+            busy = true
+            defer { busy = false }
+            data = try await api.perform(.installDaily(request, generated), day: request.day)
+            cloudMessage = "Your personalized lesson is ready."
+        } catch {
+            guard endpoint == cloudEndpoint, token == cloudToken else { return }
+            cloudMessage = "Cloud generation is unavailable. Your offline lesson and questions are ready."
+        }
+    }
+
     private var dashboard: some View {
         Group {
-            VStack(alignment: .leading, spacing: 14) {
-                Label("HEATLAB", systemImage: "flame.fill")
-                    .font(.caption.bold()).tracking(1.3).foregroundStyle(.mint)
-                Text(data.currentLesson?.title ?? "Daily study").font(.largeTitle.bold())
-                Text(data.completed ? "Review today’s lesson and finish your practice." : "Learn today’s concept, review flashcards and solve three problems.")
-                Button(data.completed ? "Read again" : "Start lesson") { page = .learn }
-                    .primaryAction().tint(.mint).foregroundStyle(ink)
+            VStack(alignment: .leading, spacing: 16) {
+                HStack {
+                    Label("HeatLab", systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(heat)
+                    Spacer()
+                    Text("DIVISION B").font(.caption2.weight(.semibold)).tracking(1.5).foregroundStyle(.white.opacity(0.8))
+                }
+                HStack(alignment: .center, spacing: 14) {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Today’s lab").font(.subheadline.weight(.semibold)).foregroundStyle(heat)
+                        Text(data.currentLesson?.title ?? "Daily study").font(.system(.largeTitle, design: .rounded, weight: .heavy))
+                        Text(data.currentLesson?.level ?? "Foundation").font(.subheadline.weight(.medium))
+                    }
+                    Spacer(minLength: 0)
+                    if !size.isAccessibilitySize { HeatDial(fraction: Double(data.completedLessons) / Double(max(1,data.lessons.count))) }
+                }
+                Button(data.dailyFinished ? "Review lesson" : "Begin lesson") { page = .learn }
+                    .primaryAction().tint(heat).foregroundStyle(ink)
             }
             .foregroundStyle(.white).padding(22).frame(maxWidth: .infinity, alignment: .leading)
-            .background(LinearGradient(colors: [ink, ocean], startPoint: .topLeading, endPoint: .bottomTrailing),
-                        in: RoundedRectangle(cornerRadius: 26))
-            Text("Your study plan").font(.title2.bold())
-            LazyVGrid(columns: columns(248), spacing: 12) {
-                tile(.learn, data.completed ? "Lesson complete" : "Read one lesson")
-                tile(.cards, queue.isEmpty ? "All caught up" : "\(queue.count) to review")
-                tile(.practice, "\(data.responses.count) of 3 answered")
-                tile(.stats, "\(data.mistakes.count) in notebook")
+            .background(LinearGradient(colors: [ink, Color(red: 0.37, green: 0.19, blue: 0.22)], startPoint: .topLeading, endPoint: .bottomTrailing), in: RoundedRectangle(cornerRadius: 30))
+            HStack(alignment: .firstTextBaseline) {
+                Text("Your expedition").font(.title2.bold())
+                Spacer()
+                Text("\(data.completedLessons)/\(data.lessons.count) units").font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
             }
+            ProgressView(value: Double(data.completedLessons), total: Double(max(1,data.lessons.count))).tint(accent)
+            if cloudWorking { ProgressView("Creating your AI lesson") }
+            else if data.generatedLesson != nil { Label("Personalized cloud lesson ready", systemImage: "sparkles").foregroundStyle(accent).font(.subheadline) }
+            else if !cloudMessage.isEmpty { Text(cloudMessage).font(.footnote).foregroundStyle(.secondary) }
+            LazyVGrid(columns: columns(150), spacing: 12) {
+                tile(.learn, data.dailyFinished ? "Lesson complete" : "5-minute lesson")
+                tile(.cards, queue.isEmpty ? "All caught up" : "\(queue.count) to review")
+                tile(.practice, "\(data.responses.count) of \(data.problems.count) answered")
+                tile(.stats, "\(data.completedLessons) units completed")
+            }
+            Button {
+                showWeekly = true
+                weeklySlot = 0
+                page = .practice
+            } label: {
+                HStack(spacing: 14) {
+                    Image(systemName: "flag.checkered").font(.title).foregroundStyle(accent)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("Weekly challenge").font(.headline)
+                        Text(data.weekly?.submitted == true ? "View this week’s results" : "Test your competition skills").font(.subheadline).foregroundStyle(.secondary)
+                    }
+                    Spacer()
+                    Image(systemName: "chevron.right").foregroundStyle(.secondary)
+                }.panel()
+            }.buttonStyle(.plain)
         }
     }
 
     private func tile(_ destination: Page, _ subtitle: String) -> some View {
-        Button { page = destination } label: {
+        Button { if destination == .practice { showWeekly = false }; page = destination } label: {
             HStack {
                 Image(systemName: destination.icon).foregroundStyle(accent)
                     .frame(width: 42, height: 42).background(accent.opacity(0.12), in: Circle())
@@ -257,20 +333,25 @@ private struct StudyHome: View {
             if let lesson = data.currentLesson {
                 Text(lesson.title).font(.title.bold())
                 if lesson.id == "pilot" { ThermalDiagram() }
-                Text(lesson.text).lineSpacing(5).panel()
-                Button(data.completed ? "Review flashcards" : "Finish lesson and review") { send(.finish) }.primaryAction()
+                if data.generatedLesson != nil { Label("AI-personalized lesson", systemImage: "sparkles").font(.subheadline).foregroundStyle(accent) }
+                Text(data.dailyText ?? lesson.text).lineSpacing(5).panel()
+                Button(data.dailyFinished ? "Review flashcards" : "Finish lesson and review") { send(.finish) }.primaryAction()
             }
-            Text("Curriculum").font(.title2.bold())
-            ForEach(data.lessons) { lesson in
-                if lesson.completed || lesson.id == data.lessonID {
-                    DisclosureGroup {
-                        Text(lesson.text).padding(.top, 8)
-                    } label: {
-                        Label(lesson.title, systemImage: lesson.completed ? "checkmark.circle.fill" : "book")
-                    }.panel()
-                } else {
-                    Label(lesson.title, systemImage: "book").foregroundStyle(.secondary).panel()
-                }
+            Text("Curriculum map").font(.title2.bold())
+            Text("\(data.completedLessons) of \(data.lessons.count) units finished").foregroundStyle(.secondary)
+            ForEach(Array(data.lessons.enumerated()), id: \.element.id) { index, lesson in
+                HStack(alignment: .top, spacing: 12) {
+                    Image(systemName: lesson.completed ? "checkmark.circle.fill" : lesson.id == data.lessonID ? "circle.inset.filled" : "circle")
+                        .font(.title2).foregroundStyle(lesson.completed || lesson.id == data.lessonID ? accent : .secondary)
+                    VStack(alignment: .leading, spacing: 7) {
+                        Text("Unit \(index + 1) • \(lesson.completed ? "Completed" : lesson.id == data.lessonID ? "In progress" : "Upcoming")")
+                            .font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                        DisclosureGroup {
+                            Text(lesson.text).padding(.top, 8)
+                        } label: { Text(lesson.title).font(.headline) }
+                        if lesson.total > 0 { Text("\(lesson.level) · \(lesson.correct)/\(lesson.total) correct").font(.caption).foregroundStyle(.secondary) }
+                    }
+                }.panel()
             }
         }
     }
@@ -300,7 +381,7 @@ private struct StudyHome: View {
             }
         } else {
             Label("Review complete", systemImage: "checkmark.seal.fill").font(.title2.bold())
-            Button("Go to daily practice") { page = .practice }.primaryAction()
+            Button("Go to daily practice") { showWeekly = false; page = .practice }.primaryAction()
         }
         Text("Browse all cards").font(.headline)
         ForEach(data.cardCatalog) { card in
@@ -315,11 +396,21 @@ private struct StudyHome: View {
             let i = item.id
             let history = data.responses[i] ?? []
             let answered = !history.isEmpty && !retry
-            Text("Daily problems · \(data.responses.count) of 3 answered").font(.headline)
+            HStack {
+                Text("Daily lab • \(data.responses.count)/\(data.problems.count)").font(.headline)
+                Spacer()
+                Button("Weekly test") { showWeekly = true; weeklySlot = 0 }.font(.subheadline)
+            }
+            ProgressView(value: Double(data.responses.count), total: Double(data.problems.count))
             Picker("Problem", selection: Binding(get: { slot }, set: { slot = $0; retry = false })) {
                 ForEach(data.problems.indices, id: \.self) { n in Text("\(n+1)").tag(n) }
             }.pickerStyle(.segmented)
             Text(data.lessons.first { $0.id == item.conceptID }?.title ?? "Practice").font(.subheadline).foregroundStyle(.secondary)
+            HStack {
+                Label(item.source == "Cloud AI" ? "AI practice" : item.source == "HeatLab" ? "Practice" : "Competition sample", systemImage: item.source == "Cloud AI" ? "sparkles" : "atom")
+                Spacer()
+                Text(["Foundation", "Developing", "Competition"][max(0,min(2,item.difficulty-1))])
+            }.font(.caption.weight(.semibold)).foregroundStyle(accent)
             Text(item.question).font(.title2.bold())
             ForEach(item.choices.indices, id: \.self) { j in
                 Button { send(.answer(i, j, history.count + 1)) } label: {
@@ -350,6 +441,55 @@ private struct StudyHome: View {
         }
     }
 
+    @ViewBuilder private var weeklyPractice: some View {
+        Button { showWeekly = false } label: { Label("Daily practice", systemImage: "chevron.left") }
+        Text("Weekly challenge").font(.largeTitle.bold())
+        if let test = data.weekly {
+            if test.submitted {
+                VStack(alignment: .leading, spacing: 10) {
+                    Label("Challenge complete", systemImage: "trophy.fill").foregroundStyle(accent)
+                    Text("\(test.score) / \(test.problems.count)").font(.system(.largeTitle, design: .rounded, weight: .heavy))
+                    Text("Review the correct answers and explanations below.")
+                }.panel()
+                ForEach(test.problems, id: \.self) { id in
+                    if let problem = data.problemCatalog[id] {
+                        DisclosureGroup {
+                            Text("Your answer: \(test.responses[id].map { problem.choices[$0] } ?? "—")")
+                            Text("Correct: \(problem.choices[problem.answer])").bold()
+                            Text(problem.why)
+                        } label: {
+                            Label(problem.question, systemImage: test.responses[id] == problem.answer ? "checkmark.circle" : "xmark.circle")
+                        }.panel()
+                    }
+                }
+            } else if test.problems.indices.contains(weeklySlot), let problem = data.problemCatalog[test.problems[weeklySlot]] {
+                Text("Question \(weeklySlot + 1) of \(test.problems.count) • \(test.responses.count) answered").font(.subheadline).foregroundStyle(.secondary)
+                ProgressView(value: Double(test.responses.count), total: Double(test.problems.count))
+                Text(problem.question).font(.title2.bold())
+                ForEach(problem.choices.indices, id: \.self) { choice in
+                    Button { send(.answerWeekly(problem.id,choice)) } label: {
+                        HStack {
+                            Text(problem.choices[choice]).font(.headline)
+                            Spacer()
+                            Image(systemName: test.responses[problem.id] == choice ? "largecircle.fill.circle" : "circle")
+                                .foregroundStyle(accent)
+                        }.panel()
+                    }.buttonStyle(.plain)
+                }
+                HStack {
+                    Button("Previous") { weeklySlot -= 1 }.buttonStyle(.bordered).disabled(weeklySlot == 0)
+                    Spacer()
+                    Button("Next") { weeklySlot += 1 }.primaryAction().disabled(weeklySlot + 1 >= test.problems.count)
+                }
+                Button("Submit test") { send(.submitWeekly) }.primaryAction().disabled(test.responses.count != test.problems.count)
+                Text("Answers and explanations unlock after submission.").font(.footnote).foregroundStyle(.secondary)
+            }
+        } else {
+            Text("A fresh assessment each week draws from your completed units and competition sample questions. Your answers and score are saved.").panel()
+            Button("Start this week’s test") { weeklySlot = 0; send(.startWeekly) }.primaryAction()
+        }
+    }
+
     private var progress: some View {
         Group {
             VStack(alignment: .leading, spacing: 12) {
@@ -361,10 +501,16 @@ private struct StudyHome: View {
                 }
                 Text("Retries don’t change your score.").foregroundStyle(.secondary)
             }.panel()
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Curriculum completed").font(.headline)
+                Text("\(data.completedLessons) of \(data.lessons.count) units").font(.title.bold())
+                ProgressView(value: Double(data.completedLessons), total: Double(max(1,data.lessons.count)))
+            }.panel()
             Text("Progress by concept").font(.title2.bold())
             ForEach(data.lessons) { lesson in
                 VStack(alignment: .leading, spacing: 8) {
-                    Text(lesson.title).font(.headline)
+                    Label(lesson.title, systemImage: lesson.completed ? "checkmark.seal.fill" : "circle").font(.headline)
+                    Text("\(lesson.completed ? "Complete" : "Not completed") • \(lesson.level)").font(.caption).foregroundStyle(accent)
                     Text(lesson.total == 0 ? "No attempts yet" : "\(lesson.correct) of \(lesson.total) first attempts correct")
                         .foregroundStyle(.secondary)
                     if lesson.total > 0 {
@@ -382,6 +528,30 @@ private struct StudyHome: View {
                         Button("Delete progress", role: .destructive) { send(.reset) }
                         Button("Cancel", role: .cancel) {}
                     }
+            }.panel()
+            Text("Weekly results").font(.title2.bold())
+            if data.weeklyHistory.isEmpty { Text("Your submitted weekly tests will appear here.").panel() }
+            ForEach(data.weeklyHistory) { result in
+                HStack {
+                    Text("Week of \(result.week)")
+                    Spacer()
+                    Text("\(result.correct)/\(result.total)").font(.headline.monospacedDigit())
+                }.panel()
+            }
+            VStack(alignment: .leading, spacing: 12) {
+                Label("Cloud AI tutor", systemImage: "sparkles").font(.headline)
+                Text("A parent can connect a private HeatLab gateway to personalize lessons and questions. Topic performance is sent to the gateway.").font(.footnote).foregroundStyle(.secondary)
+                TextField("HTTPS gateway URL ending in /daily", text: $cloudEndpoint).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder).keyboardType(.URL)
+                SecureField("Gateway access token", text: $cloudToken).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
+                Button("Save cloud connection") {
+                    if CloudAccess.save(cloudToken) {
+                        attemptedCloudDay = ""
+                        Task { await generateDaily() }
+                    } else { cloudMessage = "Could not save the gateway token." }
+                }.buttonStyle(.borderedProminent).disabled(cloudWorking)
+                if !cloudMessage.isEmpty { Text(cloudMessage).font(.footnote) }
+                if cloudWorking { ProgressView() }
+                Button("Disconnect cloud AI", role: .destructive) { cloudEndpoint = ""; cloudToken = ""; _ = CloudAccess.save(""); cloudMessage = "Cloud AI disconnected." }
             }.panel()
             ReminderSettings().panel()
             Text("Mistake notebook").font(.title2.bold())
@@ -482,5 +652,45 @@ private struct ReminderSettings: View {
             if let pending { time = pending.date }
             blocked = denied
         }
+    }
+}
+
+private struct HeatDial: View {
+    let fraction: Double
+    var body: some View {
+        ZStack {
+            Circle().stroke(.white.opacity(0.16), lineWidth: 7)
+            Circle().trim(from: 0, to: fraction).stroke(heat, style: StrokeStyle(lineWidth: 7, lineCap: .round)).rotationEffect(.degrees(-90))
+            VStack(spacing: 2) {
+                Image(systemName: "thermometer.high").font(.title2).foregroundStyle(heat)
+                Text("\(Int(fraction * 100))%").font(.caption.bold().monospacedDigit())
+            }
+        }.frame(width: 82, height: 82).accessibilityLabel("\(Int(fraction * 100)) percent of curriculum complete")
+    }
+}
+
+private enum CloudAccess {
+    private static let query: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: "HeatLab.Cloud", kSecAttrAccount as String: "Gateway"]
+    static func read() -> String {
+        var request = query
+        request[kSecReturnData as String] = true
+        request[kSecMatchLimit as String] = kSecMatchLimitOne
+        var result: CFTypeRef?
+        guard SecItemCopyMatching(request as CFDictionary, &result) == errSecSuccess, let data = result as? Data else { return "" }
+        return String(decoding: data, as: UTF8.self)
+    }
+    static func save(_ token: String) -> Bool {
+        if token.isEmpty {
+            let status = SecItemDelete(query as CFDictionary)
+            return status == errSecSuccess || status == errSecItemNotFound
+        }
+        let attributes = [kSecValueData as String: Data(token.utf8)]
+        let status = SecItemUpdate(query as CFDictionary, attributes as CFDictionary)
+        if status == errSecSuccess { return true }
+        guard status == errSecItemNotFound else { return false }
+        var request = query
+        request[kSecValueData as String] = Data(token.utf8)
+        request[kSecAttrAccessible as String] = kSecAttrAccessibleWhenUnlockedThisDeviceOnly
+        return SecItemAdd(request as CFDictionary, nil) == errSecSuccess
     }
 }

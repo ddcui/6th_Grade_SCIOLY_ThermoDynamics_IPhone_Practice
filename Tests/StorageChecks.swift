@@ -35,13 +35,14 @@ struct StorageChecks {
         precondition(next.problems.contains { next.problemCatalog[$0]?.conceptID == "scales" })
         let stable = try await reopened.study(.load, on: tomorrow)
         precondition(stable.problems == next.problems && stable.lessonID == next.lessonID)
-        try await reopened.execute("PRAGMA user_version = 3")
+        try await reopened.execute("PRAGMA user_version = 4")
         do {
             _ = try Database.testing(path)
             fatalError("Newer schema accepted")
-        } catch StorageError.incompatibleVersion(3) {}
+        } catch StorageError.incompatibleVersion(4) {}
         try await checkMigrationAndPlanner(path: path + ".legacy")
         try await checkAPI()
+        try await checkCloudAndWeekly()
         try await checkStudyFlow(path: path + ".integration")
         let reminder = ReminderTime(Date())
         let request = Reminders.testRequest(reminder)
@@ -64,6 +65,10 @@ struct StorageChecks {
         _ = try await original.study(.answer("heat-0", 0, 1), on: date)
         // Recreate the version-one schema with the original pilot ids and history.
         try await original.execute("""
+            DROP TABLE weekly_item;
+            DROP TABLE weekly_test;
+            DROP TABLE daily_content;
+            DROP TABLE problem_metadata;
             DROP TABLE daily_lesson;
             DELETE FROM problem WHERE id NOT LIKE 'heat-%';
             DELETE FROM card WHERE id NOT LIKE 'heat-%';
@@ -74,7 +79,7 @@ struct StorageChecks {
         let restored = try await upgraded.study(.load, on: date)
         precondition(restored.problems == first.problems && restored.completed)
         precondition(restored.responses["heat-0"] == [0] && restored.mistakes == ["heat-0"])
-        precondition(restored.lessons.count == 6 && restored.problemCatalog.count == 36)
+        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 81)
         let tomorrow = calendar.date(byAdding: .day, value: 1, to: date)!
         let second = try await upgraded.study(.load, on: tomorrow)
         precondition(second.lessonID == "scales")
@@ -90,6 +95,40 @@ struct StorageChecks {
         let resumed = try await Database.testing(path).study(.load, on: dayThree)
         precondition(resumed.problems == third.problems && resumed.lessonID == third.lessonID)
         print("Passed version-one upgrade, new content import, adaptive topic selection and stable daily plans.")
+    }
+
+    static func checkCloudAndWeekly() async throws {
+        let db = try Database.testing(":memory:")
+        let initial = try await db.study(.load)
+        let request = initial.generationRequest!
+        let response = """
+            {"lesson":"Temperature measures the average kinetic energy of particles. A warm cup has particles that move faster than a cold cup. Imagine a cup of tea cooling on a table.","questions":[{"conceptID":"pilot","prompt":"Which particles move faster on average?","choices":["Warm water particles","Cool water particles","Neither","Only solid particles"],"correctIndex":0,"explanation":"Higher temperature means higher average kinetic energy.","difficulty":1}]}
+            """
+        let generated = try JSONDecoder().decode(GeneratedDaily.self, from: Data(response.utf8))
+        let installed = try await db.study(.installDaily(request,generated))
+        precondition(installed.generatedLesson == generated.lesson && installed.problems.prefix(2) == initial.problems.prefix(2))
+        precondition(installed.problemCatalog[installed.problems[2]]?.source == "Cloud AI")
+        let resumed = try await db.study(.load)
+        precondition(resumed.problems == installed.problems && resumed.generatedLesson == installed.generatedLesson)
+        do {
+            _ = try await db.study(.installDaily(request,generated))
+            fatalError("Duplicate generation accepted")
+        } catch CloudStudyError.alreadyStarted {}
+        let finished = try await db.study(.finish)
+        precondition(finished.dailyFinished && finished.completedLessons == 1)
+        let weekly = try await db.study(.startWeekly)
+        let test = weekly.weekly!
+        precondition(!test.submitted && !test.problems.isEmpty && test.problems.contains { $0.hasPrefix("sample-") })
+        for id in test.problems {
+            _ = try await db.study(.answerWeekly(id,weekly.problemCatalog[id]!.answer))
+        }
+        let submitted = try await db.study(.submitWeekly)
+        precondition(submitted.weekly?.score == test.problems.count && submitted.weeklyHistory.count == 1)
+        let savedTest = try await db.study(.startWeekly)
+        precondition(savedTest.weekly?.submitted == true && savedTest.weekly?.problems == test.problems)
+        let reset = try await db.study(.reset)
+        precondition(reset.generatedLesson == nil && reset.weekly == nil && reset.weeklyHistory.isEmpty)
+        print("Passed cloud content persistence, curriculum completion, weekly tests and reset.")
     }
 
     @MainActor
