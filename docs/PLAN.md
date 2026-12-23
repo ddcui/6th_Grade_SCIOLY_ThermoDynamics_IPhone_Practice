@@ -15,7 +15,7 @@ A student should be able to open Today, finish one useful activity in a few minu
 | Feedback | Accept a single choice or a number in the displayed unit. Reject empty, invalid or nonfinite input without using an attempt. Accept numeric answers within the stated absolute tolerance, inclusive. Show reasoning and units after submission. Allow retries. |
 | Mistakes | Keep first misses with the original answer, solution and retry history. Queue the linked card for tomorrow unless already due sooner. Prefer a different question testing the same concept in a later set. |
 | Progress | Show first-attempt correct count and total by concept, due cards and today's completion. Display “No attempts yet” for empty history. A retry never changes first-attempt accuracy. |
-| Accessibility and privacy | Support Dynamic Type, VoiceOver labels and feedback independent of color. Complete the entire study flow in airplane mode. Collect no identity, advertising data or analytics. Provide confirmed deletion of all study history. |
+| Accessibility and privacy | Support Dynamic Type, VoiceOver labels and feedback independent of color. Complete the core study flow in airplane mode. AI practice and test corrections are online only and call the proxy in proxy/, which holds the API key and stores no learner data. The device sends a random install ID for quotas and nothing else. Collect no identity, advertising data or analytics. Provide confirmed deletion of all study history. |
 
 ### Scheduling rules
 

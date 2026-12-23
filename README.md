@@ -11,7 +11,7 @@ Offline Science Olympiad practice for iPhone. The pilot includes a temperature l
 
 ## Run on iPhone Simulator
 
-Open HeatLab.xcodeproj in full Xcode with an iOS 17 or newer simulator installed. Select the HeatLab scheme and an iPhone simulator, then press Command-R. The app compiles the storage source directly and bundles Source/Storage/schema.sql. SwiftUI, Foundation and SQLite3 come from the SDK. There are no package downloads, credentials or backend services.
+Open HeatLab.xcodeproj in full Xcode with an iOS 17 or newer simulator installed. Select the HeatLab scheme and an iPhone simulator, then press Command-R. The app compiles the storage source directly and bundles Source/Storage/schema.sql. SwiftUI, Foundation and SQLite3 come from the SDK. There are no package downloads or credentials in the app. The optional AI features call the proxy in [proxy](proxy/README.md), which holds its own key.
 
 For a physical device, add an ignored Config/Local.xcconfig with your signing values.
 
@@ -26,6 +26,17 @@ From the repository root with Swift 5.9 or newer and Python 3, run
     python3 docs/test_schema.py
 
 Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1. Subsequent launches preserve progress and reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
+
+## AI practice and test corrections (online only)
+
+Two features use Google's Gemini free tier through a small Cloudflare Worker:
+
+- **Extra practice** on the Practice tab writes three new questions from the lesson. Answers are checked on the device and are not saved.
+- **Test corrections** in the mistake notebook let the learner explain a missed answer. The AI grades it as correct, partial or incorrect, with feedback. The correction and verdict are saved locally in the notebook.
+
+The rest of HeatLab works without internet. Deploy the proxy and set `CloudAI.baseURL` in `Source/AI/CloudAI.swift` before using these features. Until then the app reports that AI is not set up.
+
+Schema version 2 adds the `correction` table. Existing progress is kept when the app upgrades.
 
 ## Local backend
 

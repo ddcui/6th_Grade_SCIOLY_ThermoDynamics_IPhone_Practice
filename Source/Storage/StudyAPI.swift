@@ -76,6 +76,22 @@ public final class StudyAPI {
         preferences.set(enabled, forKey: key)
     }
 
+    /// Saves a graded test correction for a problem in the notebook and returns the refreshed snapshot.
+    public func saveCorrection(problem index: Int, response: String, verdict: String, feedback: String) async throws -> Study {
+        guard let store, let current else { throw StudyError.locked }
+        guard !writing else { throw StudyError.conflict }
+        writing = true
+        defer { writing = false }
+        guard current.mistakes.contains(index), !response.isEmpty, !feedback.isEmpty,
+              ["correct", "partial", "incorrect"].contains(verdict) else { throw StudyError.invalidRequest }
+        let ticket = generation
+        try await store.recordCorrection(problem: index, response: response, verdict: verdict, feedback: feedback)
+        let result = try await store.study(.load)
+        guard generation == ticket else { throw StudyError.locked }
+        self.current = result
+        return result
+    }
+
     public func perform(_ action: Action, day: String) async throws -> Study {
         guard let store, let current else { throw StudyError.locked }
         guard !writing else { throw StudyError.conflict }

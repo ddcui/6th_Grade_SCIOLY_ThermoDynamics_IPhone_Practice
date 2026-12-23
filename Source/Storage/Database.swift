@@ -47,7 +47,10 @@ public actor Database {
                 guard let file = bundle.url(forResource: "schema", withExtension: "sql")
                 else { throw StorageError.missingSchema }
                 try Self.execute(db, String(contentsOf: file, encoding: .utf8))
-            case 1: break
+                try Self.execute(db, Self.migrationToVersion2)
+            case 1:
+                try Self.execute(db, Self.migrationToVersion2)
+            case 2: break
             case let version: throw StorageError.incompatibleVersion(version)
             }
             _ = try Self.integer(db, "SELECT COUNT(*) FROM notebook")
@@ -63,6 +66,22 @@ public actor Database {
     public func conceptCount() throws -> Int {
         Int(try Self.integer(handle, "SELECT COUNT(*) FROM concept WHERE active=1"))
     }
+
+    /// Migration 2: test corrections written by the learner and graded by the AI proxy.
+    static let migrationToVersion2 = """
+    BEGIN;
+    CREATE TABLE correction (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      problem_id TEXT NOT NULL REFERENCES problem,
+      response TEXT NOT NULL,
+      verdict TEXT NOT NULL CHECK(verdict IN ('correct','partial','incorrect')),
+      feedback TEXT NOT NULL,
+      submitted_at INTEGER NOT NULL
+    );
+    CREATE INDEX correction_problem ON correction(problem_id, id);
+    PRAGMA user_version=2;
+    COMMIT;
+    """
 
 
     private static func execute(_ db: OpaquePointer, _ sql: String) throws {
@@ -106,6 +125,21 @@ extension Database {
         }
     }
 
+    /// Stores one graded test correction for a problem in the learner's notebook.
+    func recordCorrection(problem index: Int, response: String, verdict: String, feedback: String, on date: Date = Date()) throws {
+        try query("BEGIN IMMEDIATE")
+        do {
+            let known = try query("SELECT 1 FROM notebook WHERE problem_id=?", ["heat-\(index)"])
+            guard !known.isEmpty else { throw StudyError.invalidRequest }
+            try query("INSERT INTO correction(problem_id,response,verdict,feedback,submitted_at) VALUES(?,?,?,?,?)",
+                      ["heat-\(index)", response, verdict, feedback, String(Int(date.timeIntervalSince1970))])
+            try query("COMMIT")
+        } catch {
+            _ = try? query("ROLLBACK")
+            throw error
+        }
+    }
+
     #if SWIFT_PACKAGE
     package func study(_ action: Action, on date: Date = Date(), expectedDay: String? = nil) throws -> Study {
         try transact(action, on: date, expectedDay: expectedDay)
@@ -132,25 +166,27 @@ extension Database {
         do {
             if try query("SELECT id FROM concept WHERE id='pilot'").isEmpty {
                 try query("INSERT INTO concept(id,title,position,lesson) VALUES('pilot','Temperature and thermal energy',(SELECT COALESCE(MAX(position),0)+1 FROM concept),?)", [lesson])
-                for (i, item) in deck.enumerated() {
-                    let id = "heat-\(i)"
-                    try query("INSERT INTO card(id,concept_id,front,back) VALUES(?,'pilot',?,?)", [id,item.front,item.back])
-                    let choices = String(decoding: try JSONEncoder().encode(item.choices), as: UTF8.self)
-                    try query("INSERT INTO problem(id,card_id,prompt,explanation,choices_json,correct_index) VALUES(?,?,?,?,?,?)",
-                              [id,id,item.question,item.why,choices,String(item.answer)])
-                }
+            }
+            // Append newly bundled questions to existing stores without changing saved IDs.
+            let existing = Set(try query("SELECT id FROM problem").map { $0[0] })
+            for (i, item) in deck.enumerated() where !existing.contains("heat-\(i)") {
+                let id = "heat-\(i)"
+                try query("INSERT INTO card(id,concept_id,front,back) VALUES(?,'pilot',?,?)", [id,item.front,item.back])
+                let choices = String(decoding: try JSONEncoder().encode(item.choices), as: UTF8.self)
+                try query("INSERT INTO problem(id,card_id,prompt,explanation,choices_json,correct_index) VALUES(?,?,?,?,?,?)",
+                          [id,id,item.question,item.why,choices,String(item.answer)])
             }
             if case .reset = action {
-                for table in ["attempt", "daily_item", "review", "lesson_completion"] {
+                for table in ["correction", "attempt", "daily_item", "review", "lesson_completion"] {
                     try query("DELETE FROM " + table)
                 }
             }
             if try query("SELECT slot FROM daily_item WHERE day=?", [today]).isEmpty {
                 try query("""
                     INSERT INTO daily_item(day,slot,problem_id)
-                    SELECT ?,row_number() OVER (ORDER BY MAX(d.day),p.id),p.id
+                    SELECT ?,row_number() OVER (ORDER BY MAX(d.day),CAST(substr(p.id,6) AS INTEGER)),p.id
                     FROM problem p JOIN card c ON c.id=p.card_id LEFT JOIN daily_item d ON d.problem_id=p.id
-                    WHERE c.concept_id='pilot' AND p.active=1 GROUP BY p.id ORDER BY MAX(d.day),p.id LIMIT 3
+                    WHERE c.concept_id='pilot' AND p.active=1 GROUP BY p.id ORDER BY MAX(d.day),CAST(substr(p.id,6) AS INTEGER) LIMIT 3
                     """, [today])
             }
             var state = Study()
@@ -189,10 +225,14 @@ extension Database {
             state.completed = try !query("SELECT 1 FROM lesson_completion WHERE concept_id='pilot'").isEmpty
             state.cards = try query("SELECT c.id FROM card c LEFT JOIN review r ON c.id=r.card_id WHERE c.concept_id='pilot' AND (r.due_day IS NULL OR r.due_day<=?) ORDER BY r.due_day IS NULL,r.due_day,c.id",[today]).map { try index($0[0]) }
             for row in try query("SELECT d.problem_id,a.response FROM daily_item d JOIN attempt a USING(day,slot) WHERE day=? ORDER BY a.try_no",[today]) {
-                guard let choice = Int(row[1]), (0...2).contains(choice) else { throw StorageError.invalidStore }
-                state.responses[try index(row[0]), default: []].append(choice)
+                let problemIndex = try index(row[0])
+                guard let choice = Int(row[1]), deck[problemIndex].choices.indices.contains(choice) else { throw StorageError.invalidStore }
+                state.responses[problemIndex, default: []].append(choice)
             }
             state.mistakes = try query("SELECT problem_id FROM notebook WHERE concept_id='pilot' GROUP BY problem_id ORDER BY MAX(day) DESC").map { try index($0[0]) }
+            for row in try query("SELECT problem_id,response,verdict,feedback FROM correction ORDER BY id") {
+                state.corrections[try index(row[0])] = Correction(response: row[1], verdict: row[2], feedback: row[3])
+            }
             let stats = try query("SELECT count(*),coalesce(sum(correct),0) FROM first_result WHERE concept_id='pilot'")[0]
             state.total = Int(stats[0]) ?? 0
             state.correct = Int(stats[1]) ?? 0

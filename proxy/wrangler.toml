@@ -1,0 +1,15 @@
+name = "heatlab-ai"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Free plan. Create the KV namespace once with:
+#   npx wrangler kv namespace create QUOTA
+# then paste the returned id below.
+[[kv_namespaces]]
+binding = "QUOTA"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+# Pick a free Flash model from Google AI Studio's rate-limit page.
+# "gemini-flash-latest" follows Google's current Flash alias.
+GEMINI_MODEL = "gemini-flash-latest"

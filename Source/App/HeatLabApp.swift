@@ -23,7 +23,7 @@ private enum Page: String, CaseIterable {
 private let ocean = Color(red: 0.04, green: 0.41, blue: 0.43)
 private let ink = Color(red: 0.05, green: 0.16, blue: 0.24)
 
-private extension View {
+extension View {
     func panel() -> some View {
         self.frame(maxWidth: .infinity, alignment: .leading)
             .padding(20)
@@ -54,6 +54,7 @@ private struct StudyHome: View {
     @State private var extra: [Int] = []
     @State private var slot = 0
     @State private var retry = false
+    private let ai = CloudAI()
 
     private var accent: Color { scheme == .dark ? .mint : ocean }
     private var queue: [Int] { data.cards + extra }
@@ -309,6 +310,12 @@ private struct StudyHome: View {
                 }
             }
         }
+        ExtraPractice(ai: ai, avoid: data.problems.map { deck[$0].question })
+    }
+
+    private func recordCorrection(_ i: Int, _ response: String, _ grade: Grade) async throws {
+        data = try await api.saveCorrection(problem: i, response: response,
+                                            verdict: grade.verdict, feedback: grade.feedback)
     }
 
     private var progress: some View {
@@ -340,6 +347,10 @@ private struct StudyHome: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(deck[i].choices[deck[i].answer]).bold()
                         Text(deck[i].why)
+                        CorrectionView(ai: ai, item: deck[i], chosen: data.responses[i]?.first,
+                                       latest: data.corrections[i]) { response, grade in
+                            try await recordCorrection(i, response, grade)
+                        }
                     }.padding(.top, 8)
                 }.panel()
             }
