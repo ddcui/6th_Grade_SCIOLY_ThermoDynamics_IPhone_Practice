@@ -79,7 +79,7 @@ struct StorageChecks {
         let restored = try await upgraded.study(.load, on: date)
         precondition(restored.problems == first.problems && restored.completed)
         precondition(restored.responses["heat-0"] == [0] && restored.mistakes == ["heat-0"])
-        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 81)
+        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 201)
         let tomorrow = calendar.date(byAdding: .day, value: 1, to: date)!
         let second = try await upgraded.study(.load, on: tomorrow)
         precondition(second.lessonID == "scales")

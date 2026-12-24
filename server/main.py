@@ -4,6 +4,7 @@ import json
 import os
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.request import Request, urlopen
+from urllib.parse import quote
 from urllib.error import HTTPError, URLError
 
 QUESTION = {
@@ -59,11 +60,31 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(data)
 
+    def authorized(self):
+        expected = "Bearer " + os.environ["HEATLAB_TOKEN"]
+        return hmac.compare_digest(self.headers.get("Authorization", "").encode(), expected.encode())
+
+    def do_GET(self):
+        if self.path != "/health":
+            return self.reply(404, {"error": "Unknown route"})
+        if not self.authorized():
+            return self.reply(401, {"error": "Unauthorized"})
+        model = quote(os.environ.get("OPENAI_MODEL", "gpt-6.3-astra"), safe="")
+        request = Request("https://api.openai.com/v1/models/" + model, headers={
+            "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"],
+        })
+        try:
+            with urlopen(request, timeout=12) as response:
+                if response.status != 200:
+                    return self.reply(502, {"error": "AI provider unavailable"})
+        except (HTTPError, URLError, OSError):
+            return self.reply(502, {"error": "AI provider unavailable"})
+        return self.reply(200, {"status": "ready"})
+
     def do_POST(self):
         if self.path != "/daily":
             return self.reply(404, {"error": "Unknown route"})
-        expected = "Bearer " + os.environ["HEATLAB_TOKEN"]
-        if not hmac.compare_digest(self.headers.get("Authorization", "").encode(), expected.encode()):
+        if not self.authorized():
             return self.reply(401, {"error": "Unauthorized"})
         try:
             size = int(self.headers.get("Content-Length", "0"))
@@ -83,7 +104,11 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(400, {"error": "Invalid study request"})
         try:
             return self.reply(200, generate(payload))
-        except (HTTPError, URLError, OSError, ValueError, KeyError, TypeError):
+        except HTTPError as error:
+            if error.code == 429:
+                return self.reply(429, {"error": "AI provider usage limited"})
+            return self.reply(502, {"error": "Generation unavailable"})
+        except (URLError, OSError, ValueError, KeyError, TypeError):
             return self.reply(502, {"error": "Generation unavailable"})
 
 

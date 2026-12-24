@@ -56,6 +56,21 @@
             "explanation": "The soup is warmer, so it transfers energy to the spoon.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-local-t001-6",
+            "prompt": "Heat flows from one body to other when they have",
+            "choices": [
+              "different heat contents",
+              "different specific heat",
+              "different atomic structure",
+              "different temperatures",
+              "none of the above."
+            ],
+            "correctIndex": 3,
+            "explanation": "Heat flows spontaneously from hotter to cooler bodies because of a temperature difference.",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
           }
         ]
       },
@@ -274,6 +289,46 @@
             "explanation": "4 + 273.15 = 277.15 K.",
             "difficulty": 1,
             "source": "cobra2019"
+          },
+          {
+            "id": "sample-scio-tiger2018-cold",
+            "prompt": "A freezer reads −30 °C. Find the equivalent reading on a Fahrenheit thermometer.",
+            "choices": [
+              "−54 °F",
+              "−22 °F",
+              "2 °F",
+              "14 °F"
+            ],
+            "correctIndex": 1,
+            "explanation": "Use F = 1.8C + 32. The result is −54 + 32 = −22 °F.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t003-1-1",
+            "prompt": "At what temperature are the Fahrenheit and Celsius readings equal?",
+            "choices": [
+              "−40°",
+              "0°",
+              "32°"
+            ],
+            "correctIndex": 0,
+            "explanation": "Set F = C in F = 1.8C + 32. This gives −0.8C = 32, so C = −40.",
+            "difficulty": 2,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-1-2",
+            "prompt": "Which record low is colder, −5°F or −19°C?",
+            "choices": [
+              "−5°F",
+              "−19°C",
+              "Equal"
+            ],
+            "correctIndex": 0,
+            "explanation": "−5 °F = (−5−32)/1.8 = −20.56 °C, colder than −19 °C.",
+            "difficulty": 2,
+            "source": "Thermodynamics Test"
           }
         ]
       },
@@ -307,6 +362,20 @@
             "explanation": "293.15 − 273.15 = 20 °C.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-scio-tiger2018-room",
+            "prompt": "A laboratory is maintained at 22 °C. Which reading would a Kelvin thermometer show?",
+            "choices": [
+              "22 K",
+              "251 K",
+              "295 K",
+              "395 K"
+            ],
+            "correctIndex": 2,
+            "explanation": "Add 273.15 to the Celsius reading: 22 + 273.15 = 295.15 K.",
+            "difficulty": 1,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
           }
         ]
       },
@@ -340,6 +409,34 @@
             "explanation": "Celsius and Kelvin intervals have the same size, so the change is 10 K.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-local-t001-2",
+            "prompt": "A temperature change of 10 degrees Celsius equals",
+            "choices": [
+              "A temperature change of 10 degrees Fahrenheit",
+              "A temperature change of 10 Kelvin",
+              "A temperature change of 283 Kelvin",
+              "A temperature change of 5.6 degrees Fahrenheit"
+            ],
+            "correctIndex": 1,
+            "explanation": "A temperature interval of one Celsius degree equals one kelvin.",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-3",
+            "prompt": "A temperature change of 10 degrees Kelvin equals",
+            "choices": [
+              "A temperature change of 283 degrees Fahrenheit",
+              "A temperature change of 283 degrees Celsius",
+              "A temperature change of 18 degrees Fahrenheit",
+              "A temperature change of 5.6 degrees Celsius"
+            ],
+            "correctIndex": 2,
+            "explanation": "For differences, ΔF = 1.8ΔK = 18 Fahrenheit degrees.",
+            "difficulty": 2,
+            "source": "Belleville 2019 B"
           }
         ]
       }
@@ -422,6 +519,62 @@
             "explanation": "Gold is a metal and conducts heat far more readily than wood, water or air.",
             "difficulty": 1,
             "source": "boyceville2018"
+          },
+          {
+            "id": "sample-scio-tiger2018-touch",
+            "prompt": "A tile floor and a cork mat have been in the same room overnight. Why does the tile feel cooler to a bare foot?",
+            "choices": [
+              "Tile must be colder",
+              "Cork creates heat",
+              "Tile transfers heat from the foot faster",
+              "Cork increases the air temperature"
+            ],
+            "correctIndex": 2,
+            "explanation": "At the same room temperature, tile generally conducts heat away from the warmer foot faster than cork.",
+            "difficulty": 1,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t001-7",
+            "prompt": "Near their usual phase-transition temperatures, which of these water phases has the highest thermal conductivity?",
+            "choices": [
+              "Steam",
+              "Solid ice",
+              "Liquid water",
+              "Boiling water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Near 0 °C, solid ice conducts heat more effectively than liquid water or water vapor.",
+            "difficulty": 2,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t003-2-2",
+            "prompt": "Two cylindrical conductors of the same material: A radius 10 cm, length 50 cm; B radius 5 cm, length 25 cm. Compare conductances.",
+            "choices": [
+              "Kₐ=4Kᵦ",
+              "Kₐ=2Kᵦ",
+              "Kₐ=Kᵦ",
+              "2Kₐ=Kᵦ",
+              "4Kₐ=Kᵦ"
+            ],
+            "correctIndex": 1,
+            "explanation": "Conductance = kA/L. The area ratio is (10/5)² = 4 and length ratio is 50/25 = 2, so conductance A is twice B.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t005-ii-1-5",
+            "prompt": "What is the SI unit of thermal conductivity?",
+            "choices": [
+              "W/(m·K)",
+              "J/(kg·K)",
+              "W/m²"
+            ],
+            "correctIndex": 0,
+            "explanation": "From Fourier’s law, conductivity has units W/(m·K).",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
           }
         ]
       },
@@ -455,6 +608,20 @@
             "explanation": "Moving water carries thermal energy with it.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-scio-tiger2018-fluid",
+            "prompt": "A heater at the bottom of a fish tank causes warmer water to rise while cooler water descends. What carries most of the heat through this circulation?",
+            "choices": [
+              "Radiation",
+              "Convection",
+              "Fusion",
+              "Condensation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Convection transports thermal energy as the fluid itself moves.",
+            "difficulty": 1,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
           }
         ]
       },
@@ -488,6 +655,34 @@
             "explanation": "A matte black surface generally absorbs more incident radiation.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-local-t001-8",
+            "prompt": "Which example most clearly isolates heat transfer by radiation?",
+            "choices": [
+              "A metal rod heated by touching a hot plate",
+              "Warm air rising through a room",
+              "Water circulating in a pot",
+              "Feeling warmth from a fireplace across open space"
+            ],
+            "correctIndex": 3,
+            "explanation": "Infrared radiation from the fire crosses the space to the person without direct contact.",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t002-24",
+            "prompt": "Skin at 37 °C radiates to surroundings at 20 °C for 10 minutes. Emissivity 0.900, area 1.50 m², σ = 5.67 × 10⁻⁸ W/(m²·K⁴). Find the net radiant energy lost.",
+            "choices": [
+              "10.2 J",
+              "8.58 × 10⁴ J",
+              "1.33 × 10⁻⁴ J",
+              "1.30 × 10⁻⁶ J"
+            ],
+            "correctIndex": 1,
+            "explanation": "E = εσA(Tskin⁴ − Troom⁴)t = 0.900 × 5.67×10⁻⁸ × 1.50 × (310.15⁴ − 293.15⁴) × 600 ≈ 8.58×10⁴ J.",
+            "difficulty": 3,
+            "source": "Belleville 2019 C (advanced)"
           }
         ]
       }
@@ -583,6 +778,100 @@
             "explanation": "ΔT = 100/(0.1 × 385) = 2.60 °C.",
             "difficulty": 2,
             "source": "cobra2019"
+          },
+          {
+            "id": "sample-scio-tiger2018-metal",
+            "prompt": "A 0.30 kg metal sample with specific heat 450 J/(kg·K) warms by 12 K. What energy does it absorb?",
+            "choices": [
+              "135 J",
+              "540 J",
+              "1,620 J",
+              "5,400 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Q = mcΔT = 0.30 × 450 × 12 = 1,620 J.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-unknown",
+            "prompt": "A 200 g solid absorbs 240 J and warms by 6 °C. Determine its specific heat in J/(g·°C).",
+            "choices": [
+              "0.20",
+              "1.2",
+              "7.2",
+              "40"
+            ],
+            "correctIndex": 0,
+            "explanation": "c = Q/(mΔT) = 240/(200 × 6) = 0.20 J/(g·°C).",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t004-17",
+            "prompt": "Diagram description: Temperature (°C) is vertical and time horizontal. A starts above 0°C and rises steeply to a flat segment two grid intervals above 0°C; it stays flat about four time intervals, then rises. B starts below 0°C and rises gently to a flat segment just below 0°C lasting about two time intervals, then rises steeply. Assume equal masses and equal heating rates.\n\nCompare the specific heat of solid A with solid B.",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 1,
+            "explanation": "At equal power and mass, slope = P/(mc). A’s steeper solid-phase slope means its specific heat is smaller.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t005-iv-1-3",
+            "prompt": "A 100 g lead cube starts at 20°C. Add 100 J. Specific heat 129 J/(kg·°C). Final temperature?",
+            "choices": [
+              "27.75°C",
+              "20.00°C",
+              "30.00°C"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tfinal = 20 + 100/(0.100 × 129) = 27.75 °C.",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-iv-1-4",
+            "prompt": "A 100 g nickel cube starts at 20°C. Add 100 J. Specific heat 444 J/(kg·°C). Final temperature?",
+            "choices": [
+              "22.25°C",
+              "20.00°C",
+              "30.00°C"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tfinal = 20 + 100/(0.100 × 444) = 22.25 °C.",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-iv-1-5",
+            "prompt": "A 100 g zinc cube starts at 20°C. Add 100 J. Specific heat 388 J/(kg·°C). Final temperature?",
+            "choices": [
+              "22.58°C",
+              "20.00°C",
+              "30.00°C"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tfinal = 20 + 100/(0.100 × 388) = 22.58 °C.",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-invite-12",
+            "prompt": "A 2.76 g aluminum sample starts at 23.01 °C and receives 1287 J. Assume c = 0.897 J/(g·°C) stays constant and no heat is lost. Find its final temperature.",
+            "choices": [
+              "23.01 °C",
+              "543 °C",
+              "520 °C",
+              "1287 °C"
+            ],
+            "correctIndex": 1,
+            "explanation": "ΔT = 1287/(2.76 × 0.897) ≈ 520 °C. Final temperature ≈ 543 °C. The source has an inconsistent room-temperature unit; this version specifies Celsius and fixed specific heat.",
+            "difficulty": 2,
+            "source": "Boyceville Invite Word test"
           }
         ]
       },
@@ -616,6 +905,34 @@
             "explanation": "Q is directly proportional to mass.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-local-t001-13",
+            "prompt": "Ethyl alcohol has about one-half the specific heat of water. If equal masses of alcohol and water in separate beakers are supplied with the same amount of heat, compare the temperature increases of the two liquids.",
+            "choices": [
+              "The alcohol and water have the same temperature increase",
+              "The alcohol temperature increases double that of the water",
+              "The alcohol temperature increases by one-half that of water",
+              "The alcohol temperature increases by four time that of water"
+            ],
+            "correctIndex": 1,
+            "explanation": "At equal mass and heat input, ΔT = Q/(mc). Half the specific heat produces twice the temperature rise.",
+            "difficulty": 2,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-invite-11",
+            "prompt": "Equal masses of liquid water, helium gas, cadmium and hydrogen gas are warmed by the same temperature rise at constant pressure. Their specific heats are 4.18, 5.19, 0.23 and 14.3 J/(g·K), respectively. Which requires the most energy?",
+            "choices": [
+              "Water",
+              "Helium",
+              "Cadmium",
+              "Hydrogen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Q = mcΔT. Equal masses and temperature changes mean the material with highest specific heat, hydrogen, takes most energy.",
+            "difficulty": 2,
+            "source": "Boyceville Invite Word test"
           }
         ]
       },
@@ -649,6 +966,62 @@
             "explanation": "Energy is conserved, so the cold water gains 800 J.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-scio-tiger2018-vessel",
+            "prompt": "A 0.20 kg aluminum cup contains 0.50 kg water. Both warm from 20 °C to 40 °C. An ideal 250 W heater supplies all the heat. Use c(aluminum) = 900 and c(water) = 4200 J/(kg·°C). How long does heating take?",
+            "choices": [
+              "90.0 s",
+              "168.0 s",
+              "182.4 s",
+              "456.0 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Energy = (0.20 × 900 + 0.50 × 4200) × 20 = 45,600 J. Time = 45,600/250 = 182.4 s.",
+            "difficulty": 3,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-beaker",
+            "prompt": "An insulated glass cup contains 100 g of water. Adding 5,000 J raises the cup and water by 10 °C. Use c(water) = 4.2 and c(glass) = 0.8 J/(g·°C). What is the mass of the glass?",
+            "choices": [
+              "40 g",
+              "80 g",
+              "100 g",
+              "500 g"
+            ],
+            "correctIndex": 2,
+            "explanation": "Water absorbs 100 × 4.2 × 10 = 4,200 J. The glass absorbs 800 J, so its mass is 800/(0.8 × 10) = 100 g.",
+            "difficulty": 3,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-uga2019-unknown-liquid",
+            "prompt": "Inside an insulated container, a 100 g metal block at 80 °C is placed into 200 g of a liquid at 20 °C. They reach 30 °C. The metal has c = 0.80 J/(g·°C). Find the liquid specific heat.",
+            "choices": [
+              "0.40 J/(g·°C)",
+              "1.0 J/(g·°C)",
+              "2.0 J/(g·°C)",
+              "4.0 J/(g·°C)"
+            ],
+            "correctIndex": 2,
+            "explanation": "Metal releases 100 × 0.80 × (80 − 30) = 4,000 J. The liquid gains 4,000 J, so c = 4,000/(200 × 10) = 2.0 J/(g·°C).",
+            "difficulty": 3,
+            "source": "Scio.ly uga2019 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t001-5",
+            "prompt": "A 50 g metal sample at 10 °C is heated to 100 °C by condensing 0.7 g of steam at 100 °C. Assume no heat loss. Steam latent heat is 540 cal/g. Find the metal specific heat.",
+            "choices": [
+              "2.7 X 105 cal/g℃",
+              "0.084 cal/g℃",
+              "1.4 X 10-4 cal/g℃",
+              "8.33 cal/g℃"
+            ],
+            "correctIndex": 1,
+            "explanation": "Assuming the metal reaches 100 °C and no heat is lost, 0.7 × 540 = 50c(100−10), so c = 0.084 cal/(g·°C).",
+            "difficulty": 3,
+            "source": "Belleville 2019 B"
           }
         ]
       }
@@ -773,6 +1146,160 @@
             "explanation": "Warm ice: 22 kJ. Melt: 330 kJ. Warm water: 84 kJ. Total 436 kJ.",
             "difficulty": 3,
             "source": "cobra2019"
+          },
+          {
+            "id": "sample-scio-tiger2018-heating-graph",
+            "prompt": "Diagram description: A temperature-versus-time graph for 1 kg of a pure substance heated at constant power has a melting plateau from minute 2 to minute 5 and a boiling plateau from minute 8 to minute 20. The remaining segments slope upward. What is the ratio of latent heat of vaporization to latent heat of fusion?",
+            "choices": [
+              "1:4",
+              "3:1",
+              "4:1",
+              "12:5"
+            ],
+            "correctIndex": 2,
+            "explanation": "At constant power and equal mass, latent heat is proportional to plateau duration. Boiling takes 12 min and melting takes 3 min, so the ratio is 4:1.",
+            "difficulty": 3,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t001-10",
+            "prompt": "Diagram description: Pressure increases upward and temperature increases rightward. Solid is left of the nearly vertical O–B boundary, liquid is above the rising O–A curve, vapour is below it. A third curve comes from the lower left and joins the other two at O.\n\nIn this figure, what does O denote?",
+            "choices": [
+              "Melting point",
+              "Boiling point",
+              "Triple point",
+              "Vaporization point"
+            ],
+            "correctIndex": 2,
+            "explanation": "O is the intersection of all three phase boundaries, so it is the triple point.",
+            "difficulty": 2,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-11",
+            "prompt": "When you place a pot of water on the stove and heat the water up, you notice that bubbles form throughout. What phase change is the water undergoing?",
+            "choices": [
+              "boiling",
+              "condensation",
+              "evaporation",
+              "electrolysis",
+              "Sublimation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bubbles of vapor forming throughout liquid water indicate boiling.",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-12",
+            "prompt": "Diagram description: Pressure is vertical and temperature horizontal. A lies to the left of the boundary through E and B. G lies to its right and above the curve from B through F to D. C is on the curve from the lower left to B. D is the endpoint of the rising curve from B through F.\n\nWhich of the following statements concerning the phase diagram below is/are correct? I. Moving from point A to G results in a phase transition from solid to liquid. II. Point D lies at the critical point. III. At point C, liquid and gas phases coexist in equilibrium.",
+            "choices": [
+              "I only",
+              "II only",
+              "III only",
+              "I and II",
+              "I and III"
+            ],
+            "correctIndex": 3,
+            "explanation": "A is in the solid region, G in the liquid region and D terminates the liquid–vapor boundary. C is on the solid–vapor boundary. Statements I and II are correct.",
+            "difficulty": 3,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-15",
+            "prompt": "A phase change from solid directly to gas is called",
+            "choices": [
+              "Condensing",
+              "Boiling",
+              "Subliming",
+              "Evaporating"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sublimation takes a solid directly to vapor.",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-23",
+            "prompt": "Which state of ordinary matter makes up most of the material in stars?",
+            "choices": [
+              "Solid",
+              "Liquid",
+              "Gas",
+              "Plasma"
+            ],
+            "correctIndex": 3,
+            "explanation": "Most ordinary visible matter in stars is ionized plasma.",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-24",
+            "prompt": "Which state of matter has an indefinite shape but a definite volume",
+            "choices": [
+              "Solid",
+              "Liquid",
+              "Gas",
+              "Plasma"
+            ],
+            "correctIndex": 1,
+            "explanation": "A liquid has a definite volume and takes the shape of its container.",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t004-9",
+            "prompt": "Water is at 0.0001 atm and 0.01 °C. Its triple point is about 0.006 atm and 0.01 °C. Which phase is stable?",
+            "choices": [
+              "solid",
+              "liquid",
+              "vapor"
+            ],
+            "correctIndex": 2,
+            "explanation": "At 0.01 °C the triple-point pressure is about 0.006 atm. The much lower pressure favors water vapor.",
+            "difficulty": 2,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t004-11",
+            "prompt": "Diagram description: Temperature (°C) is vertical and time horizontal. A starts above 0°C and rises steeply to a flat segment two grid intervals above 0°C; it stays flat about four time intervals, then rises. B starts below 0°C and rises gently to a flat segment just below 0°C lasting about two time intervals, then rises steeply. Assume equal masses and equal heating rates.\n\nIs the melting point of substance A greater than, less than, or equal to that of substance B?",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 0,
+            "explanation": "The melting temperature is the plateau height. A has the higher plateau.",
+            "difficulty": 2,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-invite-5-phase",
+            "prompt": "At normal pressure, ethanol melts near −114 °C and boils near 78 °C. What phase is it at 42.5 °C?",
+            "choices": [
+              "Solid",
+              "Liquid",
+              "Gas",
+              "Plasma"
+            ],
+            "correctIndex": 1,
+            "explanation": "42.5 °C lies between the melting and boiling points, so ethanol is liquid.",
+            "difficulty": 1,
+            "source": "Boyceville Invite Word test"
+          },
+          {
+            "id": "sample-local-invite-6-phase",
+            "prompt": "Aluminum melts at about 660 °C at normal pressure. What phase is aluminum at 515 K?",
+            "choices": [
+              "Solid",
+              "Liquid",
+              "Gas",
+              "Plasma"
+            ],
+            "correctIndex": 0,
+            "explanation": "515 K = 241.85 °C, well below the melting temperature.",
+            "difficulty": 2,
+            "source": "Boyceville Invite Word test"
           }
         ]
       },
@@ -806,6 +1333,87 @@
             "explanation": "m = Q/L = 668/334 = 2 g.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-scio-tiger2018-freeze",
+            "prompt": "How much heat must be removed to cool 0.10 kg water from 20 °C to ice at −5 °C? Use c(water) = 4200, c(ice) = 2100 J/(kg·°C) and L(fusion) = 334,000 J/kg.",
+            "choices": [
+              "8.4 kJ",
+              "33.4 kJ",
+              "42.85 kJ",
+              "45.5 kJ"
+            ],
+            "correctIndex": 2,
+            "explanation": "Remove 8,400 J to cool the water, 33,400 J to freeze it and 1,050 J to cool the ice. Total = 42,850 J.",
+            "difficulty": 3,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-melt-time",
+            "prompt": "A 167 W heater transfers all its energy to 0.20 kg of ice at its melting temperature. Use L(fusion) = 334,000 J/kg. When will the last ice melt?",
+            "choices": [
+              "40 s",
+              "200 s",
+              "400 s",
+              "668 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Melting requires 0.20 × 334,000 = 66,800 J. Time = 66,800/167 = 400 s.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t001-4",
+            "prompt": "Calculate the amount of heat added to 1 gram gold to change phase from solid to liquid. The heat of fusion for gold is 64.5 x 103 J/kg.",
+            "choices": [
+              "64.5 Joules",
+              "64.5 X 103 Joules",
+              "64.5 X 106 Joules",
+              "Can’t tell without the temperature change"
+            ],
+            "correctIndex": 0,
+            "explanation": "Q = mL = 0.001 kg × 64,500 J/kg = 64.5 J.",
+            "difficulty": 2,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t003-2-1",
+            "prompt": "Equal masses of ice at 0°C and water at 78°C mix to yield water at 0°C. Calculate the latent heat of fusion in kJ/kg using cwater=1 cal/(g·°C).",
+            "choices": [
+              "326.4 kJ/kg",
+              "78 kJ/kg",
+              "4.184 kJ/kg"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat lost by the warm water equals heat absorbed by melting ice. L = 78 cal/g × 4.184 J/cal = 326.4 kJ/kg.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-2-3",
+            "prompt": "Gallium melts at 29.8°C; molar mass 69.72 g/mol, latent heat 5.59 kJ/mol, solid specific heat 0.37 J/(g·K). A hand supplies 0.39 W. How long to melt 1 mol initially at 20°C?",
+            "choices": [
+              "≈14,981 s",
+              "≈14.98 s",
+              "≈650 s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warm gallium: 69.72 × 0.37 × 9.8 = 253 J. Melt: 5590 J. Time = (253 + 5590)/0.39 ≈ 14,982 s.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t004-12",
+            "prompt": "Diagram description: Temperature (°C) is vertical and time horizontal. A starts above 0°C and rises steeply to a flat segment two grid intervals above 0°C; it stays flat about four time intervals, then rises. B starts below 0°C and rises gently to a flat segment just below 0°C lasting about two time intervals, then rises steeply. Assume equal masses and equal heating rates.\n\nIs the latent heat of fusion of substance A greater than, less than, or equal to that of substance B?",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 0,
+            "explanation": "With equal mass and power, Q = Pt = mL. A’s longer plateau means greater latent heat of fusion.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
           }
         ]
       },
@@ -839,6 +1447,35 @@
             "explanation": "Evaporation removes higher-energy particles and draws energy from the surface.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-scio-uga2019-evaporate",
+            "prompt": "Two liquids evaporate from identical warm surfaces. Equal masses evaporate, but liquid A has twice the latent heat of vaporization of liquid B. Which removes more energy through evaporation?",
+            "choices": [
+              "A",
+              "B",
+              "Both remove the same energy",
+              "Neither removes energy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy absorbed during evaporation is Q = mL. With equal mass, the liquid with twice the latent heat absorbs twice as much energy.",
+            "difficulty": 2,
+            "source": "Scio.ly uga2019 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t004-8",
+            "prompt": "Diagram description: A sealed round flask containing water is inverted above a stand; cold water is applied to the outside of the flask after boiling has displaced much of the air.\n\nWater was boiled in a flask to drive out air, then tightly corked and inverted. Cold water was sprinkled over the spherical bottom. What happened to the water inside?",
+            "choices": [
+              "froze because of evaporation",
+              "boiled because of condensation",
+              "froze because of conduction",
+              "boiled because of convection",
+              "none of these."
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooling condenses steam, lowering the pressure above the liquid. The reduced boiling temperature allows the water to boil again.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
           }
         ]
       }
@@ -926,6 +1563,33 @@
             "explanation": "B has a larger temperature rise over the same time.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "sample-scio-tiger2018-power",
+            "prompt": "A 100 W immersion heater transfers all its energy to 0.20 kg of water. How long will a 5 °C rise take? Use c = 4200 J/(kg·°C).",
+            "choices": [
+              "4.2 s",
+              "21 s",
+              "42 s",
+              "84 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "The water needs 0.20 × 4200 × 5 = 4,200 J. A 100 W heater delivers 100 J each second, so 42 seconds are needed.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t005-v-2-ii",
+            "prompt": "An engine lifts 1200 kg by 50 m in 2.5 s. Use g = 9.8 m/s². What is its power output?",
+            "choices": [
+              "235.2 kW",
+              "24 kW",
+              "600 kW"
+            ],
+            "correctIndex": 0,
+            "explanation": "Power = mgh/t = 1200 × 9.8 × 50/2.5 = 235,200 W = 235.2 kW.",
+            "difficulty": 3,
+            "source": "Cobra 2019 B"
           }
         ]
       },
@@ -1015,6 +1679,34 @@
             "explanation": "At equilibrium, temperatures match and net heat transfer ceases.",
             "difficulty": 1,
             "source": "cobra2019"
+          },
+          {
+            "id": "sample-scio-tiger2018-different-mass",
+            "prompt": "Two insulated metal objects come to thermal equilibrium. One material has twice the specific heat of the other, but neither mass is given. What determines which changes temperature more?",
+            "choices": [
+              "Specific heat alone",
+              "Initial temperature alone",
+              "The product of mass and specific heat",
+              "Both must change by the same amount"
+            ],
+            "correctIndex": 2,
+            "explanation": "The same magnitude of energy leaves one and enters the other. Since |ΔT| = |Q|/(mc), the full heat capacity mc determines the change.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-uga2019-zeroth",
+            "prompt": "A thermometer is in thermal equilibrium with a beaker of oil and then with a beaker of water. It reads 25 °C in both. Which law supports the conclusion that the two liquids have equal temperatures?",
+            "choices": [
+              "First law",
+              "Second law",
+              "Zeroth law",
+              "Third law"
+            ],
+            "correctIndex": 2,
+            "explanation": "The zeroth law states that systems in equilibrium with the same third system are in thermal equilibrium with each other.",
+            "difficulty": 1,
+            "source": "Scio.ly uga2019 (original practice inspired by archived test)"
           }
         ]
       }
@@ -1084,6 +1776,183 @@
             "explanation": "P₂ = 474 × 647/412 ≈ 744 kPa.",
             "difficulty": 2,
             "source": "cobra2019"
+          },
+          {
+            "id": "sample-scio-tiger2018-particles",
+            "prompt": "Two sealed 3 L containers hold ideal helium and argon at 290 K and 100 kPa. Compare the number of particles in their containers.",
+            "choices": [
+              "Helium has more",
+              "Argon has more",
+              "The numbers are equal",
+              "The numbers depend on particle mass"
+            ],
+            "correctIndex": 2,
+            "explanation": "PV = nRT gives the same amount in moles for both containers because pressure, volume and temperature match.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-kinetic",
+            "prompt": "The absolute temperature of an ideal gas doubles. Which particle property doubles on average?",
+            "choices": [
+              "Mass",
+              "Speed",
+              "Volume",
+              "Translational kinetic energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Average translational kinetic energy is proportional to absolute temperature. Speed is proportional to the square root of temperature.",
+            "difficulty": 1,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-rigid",
+            "prompt": "A sealed rigid container is at 250 K and 120 kPa. It warms to 325 K. What is its new pressure?",
+            "choices": [
+              "92 kPa",
+              "120 kPa",
+              "156 kPa",
+              "195 kPa"
+            ],
+            "correctIndex": 2,
+            "explanation": "At fixed volume and amount of gas, P₂ = P₁T₂/T₁ = 120 × 325/250 = 156 kPa.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-uga2019-combined",
+            "prompt": "An ideal gas occupies 4 L at 300 K and 120 kPa. It is warmed to 360 K while the pressure is reduced to 80 kPa. No gas escapes. Find the final volume.",
+            "choices": [
+              "2.22 L",
+              "4.8 L",
+              "6 L",
+              "7.2 L"
+            ],
+            "correctIndex": 3,
+            "explanation": "For a fixed amount of gas, P₁V₁/T₁ = P₂V₂/T₂. V₂ = 120 × 4 × 360/(300 × 80) = 7.2 L.",
+            "difficulty": 3,
+            "source": "Scio.ly uga2019 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t001-9",
+            "prompt": "What mass of helium fills a 5.0 L balloon at 1.1 atm and 28 °C? Use R = 0.0821 atm·L/(mol·K) and helium molar mass 4.00 g/mol.",
+            "choices": [
+              "0.0821 g",
+              "8.1 X 104 g",
+              "0.22 g",
+              "0.89 g",
+              "17.9 g"
+            ],
+            "correctIndex": 3,
+            "explanation": "n = PV/RT = 1.1 × 5/(0.0821 × 301.15) = 0.2225 mol. Helium mass = n × 4.00 = 0.89 g.",
+            "difficulty": 2,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-14",
+            "prompt": "A 0.010 g gas sample at 0.967 atm and 300 K occupies 1.94 mL. Use R = 0.08206 L·atm/(mol·K). Which gas fits? Molar masses (g/mol): He 4.00, Ne 20.2, Ar 39.9, Kr 83.7, Xe 131.3.",
+            "choices": [
+              "Helium",
+              "Neon",
+              "Argon",
+              "Krypton",
+              "Xenon"
+            ],
+            "correctIndex": 4,
+            "explanation": "n = 0.967 × 0.00194/(0.08206 × 300) ≈ 7.62 × 10⁻⁵ mol. M = 0.010/n ≈ 131 g/mol, matching xenon.",
+            "difficulty": 3,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t003-1-3",
+            "prompt": "What is the relation between the Boltzmann constant k and molar gas constant R?",
+            "choices": [
+              "R=Nₐk",
+              "k=NₐR",
+              "R=k/Nₐ"
+            ],
+            "correctIndex": 0,
+            "explanation": "R = Nₐk: the molar gas constant is Avogadro’s number times Boltzmann’s constant.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-2-5",
+            "prompt": "Rank most probable, mean, and root mean square speeds for a Maxwell–Boltzmann ideal gas in ascending order.",
+            "choices": [
+              "Most probable < mean < RMS",
+              "RMS < mean < most probable",
+              "Mean < most probable < RMS"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Maxwell–Boltzmann speed distribution has a tail at high speed: most probable speed < mean speed < RMS speed.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t005-ii-4",
+            "prompt": "In the classical ideal gas model, what is the internal energy of one mole of helium at absolute zero?",
+            "choices": [
+              "0 J",
+              "273 J",
+              "8.314 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "In the classical ideal gas model, U = 3nRT/2 for monatomic helium; at T = 0 it gives zero.",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-v-3-i",
+            "prompt": "An ideal helium gas occupies 0.01 m³ at 412 K and 474 kPa. Use Boltzmann constant k = 1.38 × 10⁻²³ J/K. How many atoms are present?",
+            "choices": [
+              "8.33 × 10²³",
+              "1.38 × 10²³",
+              "6.02 × 10²³"
+            ],
+            "correctIndex": 0,
+            "explanation": "N = PV/(kT) = 474000 × 0.01/(1.38×10⁻²³ × 412) ≈ 8.34×10²³ atoms.",
+            "difficulty": 3,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-v-3-ii",
+            "prompt": "Find the most probable speed of helium atoms at 412 K. Use molar mass 4.00 g/mol, R = 8.314 J/(mol·K) and vmp = √(2RT/M).",
+            "choices": [
+              "≈1309 m/s",
+              "≈1114 m/s",
+              "≈412 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "vmp = √(2RT/M) = √(2 × 8.314 × 412/0.00400) ≈ 1309 m/s.",
+            "difficulty": 3,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-v-3-iv",
+            "prompt": "A rigid container holds 8.33 × 10²³ helium atoms at 647 K. Gas escapes at fixed temperature and volume until the pressure halves. How many atoms remain?",
+            "choices": [
+              "4.16 × 10²³",
+              "8.33 × 10²³",
+              "2.08 × 10²³"
+            ],
+            "correctIndex": 0,
+            "explanation": "At fixed temperature and volume pressure is proportional to particle count. Initial count from PV/kT is about 8.33 × 10²³; halving pressure leaves 4.16 × 10²³.",
+            "difficulty": 3,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-v-3-v",
+            "prompt": "After venting an ideal gas in a 0.010 m³ container until pressure halves, seal it and compress isothermally to the original pressure. Find the final volume.",
+            "choices": [
+              "0.005 m³",
+              "0.020 m³",
+              "0.010 m³"
+            ],
+            "correctIndex": 0,
+            "explanation": "At fixed amount and temperature PV is constant. Doubling pressure to its pre-vent value halves volume to 0.005 m³.",
+            "difficulty": 3,
+            "source": "Cobra 2019 B"
           }
         ]
       }
@@ -1168,6 +2037,381 @@
             "explanation": "Work done on gas = 500 × 0.050 = 25 J. No heat escapes, so internal energy increases 25 J.",
             "difficulty": 2,
             "source": "boyceville2018"
+          },
+          {
+            "id": "sample-scio-tiger2018-pv-horizontal",
+            "prompt": "Diagram description: On a graph with volume V on the horizontal axis and pressure P on the vertical axis, an arrow points right along a horizontal line from 2 L to 6 L at 150 kPa. Which process does it show?",
+            "choices": [
+              "Constant-volume heating",
+              "Adiabatic compression",
+              "Isothermal compression",
+              "Isobaric expansion"
+            ],
+            "correctIndex": 3,
+            "explanation": "The horizontal line has constant pressure. Its rightward direction means volume increases, so this is an isobaric expansion.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-pv-cycle",
+            "prompt": "Diagram description: A pressure-volume graph contains a closed rectangular path. The gas follows the path clockwise and returns to exactly its initial pressure and volume. What is the overall change in internal energy of the ideal gas?",
+            "choices": [
+              "Positive",
+              "Zero",
+              "Negative",
+              "Equal to the area of the rectangle"
+            ],
+            "correctIndex": 1,
+            "explanation": "At the end of a cycle the gas has returned to its initial state. Internal energy is a state function, so the overall change is zero.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-pv-triangle",
+            "prompt": "Diagram description: V is horizontal and P is vertical. Three straight arrows connect A (2 L, 100 kPa) → B (6 L, 300 kPa) → C (6 L, 100 kPa) → A. Find the net work done by the gas per cycle. Use 1 kPa·L = 1 J.",
+            "choices": [
+              "−400 J",
+              "0 J",
+              "400 J",
+              "800 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "The clockwise triangular area is positive: ½ × (6 − 2) L × (300 − 100) kPa = 400 J.",
+            "difficulty": 3,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-compression",
+            "prompt": "An insulated piston compresses a gas and transfers 80 J of mechanical work to it. No heat enters or leaves. What happens to the internal energy?",
+            "choices": [
+              "It decreases by 80 J",
+              "It stays unchanged",
+              "It increases by 80 J",
+              "It increases by 160 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "The first law with work done on the gas gives ΔU = Q + W_on = 0 + 80 = 80 J.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-isothermal",
+            "prompt": "A piston compresses an ideal gas slowly while a cooling bath keeps its temperature fixed. Where does the energy from the compression go?",
+            "choices": [
+              "It escapes as heat to the bath",
+              "It permanently raises internal energy",
+              "It disappears",
+              "It turns into gas mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "At constant temperature an ideal gas has constant internal energy. Work done on the gas is balanced by heat leaving it.",
+            "difficulty": 2,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-uga2019-energy-balance",
+            "prompt": "A closed system absorbs 150 J of heat and gains 500 J of internal energy. How much work is done on the system?",
+            "choices": [
+              "150 J",
+              "350 J",
+              "500 J",
+              "650 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Use ΔU = Q + W_on. Thus W_on = 500 − 150 = 350 J.",
+            "difficulty": 2,
+            "source": "Scio.ly uga2019 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-uga2019-piston",
+            "prompt": "Diagram description: A piston compresses an ideal gas from 10 L to 4 L against a constant external pressure of 200 kPa. What amount of mechanical work is done on the gas? Use 1 kPa·L = 1 J.",
+            "choices": [
+              "300 J",
+              "800 J",
+              "1,200 J",
+              "2,800 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "The volume decreases by 6 L. Work on the gas = external pressure × decrease in volume = 200 × 6 = 1,200 J.",
+            "difficulty": 3,
+            "source": "Scio.ly uga2019 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t001-16",
+            "prompt": "Calculate the standard heat of formation, Hf o, for FeS2(s), given the following information: 2FeS2(s) + 5O2(g) → 2FeO(s) + 4SO2(g) Ho rxn = -1370 kJ Hf o for SO2(g) = -297 kJ/mol Hf o for FeO(s) = -268 kJ/mol",
+            "choices": [
+              "-177 kJ",
+              "-1550 kJ",
+              "-774 kJ",
+              "-686 kJ",
+              "+808 kJ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Using Hess’s law, −1370 = 2(−268) + 4(−297) − 2Hf(FeS₂). Solving gives −177 kJ/mol.",
+            "difficulty": 3,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-22",
+            "prompt": "One gram of water occupies a volume of 1.0 cm3 at atmospheric pressure (1.013 X 105 Pa). When this water is boiled, it becomes 1671 cm3 of steam. Calculate the change in internal energy for this process. Use latent heat of vaporization of water ≈ 2260 J/g.",
+            "choices": [
+              "2,100 J",
+              "1671 J",
+              "92.8 J",
+              "60.6 J",
+              "0 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Q = 2260 J. The volume rises by 1670 cm³ = 0.001670 m³, so W = PΔV ≈ 169 J. ΔU = Q − W ≈ 2091 J, or 2100 J.",
+            "difficulty": 3,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t002-14",
+            "prompt": "The entropy will usually increase when I. A molecule breaks into smaller molecules. II. The number of moles of gas increases. III. A solid becomes liquid. IV. A liquid becomes gas.",
+            "choices": [
+              "I only",
+              "II only",
+              "III only",
+              "IV only",
+              "I, II, III, and IV"
+            ],
+            "correctIndex": 4,
+            "explanation": "These changes usually increase the number of available microscopic arrangements, especially phase changes toward gas and increases in gas particle count.",
+            "difficulty": 3,
+            "source": "Belleville 2019 C (advanced)"
+          },
+          {
+            "id": "sample-local-t002-15",
+            "prompt": "Calculate standard entropy change at 298 K for N₂(g) + 3 H₂(g) → 2 NH₃(g). S° in J/(K·mol): N₂ 192, H₂ 131, NH₃ 193.",
+            "choices": [
+              "−199 J/K",
+              "76 J/K",
+              "303 J/K",
+              "−130 J/K",
+              "385 J/K"
+            ],
+            "correctIndex": 0,
+            "explanation": "ΔS° = 2(193) − [192 + 3(131)] = −199 J/K.",
+            "difficulty": 3,
+            "source": "Belleville 2019 C (advanced)"
+          },
+          {
+            "id": "sample-local-t002-23",
+            "prompt": "Calculate the change in entropy when 300 g of lead melts at 600 K. Latent heat of fusion is 2.45 × 10⁴ J/kg.",
+            "choices": [
+              "2250 J/K",
+              "12.3 J/K",
+              "40.8 J/K",
+              "4.41 × 10⁹ J/K",
+              "0 J/K"
+            ],
+            "correctIndex": 1,
+            "explanation": "At the melting temperature, ΔS = mL/T = 0.300 × 24500/600 = 12.25 J/K, about 12.3 J/K.",
+            "difficulty": 3,
+            "source": "Belleville 2019 C (advanced)"
+          },
+          {
+            "id": "sample-local-t003-2-4a",
+            "prompt": "Two equal chambers each hold 2 mol of different ideal gases. Remove the partition. Using ΔS=nR ln(Vf/Vi), total entropy change?",
+            "choices": [
+              "4R ln 2",
+              "2R ln 2",
+              "Zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each gas expands to twice its initial volume. Each contributes 2R ln 2, total 4R ln 2.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-2-4b",
+            "prompt": "Two equal chambers hold 2 mol each of the same ideal gas at equal temperature and pressure. Remove the partition. What is the physical entropy change?",
+            "choices": [
+              "Zero",
+              "4R ln 2",
+              "−4R ln 2"
+            ],
+            "correctIndex": 0,
+            "explanation": "Removing a partition between identical gases at equal temperature and pressure does not change their physical thermodynamic state. ΔS = 0.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-3-2",
+            "prompt": "One mole of ideal gas has Cv=12.5 J/(mol·K). Adiabatic expansion cools it from 432 to 400 K; adiabatic compression returns it to 432 K. What are ΔU values?",
+            "choices": [
+              "−400 J, +400 J",
+              "+400 J, −400 J",
+              "0 J, 0 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "ΔU = nCvΔT. Expansion gives 12.5 × (400−432) = −400 J; compression gives +400 J.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-3-3",
+            "prompt": "How does internal energy change after one complete Carnot cycle?",
+            "choices": [
+              "Zero",
+              "Increases by 400 J",
+              "Decreases by 400 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Internal energy is a state function, so the return to the initial state gives ΔU = 0.",
+            "difficulty": 2,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-3-4",
+            "prompt": "Is heat added or removed in the isothermal expansion 1→2 and compression 3→4?",
+            "choices": [
+              "Added, then removed",
+              "Removed, then added",
+              "Neither"
+            ],
+            "correctIndex": 0,
+            "explanation": "During isothermal expansion, the gas receives heat to balance work output. Compression releases heat to balance work input.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t004-18",
+            "prompt": "Diagram description: Pressure is vertical; volume horizontal. First clockwise rectangle: a=(V₀,3P₀), b=(2V₀,3P₀), c=(2V₀,2P₀), d=(V₀,2P₀). Second clockwise rectangle: e=(3V₀,2P₀), f=(4V₀,2P₀), g=(4V₀,P₀), h=(3V₀,P₀). Arrows follow alphabetical order and return to the first point.\n\nCompare the work done by the gas from a→b with e→f.",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 0,
+            "explanation": "Both expansion legs have width V₀. Work equals PΔV: a→b gives 3P₀V₀, while e→f gives 2P₀V₀.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t004-19",
+            "prompt": "Diagram description: Pressure is vertical; volume horizontal. First clockwise rectangle: a=(V₀,3P₀), b=(2V₀,3P₀), c=(2V₀,2P₀), d=(V₀,2P₀). Second clockwise rectangle: e=(3V₀,2P₀), f=(4V₀,2P₀), g=(4V₀,P₀), h=(3V₀,P₀). Arrows follow alphabetical order and return to the first point.\n\nCompare the net work done by the gas over the closed cycles a→b→c→d→a and e→f→g→h→e.",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 2,
+            "explanation": "Net work is the enclosed clockwise area. Both rectangles are P₀ high and V₀ wide, so the work is equal.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t004-20",
+            "prompt": "An ideal gas is compressed reversibly to half its original volume from the same initial state. Which path requires more work on the gas: isothermal or adiabatic?",
+            "choices": [
+              "Greater if the compression is isothermal rather than adiabatic",
+              "Greater if the compression is adiabatic rather than isothermal",
+              "The same if it's either adiabatic or isothermal",
+              "Equal to the change in internal energy",
+              "None of these"
+            ],
+            "correctIndex": 1,
+            "explanation": "For reversible compression from the same initial state, adiabatic compression raises temperature and pressure above the isothermal path, requiring more work.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t004-22",
+            "prompt": "A system absorbs positive heat reversibly at positive absolute temperature. What happens to its entropy?",
+            "choices": [
+              "Increases",
+              "Decreases",
+              "Remains constant",
+              "Must become zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "For reversible heating, entropy change is positive because dS = δQrev/T.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t004-24",
+            "prompt": "On a temperature–entropy (T–S) graph, what does the signed area under a reversible process curve represent?",
+            "choices": [
+              "Heat flowing into or out of the system",
+              "The work done on or by the system",
+              "The change in pressure of the system",
+              "The change in entropy of the system",
+              "None of these"
+            ],
+            "correctIndex": 0,
+            "explanation": "For a reversible process, δQrev = T dS. The area under a temperature-versus-entropy curve is the reversible heat transfer.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t004-25",
+            "prompt": "An isolated system evolves toward its maximum accessible entropy. What does this describe?",
+            "choices": [
+              "Approach toward equilibrium",
+              "Energy approaching zero",
+              "Order always increasing",
+              "Temperature always increasing"
+            ],
+            "correctIndex": 0,
+            "explanation": "An isolated system tends toward equilibrium, where entropy is maximized subject to its constraints.",
+            "difficulty": 3,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t005-v-1-3",
+            "prompt": "Name the thermodynamic process: temperature remains constant.",
+            "choices": [
+              "Isothermal",
+              "Adiabatic",
+              "Isobaric"
+            ],
+            "correctIndex": 0,
+            "explanation": "Isothermal means constant temperature.",
+            "difficulty": 1,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-v-1-4",
+            "prompt": "Name the thermodynamic process: enthalpy remains constant.",
+            "choices": [
+              "Isenthalpic",
+              "Isentropic",
+              "Isochoric"
+            ],
+            "correctIndex": 0,
+            "explanation": "Isenthalpic means constant enthalpy.",
+            "difficulty": 3,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-v-1-5",
+            "prompt": "Name the thermodynamic process: entropy remains constant.",
+            "choices": [
+              "Isentropic",
+              "Isenthalpic",
+              "Isothermal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Isentropic means constant entropy.",
+            "difficulty": 3,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-invite-13",
+            "prompt": "An ideal gas is compressed adiabatically by a piston doing positive work on the gas. What happens to its temperature?",
+            "choices": [
+              "Increases",
+              "Decreases",
+              "Stays constant",
+              "Must reach absolute zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "No heat is exchanged, and compression adds internal energy to the gas, raising its temperature.",
+            "difficulty": 2,
+            "source": "Boyceville Invite Word test"
           }
         ]
       }
@@ -1240,6 +2484,88 @@
             "explanation": "1 − 300/500 = 0.40.",
             "difficulty": 2,
             "source": "belleville2019"
+          },
+          {
+            "id": "sample-scio-tiger2018-pv-efficiency",
+            "prompt": "Diagram description: A clockwise rectangular cycle on a pressure-volume plot spans 1 L to 3 L horizontally and 100 kPa to 160 kPa vertically. Each cycle absorbs 480 J from the hot source. What is the engine efficiency? Use 1 kPa·L = 1 J.",
+            "choices": [
+              "12.5%",
+              "25%",
+              "40%",
+              "75%"
+            ],
+            "correctIndex": 1,
+            "explanation": "Net work equals the rectangular area: 2 L × 60 kPa = 120 J. Efficiency = 120/480 = 25%.",
+            "difficulty": 3,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-rejected-heat",
+            "prompt": "An engine converts 60% of the heat it receives to useful work. It produces 360 J of work in a cycle. How much thermal energy goes to the cooler surroundings?",
+            "choices": [
+              "144 J",
+              "216 J",
+              "240 J",
+              "600 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Input heat = 360/0.60 = 600 J. Rejected heat = 600 − 360 = 240 J.",
+            "difficulty": 3,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-uga2019-hot-source",
+            "prompt": "A Carnot engine has a fixed cold reservoir at 300 K. Its maximum efficiency is increased from 25% to 40% by raising the hot reservoir temperature. By how many kelvins must that temperature rise?",
+            "choices": [
+              "40 K",
+              "60 K",
+              "100 K",
+              "150 K"
+            ],
+            "correctIndex": 2,
+            "explanation": "T_hot = T_cold/(1 − efficiency). Initially it is 300/0.75 = 400 K; afterward it is 300/0.60 = 500 K. The increase is 100 K.",
+            "difficulty": 3,
+            "source": "Scio.ly uga2019 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t003-3-1",
+            "prompt": "Diagram description: P–V graph: pressure vertical, volume horizontal. State 1 is upper left; 2 to the right and lower; 3 lower right; 4 lower left. Two curved isotherms (hot upper, cold lower) are joined by steeper adiabatic curves. The loop travels clockwise.\n\nOn this Carnot-cycle diagram, which numbered stages exchange heat with the surroundings?",
+            "choices": [
+              "1→2 and 3→4",
+              "2→3 and 4→1",
+              "Only 2→3",
+              "All four stages"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat enters on hot isothermal expansion and leaves on cold isothermal compression. The adiabatic curves connect the two isotherms.",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-3-5",
+            "prompt": "What is the efficiency of a Carnot engine operating between 432 K and 400 K?",
+            "choices": [
+              "7.4%",
+              "92.6%",
+              "32%"
+            ],
+            "correctIndex": 0,
+            "explanation": "η = 1 − 400/432 = 0.0741, or 7.4%.",
+            "difficulty": 2,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t004-23",
+            "prompt": "A cyclic heat engine claims to absorb 100 J from its only heat source and deliver 200 J of electrical work without any other energy input. Which laws does it violate?",
+            "choices": [
+              "the first law of thermodynamics",
+              "the second law of thermodynamics",
+              "both first and second laws"
+            ],
+            "correctIndex": 2,
+            "explanation": "A cyclic engine producing twice its sole heat input violates energy conservation and the second-law limit on conversion of heat to work.",
+            "difficulty": 2,
+            "source": "Boyceville 2018"
           }
         ]
       }
@@ -1353,6 +2679,336 @@
             "explanation": "1.21 × 252 / 1000 = 0.30492 kcal.",
             "difficulty": 2,
             "source": "invite"
+          },
+          {
+            "id": "sample-scio-tiger2018-energy",
+            "prompt": "Which listed quantity represents the least energy? Use 1 cal = 4.184 J and 1 kJ = 1000 J.",
+            "choices": [
+              "2 cal",
+              "3 J",
+              "0.01 kJ",
+              "5 cal"
+            ],
+            "correctIndex": 1,
+            "explanation": "The four energies are 8.368 J, 3 J, 10 J and 20.92 J. The smallest is 3 J.",
+            "difficulty": 1,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-scio-tiger2018-maxwell",
+            "prompt": "Which scientist helped explain the distribution of molecular speeds in a gas?",
+            "choices": [
+              "James Clerk Maxwell",
+              "Sadi Carnot",
+              "Joseph Black",
+              "Lord Kelvin"
+            ],
+            "correctIndex": 0,
+            "explanation": "Maxwell developed a statistical description of molecular speeds, a foundation of kinetic theory.",
+            "difficulty": 1,
+            "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "sample-local-t001-1",
+            "prompt": "1 kg*m2*s-2 equals",
+            "choices": [
+              "1 calorie",
+              "2 erg",
+              "1 Kelvin",
+              "1 Newton",
+              "1 Joule"
+            ],
+            "correctIndex": 4,
+            "explanation": "A joule is a newton-meter: kg·m²/s².",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-17",
+            "prompt": "What sort of engine was Carnot interested in?",
+            "choices": [
+              "rocket",
+              "jet",
+              "automobile",
+              "steam",
+              "hydrogen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Carnot investigated steam engines and their maximum possible efficiency.",
+            "difficulty": 1,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-18",
+            "prompt": "Rudolph Clausis called the term S entropy after the Greek word for",
+            "choices": [
+              "disorder",
+              "chaos",
+              "fire",
+              "heat",
+              "transformation"
+            ],
+            "correctIndex": 4,
+            "explanation": "Clausius named entropy from a Greek word meaning transformation.",
+            "difficulty": 2,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t001-19",
+            "prompt": "Many of Carnot’s notes were burned after his death in 1832 due to",
+            "choices": [
+              "tuberculosis",
+              "cancer",
+              "cholera",
+              "typhoid fever",
+              "assasination"
+            ],
+            "correctIndex": 2,
+            "explanation": "Carnot died of cholera. Many possessions and papers were destroyed as a disease-control measure.",
+            "difficulty": 2,
+            "source": "Belleville 2019 B"
+          },
+          {
+            "id": "sample-local-t003-1-4",
+            "prompt": "Express the gas constant in SI base units.",
+            "choices": [
+              "8.314 kg·m²·s⁻²·mol⁻¹·K⁻¹",
+              "0.082 kg·m²·s⁻²·mol⁻¹·K⁻¹",
+              "8.314 kg·m·s⁻¹·mol⁻¹·K⁻¹"
+            ],
+            "correctIndex": 0,
+            "explanation": "R = 8.314 J/(mol·K), and J = kg·m²·s⁻².",
+            "difficulty": 3,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-1-5",
+            "prompt": "Which is the standard SI unit for heat?",
+            "choices": [
+              "Joule",
+              "Small calorie",
+              "Big calorie",
+              "British thermal unit"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat is energy transferred because of a temperature difference. The SI energy unit is joule.",
+            "difficulty": 1,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-4-1",
+            "prompt": "Who coined statistical mechanics and is the namesake of a thermodynamic free energy?",
+            "choices": [
+              "Josiah Willard Gibbs",
+              "James Joule",
+              "Sadi Carnot"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gibbs developed statistical mechanics and the Gibbs free energy.",
+            "difficulty": 2,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-4-2",
+            "prompt": "Who developed an early complete theory of the steam engine and is the namesake of an absolute temperature scale?",
+            "choices": [
+              "William Rankine",
+              "Robert Boyle",
+              "Rudolf Clausius"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rankine developed steam-engine theory and the Rankine absolute temperature scale.",
+            "difficulty": 2,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-4-3",
+            "prompt": "Who introduced entropy and is a namesake of an equation estimating vapour pressure?",
+            "choices": [
+              "Rudolf Clausius",
+              "James Maxwell",
+              "James Joule"
+            ],
+            "correctIndex": 0,
+            "explanation": "Clausius introduced entropy and contributed to the Clausius–Clapeyron equation.",
+            "difficulty": 2,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-4-4",
+            "prompt": "Joule discovered the universality of conversion between electrical and thermal energy.",
+            "choices": [
+              "True",
+              "False"
+            ],
+            "correctIndex": 0,
+            "explanation": "Joule experimentally established the relationship between electrical energy and heat.",
+            "difficulty": 1,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t003-4-5",
+            "prompt": "Which scientist formulated the second law in terms of heat failing to flow spontaneously from cold to hot?",
+            "choices": [
+              "Clausius",
+              "Joule",
+              "Ampere",
+              "Maxwell",
+              "Carnot"
+            ],
+            "correctIndex": 0,
+            "explanation": "Clausius formulated the second law in terms of spontaneous heat transfer from hotter to colder bodies.",
+            "difficulty": 2,
+            "source": "Thermodynamics Test"
+          },
+          {
+            "id": "sample-local-t004-2",
+            "prompt": "During his observations of cannon drilling, Count Rumford concluded that heat could NOT be a form of",
+            "choices": [
+              "kinetic energy.",
+              "matter.",
+              "potential energy.",
+              "radiation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rumford’s cannon drilling continually produced heat from mechanical work, contradicting the idea of heat as a conserved material fluid.",
+            "difficulty": 2,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t004-3",
+            "prompt": "This German Physician suggested in 1842 the equivalence and conservation of all forms of energy.",
+            "choices": [
+              "Boltzmann",
+              "Gibbs",
+              "Joule",
+              "Mayer"
+            ],
+            "correctIndex": 3,
+            "explanation": "Julius Robert Mayer argued for the equivalence and conservation of forms of energy.",
+            "difficulty": 2,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t004-4",
+            "prompt": "Around 1900 this physicist developed a very general formulation of statistical mechanics in terms of the concept of ensembles.",
+            "choices": [
+              "Boltzmann",
+              "Gibbs",
+              "Joule",
+              "Mayer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gibbs developed the ensemble formulation of statistical mechanics.",
+            "difficulty": 2,
+            "source": "Boyceville 2018"
+          },
+          {
+            "id": "sample-local-t005-i-1",
+            "prompt": "Name the first commercially useful steam engine, built by Thomas Savery in 1698.",
+            "choices": [
+              "Savery engine",
+              "Diesel engine",
+              "Stirling engine"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thomas Savery patented his steam-powered water pump in 1698.",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-i-2",
+            "prompt": "Which two scientists built an air pump and observed the pressure–volume relationship PV=constant?",
+            "choices": [
+              "Robert Boyle and Robert Hooke",
+              "James Joule and James Watt",
+              "Carnot and Clausius"
+            ],
+            "correctIndex": 0,
+            "explanation": "Boyle and Hooke used an air pump to study pressure and volume at constant temperature.",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-i-3",
+            "prompt": "Who used a falling weight to turn a paddle wheel in water and establish the mechanical equivalent of heat?",
+            "choices": [
+              "James Joule; conservation of energy",
+              "Robert Boyle; ideal gas law",
+              "Daniel Fahrenheit; entropy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Joule converted falling weights’ mechanical work into water heating, demonstrating conservation of energy.",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-ii-1-2",
+            "prompt": "What is the SI unit of work?",
+            "choices": [
+              "Joule",
+              "Pascal",
+              "Kelvin"
+            ],
+            "correctIndex": 0,
+            "explanation": "Work is energy transferred by force through distance, measured in joules.",
+            "difficulty": 1,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-t005-ii-1-3",
+            "prompt": "What is the SI unit of enthalpy?",
+            "choices": [
+              "Joule",
+              "Watt",
+              "Pascal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Enthalpy is an energy quantity, measured in joules. Molar enthalpy is measured in J/mol.",
+            "difficulty": 2,
+            "source": "Cobra 2019 B"
+          },
+          {
+            "id": "sample-local-invite-1",
+            "prompt": "Before heat was understood as energy transfer, what did the caloric theory consider heat to be?",
+            "choices": [
+              "A fluid-like substance",
+              "A form of sound",
+              "A magnetic field",
+              "A kind of light"
+            ],
+            "correctIndex": 0,
+            "explanation": "The caloric theory treated heat as a conserved fluid. Experiments showing heat generated by mechanical work helped overturn it.",
+            "difficulty": 1,
+            "source": "Boyceville Invite Word test"
+          },
+          {
+            "id": "sample-local-invite-4",
+            "prompt": "Early thermoscopes used the expansion and contraction of which substance to indicate temperature?",
+            "choices": [
+              "Air",
+              "Mercury",
+              "Sand",
+              "Salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Early thermoscopes exploited changes in the volume or pressure of air with temperature.",
+            "difficulty": 2,
+            "source": "Boyceville Invite Word test"
+          },
+          {
+            "id": "sample-local-invite-8",
+            "prompt": "Convert 3.67 × 10⁹ calories to joules using 1 cal = 4.184 J.",
+            "choices": [
+              "1.54 × 10¹⁰ J",
+              "8.77 × 10⁸ J",
+              "3.67 × 10⁹ J",
+              "1.54 × 10⁸ J"
+            ],
+            "correctIndex": 0,
+            "explanation": "3.67 × 10⁹ × 4.184 = 1.535528 × 10¹⁰ J, or 1.54 × 10¹⁰ J to three significant figures.",
+            "difficulty": 2,
+            "source": "Boyceville Invite Word test"
           }
         ]
       }

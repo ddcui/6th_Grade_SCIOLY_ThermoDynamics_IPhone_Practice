@@ -40,13 +40,31 @@ public struct GeneratedDaily: Codable, Sendable {
     }
 }
 
-public enum CloudStudyError: Error { case invalidEndpoint, unavailable, invalidContent, alreadyStarted }
+public enum CloudStudyError: Error, LocalizedError {
+    case invalidEndpoint, unauthorized, unavailable, invalidContent, alreadyStarted, rateLimited, upstreamUnavailable
+
+    public var errorDescription: String? {
+        switch self {
+        case .invalidEndpoint: "Enter a valid HTTPS HeatLab gateway URL."
+        case .unauthorized: "The gateway access token was rejected."
+        case .unavailable: "The HeatLab gateway could not be reached."
+        case .invalidContent: "The AI response did not pass HeatLab’s content checks."
+        case .alreadyStarted: "Today's study session has already started."
+        case .rateLimited: "Cloud AI usage is temporarily limited."
+        case .upstreamUnavailable: "The gateway could not reach the AI provider. Check its API credentials, model, and billing."
+        }
+    }
+}
 
 public struct CloudStudyClient: Sendable {
     public let endpoint: URL
     public init(endpoint: String) throws {
-        guard let url = URL(string: endpoint), url.scheme == "https", url.host != nil,
-              url.user == nil, url.password == nil else { throw CloudStudyError.invalidEndpoint }
+        guard var components = URLComponents(string: endpoint.trimmingCharacters(in: .whitespacesAndNewlines)),
+              components.scheme == "https", components.host != nil,
+              components.user == nil, components.password == nil,
+              components.query == nil, components.fragment == nil else { throw CloudStudyError.invalidEndpoint }
+        if components.path.isEmpty || components.path == "/" { components.path = "/daily" }
+        guard components.path.hasSuffix("/daily"), let url = components.url else { throw CloudStudyError.invalidEndpoint }
         self.endpoint = url
     }
 
@@ -57,10 +75,29 @@ public struct CloudStudyClient: Sendable {
         request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
         request.httpBody = try JSONEncoder().encode(content)
         let (data, response) = try await URLSession.shared.data(for: request)
-        guard let response = response as? HTTPURLResponse, response.statusCode == 200,
-              data.count < 100_000 else { throw CloudStudyError.unavailable }
-        let result = try JSONDecoder().decode(GeneratedDaily.self, from: data)
+        try Self.check(response)
+        guard data.count < 100_000 else { throw CloudStudyError.invalidContent }
+        guard let result = try? JSONDecoder().decode(GeneratedDaily.self, from: data) else { throw CloudStudyError.invalidContent }
         try result.validate(for: content)
         return result
+    }
+
+    public func checkConnection(token: String) async throws {
+        let url = endpoint.deletingLastPathComponent().appendingPathComponent("health")
+        var request = URLRequest(url: url, timeoutInterval: 20)
+        request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+        let (_, response) = try await URLSession.shared.data(for: request)
+        try Self.check(response)
+    }
+
+    private static func check(_ response: URLResponse) throws {
+        guard let response = response as? HTTPURLResponse else { throw CloudStudyError.unavailable }
+        switch response.statusCode {
+        case 200: return
+        case 401, 403: throw CloudStudyError.unauthorized
+        case 429: throw CloudStudyError.rateLimited
+        case 502, 503: throw CloudStudyError.upstreamUnavailable
+        default: throw CloudStudyError.unavailable
+        }
     }
 }

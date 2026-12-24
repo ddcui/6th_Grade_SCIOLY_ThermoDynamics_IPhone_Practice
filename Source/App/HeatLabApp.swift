@@ -77,9 +77,16 @@ private struct StudyHome: View {
     @State private var retry = false
     @AppStorage("HeatLab.cloudEndpoint") private var cloudEndpoint = ""
     @State private var cloudToken = CloudAccess.read()
+    @State private var cloudEndpointDraft = UserDefaults.standard.string(forKey: "HeatLab.cloudEndpoint") ?? ""
+    @State private var cloudTokenDraft = CloudAccess.read()
     @State private var cloudWorking = false
+    @State private var cloudChecking = false
     @State private var cloudMessage = ""
     @State private var attemptedCloudDay = ""
+    @State private var lastCloudAttempt = Date.distantPast
+    @State private var offlineDay = ""
+    @State private var cloudTask: Task<Void, Never>?
+    @State private var cloudTicket = UUID()
     @State private var showWeekly = false
     @State private var weeklySlot = 0
 
@@ -111,9 +118,9 @@ private struct StudyHome: View {
                                 VStack(alignment: .leading, spacing: 18) {
                                     switch tab {
                                     case .today: dashboard
-                                    case .learn: learning
+                                    case .learn: if cloudWorking { cloudPreparation } else { learning }
                                     case .cards: flashcards
-                                    case .practice: if showWeekly { weeklyPractice } else { practice }
+                                    case .practice: if showWeekly { weeklyPractice } else if cloudWorking { cloudPreparation } else { practice }
                                     case .stats: progress
                                     }
                                 }
@@ -134,11 +141,6 @@ private struct StudyHome: View {
             }
         }
         .tint(accent)
-        .task(id: data.day) {
-            if ready && !cloudEndpoint.isEmpty && !cloudToken.isEmpty && attemptedCloudDay != data.day {
-                await generateDaily()
-            }
-        }
         .onAppear {
             protected = api.requiresUnlock
             if !protected && !ready { send(.load) }
@@ -148,6 +150,7 @@ private struct StudyHome: View {
         }
         .onChange(of: phase) { _, value in
             if value == .background && api.requiresUnlock {
+                cancelCloudGeneration()
                 api.lock()
                 ready = false
                 protected = true
@@ -197,6 +200,8 @@ private struct StudyHome: View {
                 if ready { updated = try await api.perform(action, day: data.day) }
                 else { updated = try await api.start() }
                 if updated.day != data.day {
+                    cancelCloudGeneration()
+                    cloudMessage = ""
                     retry = false
                     slot = updated.problems.firstIndex { updated.responses[$0] == nil } ?? 0
                 } else {
@@ -207,7 +212,9 @@ private struct StudyHome: View {
                         slot = 0
                         showWeekly = false
                         weeklySlot = 0
+                        cancelCloudGeneration()
                         attemptedCloudDay = ""
+                        offlineDay = ""
                         page = .today
                     case .finish: page = .cards
                     case .rate: break
@@ -220,6 +227,8 @@ private struct StudyHome: View {
                 data = updated
                 ready = true
                 if router.openPractice { showPractice() }
+                if case .load = action { prepareCloudIfNeeded() }
+                if case .reset = action { prepareCloudIfNeeded() }
             } catch StudyError.locked {
                 ready = false
             } catch StudyError.staleDay {
@@ -232,29 +241,109 @@ private struct StudyHome: View {
         }
     }
 
-    private func generateDaily() async {
-        guard !cloudWorking, ready, let request = data.generationRequest,
-              !cloudToken.isEmpty, !cloudEndpoint.isEmpty else { return }
+    private var cloudConfigured: Bool { !cloudEndpoint.isEmpty && !cloudToken.isEmpty }
+
+    private func cancelCloudGeneration() {
+        cloudTask?.cancel()
+        cloudTask = nil
+        cloudTicket = UUID()
+        cloudWorking = false
+    }
+
+    private func prepareCloudIfNeeded(force: Bool = false) {
+        guard !cloudWorking, ready, cloudConfigured, let request = data.generationRequest,
+              force || (offlineDay != request.day && (attemptedCloudDay != request.day || Date().timeIntervalSince(lastCloudAttempt) >= 300)) else { return }
         let endpoint = cloudEndpoint
         let token = cloudToken
+        let ticket = UUID()
+        cloudTicket = ticket
         cloudWorking = true
         attemptedCloudDay = request.day
+        lastCloudAttempt = Date()
+        offlineDay = ""
         cloudMessage = "Preparing your personalized lesson…"
-        defer { cloudWorking = false }
+        cloudTask = Task {
+            defer {
+                if cloudTicket == ticket {
+                    cloudWorking = false
+                    cloudTask = nil
+                }
+            }
+            do {
+                let generated = try await CloudStudyClient(endpoint: endpoint).generate(request, token: token)
+                try Task.checkCancellation()
+                guard cloudTicket == ticket, ready, data.day == request.day, data.generationRequest != nil else { return }
+                if busy {
+                    cloudMessage = "A study action is in progress. Your offline lesson is ready."
+                    return
+                }
+                busy = true
+                defer { busy = false }
+                data = try await api.perform(.installDaily(request, generated), day: request.day)
+                cloudMessage = "Your personalized lesson is ready."
+            } catch {
+                guard cloudTicket == ticket, !Task.isCancelled else { return }
+                cloudMessage = "\(error.localizedDescription) Your offline lesson is ready."
+            }
+        }
+    }
+
+    private var cloudPreparation: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            ProgressView("Preparing your personalized study plan…")
+            Text("HeatLab is creating today's lesson and practice question.").foregroundStyle(.secondary)
+            Button("Use today's offline plan") {
+                offlineDay = data.day
+                cancelCloudGeneration()
+                cloudMessage = "Today's offline study plan is ready."
+            }.buttonStyle(.bordered)
+        }.panel()
+    }
+
+    private func saveCloudConnection() {
         do {
-            let generated = try await CloudStudyClient(endpoint: endpoint).generate(request, token: token)
-            guard endpoint == cloudEndpoint, token == cloudToken else { return }
-            guard ready, data.day == request.day, !busy, data.generationRequest != nil, page != .learn, page != .practice else {
-                cloudMessage = "Today’s existing plan is saved. AI will prepare the next day’s lesson."
+            let client = try CloudStudyClient(endpoint: cloudEndpointDraft)
+            let token = cloudTokenDraft.trimmingCharacters(in: .whitespacesAndNewlines)
+            guard !token.isEmpty else {
+                cloudMessage = "Enter the gateway access token."
                 return
             }
-            busy = true
-            defer { busy = false }
-            data = try await api.perform(.installDaily(request, generated), day: request.day)
-            cloudMessage = "Your personalized lesson is ready."
+            guard CloudAccess.save(token) else {
+                cloudMessage = "Could not save the gateway token."
+                return
+            }
+            cancelCloudGeneration()
+            cloudEndpoint = client.endpoint.absoluteString
+            cloudEndpointDraft = cloudEndpoint
+            cloudToken = token
+            cloudTokenDraft = token
+            attemptedCloudDay = ""
+            offlineDay = ""
+            if data.generationRequest != nil {
+                prepareCloudIfNeeded(force: true)
+            } else {
+                checkCloudConnection()
+            }
         } catch {
-            guard endpoint == cloudEndpoint, token == cloudToken else { return }
-            cloudMessage = "Cloud generation is unavailable. Your offline lesson and questions are ready."
+            cloudMessage = error.localizedDescription
+        }
+    }
+
+    private func checkCloudConnection() {
+        guard !cloudChecking, cloudConfigured else { return }
+        cloudChecking = true
+        let endpoint = cloudEndpoint
+        let token = cloudToken
+        Task {
+            defer { cloudChecking = false }
+            do {
+                try await CloudStudyClient(endpoint: endpoint).checkConnection(token: token)
+                guard endpoint == cloudEndpoint, token == cloudToken else { return }
+                cloudMessage = "Cloud AI connection verified. New lessons generate automatically."
+            } catch {
+                guard endpoint == cloudEndpoint, token == cloudToken else { return }
+                cloudMessage = error.localizedDescription
+            }
         }
     }
 
@@ -286,9 +375,14 @@ private struct StudyHome: View {
                 Text("\(data.completedLessons)/\(data.lessons.count) units").font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
             }
             ProgressView(value: Double(data.completedLessons), total: Double(max(1,data.lessons.count))).tint(accent)
-            if cloudWorking { ProgressView("Creating your AI lesson") }
+            if cloudWorking { cloudPreparation }
             else if data.generatedLesson != nil { Label("Personalized cloud lesson ready", systemImage: "sparkles").foregroundStyle(accent).font(.subheadline) }
             else if !cloudMessage.isEmpty { Text(cloudMessage).font(.footnote).foregroundStyle(.secondary) }
+            if !cloudConfigured && data.generatedLesson == nil {
+                Button { page = .stats } label: { Label("Cloud AI connection required", systemImage: "icloud.slash") }.font(.subheadline)
+            } else if !cloudWorking && cloudConfigured && data.generationRequest != nil {
+                Button("Generate personalized lesson") { prepareCloudIfNeeded(force: true) }.font(.subheadline)
+            }
             LazyVGrid(columns: columns(150), spacing: 12) {
                 tile(.learn, data.dailyFinished ? "Lesson complete" : "5-minute lesson")
                 tile(.cards, queue.isEmpty ? "All caught up" : "\(queue.count) to review")
@@ -540,18 +634,27 @@ private struct StudyHome: View {
             }
             VStack(alignment: .leading, spacing: 12) {
                 Label("Cloud AI tutor", systemImage: "sparkles").font(.headline)
-                Text("A parent can connect a private HeatLab gateway to personalize lessons and questions. Topic performance is sent to the gateway.").font(.footnote).foregroundStyle(.secondary)
-                TextField("HTTPS gateway URL ending in /daily", text: $cloudEndpoint).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder).keyboardType(.URL)
-                SecureField("Gateway access token", text: $cloudToken).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
-                Button("Save cloud connection") {
-                    if CloudAccess.save(cloudToken) {
-                        attemptedCloudDay = ""
-                        Task { await generateDaily() }
-                    } else { cloudMessage = "Could not save the gateway token." }
-                }.buttonStyle(.borderedProminent).disabled(cloudWorking)
+                Label(cloudConfigured ? "Automatic daily generation enabled" : "Waiting for gateway configuration", systemImage: cloudConfigured ? "checkmark.circle" : "icloud.slash")
+                    .font(.subheadline).foregroundStyle(cloudConfigured ? accent : .secondary)
+                Text("Once connected, personalized lessons and questions generate automatically. The gateway receives aggregate topic performance.").font(.footnote).foregroundStyle(.secondary)
+                TextField("HTTPS gateway URL", text: $cloudEndpointDraft).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder).keyboardType(.URL)
+                SecureField("Gateway access token", text: $cloudTokenDraft).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
+                Button("Save cloud connection") { saveCloudConnection() }.buttonStyle(.borderedProminent).disabled(cloudWorking || cloudChecking)
+                if cloudConfigured {
+                    Button("Check connection") { checkCloudConnection() }.disabled(cloudWorking || cloudChecking)
+                    Button("Retry today's generation") { prepareCloudIfNeeded(force: true) }.disabled(cloudWorking || cloudChecking || data.generationRequest == nil)
+                    Button("Disconnect cloud AI", role: .destructive) {
+                        cancelCloudGeneration()
+                        cloudEndpoint = ""
+                        cloudEndpointDraft = ""
+                        cloudToken = ""
+                        cloudTokenDraft = ""
+                        _ = CloudAccess.save("")
+                        cloudMessage = "Cloud AI disconnected."
+                    }
+                }
                 if !cloudMessage.isEmpty { Text(cloudMessage).font(.footnote) }
-                if cloudWorking { ProgressView() }
-                Button("Disconnect cloud AI", role: .destructive) { cloudEndpoint = ""; cloudToken = ""; _ = CloudAccess.save(""); cloudMessage = "Cloud AI disconnected." }
+                if cloudWorking || cloudChecking { ProgressView() }
             }.panel()
             ReminderSettings().panel()
             Text("Mistake notebook").font(.title2.bold())
