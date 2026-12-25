@@ -206,7 +206,7 @@ private struct StudyHome: View {
             Text("Your study plan").font(.title2.bold())
             LazyVGrid(columns: columns(248), spacing: 12) {
                 tile(.learn, data.completed ? "Lesson complete" : "Read one lesson")
-                tile(.cards, queue.isEmpty ? "All caught up" : "\(queue.count) to review")
+                tile(.cards, queue.isEmpty ? (data.completed ? "All caught up" : "Unlocks after lesson") : "\(queue.count) to review")
                 tile(.practice, "\(data.responses.count) of 3 answered")
                 tile(.stats, "\(data.mistakes.count) in notebook")
             }

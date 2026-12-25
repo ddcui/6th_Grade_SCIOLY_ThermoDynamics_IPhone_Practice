@@ -1,0 +1,370 @@
+{
+ "topics": [
+  {
+   "event": "anatomy-and-physiology",
+   "file": "archive_by_topic/anatomy-and-physiology.json",
+   "tests": 542,
+   "questions": 49579,
+   "uniqueImages": 3694
+  },
+  {
+   "event": "astronomy",
+   "file": "archive_by_topic/astronomy.json",
+   "tests": 281,
+   "questions": 15978,
+   "uniqueImages": 1846
+  },
+  {
+   "event": "bio-process-lab",
+   "file": "archive_by_topic/bio-process-lab.json",
+   "tests": 43,
+   "questions": 2837,
+   "uniqueImages": 520
+  },
+  {
+   "event": "botany",
+   "file": "archive_by_topic/botany.json",
+   "tests": 50,
+   "questions": 3308,
+   "uniqueImages": 371
+  },
+  {
+   "event": "can-t-judge-a-powder",
+   "file": "archive_by_topic/can-t-judge-a-powder.json",
+   "tests": 8,
+   "questions": 161,
+   "uniqueImages": 0
+  },
+  {
+   "event": "cell-biology",
+   "file": "archive_by_topic/cell-biology.json",
+   "tests": 79,
+   "questions": 5873,
+   "uniqueImages": 487
+  },
+  {
+   "event": "chemistry-lab",
+   "file": "archive_by_topic/chemistry-lab.json",
+   "tests": 326,
+   "questions": 14972,
+   "uniqueImages": 792
+  },
+  {
+   "event": "circuit-lab",
+   "file": "archive_by_topic/circuit-lab.json",
+   "tests": 213,
+   "questions": 9806,
+   "uniqueImages": 2100
+  },
+  {
+   "event": "crave-the-wave",
+   "file": "archive_by_topic/crave-the-wave.json",
+   "tests": 56,
+   "questions": 2936,
+   "uniqueImages": 236
+  },
+  {
+   "event": "crime-busters",
+   "file": "archive_by_topic/crime-busters.json",
+   "tests": 133,
+   "questions": 5564,
+   "uniqueImages": 750
+  },
+  {
+   "event": "cybersecurity",
+   "file": "archive_by_topic/cybersecurity.json",
+   "tests": 28,
+   "questions": 1380,
+   "uniqueImages": 19
+  },
+  {
+   "event": "density-lab",
+   "file": "archive_by_topic/density-lab.json",
+   "tests": 63,
+   "questions": 2560,
+   "uniqueImages": 173
+  },
+  {
+   "event": "designer-genes",
+   "file": "archive_by_topic/designer-genes.json",
+   "tests": 152,
+   "questions": 10275,
+   "uniqueImages": 889
+  },
+  {
+   "event": "detector-building",
+   "file": "archive_by_topic/detector-building.json",
+   "tests": 132,
+   "questions": 4624,
+   "uniqueImages": 557
+  },
+  {
+   "event": "disease-detectives",
+   "file": "archive_by_topic/disease-detectives.json",
+   "tests": 515,
+   "questions": 33496,
+   "uniqueImages": 1312
+  },
+  {
+   "event": "dynamic-planet",
+   "file": "archive_by_topic/dynamic-planet.json",
+   "tests": 543,
+   "questions": 36710,
+   "uniqueImages": 3503
+  },
+  {
+   "event": "ecology",
+   "file": "archive_by_topic/ecology.json",
+   "tests": 158,
+   "questions": 10979,
+   "uniqueImages": 747
+  },
+  {
+   "event": "entomology",
+   "file": "archive_by_topic/entomology.json",
+   "tests": 119,
+   "questions": 10327,
+   "uniqueImages": 2824
+  },
+  {
+   "event": "environmental-chemistry",
+   "file": "archive_by_topic/environmental-chemistry.json",
+   "tests": 63,
+   "questions": 2837,
+   "uniqueImages": 175
+  },
+  {
+   "event": "experimental-design",
+   "file": "archive_by_topic/experimental-design.json",
+   "tests": 16,
+   "questions": 706,
+   "uniqueImages": 71
+  },
+  {
+   "event": "fast-facts",
+   "file": "archive_by_topic/fast-facts.json",
+   "tests": 9,
+   "questions": 537,
+   "uniqueImages": 0
+  },
+  {
+   "event": "fermi-questions",
+   "file": "archive_by_topic/fermi-questions.json",
+   "tests": 147,
+   "questions": 5433,
+   "uniqueImages": 14
+  },
+  {
+   "event": "food-science",
+   "file": "archive_by_topic/food-science.json",
+   "tests": 79,
+   "questions": 4372,
+   "uniqueImages": 274
+  },
+  {
+   "event": "forensics",
+   "file": "archive_by_topic/forensics.json",
+   "tests": 252,
+   "questions": 12190,
+   "uniqueImages": 1973
+  },
+  {
+   "event": "forestry",
+   "file": "archive_by_topic/forestry.json",
+   "tests": 77,
+   "questions": 6631,
+   "uniqueImages": 1783
+  },
+  {
+   "event": "fossils",
+   "file": "archive_by_topic/fossils.json",
+   "tests": 212,
+   "questions": 19029,
+   "uniqueImages": 5593
+  },
+  {
+   "event": "geologic-mapping",
+   "file": "archive_by_topic/geologic-mapping.json",
+   "tests": 161,
+   "questions": 8978,
+   "uniqueImages": 1700
+  },
+  {
+   "event": "gravity-vehicle",
+   "file": "archive_by_topic/gravity-vehicle.json",
+   "tests": 1,
+   "questions": 27,
+   "uniqueImages": 1
+  },
+  {
+   "event": "green-generation",
+   "file": "archive_by_topic/green-generation.json",
+   "tests": 144,
+   "questions": 10376,
+   "uniqueImages": 557
+  },
+  {
+   "event": "heredity",
+   "file": "archive_by_topic/heredity.json",
+   "tests": 97,
+   "questions": 5822,
+   "uniqueImages": 594
+  },
+  {
+   "event": "herpetology",
+   "file": "archive_by_topic/herpetology.json",
+   "tests": 72,
+   "questions": 5751,
+   "uniqueImages": 1813
+  },
+  {
+   "event": "hovercraft",
+   "file": "archive_by_topic/hovercraft.json",
+   "tests": 65,
+   "questions": 1794,
+   "uniqueImages": 188
+  },
+  {
+   "event": "invasive-species",
+   "file": "archive_by_topic/invasive-species.json",
+   "tests": 21,
+   "questions": 1441,
+   "uniqueImages": 396
+  },
+  {
+   "event": "it-s-about-time",
+   "file": "archive_by_topic/it-s-about-time.json",
+   "tests": 70,
+   "questions": 2710,
+   "uniqueImages": 105
+  },
+  {
+   "event": "machines",
+   "file": "archive_by_topic/machines.json",
+   "tests": 202,
+   "questions": 8721,
+   "uniqueImages": 1404
+  },
+  {
+   "event": "materials-science",
+   "file": "archive_by_topic/materials-science.json",
+   "tests": 133,
+   "questions": 5717,
+   "uniqueImages": 575
+  },
+  {
+   "event": "meteorology",
+   "file": "archive_by_topic/meteorology.json",
+   "tests": 213,
+   "questions": 13442,
+   "uniqueImages": 1525
+  },
+  {
+   "event": "metric-mastery",
+   "file": "archive_by_topic/metric-mastery.json",
+   "tests": 26,
+   "questions": 445,
+   "uniqueImages": 26
+  },
+  {
+   "event": "microbe-mission",
+   "file": "archive_by_topic/microbe-mission.json",
+   "tests": 168,
+   "questions": 11972,
+   "uniqueImages": 1255
+  },
+  {
+   "event": "optics",
+   "file": "archive_by_topic/optics.json",
+   "tests": 160,
+   "questions": 7130,
+   "uniqueImages": 655
+  },
+  {
+   "event": "ornithology",
+   "file": "archive_by_topic/ornithology.json",
+   "tests": 138,
+   "questions": 12904,
+   "uniqueImages": 3358
+  },
+  {
+   "event": "potions-and-poisons",
+   "file": "archive_by_topic/potions-and-poisons.json",
+   "tests": 89,
+   "questions": 4747,
+   "uniqueImages": 357
+  },
+  {
+   "event": "protein-modeling",
+   "file": "archive_by_topic/protein-modeling.json",
+   "tests": 108,
+   "questions": 5118,
+   "uniqueImages": 359
+  },
+  {
+   "event": "reach-for-the-stars",
+   "file": "archive_by_topic/reach-for-the-stars.json",
+   "tests": 84,
+   "questions": 5265,
+   "uniqueImages": 748
+  },
+  {
+   "event": "remote-sensing",
+   "file": "archive_by_topic/remote-sensing.json",
+   "tests": 162,
+   "questions": 9109,
+   "uniqueImages": 1102
+  },
+  {
+   "event": "road-scholar",
+   "file": "archive_by_topic/road-scholar.json",
+   "tests": 84,
+   "questions": 3215,
+   "uniqueImages": 673
+  },
+  {
+   "event": "rocks-and-minerals",
+   "file": "archive_by_topic/rocks-and-minerals.json",
+   "tests": 143,
+   "questions": 11670,
+   "uniqueImages": 3402
+  },
+  {
+   "event": "solar-system",
+   "file": "archive_by_topic/solar-system.json",
+   "tests": 108,
+   "questions": 6482,
+   "uniqueImages": 778
+  },
+  {
+   "event": "sounds-of-music",
+   "file": "archive_by_topic/sounds-of-music.json",
+   "tests": 144,
+   "questions": 6212,
+   "uniqueImages": 548
+  },
+  {
+   "event": "water-quality",
+   "file": "archive_by_topic/water-quality.json",
+   "tests": 234,
+   "questions": 15713,
+   "uniqueImages": 2372
+  },
+  {
+   "event": "wi-fi-lab",
+   "file": "archive_by_topic/wi-fi-lab.json",
+   "tests": 61,
+   "questions": 2536,
+   "uniqueImages": 212
+  },
+  {
+   "event": "wind-power",
+   "file": "archive_by_topic/wind-power.json",
+   "tests": 137,
+   "questions": 5334,
+   "uniqueImages": 283
+  }
+ ],
+ "totalQuestions": 445731,
+ "totalUniqueImages": 55689
+}

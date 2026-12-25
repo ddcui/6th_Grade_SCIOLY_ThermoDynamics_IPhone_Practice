@@ -223,7 +223,13 @@ extension Database {
                 }
             }
             state.completed = try !query("SELECT 1 FROM lesson_completion WHERE concept_id='pilot'").isEmpty
-            state.cards = try query("SELECT c.id FROM card c LEFT JOIN review r ON c.id=r.card_id WHERE c.concept_id='pilot' AND (r.due_day IS NULL OR r.due_day<=?) ORDER BY r.due_day IS NULL,r.due_day,c.id",[today]).map { try index($0[0]) }
+            // Overdue cards first; unseen cards only after the concept's lesson is complete.
+            state.cards = try query("""
+                SELECT c.id FROM card c LEFT JOIN review r ON c.id=r.card_id
+                WHERE c.concept_id='pilot' AND (r.due_day<=?
+                  OR (r.due_day IS NULL AND EXISTS(SELECT 1 FROM lesson_completion l WHERE l.concept_id='pilot')))
+                ORDER BY r.due_day IS NULL,r.due_day,c.id
+                """,[today]).map { try index($0[0]) }
             for row in try query("SELECT d.problem_id,a.response FROM daily_item d JOIN attempt a USING(day,slot) WHERE day=? ORDER BY a.try_no",[today]) {
                 let problemIndex = try index(row[0])
                 guard let choice = Int(row[1]), deck[problemIndex].choices.indices.contains(choice) else { throw StorageError.invalidStore }
