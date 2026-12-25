@@ -40,7 +40,10 @@ struct StorageChecks {
             _ = try Database.testing(path)
             fatalError("Newer schema accepted")
         } catch StorageError.incompatibleVersion(4) {}
-        try await checkMigrationAndPlanner(path: path + ".legacy")
+        try await checkRotation(path: path + ".rotation")
+        for version in [1, 2] {
+            try await checkMigrationAndPlanner(path: path + ".legacy-\(version)", version: version)
+        }
         try await checkAPI()
         try await checkCloudAndWeekly()
         try await checkStudyFlow(path: path + ".integration")
@@ -55,7 +58,59 @@ struct StorageChecks {
     }
 
 
-    static func checkMigrationAndPlanner(path: String) async throws {
+    static func checkRotation(path: String) async throws {
+        defer { try? FileManager.default.removeItem(atPath: path) }
+        let db = try Database.testing(path)
+        let start = Date()
+        func date(_ offset: Int) -> Date {
+            Calendar.current.date(byAdding: .day, value: offset, to: start)!
+        }
+        let initial = try await db.study(.load, on: start)
+        precondition(initial.finishedSteps == 0 && initial.dailySteps == 4)
+        var seen = Set<String>()
+        for offset in initial.lessons.indices {
+            let plan = try await db.study(.load, on: date(offset))
+            precondition(seen.insert(plan.lessonID).inserted)
+            precondition(plan.completedLessons == 0 && plan.finishedSteps == 0)
+        }
+        let repeatDay = date(initial.lessons.count + 3)
+        let resumed = try await Database.testing(path).study(.load, on: repeatDay)
+        precondition(resumed.lessonID == initial.lessonID && resumed.finishedSteps == 0)
+        let id = resumed.problems[0]
+        let answer = resumed.problemCatalog[id]!.answer
+        let miss = try await db.study(.answer(id, (answer + 1) % 3, 1), on: repeatDay)
+        precondition(miss.finishedSteps == 1)
+        let retry = try await db.study(.answer(id, answer, 2), on: repeatDay)
+        precondition(retry.finishedSteps == 1)
+        for problem in resumed.problems.dropFirst() {
+            _ = try await db.study(.answer(problem, resumed.problemCatalog[problem]!.answer, 1), on: repeatDay)
+        }
+        let done = try await db.study(.finish, on: repeatDay)
+        precondition(done.finishedSteps == 4 && done.completedLessons == 1)
+        let saved = try await Database.testing(path).study(.load, on: repeatDay)
+        precondition(saved.finishedSteps == 4 && saved.problems == resumed.problems)
+        let tomorrow = date(initial.lessons.count + 4)
+        let fresh = try await db.study(.load, on: tomorrow)
+        precondition(fresh.finishedSteps == 0 && fresh.completedLessons == 1)
+        // Leave one unit unfinished and verify it alternates with a review.
+        for offset in 1..<(initial.lessons.count - 1) {
+            _ = try await db.study(.finish, on: date(initial.lessons.count + 3 + offset))
+        }
+        let finalDay = initial.lessons.count * 2 + 2
+        let remaining = try await db.study(.load, on: date(finalDay))
+        precondition(!remaining.completed && remaining.completedLessons == initial.lessons.count - 1)
+        let review = try await db.study(.load, on: date(finalDay + 1))
+        precondition(review.completed && review.lessonID != remaining.lessonID && review.finishedSteps == 0)
+        let returned = try await db.study(.finish, on: date(finalDay + 2))
+        precondition(returned.lessonID == remaining.lessonID && returned.completedLessons == initial.lessons.count)
+        let nextReview = try await db.study(.load, on: date(finalDay + 3))
+        precondition(nextReview.lessonID != returned.lessonID && nextReview.finishedSteps == 0)
+        let old = try await db.study(.load, on: start)
+        precondition(old.lessonID == initial.lessonID && old.finishedSteps == 0)
+        print("Passed rotating assignments and saved daily completion checks.")
+    }
+
+    static func checkMigrationAndPlanner(path: String, version: Int) async throws {
         defer { try? FileManager.default.removeItem(atPath: path) }
         let date = Date()
         let calendar = Calendar.current
@@ -63,7 +118,7 @@ struct StorageChecks {
         let first = try await original.study(.load, on: date)
         _ = try await original.study(.finish, on: date)
         _ = try await original.study(.answer("heat-0", 0, 1), on: date)
-        // Recreate the version-one schema with the original pilot ids and history.
+        // Both the pilot and some version-two stores lack daily_lesson.
         try await original.execute("""
             DROP TABLE weekly_item;
             DROP TABLE weekly_test;
@@ -73,11 +128,11 @@ struct StorageChecks {
             DELETE FROM problem WHERE id NOT LIKE 'heat-%';
             DELETE FROM card WHERE id NOT LIKE 'heat-%';
             DELETE FROM concept WHERE id != 'pilot';
-            PRAGMA user_version=1;
+            PRAGMA user_version=\(version);
             """)
         let upgraded = try Database.testing(path)
         let restored = try await upgraded.study(.load, on: date)
-        precondition(restored.problems == first.problems && restored.completed)
+        precondition(restored.problems == first.problems && restored.completed && restored.finishedSteps == 2)
         precondition(restored.responses["heat-0"] == [0] && restored.mistakes == ["heat-0"])
         precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 201)
         let tomorrow = calendar.date(byAdding: .day, value: 1, to: date)!
@@ -94,7 +149,7 @@ struct StorageChecks {
         precondition(Set(third.problems).isDisjoint(with: Set(first.problems + second.problems)))
         let resumed = try await Database.testing(path).study(.load, on: dayThree)
         precondition(resumed.problems == third.problems && resumed.lessonID == third.lessonID)
-        print("Passed version-one upgrade, new content import, adaptive topic selection and stable daily plans.")
+        print("Passed version \(version) upgrade, new content import, adaptive topic selection and stable daily plans.")
     }
 
     static func checkCloudAndWeekly() async throws {

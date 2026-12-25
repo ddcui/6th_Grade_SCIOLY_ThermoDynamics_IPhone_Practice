@@ -61,6 +61,10 @@ public struct Study: Sendable {
     public var cards: [String] = []
     public var problems: [String] = []
     public var responses: [String: [Int]] = [:]
+    public var dailySteps: Int { 1 + problems.count }
+    public var finishedSteps: Int {
+        problems.filter { responses[$0]?.isEmpty == false }.count + (dailyFinished ? 1 : 0)
+    }
     public var mistakes: [String] = []
     public var correct = 0
     public var total = 0

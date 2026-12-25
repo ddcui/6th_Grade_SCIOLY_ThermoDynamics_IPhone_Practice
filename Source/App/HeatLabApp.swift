@@ -44,7 +44,7 @@ private let ocean = Color(red: 0.66, green: 0.23, blue: 0.10)
 private let ink = Color(red: 0.12, green: 0.13, blue: 0.18)
 private let heat = Color(red: 1, green: 0.70, blue: 0.28)
 
-private extension View {
+extension View {
     func panel() -> some View {
         self.frame(maxWidth: .infinity, alignment: .leading)
             .padding(20)
@@ -62,6 +62,7 @@ private struct StudyHome: View {
     @Environment(\.scenePhase) private var phase
     @Environment(\.colorScheme) private var scheme
     @Environment(\.dynamicTypeSize) private var size
+    @State private var choosingTopic = true
     @State private var page = Page.today
     @State private var api = StudyAPI()
     @State private var ready = false
@@ -111,27 +112,15 @@ private struct StudyHome: View {
                     }
                 } else { ProgressView("Opening HeatLab…") }
             } else {
-                TabView(selection: $page) {
-                    ForEach(Page.allCases, id: \.self) { tab in
-                        NavigationStack {
-                            ScrollView {
-                                VStack(alignment: .leading, spacing: 18) {
-                                    switch tab {
-                                    case .today: dashboard
-                                    case .learn: if cloudWorking { cloudPreparation } else { learning }
-                                    case .cards: flashcards
-                                    case .practice: if showWeekly { weeklyPractice } else if cloudWorking { cloudPreparation } else { practice }
-                                    case .stats: progress
-                                    }
-                                }
-                                .frame(maxWidth: 680).padding()
-                                .frame(maxWidth: .infinity)
-                            }
-                            .background(Color(uiColor: .systemGroupedBackground))
-                            .navigationTitle(tab.rawValue)
+                Group {
+                    if choosingTopic {
+                        Topics(study: data) {
+                            page = .today
+                            choosingTopic = false
+                            prepareCloudIfNeeded()
                         }
-                        .tabItem { Label(tab.rawValue, systemImage: tab.icon) }
-                        .tag(tab)
+                    } else {
+                        studyTabs
                     }
                 }
                 .disabled(busy)
@@ -166,7 +155,40 @@ private struct StudyHome: View {
         }
     }
 
+    private var studyTabs: some View {
+        TabView(selection: $page) {
+            ForEach(Page.allCases, id: \.self) { tab in
+                NavigationStack {
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 18) {
+                            switch tab {
+                            case .today: dashboard
+                            case .learn: if cloudWorking { cloudPreparation } else { learning }
+                            case .cards: flashcards
+                            case .practice: if showWeekly { weeklyPractice } else if cloudWorking { cloudPreparation } else { practice }
+                            case .stats: progress
+                            }
+                        }
+                        .frame(maxWidth: 680).padding()
+                        .frame(maxWidth: .infinity)
+                    }
+                    .background(Color(uiColor: .systemGroupedBackground))
+                    .navigationTitle(tab.rawValue)
+                    .toolbar {
+                        ToolbarItem(placement: .topBarLeading) {
+                            Button("Topics", systemImage: "square.grid.2x2") { choosingTopic = true }
+                                .labelStyle(.titleAndIcon)
+                        }
+                    }
+                }
+                .tabItem { Label(tab.rawValue, systemImage: tab.icon) }
+                .tag(tab)
+            }
+        }
+    }
+
     private func showPractice() {
+        choosingTopic = false
         page = .practice
         showWeekly = false
         retry = false
@@ -227,7 +249,7 @@ private struct StudyHome: View {
                 data = updated
                 ready = true
                 if router.openPractice { showPractice() }
-                if case .load = action { prepareCloudIfNeeded() }
+                if case .load = action, !choosingTopic { prepareCloudIfNeeded() }
                 if case .reset = action { prepareCloudIfNeeded() }
             } catch StudyError.locked {
                 ready = false
@@ -351,9 +373,9 @@ private struct StudyHome: View {
         Group {
             VStack(alignment: .leading, spacing: 16) {
                 HStack {
-                    Label("HeatLab", systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(heat)
+                    Label("Thermodynamics", systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(heat)
                     Spacer()
-                    Text("DIVISION B").font(.caption2.weight(.semibold)).tracking(1.5).foregroundStyle(.white.opacity(0.8))
+                    Text("2027").font(.caption2.weight(.semibold)).tracking(1.5).foregroundStyle(.white.opacity(0.8))
                 }
                 HStack(alignment: .center, spacing: 14) {
                     VStack(alignment: .leading, spacing: 8) {
@@ -362,7 +384,7 @@ private struct StudyHome: View {
                         Text(data.currentLesson?.level ?? "Foundation").font(.subheadline.weight(.medium))
                     }
                     Spacer(minLength: 0)
-                    if !size.isAccessibilitySize { HeatDial(fraction: Double(data.completedLessons) / Double(max(1,data.lessons.count))) }
+                    if !size.isAccessibilitySize { HeatDial(fraction: Double(data.finishedSteps) / Double(data.dailySteps)) }
                 }
                 Button(data.dailyFinished ? "Review lesson" : "Begin lesson") { page = .learn }
                     .primaryAction().tint(heat).foregroundStyle(ink)
@@ -370,11 +392,13 @@ private struct StudyHome: View {
             .foregroundStyle(.white).padding(22).frame(maxWidth: .infinity, alignment: .leading)
             .background(LinearGradient(colors: [ink, Color(red: 0.37, green: 0.19, blue: 0.22)], startPoint: .topLeading, endPoint: .bottomTrailing), in: RoundedRectangle(cornerRadius: 30))
             HStack(alignment: .firstTextBaseline) {
-                Text("Your expedition").font(.title2.bold())
+                Text("Today’s progress").font(.title2.bold())
                 Spacer()
-                Text("\(data.completedLessons)/\(data.lessons.count) units").font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
+                Text("\(data.finishedSteps)/\(data.dailySteps) tasks").font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
             }
-            ProgressView(value: Double(data.completedLessons), total: Double(max(1,data.lessons.count))).tint(accent)
+            ProgressView(value: Double(data.finishedSteps), total: Double(data.dailySteps)).tint(accent)
+                .accessibilityLabel("Today’s progress")
+            Text(data.finishedSteps == data.dailySteps ? "Daily study complete!" : "Finish the lesson and answer each of the three questions.").font(.subheadline).foregroundStyle(.secondary)
             if cloudWorking { cloudPreparation }
             else if data.generatedLesson != nil { Label("Personalized cloud lesson ready", systemImage: "sparkles").foregroundStyle(accent).font(.subheadline) }
             else if !cloudMessage.isEmpty { Text(cloudMessage).font(.footnote).foregroundStyle(.secondary) }
@@ -429,7 +453,11 @@ private struct StudyHome: View {
                 if lesson.id == "pilot" { ThermalDiagram() }
                 if data.generatedLesson != nil { Label("AI-personalized lesson", systemImage: "sparkles").font(.subheadline).foregroundStyle(accent) }
                 Text(data.dailyText ?? lesson.text).lineSpacing(5).panel()
-                Button(data.dailyFinished ? "Review flashcards" : "Finish lesson and review") { send(.finish) }.primaryAction()
+                if data.dailyFinished {
+                    Button("Review flashcards") { page = .cards }.primaryAction()
+                } else {
+                    Button("Finish lesson and review") { send(.finish) }.primaryAction()
+                }
             }
             Text("Curriculum map").font(.title2.bold())
             Text("\(data.completedLessons) of \(data.lessons.count) units finished").foregroundStyle(.secondary)
@@ -768,7 +796,7 @@ private struct HeatDial: View {
                 Image(systemName: "thermometer.high").font(.title2).foregroundStyle(heat)
                 Text("\(Int(fraction * 100))%").font(.caption.bold().monospacedDigit())
             }
-        }.frame(width: 82, height: 82).accessibilityLabel("\(Int(fraction * 100)) percent of curriculum complete")
+        }.frame(width: 82, height: 82).accessibilityLabel("\(Int(fraction * 100)) percent of today’s work complete")
     }
 }
 

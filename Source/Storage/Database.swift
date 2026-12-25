@@ -51,20 +51,14 @@ public actor Database {
             case 1, 2, 3: break
             case let version: throw StorageError.incompatibleVersion(version)
             }
-            if try Self.integer(db, "PRAGMA user_version") == 1 {
+            // Some version-two installations have daily items but lack the lesson table.
+            if try Self.integer(db, "PRAGMA user_version") < 3 {
                 try Self.execute(db, """
                     BEGIN IMMEDIATE;
                     CREATE TABLE IF NOT EXISTS daily_lesson (
                         day TEXT PRIMARY KEY NOT NULL,
                         concept_id TEXT NOT NULL REFERENCES concept
                     );
-                    PRAGMA user_version=2;
-                    COMMIT;
-                    """)
-            }
-            if try Self.integer(db, "PRAGMA user_version") == 2 {
-                try Self.execute(db, """
-                    BEGIN IMMEDIATE;
                     CREATE TABLE IF NOT EXISTS problem_metadata (
                         problem_id TEXT PRIMARY KEY REFERENCES problem,
                         difficulty INTEGER NOT NULL CHECK(difficulty BETWEEN 1 AND 3),
@@ -232,7 +226,20 @@ extension Database {
         let weak = lessons.filter { $0.total > 0 }.min {
             Double($0.correct) / Double($0.total) < Double($1.correct) / Double($1.total)
         }
-        guard let target = saved ?? lessons.first(where: { !$0.completed })?.id ?? weak?.id ?? lessons.first?.id
+        // Rotate by assignment date. Opening a lesson never marks the unit complete.
+        let previous = try query("""
+            SELECT concept_id, MAX(day) FROM daily_lesson WHERE day < ?
+            GROUP BY concept_id ORDER BY MAX(day) DESC
+            """, [today])
+        let lastAssigned = Dictionary(uniqueKeysWithValues: previous.map { ($0[0], $0[1]) })
+        let last = previous.first?.first
+        // Alternate the final unfinished unit with a review if it was just assigned.
+        let options = lessons.filter { lessons.count == 1 || $0.id != last }
+        let next = options.min { lhs, rhs in
+            if lhs.completed != rhs.completed { return !lhs.completed }
+            return (lastAssigned[lhs.id] ?? "") < (lastAssigned[rhs.id] ?? "")
+        }
+        guard let target = saved ?? next?.id
         else { throw StorageError.invalidStore }
         try query("INSERT INTO daily_lesson VALUES(?,?)", [today, target])
         if saved != nil {

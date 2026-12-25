@@ -1,8 +1,18 @@
 # HeatLab
 
-Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 201 multiple-choice problems, including 165 adapted from or inspired by sample competition tests. Today links to Learn, Cards, Practice and Progress. Each day selects the next unfinished lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and three questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
+Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 201 multiple-choice problems, including 165 adapted from or inspired by sample competition tests. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and three questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
+
+## Choose a SciOly topic
+
+The main screen lists all 23 national events in each 2027 division. Choose [Division B](https://www.soinc.org/events/2027-division-b-events) or [Division C](https://www.soinc.org/events/2027-division-c-events), then search or browse by category. Each event has an offline quick check and a link to official online resources. Thermodynamics opens the full study program. Use Topics from any study tab to return to the event list.
+
+Each new local study date gets a different lesson from the previous assignment. Unfinished units come first, starting with the least recently assigned. The last unfinished unit alternates with review. After all units are complete, reviews rotate through the curriculum. Skipped dates create no assignments.
+
+Today counts four tasks. Finish the lesson and submit an answer to each of the three daily questions. A first submission counts even when incorrect. Retries, browsing, flashcards and quick checks add no extra credit. The Progress tab tracks first-attempt accuracy and unique units finished across days.
 
 ## Check the interface
+
+- Switch divisions and search for an event. Reveal a quick check, return to Topics and open Thermodynamics. Confirm that viewing a lesson leaves today’s count unchanged. Finish it and check that the count rises by one.
 
 - On a small iPhone, open Today, finish the lesson and reveal a card. Choose Again and check that the card returns at the end of the session.
 - Answer incorrectly, retry correctly, then reopen the app. Check the original score and notebook entry under Progress.
@@ -52,7 +62,7 @@ StorageChecks uses isolated databases and simulated authentication outcomes. On 
 
 Edit [catalog.json](Source/Storage/catalog.json) to add concepts in curriculum order, each with a stable ID, title, lesson, cards, and problems linked to those cards. Each multiple-choice problem includes its own ID, prompt, choices, zero-based correctIndex and explanation. The app validates and imports content transactionally into SQLite. Keep existing IDs and their content immutable because saved answers refer to those IDs. Use new IDs for new material.
 
-Daily selection prioritizes the assigned lesson, the weakest attempted concept by first-attempt accuracy, and another studied concept. Within a concept, difficulty adjusts based on prior accuracy after at least three attempts. Unseen problems are preferred within the target difficulty. A generated lesson and question can be added before the student finishes the lesson or answers a question that day, then the assigned set stays fixed. Due flashcards are shown before unseen cards from the current or completed lessons. After the curriculum is completed, the planner assigns review lessons based on performance.
+Daily selection prioritizes the assigned lesson, the weakest attempted concept by first-attempt accuracy, and another studied concept. Within a concept, difficulty adjusts based on prior accuracy after at least three attempts. Unseen problems are preferred within the target difficulty. A generated lesson and question can be added before the student finishes the lesson or answers a question that day, then the assigned set stays fixed. Due flashcards are shown before unseen cards from the current or completed lessons.
 
 
 ## Cloud AI setup
@@ -64,9 +74,9 @@ The bundled curriculum works immediately. To enable personalized generation, dep
 - `OPENAI_MODEL` — optional model override, defaults to `gpt-6.3-astra`.
 - `PORT` — optional HTTP port behind the host’s HTTPS proxy, defaults to 8080.
 
-On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoint (the base URL or the URL ending in `/daily`) and gateway access token once, then tap **Save cloud connection**. After that, opening HeatLab loads personalized daily material automatically. **Check connection** verifies the gateway token and whether the configured model can be retrieved from OpenAI. A successful generation also verifies that the model can actually produce content. The keychain stores the access token on the device. API generation requires an OpenAI API account with billing enabled. The gateway uses the [Responses API](https://developers.openai.com/api/docs/guides/structured-outputs) with structured output and storage disabled. Requests contain the selected curriculum text, example prompts, and aggregate scores for relevant concepts. No student name or full answer history is required.
+On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoint (the base URL or the URL ending in `/daily`) and gateway access token once, then tap **Save cloud connection**. After that, opening Thermodynamics loads personalized daily material automatically. **Check connection** verifies the gateway token and whether the configured model can be retrieved from OpenAI. A successful generation also verifies that the model can actually produce content. The keychain stores the access token on the device. API generation requires an OpenAI API account with billing enabled. The gateway uses the [Responses API](https://developers.openai.com/api/docs/guides/structured-outputs) with structured output and storage disabled. Requests contain the selected curriculum text, example prompts, and aggregate scores for relevant concepts. No student name or full answer history is required.
 
-The first opening of a new study day requests one age-appropriate lesson and one original practice question, adapted to the student's level. The finished lesson and practice progress are saved locally. While a request is running, Today and daily lesson/practice show progress, with an option to use the offline plan. If the cloud service is unavailable, HeatLab shows the connection error and uses the bundled curriculum. The student can retry a failed generation before starting the day’s study. The gateway checks response structure and the app verifies topic, difficulty, uniqueness of choices, and answer bounds. Generated explanations and scientific answers may still need review.
+Opening Thermodynamics for the first time each study day requests one age-appropriate lesson and one original practice question, adapted to the student's level. The finished lesson and practice progress are saved locally. While a request is running, Today and daily lesson/practice show progress, with an option to use the offline plan. If the cloud service is unavailable, HeatLab shows the connection error and uses the bundled curriculum. The student can retry a failed generation before starting the day’s study. The gateway checks response structure and the app verifies topic, difficulty, uniqueness of choices, and answer bounds. Generated explanations and scientific answers may still need review.
 
 ## Competition practice and weekly assessments
 

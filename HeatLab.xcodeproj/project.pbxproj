@@ -15,6 +15,7 @@
 		A00000000000000000000027 /* Source/Storage/Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000026 /* Source/Storage/Reminders.swift */; };
 		A00000000000000000000029 /* Source/Storage/catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000028 /* Source/Storage/catalog.json */; };
 		A00000000000000000000031 /* Source/Storage/CloudStudy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000030 /* Source/Storage/CloudStudy.swift */; };
+		A00000000000000000000033 /* Source/App/Topics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000032 /* Source/App/Topics.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -28,6 +29,7 @@
 		A00000000000000000000026 /* Source/Storage/Reminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Storage/Reminders.swift; sourceTree = "<group>"; };
 		A00000000000000000000028 /* Source/Storage/catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Source/Storage/catalog.json; sourceTree = "<group>"; };
 		A00000000000000000000030 /* Source/Storage/CloudStudy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Storage/CloudStudy.swift; sourceTree = "<group>"; };
+		A00000000000000000000032 /* Source/App/Topics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/App/Topics.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -45,6 +47,7 @@
 			isa = PBXGroup;
 			children = (
 				A00000000000000000000030 /* Source/Storage/CloudStudy.swift */,
+				A00000000000000000000032 /* Source/App/Topics.swift */,
 				A00000000000000000000028 /* Source/Storage/catalog.json */,
 				A00000000000000000000026 /* Source/Storage/Reminders.swift */,
 				A00000000000000000000024 /* Source/Storage/StudyAPI.swift */,
@@ -128,6 +131,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A00000000000000000000031 /* Source/Storage/CloudStudy.swift in Sources */,
+				A00000000000000000000033 /* Source/App/Topics.swift in Sources */,
 				A00000000000000000000027 /* Source/Storage/Reminders.swift in Sources */,
 				A00000000000000000000025 /* Source/Storage/StudyAPI.swift in Sources */,
 				A00000000000000000000023 /* Source/Storage/Pilot.swift in Sources */,
