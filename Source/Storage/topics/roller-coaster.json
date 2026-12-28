@@ -1,0 +1,618 @@
+[
+  {
+    "id": "roller-coaster-u1",
+    "title": "Potential and kinetic energy",
+    "lesson": "A roller coaster car has gravitational potential energy when it is high and kinetic energy when it moves. Potential energy depends on mass, gravity and height: PE = mgh. As the car drops, potential energy changes into kinetic energy. Friction and air resistance change some energy into thermal energy.",
+    "cards": [
+      {
+        "id": "roller-coaster-u1-c1",
+        "front": "Where is a rolling ball fastest on a smooth downhill track?",
+        "back": "At the bottom, where its height is lowest and its potential energy has become kinetic energy.",
+        "problems": [
+          {
+            "id": "roller-coaster-u1-c1-p1",
+            "prompt": "Where is a rolling ball fastest on a smooth downhill track?",
+            "choices": [
+              "At the bottom",
+              "At the top",
+              "In the middle of a flat part",
+              "It is always the same speed"
+            ],
+            "correctIndex": 0,
+            "explanation": "As height decreases, potential energy becomes kinetic energy, so the ball is fastest at the bottom.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u1-c1-p2",
+            "prompt": "What energy does a car have at the top of a hill?",
+            "choices": [
+              "No energy",
+              "Gravitational potential energy",
+              "Only kinetic energy",
+              "Only nuclear energy"
+            ],
+            "correctIndex": 1,
+            "explanation": "Height gives the car gravitational potential energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u1-c1-p3",
+            "prompt": "What happens to potential energy as the car drops?",
+            "choices": [
+              "It doubles",
+              "It stays the same",
+              "It becomes kinetic energy",
+              "It disappears"
+            ],
+            "correctIndex": 2,
+            "explanation": "As the car falls, potential energy converts to kinetic energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u1-c2",
+        "front": "What is the formula for potential energy?",
+        "back": "PE = mgh, where m is mass, g is about 9.8 m/s² and h is height.",
+        "problems": [
+          {
+            "id": "roller-coaster-u1-c2-p1",
+            "prompt": "A 2 kg cart is 5 m high. Using g = 10 m/s², what is its potential energy?",
+            "choices": [
+              "10 J",
+              "2.5 J",
+              "50 J",
+              "100 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "PE = mgh = 2 × 10 × 5 = 100 J.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u1-c2-p2",
+            "prompt": "If the cart’s height is halved, what happens to its potential energy?",
+            "choices": [
+              "It is halved",
+              "It doubles",
+              "It stays the same",
+              "It becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Potential energy is proportional to height, so halving height halves PE.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u1-c2-p3",
+            "prompt": "Two carts at the same height have masses of 1 kg and 3 kg. Which has more potential energy?",
+            "choices": [
+              "Neither has energy",
+              "The 3 kg cart",
+              "The 1 kg cart",
+              "They are equal"
+            ],
+            "correctIndex": 1,
+            "explanation": "Potential energy is proportional to mass, so the heavier cart has three times more.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u1-c3",
+        "front": "What is kinetic energy?",
+        "back": "Energy of motion: KE = ½mv².",
+        "problems": [
+          {
+            "id": "roller-coaster-u1-c3-p1",
+            "prompt": "A 2 kg cart moves at 5 m/s. What is its kinetic energy?",
+            "choices": [
+              "50 J",
+              "5 J",
+              "25 J",
+              "10 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "KE = ½ × 2 × 5² = 25 J.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u1-c3-p2",
+            "prompt": "If speed doubles, how does kinetic energy change?",
+            "choices": [
+              "It doubles",
+              "It halves",
+              "It stays the same",
+              "It becomes four times larger"
+            ],
+            "correctIndex": 3,
+            "explanation": "KE depends on speed squared, so doubling speed makes KE four times larger.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u1-c3-p3",
+            "prompt": "Why is it hard to get the same speed at the top of a loop after a short start?",
+            "choices": [
+              "It needs enough height for energy to reach the top",
+              "Loops have no gravity",
+              "Speed never changes",
+              "Loops reverse gravity"
+            ],
+            "correctIndex": 0,
+            "explanation": "The car needs enough starting energy to climb the height of the loop.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roller-coaster-u2",
+    "title": "Energy loss and friction",
+    "lesson": "No real ride keeps all of its energy. Friction between wheels and track, and air resistance, convert mechanical energy into thermal energy. This is why a car cannot reach its original height after a drop. Designers plan extra starting height to make up for these losses.",
+    "cards": [
+      {
+        "id": "roller-coaster-u2-c1",
+        "front": "Why can't a coaster return to its starting height?",
+        "back": "Friction and air resistance convert some mechanical energy into thermal energy.",
+        "problems": [
+          {
+            "id": "roller-coaster-u2-c1-p1",
+            "prompt": "What causes a coaster to lose energy?",
+            "choices": [
+              "Light",
+              "Friction and air resistance",
+              "Only gravity",
+              "Only magnets"
+            ],
+            "correctIndex": 1,
+            "explanation": "Friction and air resistance take energy out of the system as thermal energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u2-c1-p2",
+            "prompt": "A car starts at 20 m and climbs only to 18 m on the next hill. How much height was lost?",
+            "choices": [
+              "38 m",
+              "0 m",
+              "2 m",
+              "18 m"
+            ],
+            "correctIndex": 2,
+            "explanation": "20 m − 18 m = 2 m of height was lost to energy loss.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u2-c1-p3",
+            "prompt": "Where does the lost energy go?",
+            "choices": [
+              "Into nothing",
+              "Into a second car only",
+              "Into gravity",
+              "Thermal energy in the surroundings"
+            ],
+            "correctIndex": 3,
+            "explanation": "Energy is conserved, so the lost mechanical energy becomes thermal energy and sound.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u2-c2",
+        "front": "How does mass affect a coaster’s speed?",
+        "back": "In a simple energy model, mass cancels out of speed, but in real rides friction and mass interact.",
+        "problems": [
+          {
+            "id": "roller-coaster-u2-c2-p1",
+            "prompt": "Ignoring friction, which two carts reach the same speed at the bottom of a hill from the same height?",
+            "choices": [
+              "Both carts, regardless of mass",
+              "Only the heavier cart",
+              "Only the lighter cart",
+              "Neither"
+            ],
+            "correctIndex": 0,
+            "explanation": "Without losses, mgh = ½mv² means speed depends only on height, not mass.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u2-c2-p2",
+            "prompt": "Why does friction matter more for a light cart?",
+            "choices": [
+              "Friction favors light carts",
+              "A fixed friction force slows a light cart more relative to its energy",
+              "Light carts have no friction",
+              "Light carts are always faster"
+            ],
+            "correctIndex": 1,
+            "explanation": "The same friction force removes a larger share of a smaller total energy.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u2-c2-p3",
+            "prompt": "A cart rolls down a 10 m hill with 80% of its energy kept. Ignoring other factors, what fraction of energy is lost?",
+            "choices": [
+              "10%",
+              "8%",
+              "20%",
+              "80%"
+            ],
+            "correctIndex": 2,
+            "explanation": "100% − 80% = 20% lost.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u2-c3",
+        "front": "How do designers plan for energy loss?",
+        "back": "They make the first hill the highest, so the car has enough energy for later hills.",
+        "problems": [
+          {
+            "id": "roller-coaster-u2-c3-p1",
+            "prompt": "Why is the first hill usually the tallest on a coaster?",
+            "choices": [
+              "It makes the ride shorter",
+              "It removes friction",
+              "It makes the cars heavier",
+              "It provides energy for the rest of the ride"
+            ],
+            "correctIndex": 3,
+            "explanation": "The first hill stores energy that is gradually used up by the rest of the track.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u2-c3-p2",
+            "prompt": "Each later hill is lower than the one before. What does that suggest?",
+            "choices": [
+              "Energy is being lost over time",
+              "Energy is being created",
+              "Friction is zero",
+              "The car is getting heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower hills reflect the energy lost along the track.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u2-c3-p3",
+            "prompt": "A car starts at 40 m and loses 15% of its height energy before each of two hills. What is the height on the second hill? (use 40 m × 0.85 × 0.85)",
+            "choices": [
+              "30 m",
+              "28.9 m",
+              "34 m",
+              "25 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "40 × 0.85 × 0.85 = 28.9 m.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roller-coaster-u3",
+    "title": "Forces on a loop",
+    "lesson": "Riders feel forces when the car changes direction. At the top of a loop, the track and gravity both push toward the center, and the car must be moving fast enough to stay on the track. Centripetal force keeps the car moving in a circle. Riders feel heavier at the bottom and lighter at the top of a loop.",
+    "cards": [
+      {
+        "id": "roller-coaster-u3-c1",
+        "front": "Why do riders feel heavier at the bottom of a loop?",
+        "back": "The track pushes up harder to make the car turn in a circle, which feels like extra weight.",
+        "problems": [
+          {
+            "id": "roller-coaster-u3-c1-p1",
+            "prompt": "At the bottom of a loop, what does a rider feel?",
+            "choices": [
+              "Lighter",
+              "Spinning",
+              "Heavier",
+              "Weightless"
+            ],
+            "correctIndex": 2,
+            "explanation": "The track pushes up harder at the bottom, which feels heavier.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u3-c1-p2",
+            "prompt": "What is the force that pulls an object toward the center of a circle?",
+            "choices": [
+              "Friction only",
+              "Magnetic force",
+              "Thermal force",
+              "Centripetal force"
+            ],
+            "correctIndex": 3,
+            "explanation": "Centripetal force points toward the center and keeps an object moving in a circle.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u3-c1-p3",
+            "prompt": "At the top of a loop, what is the force direction on the rider from the track?",
+            "choices": [
+              "Downward toward the center",
+              "Upward away from the center",
+              "Sideways",
+              "No direction"
+            ],
+            "correctIndex": 0,
+            "explanation": "At the top, the track pushes down toward the center of the loop.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u3-c2",
+        "front": "What speed is needed at the top of a loop?",
+        "back": "Enough speed so the car’s required centripetal force is at least gravity’s pull. Minimum speed: v = √(gr).",
+        "problems": [
+          {
+            "id": "roller-coaster-u3-c2-p1",
+            "prompt": "A loop has radius 4 m. Using g = 10 m/s², what is the minimum speed at the top?",
+            "choices": [
+              "2 m/s",
+              "√40 ≈ 6.3 m/s",
+              "4 m/s",
+              "10 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "v = √(gr) = √(10 × 4) = √40 ≈ 6.3 m/s.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u3-c2-p2",
+            "prompt": "If the loop radius doubles, what happens to the minimum speed at the top?",
+            "choices": [
+              "It halves",
+              "It stays the same",
+              "It increases by √2",
+              "It doubles"
+            ],
+            "correctIndex": 2,
+            "explanation": "v = √(gr). Doubling r multiplies v by √2.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u3-c2-p3",
+            "prompt": "Why does a loop need a minimum speed?",
+            "choices": [
+              "Otherwise the car gets heavier",
+              "Otherwise friction increases",
+              "Otherwise the track melts",
+              "Otherwise the car may fall off the track"
+            ],
+            "correctIndex": 3,
+            "explanation": "Without enough speed, the car cannot maintain the needed inward force.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u3-c3",
+        "front": "How do you keep riders safe?",
+        "back": "Limit forces by controlling speed, radius and the shape of curves.",
+        "problems": [
+          {
+            "id": "roller-coaster-u3-c3-p1",
+            "prompt": "Which change makes a turn gentler for riders?",
+            "choices": [
+              "A larger radius",
+              "A smaller radius",
+              "Faster speed",
+              "No seat belts"
+            ],
+            "correctIndex": 0,
+            "explanation": "A larger radius reduces the sideways force on riders in a turn.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u3-c3-p2",
+            "prompt": "Why are seat belts or restraints important?",
+            "choices": [
+              "They increase friction",
+              "They keep riders in their seats during strong forces",
+              "They make the coaster faster",
+              "They remove gravity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Restraints keep riders safely in place when forces change quickly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u3-c3-p3",
+            "prompt": "A rider weighs 600 N. At the bottom of a loop, the track pushes up with 1,200 N. How many times the rider’s weight is that force?",
+            "choices": [
+              "0.5 times",
+              "6 times",
+              "2 times",
+              "1 time"
+            ],
+            "correctIndex": 2,
+            "explanation": "1,200 N ÷ 600 N = 2 times the rider’s normal weight.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roller-coaster-u4",
+    "title": "Designing and testing a track",
+    "lesson": "Designing a track means choosing heights, curves and loops that keep the car safe and exciting. Engineers use energy calculations, test models and record speeds. They change one part of the design at a time and check whether the result matches their prediction.",
+    "cards": [
+      {
+        "id": "roller-coaster-u4-c1",
+        "front": "How do you predict the speed at the bottom of a drop?",
+        "back": "Use energy: ½mv² = mgh, so v = √(2gh), when friction is ignored.",
+        "problems": [
+          {
+            "id": "roller-coaster-u4-c1-p1",
+            "prompt": "A car drops 5 m. Using g = 10 m/s² and ignoring friction, what is its speed at the bottom?",
+            "choices": [
+              "5 m/s",
+              "50 m/s",
+              "2.5 m/s",
+              "10 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "v = √(2gh) = √(2 × 10 × 5) = √100 = 10 m/s.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u4-c1-p2",
+            "prompt": "If the drop height is quadrupled, what happens to the speed?",
+            "choices": [
+              "It doubles",
+              "It quadruples",
+              "It stays the same",
+              "It halves"
+            ],
+            "correctIndex": 0,
+            "explanation": "v ∝ √h, so quadrupling height doubles speed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u4-c1-p3",
+            "prompt": "Why is the predicted speed usually higher than the measured speed?",
+            "choices": [
+              "The car becomes lighter",
+              "Friction and air resistance remove energy",
+              "The track adds energy",
+              "Gravity gets weaker"
+            ],
+            "correctIndex": 1,
+            "explanation": "Real tracks lose energy, so measured speeds are lower than ideal predictions.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u4-c2",
+        "front": "What makes a test model fair?",
+        "back": "Keep the track, release height and measurement method the same, changing one factor at a time.",
+        "problems": [
+          {
+            "id": "roller-coaster-u4-c2-p1",
+            "prompt": "In a test of a loop’s radius, what should stay the same?",
+            "choices": [
+              "The number of spectators",
+              "Nothing",
+              "Release height and track surface",
+              "Only the color of the model"
+            ],
+            "correctIndex": 2,
+            "explanation": "Keeping release height and surface the same makes the radius the only changed factor.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u4-c2-p2",
+            "prompt": "Why measure the speed several times?",
+            "choices": [
+              "To make the car faster",
+              "To remove friction",
+              "To change the track",
+              "To see how much results vary"
+            ],
+            "correctIndex": 3,
+            "explanation": "Repeated measurements show the variation and make the average more reliable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u4-c2-p3",
+            "prompt": "Three speed tests give 2.9 m/s, 3.1 m/s and 3.0 m/s. What is the average?",
+            "choices": [
+              "3.0 m/s",
+              "2.9 m/s",
+              "3.1 m/s",
+              "9.0 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "(2.9 + 3.1 + 3.0) ÷ 3 = 3.0 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u4-c3",
+        "front": "How should a design report explain the results?",
+        "back": "Compare the prediction and the measurement, explain the difference, and state what should change next.",
+        "problems": [
+          {
+            "id": "roller-coaster-u4-c3-p1",
+            "prompt": "A predicted speed is 4.0 m/s and the measured average is 3.6 m/s. What is the percent difference from the prediction?",
+            "choices": [
+              "90%",
+              "10%",
+              "4%",
+              "40%"
+            ],
+            "correctIndex": 1,
+            "explanation": "(4.0 − 3.6) ÷ 4.0 = 0.10, which is 10%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u4-c3-p2",
+            "prompt": "What is the best explanation for a 10% gap between prediction and measurement?",
+            "choices": [
+              "The measurement is always wrong",
+              "Gravity changed",
+              "Friction and air resistance lowered the speed",
+              "The prediction is always right"
+            ],
+            "correctIndex": 2,
+            "explanation": "Friction and air resistance are real losses that reduce measured speed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u4-c3-p3",
+            "prompt": "Which improvement would most likely reduce energy loss on the track?",
+            "choices": [
+              "Rougher wheels",
+              "A heavier wheel stop",
+              "Shorter measurements",
+              "Smoother, better-lubricated wheels and track"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lower friction reduces energy loss and helps the car keep more speed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "wright-stuff-u1",
+    "title": "Lift and wings",
+    "lesson": "A model airplane flies when lift from its wings balances its weight. Lift depends on wing shape, wing area and airspeed. A thrust force from the propeller or rubber motor pulls the plane forward. Drag resists forward motion, and a plane flies steadily when these forces are balanced.",
+    "cards": [
+      {
+        "id": "wright-stuff-u1-c1",
+        "front": "What keeps a model plane in the air?",
+        "back": "Lift from air flowing over the wings, which balances the weight.",
+        "problems": [
+          {
+            "id": "wright-stuff-u1-c1-p1",
+            "prompt": "What force keeps a plane up?",
+            "choices": [
+              "Lift",
+              "Drag",
+              "Friction",
+              "Weight"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lift is the upward force from the wings that balances weight.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u1-c1-p2",
+            "prompt": "For steady level flight, lift must equal what?",
+            "choices": [
+              "Zero",
+              "Weight",
+              "Drag",
+              "Thrust"
+            ],
+            "correctIndex": 1,
+            "explanation": "When lift equals weight, the plane does not accelerate up or down.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u1-c1-p3",
+            "prompt": "A plane weighs 2 N and generates 2.5 N of lift. What is the net vertical force?",
+            "choices": [
+              "4.5 N upward",
+              "0 N",
+              "0.5 N upward",
+              "0.5 N downward"
+            ],
+            "correctIndex": 2,
+            "explanation": "2.5 N − 2 N = 0.5 N upward, so the plane climbs.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u1-c2",
+        "front": "How does wing shape create lift?",
+        "back": "A curved top surface makes air move faster above the wing, which lowers pressure there and creates lift.",
+        "problems": [
+          {
+            "id": "wright-stuff-u1-c2-p1",
+            "prompt": "Where is air pressure lower on a wing that creates lift?",
+            "choices": [
+              "Below the wing",
+              "Inside the fuselage only",
+              "Everywhere equally",
+              "Above the wing"
+            ],
+            "correctIndex": 3,
+            "explanation": "Faster air above the wing lowers pressure, so the higher pressure below pushes the wing up.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u1-c2-p2",
+            "prompt": "Why does a larger wing area usually help a model fly slowly?",
+            "choices": [
+              "It produces more lift at low speed",
+              "It removes drag",
+              "It adds weight",
+              "It stops the propeller"
+            ],
+            "correctIndex": 0,
+            "explanation": "More wing area catches more air, so lift is greater at low speed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u1-c2-p3",
+            "prompt": "A wing of 0.2 m² generates lift at a certain speed. A wing of 0.3 m² at the same speed generates how many times as much lift?",
+            "choices": [
+              "The same",
+              "1.5 times",
+              "0.67 times",
+              "2 times"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lift is roughly proportional to area at the same speed. 0.3 ÷ 0.2 = 1.5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u1-c3",
+        "front": "What is drag on a plane?",
+        "back": "Air resistance that opposes forward motion. Smooth shapes reduce drag.",
+        "problems": [
+          {
+            "id": "wright-stuff-u1-c3-p1",
+            "prompt": "What force opposes a plane’s forward motion?",
+            "choices": [
+              "Weight",
+              "Thrust",
+              "Drag",
+              "Lift"
+            ],
+            "correctIndex": 2,
+            "explanation": "Drag is air resistance acting backward.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u1-c3-p2",
+            "prompt": "Which change reduces drag on a model plane?",
+            "choices": [
+              "Extra loose parts",
+              "A bumpy fuselage",
+              "Larger flat plates at the front",
+              "A streamlined nose"
+            ],
+            "correctIndex": 3,
+            "explanation": "A streamlined nose lets air flow smoothly around the plane.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u1-c3-p3",
+            "prompt": "Why is drag greater at higher speeds?",
+            "choices": [
+              "Air resistance increases with speed",
+              "Air gets thinner",
+              "Gravity increases",
+              "Planes get lighter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Drag grows rapidly with speed, which limits how fast a plane can go.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wright-stuff-u2",
+    "title": "Thrust and motion",
+    "lesson": "Thrust moves the plane forward. A propeller pushes air backward, and the air pushes the plane forward with an equal and opposite reaction. Net force determines acceleration, and a plane at constant speed has balanced forces.",
+    "cards": [
+      {
+        "id": "wright-stuff-u2-c1",
+        "front": "How does a propeller create thrust?",
+        "back": "It pushes air backward. The reaction pushes the plane forward.",
+        "problems": [
+          {
+            "id": "wright-stuff-u2-c1-p1",
+            "prompt": "What does a propeller push?",
+            "choices": [
+              "The ground",
+              "Air backward",
+              "Water upward",
+              "The wings sideways"
+            ],
+            "correctIndex": 1,
+            "explanation": "The propeller pushes air backward to create forward thrust.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u2-c1-p2",
+            "prompt": "Which law explains thrust?",
+            "choices": [
+              "Boyle’s law",
+              "Hooke’s law",
+              "Newton’s third law",
+              "Ohm’s law"
+            ],
+            "correctIndex": 2,
+            "explanation": "Action and reaction: air pushed backward pushes the plane forward.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u2-c1-p3",
+            "prompt": "A rubber-band motor delivers 0.4 N of thrust. The plane has 0.1 N of drag. What is the net force?",
+            "choices": [
+              "0.5 N forward",
+              "0.1 N backward",
+              "0 N",
+              "0.3 N forward"
+            ],
+            "correctIndex": 3,
+            "explanation": "0.4 N − 0.1 N = 0.3 N forward.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u2-c2",
+        "front": "What does a steady flight require?",
+        "back": "Balanced forces: lift equals weight, and thrust equals drag.",
+        "problems": [
+          {
+            "id": "wright-stuff-u2-c2-p1",
+            "prompt": "For steady level flight at constant speed, what is true?",
+            "choices": [
+              "Thrust equals drag",
+              "Thrust is zero",
+              "Drag is zero",
+              "Weight is zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "At constant speed, the forward and backward forces balance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u2-c2-p2",
+            "prompt": "A plane flies at constant speed with 0.6 N of drag. How much thrust is needed?",
+            "choices": [
+              "0.3 N",
+              "0.6 N",
+              "0 N",
+              "1.2 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thrust must equal drag for steady speed, so 0.6 N.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u2-c2-p3",
+            "prompt": "What happens if thrust is greater than drag?",
+            "choices": [
+              "The plane stops",
+              "Nothing changes",
+              "The plane speeds up",
+              "The plane slows down"
+            ],
+            "correctIndex": 2,
+            "explanation": "A net forward force causes acceleration.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u2-c3",
+        "front": "How does mass affect a plane?",
+        "back": "A heavier plane needs more lift, and it accelerates more slowly for the same net force.",
+        "problems": [
+          {
+            "id": "wright-stuff-u2-c3-p1",
+            "prompt": "Why does a heavier model need more lift?",
+            "choices": [
+              "Weight reduces drag",
+              "Mass removes gravity",
+              "Lift is independent of mass",
+              "Lift must balance a larger weight"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lift must equal weight for level flight, so heavier planes need more lift.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u2-c3-p2",
+            "prompt": "A 0.5 kg plane has a net force of 1 N. What is its acceleration?",
+            "choices": [
+              "2 m/s²",
+              "0.5 m/s²",
+              "1.5 m/s²",
+              "10 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = F ÷ m = 1 N ÷ 0.5 kg = 2 m/s².",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u2-c3-p3",
+            "prompt": "Weight of a 0.5 kg plane on Earth is about how many newtons? (g ≈ 10 m/s²)",
+            "choices": [
+              "2 N",
+              "5 N",
+              "0.5 N",
+              "50 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "Weight = 0.5 kg × 10 m/s² = 5 N.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wright-stuff-u3",
+    "title": "Testing repeatedly",
+    "lesson": "Flight tests vary because of wind, launch angle and small differences in construction. Repeating each flight several times shows the typical result and the spread. Averages and ranges help decide whether a change really improved the design.",
+    "cards": [
+      {
+        "id": "wright-stuff-u3-c1",
+        "front": "Why repeat a flight test?",
+        "back": "Repeated flights show how much flight time varies, so one lucky flight does not mislead you.",
+        "problems": [
+          {
+            "id": "wright-stuff-u3-c1-p1",
+            "prompt": "Why repeat a model plane flight several times?",
+            "choices": [
+              "The test gets shorter",
+              "Repeats make the plane heavier",
+              "Flight times vary from trial to trial",
+              "Planes must fly exactly the same time"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeated trials reveal the natural variation in flights.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u3-c1-p2",
+            "prompt": "Four flights last 6.0 s, 7.5 s, 6.5 s and 7.0 s. What is the average?",
+            "choices": [
+              "6.5 s",
+              "7.0 s",
+              "27.0 s",
+              "6.75 s"
+            ],
+            "correctIndex": 3,
+            "explanation": "(6.0 + 7.5 + 6.5 + 7.0) ÷ 4 = 27.0 ÷ 4 = 6.75 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u3-c1-p3",
+            "prompt": "What is the range of the flights in the previous question?",
+            "choices": [
+              "1.5 s",
+              "6.75 s",
+              "0.5 s",
+              "7.5 s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Range = largest − smallest = 7.5 − 6.0 = 1.5 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u3-c2",
+        "front": "How do you judge a real improvement?",
+        "back": "Compare the averages and see whether the difference is larger than the variation.",
+        "problems": [
+          {
+            "id": "wright-stuff-u3-c2-p1",
+            "prompt": "Design A averages 6.5 s and design B averages 6.6 s, with variations of about 1 s. What can you conclude?",
+            "choices": [
+              "The test is invalid",
+              "The difference is too small to be sure",
+              "Design B is clearly better",
+              "Design A is clearly better"
+            ],
+            "correctIndex": 1,
+            "explanation": "A 0.1 s difference is much smaller than the 1 s variation, so it is not clear.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u3-c2-p2",
+            "prompt": "Which result suggests a real improvement?",
+            "choices": [
+              "The newest design only",
+              "Results that match a guess",
+              "Every trial of the new design beats the old design’s range",
+              "One lucky trial"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistent improvement across trials is stronger evidence.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u3-c2-p3",
+            "prompt": "Design B improved from 6.0 s to 7.5 s on average. What percent longer is that?",
+            "choices": [
+              "1.5%",
+              "75%",
+              "20%",
+              "25%"
+            ],
+            "correctIndex": 3,
+            "explanation": "The increase is 1.5 s. 1.5 ÷ 6.0 = 0.25, or 25%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u3-c3",
+        "front": "What should you control during flight tests?",
+        "back": "Launch method, wind, weight and rubber-band winding, so the only change is the design feature being tested.",
+        "problems": [
+          {
+            "id": "wright-stuff-u3-c3-p1",
+            "prompt": "Why wind up the rubber motor the same number of turns each test?",
+            "choices": [
+              "To keep the stored energy the same",
+              "To make the plane heavier",
+              "To change the wind",
+              "To remove drag"
+            ],
+            "correctIndex": 0,
+            "explanation": "The number of turns sets the stored energy, so keeping it the same makes the test fair.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u3-c3-p2",
+            "prompt": "Which factor should be recorded during a flight test?",
+            "choices": [
+              "The weather on another planet",
+              "Wind conditions",
+              "The color of the flight log",
+              "The name of the pilot’s pet"
+            ],
+            "correctIndex": 1,
+            "explanation": "Wind strongly affects flight, so it should be recorded.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u3-c3-p3",
+            "prompt": "Why change only one feature between tests?",
+            "choices": [
+              "To make the test longer",
+              "To avoid measuring",
+              "To know which feature caused any change",
+              "To make the plane heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Changing one feature isolates its effect on flight.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wright-stuff-u4",
+    "title": "Adjusting and improving",
+    "lesson": "A model plane needs adjustments to fly well. Small changes to wing angle, tail size or weight can have large effects. Test after each change, keep records and stop when the plane flies reliably. Good records help you undo changes that do not help.",
+    "cards": [
+      {
+        "id": "wright-stuff-u4-c1",
+        "front": "What does the tail do?",
+        "back": "It helps keep the plane stable and level by controlling pitch and balance.",
+        "problems": [
+          {
+            "id": "wright-stuff-u4-c1-p1",
+            "prompt": "What is the main job of the horizontal tail?",
+            "choices": [
+              "To make the plane heavier",
+              "To pull the propeller",
+              "To hold the wheels",
+              "To help keep the plane stable"
+            ],
+            "correctIndex": 3,
+            "explanation": "The tail provides stability and helps control pitch.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u4-c1-p2",
+            "prompt": "Adding weight to the nose often does what to a plane’s balance?",
+            "choices": [
+              "Shifts the balance forward",
+              "Shifts the balance backward",
+              "Removes all lift",
+              "Has no effect"
+            ],
+            "correctIndex": 0,
+            "explanation": "Weight at the nose moves the center of mass forward, which can change how the plane pitches.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u4-c1-p3",
+            "prompt": "Why make one small change at a time to the tail?",
+            "choices": [
+              "So the propeller stops",
+              "So you can see its effect clearly",
+              "So the plane can fly forever",
+              "So it becomes heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Single changes make the effect easier to see and understand.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u4-c2",
+        "front": "How do you record adjustments?",
+        "back": "Note each change, the flight results and whether it helped.",
+        "problems": [
+          {
+            "id": "wright-stuff-u4-c2-p1",
+            "prompt": "Which is the best record of an adjustment?",
+            "choices": [
+              "A drawing of an unrelated object",
+              "Nothing",
+              "The change made, the measured flight time and units",
+              "Only a feeling about the plane"
+            ],
+            "correctIndex": 2,
+            "explanation": "Specific changes with measured results make a useful record.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u4-c2-p2",
+            "prompt": "Why keep a record of changes that did not help?",
+            "choices": [
+              "They make the record longer only",
+              "They should be erased",
+              "They prove the plane is perfect",
+              "They show what not to try again"
+            ],
+            "correctIndex": 3,
+            "explanation": "Failed changes are useful information for future design decisions.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u4-c2-p3",
+            "prompt": "Flight times before and after an adjustment are 5.0 s and 5.5 s. What is the increase in seconds?",
+            "choices": [
+              "0.5 s",
+              "10%",
+              "5.5 s",
+              "0.25 s"
+            ],
+            "correctIndex": 0,
+            "explanation": "5.5 s − 5.0 s = 0.5 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u4-c3",
+        "front": "When is a design good enough?",
+        "back": "When it flies reliably in repeated tests and meets the goal of the challenge.",
+        "problems": [
+          {
+            "id": "wright-stuff-u4-c3-p1",
+            "prompt": "A plane succeeds in 8 of 10 test flights. What is its success rate?",
+            "choices": [
+              "100%",
+              "80%",
+              "8%",
+              "20%"
+            ],
+            "correctIndex": 1,
+            "explanation": "8 ÷ 10 = 0.80, which is 80%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u4-c3-p2",
+            "prompt": "What is a sign a design is reliable?",
+            "choices": [
+              "It looks nice",
+              "It was built quickly",
+              "It performs well across many repeated trials",
+              "It flew once perfectly"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reliability means consistent performance over many trials.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u4-c3-p3",
+            "prompt": "Why report both the best result and the average?",
+            "choices": [
+              "Only the best matters",
+              "Only the average matters",
+              "Neither matters",
+              "The average shows typical performance and the best shows potential"
+            ],
+            "correctIndex": 3,
+            "explanation": "Reporting both gives a fuller picture of the design’s performance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

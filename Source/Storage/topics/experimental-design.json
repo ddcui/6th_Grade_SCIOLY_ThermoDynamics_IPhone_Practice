@@ -1,0 +1,618 @@
+[
+  {
+    "id": "experimental-design-u1",
+    "title": "Variables",
+    "lesson": "A fair experiment tests one idea at a time. The independent variable is the factor you change on purpose. The dependent variable is what you measure. Controlled variables are kept the same so they do not affect the result. Naming the variables clearly makes the experiment easy to repeat.",
+    "cards": [
+      {
+        "id": "experimental-design-u1-c1",
+        "front": "What is an independent variable?",
+        "back": "The factor you deliberately change in an experiment.",
+        "problems": [
+          {
+            "id": "experimental-design-u1-c1-p1",
+            "prompt": "In a test of how ramp height affects car travel time, what is the independent variable?",
+            "choices": [
+              "Ramp height",
+              "Travel time",
+              "The car’s color",
+              "The room temperature"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ramp height is the factor deliberately changed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u1-c1-p2",
+            "prompt": "What is the dependent variable in that same test?",
+            "choices": [
+              "The floor type",
+              "Travel time",
+              "Ramp height",
+              "The car’s size"
+            ],
+            "correctIndex": 1,
+            "explanation": "Travel time is what is measured, and it depends on the ramp height.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u1-c1-p3",
+            "prompt": "Which is a controlled variable in the ramp test?",
+            "choices": [
+              "Travel time",
+              "The timer’s reading",
+              "The same car and same starting method",
+              "Ramp height"
+            ],
+            "correctIndex": 2,
+            "explanation": "A controlled variable stays the same across trials.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u1-c2",
+        "front": "What is a controlled variable?",
+        "back": "A factor kept the same in every trial so it does not affect the result.",
+        "problems": [
+          {
+            "id": "experimental-design-u1-c2-p1",
+            "prompt": "Why keep controlled variables the same?",
+            "choices": [
+              "So the experiment is longer",
+              "So the data disappear",
+              "So the result is always zero",
+              "So the independent variable is the only cause of change"
+            ],
+            "correctIndex": 3,
+            "explanation": "Keeping other factors constant isolates the effect of the independent variable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u1-c2-p2",
+            "prompt": "A test changes ramp height but also changes the car. What is wrong?",
+            "choices": [
+              "Two variables changed, so the result is unclear",
+              "Nothing is wrong",
+              "The car must be heavier",
+              "The ramp must be shorter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing two variables makes it impossible to tell which caused the result.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u1-c2-p3",
+            "prompt": "Which factor is a controlled variable in a plant growth test changing light?",
+            "choices": [
+              "Days measured",
+              "Amount of water",
+              "Amount of light",
+              "Plant height"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water is kept the same, while light is the independent variable.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u1-c3",
+        "front": "What is a hypothesis?",
+        "back": "A testable prediction in an if-then form that explains what you expect to happen.",
+        "problems": [
+          {
+            "id": "experimental-design-u1-c3-p1",
+            "prompt": "Which is a testable hypothesis?",
+            "choices": [
+              "Cars are fast",
+              "Science is fun",
+              "If the ramp is higher, the car will travel farther",
+              "Ramps are nice"
+            ],
+            "correctIndex": 2,
+            "explanation": "An if-then statement that can be tested is a good hypothesis.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u1-c3-p2",
+            "prompt": "Why should a hypothesis be testable?",
+            "choices": [
+              "So it sounds fancy",
+              "So it avoids data",
+              "So it is never checked",
+              "So an experiment can support or reject it"
+            ],
+            "correctIndex": 3,
+            "explanation": "A testable hypothesis can be supported or rejected by evidence.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u1-c3-p3",
+            "prompt": "Which experiment result would reject the hypothesis that taller ramps make cars travel farther?",
+            "choices": [
+              "The taller ramp gives a shorter distance every time",
+              "The taller ramp gives a longer distance",
+              "The shorter ramp gives a shorter distance",
+              "The data are all the same"
+            ],
+            "correctIndex": 0,
+            "explanation": "Consistently shorter distances on taller ramps contradict the prediction.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "experimental-design-u2",
+    "title": "Fair trials and repeats",
+    "lesson": "Scientists repeat trials because measurements vary. A good design includes enough trials to see the pattern and to calculate an average. Replicates are repeated measurements of the same condition, and controls show what happens without the change being tested.",
+    "cards": [
+      {
+        "id": "experimental-design-u2-c1",
+        "front": "Why use repeated trials?",
+        "back": "Repeats reveal the variation and help you find a reliable average.",
+        "problems": [
+          {
+            "id": "experimental-design-u2-c1-p1",
+            "prompt": "Why do scientists repeat each trial?",
+            "choices": [
+              "To change the variable",
+              "To see how much results vary",
+              "To make the data bigger",
+              "To remove the control"
+            ],
+            "correctIndex": 1,
+            "explanation": "Repeats show the natural variation in the results.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u2-c1-p2",
+            "prompt": "Trial times are 4.2 s, 4.6 s and 4.4 s. What is the average?",
+            "choices": [
+              "4.6 s",
+              "13.2 s",
+              "4.4 s",
+              "4.2 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "(4.2 + 4.6 + 4.4) ÷ 3 = 13.2 ÷ 3 = 4.4 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u2-c1-p3",
+            "prompt": "What is the range of the times in the previous question?",
+            "choices": [
+              "4.4 s",
+              "0.2 s",
+              "0.8 s",
+              "0.4 s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Range = 4.6 − 4.2 = 0.4 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u2-c2",
+        "front": "What is a control group?",
+        "back": "A standard trial with no change, used to compare against the tested condition.",
+        "problems": [
+          {
+            "id": "experimental-design-u2-c2-p1",
+            "prompt": "In a plant test with fertilizer, what is the control?",
+            "choices": [
+              "Plants with no fertilizer",
+              "Plants with extra fertilizer",
+              "Plants in a new pot",
+              "Plants in the dark only"
+            ],
+            "correctIndex": 0,
+            "explanation": "The control receives no fertilizer, which gives a baseline.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u2-c2-p2",
+            "prompt": "Why is a control useful?",
+            "choices": [
+              "It adds a new variable",
+              "It shows what happens without the change",
+              "It makes the test longer",
+              "It replaces the data"
+            ],
+            "correctIndex": 1,
+            "explanation": "A control gives a baseline so the effect of the change can be judged.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u2-c2-p3",
+            "prompt": "Control plants grow 10 cm and treated plants grow 14 cm. How much more did the treated plants grow?",
+            "choices": [
+              "14 cm",
+              "40%",
+              "4 cm",
+              "10 cm"
+            ],
+            "correctIndex": 2,
+            "explanation": "14 cm − 10 cm = 4 cm more growth.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u2-c3",
+        "front": "How many trials are enough?",
+        "back": "Enough to see a consistent pattern. More trials give a more reliable average.",
+        "problems": [
+          {
+            "id": "experimental-design-u2-c3-p1",
+            "prompt": "Which design is more reliable?",
+            "choices": [
+              "One trial per condition",
+              "Zero trials",
+              "One trial with no notes",
+              "Five trials per condition"
+            ],
+            "correctIndex": 3,
+            "explanation": "More trials give more evidence and a better average.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u2-c3-p2",
+            "prompt": "If you test 4 heights with 5 trials each, how many total trials are there?",
+            "choices": [
+              "20",
+              "9",
+              "4",
+              "5"
+            ],
+            "correctIndex": 0,
+            "explanation": "4 × 5 = 20 trials.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u2-c3-p3",
+            "prompt": "Why might one very different trial be checked?",
+            "choices": [
+              "It is never worth checking",
+              "It could be a mistake or a sign of an unnoticed problem",
+              "It must be removed automatically",
+              "It always proves the hypothesis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Outliers should be checked for errors before deciding what to do with them.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "experimental-design-u3",
+    "title": "Measuring and recording data",
+    "lesson": "Good data are measured with appropriate tools, recorded with units, and organized in tables. Precision depends on the tool, and a measurement should not claim more digits than the tool can give. Clear tables make patterns easier to see and compare.",
+    "cards": [
+      {
+        "id": "experimental-design-u3-c1",
+        "front": "What makes a data table clear?",
+        "back": "Headings for each variable, units, and one row per trial or condition.",
+        "problems": [
+          {
+            "id": "experimental-design-u3-c1-p1",
+            "prompt": "What should a data table include for each column?",
+            "choices": [
+              "Nothing",
+              "A random word",
+              "A heading with units",
+              "Only a color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Headings and units make the table understandable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u3-c1-p2",
+            "prompt": "Why use one row per trial?",
+            "choices": [
+              "It makes the table smaller only",
+              "It removes the need for averages",
+              "It hides mistakes",
+              "It keeps each measurement separate and easy to check"
+            ],
+            "correctIndex": 3,
+            "explanation": "One row per trial keeps the data organized.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u3-c1-p3",
+            "prompt": "Why should the independent variable be in the first column?",
+            "choices": [
+              "It is the factor you chose to change, so it is easy to compare",
+              "It must always be first",
+              "It makes the table heavier",
+              "It hides the results"
+            ],
+            "correctIndex": 0,
+            "explanation": "Listing the changed variable first makes it easy to see how the results change.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u3-c2",
+        "front": "What are significant figures?",
+        "back": "Digits that show the precision of a measurement, including the last estimated digit.",
+        "problems": [
+          {
+            "id": "experimental-design-u3-c2-p1",
+            "prompt": "How many significant figures are in 3.05?",
+            "choices": [
+              "1",
+              "3",
+              "2",
+              "4"
+            ],
+            "correctIndex": 1,
+            "explanation": "The digits 3, 0 and 5 are all significant.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u3-c2-p2",
+            "prompt": "A ruler measures to the nearest 0.1 cm. Which measurement is reported correctly?",
+            "choices": [
+              "12 cm only",
+              "12.3456 cm",
+              "12.3 cm",
+              "12.345 cm"
+            ],
+            "correctIndex": 2,
+            "explanation": "A measurement to 0.1 cm should show one digit past the decimal point.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u3-c2-p3",
+            "prompt": "Why avoid reporting more digits than the tool can measure?",
+            "choices": [
+              "It makes the number smaller",
+              "It changes the unit",
+              "It is never a problem",
+              "It suggests more precision than the tool has"
+            ],
+            "correctIndex": 3,
+            "explanation": "Extra digits falsely claim precision the instrument does not have.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u3-c3",
+        "front": "How do you show a pattern in data?",
+        "back": "Compare averages across conditions, and look for trends as the independent variable changes.",
+        "problems": [
+          {
+            "id": "experimental-design-u3-c3-p1",
+            "prompt": "Average times at heights 10, 20 and 30 cm are 2.0 s, 2.8 s and 3.5 s. What is the pattern?",
+            "choices": [
+              "Time increases as height increases",
+              "Time decreases as height increases",
+              "Time stays the same",
+              "No pattern exists"
+            ],
+            "correctIndex": 0,
+            "explanation": "The average time rises as the height rises.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u3-c3-p2",
+            "prompt": "Averages at 10 cm and 30 cm are 2.0 s and 3.5 s. How much longer is the time at 30 cm?",
+            "choices": [
+              "75%",
+              "1.5 s",
+              "0.5 s",
+              "3.0 s"
+            ],
+            "correctIndex": 1,
+            "explanation": "3.5 s − 2.0 s = 1.5 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u3-c3-p3",
+            "prompt": "Why is a graph useful for showing a trend?",
+            "choices": [
+              "It changes the variables",
+              "It removes the averages",
+              "It makes the pattern easy to see",
+              "It hides the data"
+            ],
+            "correctIndex": 2,
+            "explanation": "Graphs make trends visible at a glance.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "experimental-design-u4",
+    "title": "Drawing conclusions",
+    "lesson": "A conclusion states what the data show about the hypothesis. It uses the evidence, mentions limits, and suggests a next test. A conclusion should not claim more than the experiment can show.",
+    "cards": [
+      {
+        "id": "experimental-design-u4-c1",
+        "front": "What should a conclusion do?",
+        "back": "Answer the question using the data, and say whether the hypothesis was supported.",
+        "problems": [
+          {
+            "id": "experimental-design-u4-c1-p1",
+            "prompt": "What is the main job of a conclusion?",
+            "choices": [
+              "To repeat every number",
+              "To invent new data",
+              "To change the question",
+              "To say what the data show about the hypothesis"
+            ],
+            "correctIndex": 3,
+            "explanation": "A conclusion explains whether the evidence supports the hypothesis.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u4-c1-p2",
+            "prompt": "Data show taller ramps gave longer times in every trial. What is the best conclusion?",
+            "choices": [
+              "The data support the hypothesis that taller ramps increase travel time",
+              "Taller ramps always increase travel time for all objects",
+              "Ramps have no effect",
+              "The experiment proves nothing"
+            ],
+            "correctIndex": 0,
+            "explanation": "The conclusion stays within the evidence from this experiment.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u4-c1-p3",
+            "prompt": "Why avoid claiming more than the experiment shows?",
+            "choices": [
+              "It removes limits",
+              "It keeps the conclusion honest and within the evidence",
+              "It makes the report longer",
+              "It proves the hypothesis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Overstatement can mislead readers about what was actually shown.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u4-c2",
+        "front": "What are limits of an experiment?",
+        "back": "Factors that restrict what can be concluded, such as a small sample, a single surface or a short time.",
+        "problems": [
+          {
+            "id": "experimental-design-u4-c2-p1",
+            "prompt": "Which is a limitation of a test with only two trials?",
+            "choices": [
+              "It removes all error",
+              "It proves the hypothesis",
+              "The data may not show a reliable pattern",
+              "The test is always perfect"
+            ],
+            "correctIndex": 2,
+            "explanation": "Two trials provide limited evidence, so the pattern may not be reliable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u4-c2-p2",
+            "prompt": "A test uses only one floor type. How does this limit the conclusion?",
+            "choices": [
+              "The result applies to all surfaces",
+              "It has no effect",
+              "It makes the data invalid forever",
+              "The result may not apply to other surfaces"
+            ],
+            "correctIndex": 3,
+            "explanation": "Results may depend on the surface, so the conclusion must state that limit.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u4-c2-p3",
+            "prompt": "A study shows 14 out of 20 trials support the hypothesis. What percent is that?",
+            "choices": [
+              "70%",
+              "14%",
+              "20%",
+              "60%"
+            ],
+            "correctIndex": 0,
+            "explanation": "14 ÷ 20 = 0.70, which is 70%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u4-c3",
+        "front": "What is a good next experiment?",
+        "back": "One that addresses a limit or tests a new question raised by the results.",
+        "problems": [
+          {
+            "id": "experimental-design-u4-c3-p1",
+            "prompt": "After showing ramp height matters on a wood floor, what is a good next test?",
+            "choices": [
+              "Delete the data",
+              "Test the same ramps on a carpet floor",
+              "Stop testing and claim victory",
+              "Change the ramp and the car at once"
+            ],
+            "correctIndex": 1,
+            "explanation": "Testing another surface checks whether the result holds more generally.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u4-c3-p2",
+            "prompt": "Why suggest a next experiment?",
+            "choices": [
+              "It removes limits",
+              "It is never useful",
+              "It shows how to build on the findings",
+              "It replaces the conclusion"
+            ],
+            "correctIndex": 2,
+            "explanation": "Next steps help build knowledge over time.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u4-c3-p3",
+            "prompt": "Which next step changes only one variable compared with the first experiment?",
+            "choices": [
+              "Change the ramp, car and surface",
+              "Stop measuring",
+              "Use a random new question",
+              "Repeat the ramp test with a different surface only"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing only one variable keeps the new test fair and easy to interpret.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

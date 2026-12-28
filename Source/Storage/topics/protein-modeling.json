@@ -1,0 +1,618 @@
+[
+  {
+    "id": "protein-modeling-u1",
+    "title": "Amino acids and proteins",
+    "lesson": "Proteins are chains of amino acids. There are 20 common amino acids, and each has a side group with its own properties. The order of amino acids in a chain is set by genes. A protein’s sequence determines how it folds and what job it can do.",
+    "cards": [
+      {
+        "id": "protein-modeling-u1-c1",
+        "front": "What is a protein built from?",
+        "back": "Chains of amino acids linked by peptide bonds.",
+        "problems": [
+          {
+            "id": "protein-modeling-u1-c1-p1",
+            "prompt": "What are proteins built from?",
+            "choices": [
+              "Amino acids",
+              "Sugar only",
+              "Fatty acids only",
+              "Salt crystals"
+            ],
+            "correctIndex": 0,
+            "explanation": "Proteins are polymers of amino acids linked together.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u1-c1-p2",
+            "prompt": "How many common amino acids are used to build proteins?",
+            "choices": [
+              "2",
+              "20",
+              "4",
+              "100"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cells commonly use 20 standard amino acids to build proteins.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u1-c1-p3",
+            "prompt": "What links one amino acid to the next?",
+            "choices": [
+              "Metal wires",
+              "Air pockets",
+              "Peptide bonds",
+              "Magnetic fields"
+            ],
+            "correctIndex": 2,
+            "explanation": "Peptide bonds join amino acids into a chain.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u1-c2",
+        "front": "What is a side group?",
+        "back": "The part of each amino acid that differs from the others. Side groups can be water-loving, water-fearing, charged or small.",
+        "problems": [
+          {
+            "id": "protein-modeling-u1-c2-p1",
+            "prompt": "What makes one amino acid different from another?",
+            "choices": [
+              "Its color",
+              "Its mass only",
+              "Its temperature",
+              "Its side group"
+            ],
+            "correctIndex": 3,
+            "explanation": "Side groups give each amino acid its own chemical properties.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u1-c2-p2",
+            "prompt": "Why can changing one amino acid change a protein?",
+            "choices": [
+              "The new side group can interact differently with its neighbors",
+              "It makes the protein heavier only",
+              "It removes all bonds",
+              "It stops the protein from being made"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different side groups attract or repel other parts of the chain, which can change the shape.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u1-c2-p3",
+            "prompt": "Which side group type is most likely to avoid water?",
+            "choices": [
+              "Gaseous",
+              "Water-fearing (hydrophobic)",
+              "Water-loving (hydrophilic) only",
+              "Charged in water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hydrophobic side groups tend to move away from water and toward other nonpolar groups.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u1-c3",
+        "front": "What is a sequence?",
+        "back": "The specific order of amino acids in a protein. Genes provide the instructions for this order.",
+        "problems": [
+          {
+            "id": "protein-modeling-u1-c3-p1",
+            "prompt": "What determines a protein’s amino acid sequence?",
+            "choices": [
+              "The color of the cell",
+              "The number of lungs",
+              "The gene’s instructions",
+              "The weather"
+            ],
+            "correctIndex": 2,
+            "explanation": "Genes contain the instructions that set the order of amino acids.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u1-c3-p2",
+            "prompt": "A protein has 150 amino acids. How many amino acids are in 3 identical copies of it?",
+            "choices": [
+              "153",
+              "50",
+              "150",
+              "450"
+            ],
+            "correctIndex": 3,
+            "explanation": "3 × 150 = 450 amino acids.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u1-c3-p3",
+            "prompt": "Two proteins have the same amino acids, but in a different order. What can you say?",
+            "choices": [
+              "They may fold differently and do different jobs",
+              "They are always identical",
+              "They have the same shape always",
+              "They cannot be proteins"
+            ],
+            "correctIndex": 0,
+            "explanation": "Order changes folding and function, so proteins with the same parts may behave differently.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "protein-modeling-u2",
+    "title": "Folding and shape",
+    "lesson": "A protein folds into a specific three-dimensional shape. Folding is driven partly by attractions among amino acids, water, and the chain itself. Hydrogen bonds, charged attractions and hydrophobic effects help hold the shape. Shape determines function, so even small changes can matter.",
+    "cards": [
+      {
+        "id": "protein-modeling-u2-c1",
+        "front": "Why does a protein fold?",
+        "back": "The chain forms attractions and avoids unfavorable contacts, which drives it into a stable shape.",
+        "problems": [
+          {
+            "id": "protein-modeling-u2-c1-p1",
+            "prompt": "What drives a protein to fold into a shape?",
+            "choices": [
+              "Gravity alone",
+              "Attractions and avoidance of unfavorable contacts",
+              "Random breaking",
+              "Light only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Attractions among amino acids and water guide the chain into a stable shape.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u2-c1-p2",
+            "prompt": "What is a protein’s shape called when it is folded correctly and working?",
+            "choices": [
+              "Magnetic shape",
+              "Empty shape",
+              "Native (functional) shape",
+              "Broken shape"
+            ],
+            "correctIndex": 2,
+            "explanation": "The functional, folded form is often called the native state.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u2-c1-p3",
+            "prompt": "Why does folding matter?",
+            "choices": [
+              "It changes the protein’s color only",
+              "It makes the protein float",
+              "It stops all reactions",
+              "Shape determines what a protein can bind to"
+            ],
+            "correctIndex": 3,
+            "explanation": "A protein’s shape lets it fit with other molecules, which is key to its job.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u2-c2",
+        "front": "What is a hydrogen bond?",
+        "back": "A weak attraction between a hydrogen atom and a nearby oxygen or nitrogen. Many hydrogen bonds together help hold a folded shape.",
+        "problems": [
+          {
+            "id": "protein-modeling-u2-c2-p1",
+            "prompt": "What is a hydrogen bond?",
+            "choices": [
+              "A weak attraction between certain atoms",
+              "A strong metal bond",
+              "A type of amino acid",
+              "A cell wall"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hydrogen bonds are weak but numerous attractions that stabilize shapes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u2-c2-p2",
+            "prompt": "Why are many weak bonds useful in a protein?",
+            "choices": [
+              "They turn the protein into gas",
+              "Together they hold the shape strongly but can still change",
+              "They make the protein rigid forever",
+              "They stop all motion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many weak bonds combine to create a stable yet flexible structure.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u2-c2-p3",
+            "prompt": "Heat can break hydrogen bonds. What might heat do to a protein?",
+            "choices": [
+              "Turn it into salt",
+              "Make it lighter",
+              "Unfold it",
+              "Make it stronger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Breaking the bonds can unfold the protein, which often stops it from working.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u2-c3",
+        "front": "What is denaturation?",
+        "back": "Unfolding of a protein’s shape so it no longer works properly. Heat, acid and some chemicals can cause it.",
+        "problems": [
+          {
+            "id": "protein-modeling-u2-c3-p1",
+            "prompt": "What is denaturation?",
+            "choices": [
+              "Making a protein heavier",
+              "Adding a new amino acid",
+              "Turning a protein into sugar",
+              "Unfolding a protein’s shape"
+            ],
+            "correctIndex": 3,
+            "explanation": "Denaturation changes the shape and often destroys the protein’s function.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u2-c3-p2",
+            "prompt": "Which factor can denature proteins?",
+            "choices": [
+              "High heat",
+              "A gentle breeze",
+              "Cool water",
+              "Dim light"
+            ],
+            "correctIndex": 0,
+            "explanation": "High heat can break the bonds that hold a protein’s shape.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u2-c3-p3",
+            "prompt": "Egg white turns white when cooked. What change does this show?",
+            "choices": [
+              "Fermentation",
+              "Denaturation of proteins",
+              "Melting of ice",
+              "Dissolving of salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heat denatures egg proteins, which unfold and clump together, making the egg white solid.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "protein-modeling-u3",
+    "title": "Models and visualization",
+    "lesson": "Scientists use models to picture protein shapes. Physical models, drawings and computer graphics help show how a chain folds. Models simplify real molecules, so they must be checked against data and used with care.",
+    "cards": [
+      {
+        "id": "protein-modeling-u3-c1",
+        "front": "Why do scientists use models?",
+        "back": "Models make invisible molecules easier to understand and test.",
+        "problems": [
+          {
+            "id": "protein-modeling-u3-c1-p1",
+            "prompt": "What is the main purpose of a molecular model?",
+            "choices": [
+              "To make the protein heavier",
+              "To destroy the molecule",
+              "To help visualize and test ideas about structure",
+              "To replace the protein completely"
+            ],
+            "correctIndex": 2,
+            "explanation": "Models help us see and test how molecules are arranged.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u3-c1-p2",
+            "prompt": "Why should models be checked against data?",
+            "choices": [
+              "Models are always perfect",
+              "Data are not needed",
+              "Models change the data",
+              "Models simplify reality and can be wrong"
+            ],
+            "correctIndex": 3,
+            "explanation": "A model is a simplification, so experiments are needed to confirm or correct it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u3-c1-p3",
+            "prompt": "Which type of model is a sketch of a protein’s chain on paper?",
+            "choices": [
+              "A drawing model",
+              "A live animal",
+              "A rock sample",
+              "A weather map"
+            ],
+            "correctIndex": 0,
+            "explanation": "Drawings are a simple type of model that show structure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u3-c2",
+        "front": "How can a model show a protein’s parts?",
+        "back": "Different colors or shapes can show charged, water-loving, water-fearing or important amino acids.",
+        "problems": [
+          {
+            "id": "protein-modeling-u3-c2-p1",
+            "prompt": "Why might a model color charged amino acids differently?",
+            "choices": [
+              "To remove the protein",
+              "To show which parts can attract or repel",
+              "To make the model prettier only",
+              "To change the sequence"
+            ],
+            "correctIndex": 1,
+            "explanation": "Color coding helps show which regions interact with water or other parts.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u3-c2-p2",
+            "prompt": "A model shows 12 charged amino acids out of 60. What percent are charged?",
+            "choices": [
+              "5%",
+              "60%",
+              "20%",
+              "12%"
+            ],
+            "correctIndex": 2,
+            "explanation": "12 ÷ 60 = 0.20, which is 20%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u3-c2-p3",
+            "prompt": "Why is a scale label important on a protein model?",
+            "choices": [
+              "It makes the model colder",
+              "It changes the molecule’s charge",
+              "It is only for decoration",
+              "It tells the size of the model compared with the real molecule"
+            ],
+            "correctIndex": 3,
+            "explanation": "Scale helps viewers judge distances and sizes correctly.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u3-c3",
+        "front": "What are the limits of models?",
+        "back": "Models can hide motion, cannot show every detail, and depend on assumptions.",
+        "problems": [
+          {
+            "id": "protein-modeling-u3-c3-p1",
+            "prompt": "What is a limit of a static protein model?",
+            "choices": [
+              "It may not show how the protein moves",
+              "It always shows every atom",
+              "It changes the protein’s sequence",
+              "It replaces experiments"
+            ],
+            "correctIndex": 0,
+            "explanation": "Proteins move and change shape, which a single picture may not show.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u3-c3-p2",
+            "prompt": "Why should scientists state assumptions in a model?",
+            "choices": [
+              "So the model never changes",
+              "So others can judge what the model can and cannot show",
+              "So the model looks more complex",
+              "So the model is hidden"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stated assumptions help readers interpret the model’s results correctly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u3-c3-p3",
+            "prompt": "A model predicts a protein folds into a shape with 3 helices. An experiment shows 2 helices. What should you do?",
+            "choices": [
+              "Claim the experiment is wrong without checking",
+              "Delete the model and forget about data",
+              "Revise the model using the new data",
+              "Ignore the experiment"
+            ],
+            "correctIndex": 2,
+            "explanation": "Good science updates models when new data disagree with predictions.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "protein-modeling-u4",
+    "title": "Proteins in daily life",
+    "lesson": "Proteins do many jobs. Enzymes speed up reactions, antibodies help fight germs, and structural proteins such as collagen support tissues. Understanding how a protein’s shape supports its job helps scientists design medicines, foods and materials.",
+    "cards": [
+      {
+        "id": "protein-modeling-u4-c1",
+        "front": "What is an enzyme?",
+        "back": "A protein that speeds up a chemical reaction without being used up.",
+        "problems": [
+          {
+            "id": "protein-modeling-u4-c1-p1",
+            "prompt": "What is the job of an enzyme?",
+            "choices": [
+              "To store water",
+              "To build bones",
+              "To cool the blood",
+              "To speed up a chemical reaction"
+            ],
+            "correctIndex": 3,
+            "explanation": "Enzymes are catalysts made of protein.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u4-c1-p2",
+            "prompt": "An enzyme’s active site must fit a molecule like a key in a lock. What is this model called?",
+            "choices": [
+              "Lock and key model",
+              "Wave model",
+              "Gas model",
+              "Circuit model"
+            ],
+            "correctIndex": 0,
+            "explanation": "The lock and key model describes how an enzyme’s shape matches its target.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u4-c1-p3",
+            "prompt": "Why do enzymes work best at certain temperatures?",
+            "choices": [
+              "They never change",
+              "Extreme heat can denature them",
+              "They only work in the dark",
+              "They prefer total cold"
+            ],
+            "correctIndex": 1,
+            "explanation": "Very high temperatures can unfold the enzyme and stop its activity.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u4-c2",
+        "front": "What is collagen?",
+        "back": "A structural protein that gives strength to skin, tendons and bones.",
+        "problems": [
+          {
+            "id": "protein-modeling-u4-c2-p1",
+            "prompt": "Which protein gives strength to skin and tendons?",
+            "choices": [
+              "Hemoglobin only",
+              "Chlorophyll",
+              "Collagen",
+              "Amylase"
+            ],
+            "correctIndex": 2,
+            "explanation": "Collagen is a structural protein that strengthens connective tissues.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u4-c2-p2",
+            "prompt": "Why is collagen useful for structure?",
+            "choices": [
+              "It dissolves in water easily",
+              "It glows in the dark",
+              "It is a gas",
+              "Its fibers are strong and resist pulling"
+            ],
+            "correctIndex": 3,
+            "explanation": "Collagen fibers form strong cables that resist stretching.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u4-c2-p3",
+            "prompt": "Gelatin is made from collagen. Why does it set into a gel when cooled?",
+            "choices": [
+              "Protein chains link and trap water",
+              "It turns into metal",
+              "It freezes into salt",
+              "It removes all water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Protein chains link together as they cool, trapping water and forming a gel.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u4-c3",
+        "front": "What is an antibody?",
+        "back": "A protein made by the immune system that binds to a specific target, such as a germ.",
+        "problems": [
+          {
+            "id": "protein-modeling-u4-c3-p1",
+            "prompt": "What does an antibody do?",
+            "choices": [
+              "Builds cell walls only",
+              "Binds to a specific target such as a germ",
+              "Makes sugar",
+              "Stores oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Antibodies bind to specific targets to help the immune system fight infection.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u4-c3-p2",
+            "prompt": "Why is an antibody’s shape important?",
+            "choices": [
+              "It must be as large as possible",
+              "It must be a gas",
+              "It must fit its target precisely",
+              "It must match the color of the target"
+            ],
+            "correctIndex": 2,
+            "explanation": "Precise shape allows an antibody to bind its specific target.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u4-c3-p3",
+            "prompt": "A lab test shows an antibody binds 80 of 100 targets in one trial. What percent bound?",
+            "choices": [
+              "20%",
+              "8%",
+              "100%",
+              "80%"
+            ],
+            "correctIndex": 3,
+            "explanation": "80 ÷ 100 = 0.80, which is 80%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

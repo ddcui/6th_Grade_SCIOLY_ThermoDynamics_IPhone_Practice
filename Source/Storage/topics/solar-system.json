@@ -1,0 +1,618 @@
+[
+  {
+    "id": "solar-system-u1",
+    "title": "The Sun and planets",
+    "lesson": "The solar system has one star, the Sun, eight planets, and many moons, asteroids and comets. Gravity holds the planets in orbit. Inner planets are small and rocky, and outer planets are large and made mostly of gas and ice. Planets farther from the Sun take longer to orbit it.",
+    "cards": [
+      {
+        "id": "solar-system-u1-c1",
+        "front": "Which planets are rocky?",
+        "back": "Mercury, Venus, Earth and Mars, the four inner planets.",
+        "problems": [
+          {
+            "id": "solar-system-u1-c1-p1",
+            "prompt": "Which planet is an inner, rocky planet?",
+            "choices": [
+              "Mars",
+              "Jupiter",
+              "Saturn",
+              "Neptune"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mars is an inner rocky planet. The others listed are gas or ice giants.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p2",
+            "prompt": "How many planets are in the solar system?",
+            "choices": [
+              "Seven",
+              "Eight",
+              "Nine",
+              "Ten"
+            ],
+            "correctIndex": 1,
+            "explanation": "There are eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p3",
+            "prompt": "Which planet is closest to the Sun?",
+            "choices": [
+              "Earth",
+              "Mars",
+              "Mercury",
+              "Venus"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mercury is the closest planet to the Sun.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u1-c2",
+        "front": "What are gas giants?",
+        "back": "Jupiter and Saturn are mostly hydrogen and helium. Uranus and Neptune are called ice giants because they contain more water, ammonia and methane ices.",
+        "problems": [
+          {
+            "id": "solar-system-u1-c2-p1",
+            "prompt": "Which planet is the largest in the solar system?",
+            "choices": [
+              "Saturn",
+              "Earth",
+              "Neptune",
+              "Jupiter"
+            ],
+            "correctIndex": 3,
+            "explanation": "Jupiter is the largest planet.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p2",
+            "prompt": "What is Saturn best known for?",
+            "choices": [
+              "Its prominent ring system",
+              "Having no moons",
+              "Being rocky and small",
+              "Being the closest planet to the Sun"
+            ],
+            "correctIndex": 0,
+            "explanation": "Saturn’s bright rings are its most famous feature.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p3",
+            "prompt": "Why are Uranus and Neptune called ice giants?",
+            "choices": [
+              "They have no atmosphere",
+              "They contain more water, ammonia and methane ices than Jupiter and Saturn",
+              "They are made of solid ice only",
+              "They are colder than the Moon"
+            ],
+            "correctIndex": 1,
+            "explanation": "Their interiors are rich in icy materials, which is why they are called ice giants.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u1-c3",
+        "front": "What is the asteroid belt?",
+        "back": "A region between Mars and Jupiter containing many rocky objects, called asteroids.",
+        "problems": [
+          {
+            "id": "solar-system-u1-c3-p1",
+            "prompt": "Where is the main asteroid belt located?",
+            "choices": [
+              "Between Earth and the Moon",
+              "Inside Mercury’s orbit",
+              "Between Mars and Jupiter",
+              "Beyond Neptune"
+            ],
+            "correctIndex": 2,
+            "explanation": "The main asteroid belt lies between Mars and Jupiter.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p2",
+            "prompt": "What are asteroids made of?",
+            "choices": [
+              "Mostly gas",
+              "Liquid water",
+              "Living cells",
+              "Rock and metal"
+            ],
+            "correctIndex": 3,
+            "explanation": "Asteroids are rocky and metallic leftovers from the early solar system.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p3",
+            "prompt": "Why did the asteroid belt not form a single planet?",
+            "choices": [
+              "Jupiter’s gravity disturbed the material",
+              "There was no material there",
+              "The Sun blew it away",
+              "The Moon pulled it apart"
+            ],
+            "correctIndex": 0,
+            "explanation": "Jupiter’s gravity stirred up the material and kept it from clumping into a planet.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solar-system-u2",
+    "title": "Orbits and gravity",
+    "lesson": "Planets move in ellipses around the Sun, with the Sun at one focus. Gravity pulls planets toward the Sun, and their sideways motion keeps them orbiting. Kepler’s third law says the square of a planet’s orbital period grows with the cube of its average distance from the Sun.",
+    "cards": [
+      {
+        "id": "solar-system-u2-c1",
+        "front": "What keeps planets in orbit?",
+        "back": "The Sun’s gravity pulls each planet inward, and its sideways speed keeps it moving around the Sun.",
+        "problems": [
+          {
+            "id": "solar-system-u2-c1-p1",
+            "prompt": "What force keeps planets orbiting the Sun?",
+            "choices": [
+              "Sound",
+              "Gravity",
+              "Friction",
+              "Magnetism only"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Sun’s gravity pulls the planets toward it, which keeps them in orbit.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p2",
+            "prompt": "If a planet suddenly lost its sideways speed, what would most likely happen?",
+            "choices": [
+              "It would stop being a planet only",
+              "Nothing would change",
+              "It would fall toward the Sun",
+              "It would fly off in a circle"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without sideways speed, gravity pulls the planet inward toward the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p3",
+            "prompt": "What keeps the Moon moving around Earth?",
+            "choices": [
+              "The Sun’s heat only",
+              "Wind in space",
+              "Magnetic tides only",
+              "Earth’s gravity and the Moon’s sideways motion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Earth’s gravity pulls the Moon, and the Moon’s sideways motion keeps it orbiting.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u2-c2",
+        "front": "What is an orbital period?",
+        "back": "The time a planet takes to complete one full orbit around the Sun. Earth’s orbital period is one year.",
+        "problems": [
+          {
+            "id": "solar-system-u2-c2-p1",
+            "prompt": "What is an orbital period?",
+            "choices": [
+              "Time for one full orbit",
+              "Time for one day on the planet",
+              "Size of the planet",
+              "Distance from Earth"
+            ],
+            "correctIndex": 0,
+            "explanation": "The orbital period is the time needed for a planet to go around the Sun once.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p2",
+            "prompt": "Which planet has the shortest orbital period?",
+            "choices": [
+              "Saturn",
+              "Mercury",
+              "Neptune",
+              "Jupiter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mercury is closest to the Sun, so it has the shortest year, about 88 Earth days.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p3",
+            "prompt": "Why does a planet far from the Sun have a longer year?",
+            "choices": [
+              "It has no gravity",
+              "It is hotter",
+              "It travels a longer path and moves more slowly",
+              "It moves faster on a shorter path"
+            ],
+            "correctIndex": 2,
+            "explanation": "A larger orbit is longer and slower on average, so each orbit takes longer.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u2-c3",
+        "front": "What does Kepler’s third law say?",
+        "back": "T² is proportional to a³, where T is the orbital period in years and a is the average distance in astronomical units.",
+        "problems": [
+          {
+            "id": "solar-system-u2-c3-p1",
+            "prompt": "A planet is 9 AU from the Sun. Using Kepler’s third law, how many Earth years does it take to orbit?",
+            "choices": [
+              "81 years",
+              "3 years",
+              "9 years",
+              "27 years"
+            ],
+            "correctIndex": 3,
+            "explanation": "T² = 9³ = 729, so T = √729 = 27 years.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p2",
+            "prompt": "Earth is 1 AU and takes 1 year. Another planet takes 8 years. About how far is it from the Sun in AU?",
+            "choices": [
+              "4 AU",
+              "8 AU",
+              "64 AU",
+              "2 AU"
+            ],
+            "correctIndex": 0,
+            "explanation": "T² = 64 means a³ = 64, so a = 4 AU.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p3",
+            "prompt": "Which planet has the longest orbital period?",
+            "choices": [
+              "Mercury",
+              "Neptune",
+              "Mars",
+              "Venus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Neptune is the farthest of the eight planets, so it has the longest year.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solar-system-u3",
+    "title": "Moons and comets",
+    "lesson": "Moons orbit planets, and most formed with their planets or were captured by gravity. Comets are icy bodies that release gas and dust when they approach the Sun, forming tails. Asteroids and comets are small leftovers from the formation of the solar system.",
+    "cards": [
+      {
+        "id": "solar-system-u3-c1",
+        "front": "What is a moon?",
+        "back": "A natural object that orbits a planet. Earth has one large moon.",
+        "problems": [
+          {
+            "id": "solar-system-u3-c1-p1",
+            "prompt": "How many large natural moons does Earth have?",
+            "choices": [
+              "None",
+              "Eight",
+              "One",
+              "Two"
+            ],
+            "correctIndex": 2,
+            "explanation": "Earth has one large natural moon.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p2",
+            "prompt": "What is a moon?",
+            "choices": [
+              "A star that has cooled",
+              "A comet’s tail",
+              "A satellite that never moves",
+              "A natural object orbiting a planet"
+            ],
+            "correctIndex": 3,
+            "explanation": "A moon is a natural body that orbits a planet.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p3",
+            "prompt": "Which planet has many moons, including Ganymede and Europa?",
+            "choices": [
+              "Jupiter",
+              "Mercury",
+              "Venus",
+              "Mars only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ganymede and Europa are moons of Jupiter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u3-c2",
+        "front": "What is a comet?",
+        "back": "An icy body that develops a glowing coma and tail when it gets close to the Sun and heats up.",
+        "problems": [
+          {
+            "id": "solar-system-u3-c2-p1",
+            "prompt": "What usually forms a comet’s tail?",
+            "choices": [
+              "Dry sand",
+              "Gas and dust pushed away from the Sun",
+              "Solid rock falling in",
+              "Liquid lava"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sunlight and solar wind push gas and dust from the comet away from the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p2",
+            "prompt": "What are comets mostly made of?",
+            "choices": [
+              "Hot gas only",
+              "Liquid water",
+              "Ice, dust and rock",
+              "Pure gold"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comets are mixtures of ice, dust and rocky material.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p3",
+            "prompt": "Why do comets become brighter near the Sun?",
+            "choices": [
+              "The Sun turns them into planets",
+              "They are farther from the Sun",
+              "Their ice freezes harder",
+              "Sunlight heats the ice, releasing gas and dust"
+            ],
+            "correctIndex": 3,
+            "explanation": "Heating causes ice to turn to gas, which releases dust and makes the comet glow.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u3-c3",
+        "front": "How did moons form?",
+        "back": "Many formed from the same disk of material as their planets. Others were captured by a planet’s gravity.",
+        "problems": [
+          {
+            "id": "solar-system-u3-c3-p1",
+            "prompt": "Which is one way a moon can form?",
+            "choices": [
+              "From the same disk of material as its planet",
+              "By melting into the Sun",
+              "By freezing into a star",
+              "From gas that has no mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Many moons formed in the disk of material that also made their planet.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p2",
+            "prompt": "What is a captured moon?",
+            "choices": [
+              "A star that orbits Earth",
+              "An object pulled into orbit by a planet’s gravity",
+              "A moon made of ice that melts",
+              "A satellite made by people"
+            ],
+            "correctIndex": 1,
+            "explanation": "A captured moon was once an independent object that gravity pulled into orbit.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p3",
+            "prompt": "A moon takes 28 days to orbit its planet. About how many orbits does it complete in 84 days?",
+            "choices": [
+              "28",
+              "2",
+              "3",
+              "4"
+            ],
+            "correctIndex": 2,
+            "explanation": "84 ÷ 28 = 3 orbits.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solar-system-u4",
+    "title": "Exploring the solar system",
+    "lesson": "Spacecraft explore the solar system with cameras, spectrometers and other sensors. Missions are planned around launch windows and the travel times of planets. Scientists compare data across missions to learn how planets formed and whether they could support life.",
+    "cards": [
+      {
+        "id": "solar-system-u4-c1",
+        "front": "What is a launch window?",
+        "back": "A period when a planet is in the best position for a spacecraft to reach it efficiently.",
+        "problems": [
+          {
+            "id": "solar-system-u4-c1-p1",
+            "prompt": "What is a launch window?",
+            "choices": [
+              "A window in a spacecraft",
+              "A type of telescope",
+              "A planet’s orbit",
+              "A time when a mission can reach its target efficiently"
+            ],
+            "correctIndex": 3,
+            "explanation": "Launch windows are times when the planets are aligned for an efficient trip.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p2",
+            "prompt": "Why are launch windows needed?",
+            "choices": [
+              "Planets move, so the best time to travel changes",
+              "Spacecraft only fly at night",
+              "Rockets need to be cold",
+              "Gravity turns off"
+            ],
+            "correctIndex": 0,
+            "explanation": "Because planets move, the most efficient route occurs only at certain times.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p3",
+            "prompt": "Which instrument can identify the chemicals in a planet’s atmosphere?",
+            "choices": [
+              "A clock",
+              "A spectrometer",
+              "A ruler",
+              "A scale"
+            ],
+            "correctIndex": 1,
+            "explanation": "Spectrometers split light into its wavelengths, which reveals chemical fingerprints.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u4-c2",
+        "front": "What is a rover?",
+        "back": "A robotic vehicle that moves across a planet’s surface to study rocks, soil and the atmosphere.",
+        "problems": [
+          {
+            "id": "solar-system-u4-c2-p1",
+            "prompt": "What is a rover?",
+            "choices": [
+              "A rocket engine",
+              "A type of comet",
+              "A robotic vehicle that moves on a planet’s surface",
+              "A satellite in orbit"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rovers drive across surfaces to examine rocks and soil.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p2",
+            "prompt": "Why is a rover useful compared with an orbiter?",
+            "choices": [
+              "It can see the entire planet at once",
+              "It does not need power",
+              "It can float on gas planets",
+              "It can examine rocks and soil up close"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rovers take samples and close-up images from the surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p3",
+            "prompt": "A rover travels 45 meters each day. How far does it go in 6 days?",
+            "choices": [
+              "270 m",
+              "51 m",
+              "90 m",
+              "225 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "45 m × 6 = 270 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u4-c3",
+        "front": "Why do scientists study other planets?",
+        "back": "To understand how planets form and change, compare them with Earth, and search for conditions that support life.",
+        "problems": [
+          {
+            "id": "solar-system-u4-c3-p1",
+            "prompt": "Why do scientists compare Earth with other planets?",
+            "choices": [
+              "To find the Moon’s color only",
+              "To learn how planets form and change",
+              "To make Earth bigger",
+              "To stop planets from moving"
+            ],
+            "correctIndex": 1,
+            "explanation": "Comparing planets reveals what drives weather, geology and climate.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p2",
+            "prompt": "Which condition is especially important when searching for life?",
+            "choices": [
+              "Bright lights",
+              "Large numbers of comets",
+              "Liquid water",
+              "A strong magnet only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Liquid water is a key requirement for life as we know it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p3",
+            "prompt": "Why might data from several missions be better than one?",
+            "choices": [
+              "One mission always gives wrong data",
+              "Several missions make planets move",
+              "Missions cancel each other",
+              "Different missions can check each other’s results"
+            ],
+            "correctIndex": 3,
+            "explanation": "Combining independent data sources makes conclusions more reliable.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

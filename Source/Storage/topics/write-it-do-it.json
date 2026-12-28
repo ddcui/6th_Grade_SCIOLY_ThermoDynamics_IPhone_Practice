@@ -1,0 +1,618 @@
+[
+  {
+    "id": "write-it-do-it-u1",
+    "title": "Precise instructions",
+    "lesson": "Clear instructions help another person do exactly what you intend. Precise instructions name a starting point, a direction and a distance. Vague words such as near or over there leave too much room for guessing. In Write It Do It, a partner follows only the written words, so precision decides success.",
+    "cards": [
+      {
+        "id": "write-it-do-it-u1-c1",
+        "front": "What makes an instruction precise?",
+        "back": "It names a clear reference, direction and distance, so the action has only one reasonable meaning.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u1-c1-p1",
+            "prompt": "Which instruction is most precise?",
+            "choices": [
+              "Place the block 2 cm to the right of the cup",
+              "Put the block near the cup",
+              "Put it somewhere by the cup",
+              "Set it down over there"
+            ],
+            "correctIndex": 0,
+            "explanation": "It gives a direction and distance from a reference point.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u1-c1-p2",
+            "prompt": "Why is near a vague word?",
+            "choices": [
+              "It is a unit of length",
+              "It has no exact distance",
+              "It means exactly 1 meter",
+              "It names a direction"
+            ],
+            "correctIndex": 1,
+            "explanation": "Near does not say how close, so different people may act differently.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u1-c1-p3",
+            "prompt": "What should a precise instruction always include?",
+            "choices": [
+              "A song",
+              "A joke",
+              "A reference point",
+              "A favorite color"
+            ],
+            "correctIndex": 2,
+            "explanation": "A reference point gives the action a fixed place to start from.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u1-c2",
+        "front": "What is a reference direction?",
+        "back": "A direction defined from a fixed point, such as the front of an object or the edge of a table.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u1-c2-p1",
+            "prompt": "Which phrase gives a clear reference direction?",
+            "choices": [
+              "Turn it around",
+              "Move it a bit",
+              "Put it somewhere",
+              "Face the handle toward you"
+            ],
+            "correctIndex": 3,
+            "explanation": "Facing the handle toward you gives a specific orientation.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u1-c2-p2",
+            "prompt": "Why is facing the handle toward you better than turn it around?",
+            "choices": [
+              "It defines the final orientation exactly",
+              "It makes the object bigger",
+              "It removes the need for a reference",
+              "It changes the material"
+            ],
+            "correctIndex": 0,
+            "explanation": "A defined final orientation leaves no room for guessing.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u1-c2-p3",
+            "prompt": "Which is a fixed reference point in a room?",
+            "choices": [
+              "The weather",
+              "The edge of the table",
+              "A cloud outside",
+              "Someone’s mood"
+            ],
+            "correctIndex": 1,
+            "explanation": "The table edge stays in place and can serve as a reference.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u1-c3",
+        "front": "Why avoid pronouns like it or there?",
+        "back": "They can refer to more than one thing, which causes confusion. Name the object and place clearly.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u1-c3-p1",
+            "prompt": "Which instruction avoids confusion?",
+            "choices": [
+              "Move that one",
+              "Set this down",
+              "Put the red block on the blue mat",
+              "Put it there"
+            ],
+            "correctIndex": 2,
+            "explanation": "Naming the object and the place removes any doubt about what to do.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u1-c3-p2",
+            "prompt": "If two blocks are on the table, why is the instruction move the block unclear?",
+            "choices": [
+              "It names no color",
+              "It has no units",
+              "It is too long",
+              "It does not say which block"
+            ],
+            "correctIndex": 3,
+            "explanation": "Without a name or position, the listener cannot tell which block to move.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u1-c3-p3",
+            "prompt": "How could you make Put the block next to the cup more precise?",
+            "choices": [
+              "Place the block 2 cm to the right of the cup",
+              "Place the block somewhere",
+              "Place the block quickly",
+              "Place the block in a bag"
+            ],
+            "correctIndex": 0,
+            "explanation": "Adding a direction and a distance gives a precise location.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "write-it-do-it-u2",
+    "title": "Measuring with units",
+    "lesson": "Distances and sizes in instructions should use units. A centimeter is about the width of a fingernail. A meter is a little longer than a big step. Converting between units, such as 100 cm to 1 m, keeps instructions consistent across a team.",
+    "cards": [
+      {
+        "id": "write-it-do-it-u2-c1",
+        "front": "What is the best unit for a small distance in an instruction?",
+        "back": "Centimeters or millimeters, depending on the size of the object.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u2-c1-p1",
+            "prompt": "Which unit is best for the distance between two pencils?",
+            "choices": [
+              "Seconds",
+              "Centimeters",
+              "Kilometers",
+              "Tons"
+            ],
+            "correctIndex": 1,
+            "explanation": "Centimeters suit small distances like pencils.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u2-c1-p2",
+            "prompt": "How many millimeters are in 2 cm?",
+            "choices": [
+              "200 mm",
+              "0.2 mm",
+              "20 mm",
+              "2 mm"
+            ],
+            "correctIndex": 2,
+            "explanation": "1 cm = 10 mm, so 2 cm = 20 mm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u2-c1-p3",
+            "prompt": "How many centimeters are in 1.5 m?",
+            "choices": [
+              "15 cm",
+              "1,500 cm",
+              "0.15 cm",
+              "150 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "1 m = 100 cm, so 1.5 m = 150 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u2-c2",
+        "front": "Why include a unit with every number?",
+        "back": "A number without a unit can mean different things. 5 could be 5 cm, 5 m or 5 minutes.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u2-c2-p1",
+            "prompt": "Which instruction is clearest?",
+            "choices": [
+              "Move the cup 5 cm",
+              "Move the cup 5",
+              "Move the cup five",
+              "Move the cup far"
+            ],
+            "correctIndex": 0,
+            "explanation": "The number and unit together make the distance clear.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u2-c2-p2",
+            "prompt": "Why is the number 5 alone risky in an instruction?",
+            "choices": [
+              "It has no meaning",
+              "It could mean 5 cm, 5 m or something else",
+              "It is too small",
+              "It is always wrong"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without a unit, the listener must guess the size.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u2-c2-p3",
+            "prompt": "Move a cup 30 cm to the left and then 0.2 m to the right. How far from its start is it, in cm, if it ends to the right?",
+            "choices": [
+              "50 cm right",
+              "230 cm right",
+              "10 cm right",
+              "10 cm left"
+            ],
+            "correctIndex": 2,
+            "explanation": "0.2 m = 20 cm. 20 cm right − 30 cm left = 10 cm right.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u2-c3",
+        "front": "How do you check an instruction?",
+        "back": "Read it aloud as if you were the listener, and see whether you need to guess anything.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u2-c3-p1",
+            "prompt": "What is a good way to test an instruction?",
+            "choices": [
+              "Read it silently only",
+              "Add more adjectives",
+              "Shorten it to one word",
+              "Have someone follow it without help"
+            ],
+            "correctIndex": 3,
+            "explanation": "Testing with a real listener shows where instructions are unclear.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u2-c3-p2",
+            "prompt": "If a listener asks where the cup should be, what does that show?",
+            "choices": [
+              "The instruction needs a clearer reference",
+              "The listener is wrong",
+              "The cup is missing",
+              "The instruction is perfect"
+            ],
+            "correctIndex": 0,
+            "explanation": "A question about location shows the instruction lacks a clear reference.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u2-c3-p3",
+            "prompt": "If 4 out of 5 test listeners placed the block correctly, what percent succeeded?",
+            "choices": [
+              "100%",
+              "80%",
+              "40%",
+              "20%"
+            ],
+            "correctIndex": 1,
+            "explanation": "4 ÷ 5 = 0.80, which is 80%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "write-it-do-it-u3",
+    "title": "Sequencing steps",
+    "lesson": "Instructions often have several steps. Numbering the steps and putting them in order helps the listener follow along. Each step should be complete, and the order should match the way the task will be done.",
+    "cards": [
+      {
+        "id": "write-it-do-it-u3-c1",
+        "front": "Why number the steps?",
+        "back": "Numbers make the order clear and let the listener track progress.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u3-c1-p1",
+            "prompt": "What is a benefit of numbering steps?",
+            "choices": [
+              "It removes the need for units",
+              "It changes the task",
+              "The listener can follow the order",
+              "It makes the steps longer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Numbering shows the sequence clearly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u3-c1-p2",
+            "prompt": "Which is the correct order to place a block and then cover it?",
+            "choices": [
+              "Cover it, then place the block",
+              "They happen at once",
+              "Neither is needed",
+              "Place the block, then cover it"
+            ],
+            "correctIndex": 3,
+            "explanation": "A block must be placed before it can be covered.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u3-c1-p3",
+            "prompt": "Which step comes last in a 4-step task?",
+            "choices": [
+              "Step 4",
+              "Step 1",
+              "Step 2",
+              "Step 3"
+            ],
+            "correctIndex": 0,
+            "explanation": "The final number is the last step.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u3-c2",
+        "front": "What makes a step complete?",
+        "back": "It includes the action, the object, the reference and any measurement.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u3-c2-p1",
+            "prompt": "Which step is complete?",
+            "choices": [
+              "Go over there",
+              "Slide the cup 5 cm toward the edge of the table",
+              "Slide the cup",
+              "Move it"
+            ],
+            "correctIndex": 1,
+            "explanation": "It names the object, the action, the distance and the reference.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u3-c2-p2",
+            "prompt": "Why is Slide the cup incomplete?",
+            "choices": [
+              "It has too many words",
+              "It uses a verb",
+              "It has no distance or reference",
+              "It is too short"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without a distance or reference, the listener cannot finish the step precisely.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u3-c2-p3",
+            "prompt": "A step says place the cup 4 cm from the edge. What is the reference?",
+            "choices": [
+              "The cup",
+              "The number 4",
+              "The cm unit",
+              "The edge"
+            ],
+            "correctIndex": 3,
+            "explanation": "The reference is the edge, from which the 4 cm distance is measured.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u3-c3",
+        "front": "Why check the order of steps?",
+        "back": "A step out of order can make later steps impossible or unsafe.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u3-c3-p1",
+            "prompt": "What can go wrong if step 3 is given before step 1?",
+            "choices": [
+              "The listener may not have the materials ready",
+              "The task becomes longer",
+              "The units change",
+              "Nothing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Out-of-order steps can leave the listener without needed items or positions.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u3-c3-p2",
+            "prompt": "A recipe has 6 steps. If the listener completes steps 1, 2 and 3, how many remain?",
+            "choices": [
+              "4",
+              "3",
+              "6",
+              "2"
+            ],
+            "correctIndex": 1,
+            "explanation": "6 − 3 = 3 steps remain.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u3-c3-p3",
+            "prompt": "Why test a sequence with a real partner?",
+            "choices": [
+              "To remove the need for numbers",
+              "To avoid measuring",
+              "To find steps that are out of order or unclear",
+              "To make the steps shorter"
+            ],
+            "correctIndex": 2,
+            "explanation": "A real test reveals sequence problems that writing alone may miss.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "write-it-do-it-u4",
+    "title": "Communicating results",
+    "lesson": "Scientists and engineers must communicate clearly. A good description states what was done, what was measured and what happened. Precise language helps others repeat the work and understand the results.",
+    "cards": [
+      {
+        "id": "write-it-do-it-u4-c1",
+        "front": "What should a procedure include?",
+        "back": "The materials, the steps in order, the measurements with units, and any safety notes.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u4-c1-p1",
+            "prompt": "Which part of a procedure lists what is needed?",
+            "choices": [
+              "Conclusion",
+              "Title only",
+              "Appendix",
+              "Materials"
+            ],
+            "correctIndex": 3,
+            "explanation": "A materials list tells others what they need before starting.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u4-c1-p2",
+            "prompt": "Why include safety notes?",
+            "choices": [
+              "To protect the people doing the work",
+              "To make the procedure longer",
+              "To change the results",
+              "To hide the steps"
+            ],
+            "correctIndex": 0,
+            "explanation": "Safety notes warn of hazards and how to avoid them.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u4-c1-p3",
+            "prompt": "What is the main reason to write a procedure?",
+            "choices": [
+              "So nobody needs data",
+              "So someone else can repeat the work",
+              "So the work is hidden",
+              "So the results change"
+            ],
+            "correctIndex": 1,
+            "explanation": "A clear procedure allows others to repeat and check the work.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u4-c2",
+        "front": "How do you describe a result?",
+        "back": "State the measurement, the units and what changed compared with the expected result.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u4-c2-p1",
+            "prompt": "Which description of a result is the clearest?",
+            "choices": [
+              "The block did something",
+              "It was good",
+              "The block moved 12 cm to the right",
+              "The block moved far"
+            ],
+            "correctIndex": 2,
+            "explanation": "It gives a measurement, a unit and a direction.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u4-c2-p2",
+            "prompt": "The planned distance was 10 cm and the block moved 12 cm. How much farther did it move?",
+            "choices": [
+              "12 cm",
+              "22 cm",
+              "20%",
+              "2 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "12 cm − 10 cm = 2 cm farther.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u4-c2-p3",
+            "prompt": "What percent farther than planned did the block move?",
+            "choices": [
+              "20%",
+              "2%",
+              "10%",
+              "12%"
+            ],
+            "correctIndex": 0,
+            "explanation": "2 cm ÷ 10 cm = 0.20, which is 20%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u4-c3",
+        "front": "Why use precise words in a report?",
+        "back": "Precise words prevent misunderstanding and help others judge the work fairly.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u4-c3-p1",
+            "prompt": "Which word is more precise than good?",
+            "choices": [
+              "Fine",
+              "Accurate to within 1 mm",
+              "Nice",
+              "Okay"
+            ],
+            "correctIndex": 1,
+            "explanation": "A measured accuracy gives a specific, checkable claim.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u4-c3-p2",
+            "prompt": "Why is it better to say the cup moved 3.5 cm than the cup moved a bit?",
+            "choices": [
+              "It hides the data",
+              "It is never better",
+              "It gives a measurable result",
+              "It sounds longer"
+            ],
+            "correctIndex": 2,
+            "explanation": "A measured value can be checked and compared.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u4-c3-p3",
+            "prompt": "Three trials of a task measured 9.8 cm, 10.2 cm and 10.0 cm. What is the average, to the nearest 0.1 cm?",
+            "choices": [
+              "9.8 cm",
+              "10.2 cm",
+              "30.0 cm",
+              "10.0 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "(9.8 + 10.2 + 10.0) ÷ 3 = 10.0 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

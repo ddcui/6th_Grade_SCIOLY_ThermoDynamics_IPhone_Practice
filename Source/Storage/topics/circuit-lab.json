@@ -1,0 +1,618 @@
+[
+  {
+    "id": "circuit-lab-u1",
+    "title": "Voltage, current and resistance",
+    "lesson": "A circuit is a closed loop that lets charge flow. A battery provides voltage, which pushes charge through the circuit. Current measures how much charge passes a point each second. Resistance opposes the flow of current. Ohm’s law connects the three: voltage equals current times resistance.",
+    "cards": [
+      {
+        "id": "circuit-lab-u1-c1",
+        "front": "What is Ohm’s law?",
+        "back": "V = I × R, where V is voltage in volts, I is current in amperes, and R is resistance in ohms.",
+        "problems": [
+          {
+            "id": "circuit-lab-u1-c1-p1",
+            "prompt": "A 6 V battery is connected across a 3 Ω resistor. What current flows?",
+            "choices": [
+              "2 A",
+              "18 A",
+              "0.5 A",
+              "9 A"
+            ],
+            "correctIndex": 0,
+            "explanation": "I = V ÷ R = 6 V ÷ 3 Ω = 2 A.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u1-c1-p2",
+            "prompt": "A 12 V battery drives 2 A through a lamp. What is the lamp’s resistance?",
+            "choices": [
+              "24 Ω",
+              "6 Ω",
+              "14 Ω",
+              "10 Ω"
+            ],
+            "correctIndex": 1,
+            "explanation": "R = V ÷ I = 12 V ÷ 2 A = 6 Ω.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u1-c1-p3",
+            "prompt": "Current is 0.5 A through a 10 Ω resistor. What is the voltage?",
+            "choices": [
+              "0.05 V",
+              "10.5 V",
+              "5 V",
+              "20 V"
+            ],
+            "correctIndex": 2,
+            "explanation": "V = I × R = 0.5 A × 10 Ω = 5 V.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u1-c2",
+        "front": "What is voltage?",
+        "back": "The energy given to each unit of charge. It is what pushes charge around a circuit.",
+        "problems": [
+          {
+            "id": "circuit-lab-u1-c2-p1",
+            "prompt": "What unit measures voltage?",
+            "choices": [
+              "Ampere",
+              "Ohm",
+              "Watt only",
+              "Volt"
+            ],
+            "correctIndex": 3,
+            "explanation": "Voltage is measured in volts.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u1-c2-p2",
+            "prompt": "What does a battery provide in a circuit?",
+            "choices": [
+              "Voltage that pushes charge",
+              "Resistance",
+              "Heat only",
+              "Light only"
+            ],
+            "correctIndex": 0,
+            "explanation": "The battery’s voltage pushes charge through the circuit.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u1-c2-p3",
+            "prompt": "Two 1.5 V batteries are connected in series. What is the total voltage?",
+            "choices": [
+              "2.25 V",
+              "3 V",
+              "1.5 V",
+              "0.75 V"
+            ],
+            "correctIndex": 1,
+            "explanation": "Batteries in series add their voltages: 1.5 + 1.5 = 3 V.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u1-c3",
+        "front": "What is current?",
+        "back": "The rate of charge flow, measured in amperes. One ampere is one coulomb of charge per second.",
+        "problems": [
+          {
+            "id": "circuit-lab-u1-c3-p1",
+            "prompt": "What unit measures current?",
+            "choices": [
+              "Ohm",
+              "Joule",
+              "Ampere",
+              "Volt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Current is measured in amperes, or amps.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u1-c3-p2",
+            "prompt": "What does a higher current mean?",
+            "choices": [
+              "Less charge flows each second",
+              "Resistance is zero",
+              "Voltage is zero",
+              "More charge flows each second"
+            ],
+            "correctIndex": 3,
+            "explanation": "Current is the rate of charge flow, so higher current means more charge passes each second.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u1-c3-p3",
+            "prompt": "A circuit carries 3 A for 4 seconds. How much charge passes a point?",
+            "choices": [
+              "12 C",
+              "0.75 C",
+              "7 C",
+              "3 C"
+            ],
+            "correctIndex": 0,
+            "explanation": "Charge = current × time = 3 A × 4 s = 12 C.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "circuit-lab-u2",
+    "title": "Series and parallel circuits",
+    "lesson": "In a series circuit, parts share one path, so the same current flows through each part. Total resistance is the sum of the resistances. In a parallel circuit, each part has its own branch connected to the same voltage. Current divides among the branches, and adding branches lowers the total resistance.",
+    "cards": [
+      {
+        "id": "circuit-lab-u2-c1",
+        "front": "What is a series circuit?",
+        "back": "One path for current. The same current flows through every part, and resistances add.",
+        "problems": [
+          {
+            "id": "circuit-lab-u2-c1-p1",
+            "prompt": "Two 4 Ω resistors are in series. What is the total resistance?",
+            "choices": [
+              "16 Ω",
+              "8 Ω",
+              "2 Ω",
+              "4 Ω"
+            ],
+            "correctIndex": 1,
+            "explanation": "In series, resistances add: 4 + 4 = 8 Ω.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u2-c1-p2",
+            "prompt": "In a series circuit, what is the same through every component?",
+            "choices": [
+              "Resistance",
+              "Power",
+              "Current",
+              "Voltage across each one"
+            ],
+            "correctIndex": 2,
+            "explanation": "A series circuit has one path, so the current is the same through each component.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u2-c1-p3",
+            "prompt": "A 9 V battery powers 3 Ω and 6 Ω resistors in series. What is the current?",
+            "choices": [
+              "3 A",
+              "2 A",
+              "0.5 A",
+              "1 A"
+            ],
+            "correctIndex": 3,
+            "explanation": "Total resistance is 9 Ω. I = 9 V ÷ 9 Ω = 1 A.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u2-c2",
+        "front": "What is a parallel circuit?",
+        "back": "Branches connect to the same two points, so each branch has the full voltage across it.",
+        "problems": [
+          {
+            "id": "circuit-lab-u2-c2-p1",
+            "prompt": "In a parallel circuit, what is the same across every branch?",
+            "choices": [
+              "Voltage",
+              "Current",
+              "Resistance",
+              "Power"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each parallel branch connects to the same two points, so they share the same voltage.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u2-c2-p2",
+            "prompt": "If one branch of a parallel circuit is removed, what happens to the others?",
+            "choices": [
+              "They lose resistance",
+              "They keep working",
+              "They stop working",
+              "They get double voltage"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each branch is independent, so the others keep working.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u2-c2-p3",
+            "prompt": "Two identical 6 Ω resistors are in parallel. What is the total resistance?",
+            "choices": [
+              "6 Ω",
+              "2 Ω",
+              "3 Ω",
+              "12 Ω"
+            ],
+            "correctIndex": 2,
+            "explanation": "1/R = 1/6 + 1/6 = 2/6, so R = 3 Ω.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u2-c3",
+        "front": "How does parallel affect current?",
+        "back": "The total current from the battery equals the sum of the branch currents.",
+        "problems": [
+          {
+            "id": "circuit-lab-u2-c3-p1",
+            "prompt": "Two branches carry 1.5 A and 2.5 A. What is the total current from the battery?",
+            "choices": [
+              "1 A",
+              "3.75 A",
+              "2 A",
+              "4 A"
+            ],
+            "correctIndex": 3,
+            "explanation": "The branch currents add: 1.5 + 2.5 = 4 A.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u2-c3-p2",
+            "prompt": "Adding another branch to a parallel circuit does what to the total current from the battery?",
+            "choices": [
+              "Increases it",
+              "Decreases it",
+              "Leaves it unchanged",
+              "Makes it zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "A new branch adds a path, so more current is drawn from the battery.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u2-c3-p3",
+            "prompt": "Which circuit type would keep a bulb lit if another bulb burns out?",
+            "choices": [
+              "Both equally",
+              "Parallel",
+              "Series",
+              "Neither"
+            ],
+            "correctIndex": 1,
+            "explanation": "In parallel, the other bulb has its own path, so it stays lit when one burns out.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "circuit-lab-u3",
+    "title": "Power and energy",
+    "lesson": "Power is how fast energy is transferred. In a circuit, electrical power equals voltage times current. Energy is power multiplied by time. Electrical energy is often measured in joules or kilowatt-hours. A device with higher power uses energy faster.",
+    "cards": [
+      {
+        "id": "circuit-lab-u3-c1",
+        "front": "What is electrical power?",
+        "back": "P = V × I, measured in watts. One watt is one joule per second.",
+        "problems": [
+          {
+            "id": "circuit-lab-u3-c1-p1",
+            "prompt": "A device runs at 12 V and draws 2 A. What is its power?",
+            "choices": [
+              "14 W",
+              "10 W",
+              "24 W",
+              "6 W"
+            ],
+            "correctIndex": 2,
+            "explanation": "P = V × I = 12 V × 2 A = 24 W.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u3-c1-p2",
+            "prompt": "What unit measures power?",
+            "choices": [
+              "Ohm",
+              "Coulomb",
+              "Volt only",
+              "Watt"
+            ],
+            "correctIndex": 3,
+            "explanation": "Power is measured in watts.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u3-c1-p3",
+            "prompt": "A 60 W bulb runs for 2 seconds. How much energy does it transfer?",
+            "choices": [
+              "120 J",
+              "30 J",
+              "62 J",
+              "60 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy = power × time = 60 W × 2 s = 120 J.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u3-c2",
+        "front": "How is energy calculated?",
+        "back": "Energy = power × time. Energy is measured in joules.",
+        "problems": [
+          {
+            "id": "circuit-lab-u3-c2-p1",
+            "prompt": "A 100 W lamp is on for 10 seconds. How much energy is used?",
+            "choices": [
+              "90 J",
+              "1,000 J",
+              "10 J",
+              "110 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy = 100 W × 10 s = 1,000 J.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u3-c2-p2",
+            "prompt": "A heater uses 1,500 J in 5 seconds. What is its power?",
+            "choices": [
+              "1,495 W",
+              "30 W",
+              "300 W",
+              "7,500 W"
+            ],
+            "correctIndex": 2,
+            "explanation": "Power = energy ÷ time = 1,500 J ÷ 5 s = 300 W.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u3-c2-p3",
+            "prompt": "Two devices run for the same time. The one with more power uses how much energy?",
+            "choices": [
+              "Less",
+              "The same",
+              "Zero",
+              "More"
+            ],
+            "correctIndex": 3,
+            "explanation": "For the same time, higher power means more energy is transferred.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u3-c3",
+        "front": "Why do wires warm up when current flows?",
+        "back": "Some electrical energy is converted to thermal energy as charges collide with atoms in the wire.",
+        "problems": [
+          {
+            "id": "circuit-lab-u3-c3-p1",
+            "prompt": "What form of energy does a warming wire gain?",
+            "choices": [
+              "Thermal energy",
+              "Sound energy only",
+              "Chemical energy only",
+              "Nuclear energy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Resistance converts some electrical energy into thermal energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u3-c3-p2",
+            "prompt": "Why are thick wires used for high-current devices?",
+            "choices": [
+              "They make voltage higher",
+              "They have lower resistance and warm less",
+              "They have higher resistance",
+              "They block current"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thicker wires have less resistance, so less energy is wasted as heat.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u3-c3-p3",
+            "prompt": "A wire has 2 Ω resistance and carries 3 A. How much power becomes heat? (P = I²R)",
+            "choices": [
+              "1.5 W",
+              "6 W",
+              "18 W",
+              "9 W"
+            ],
+            "correctIndex": 2,
+            "explanation": "P = 3² × 2 = 9 × 2 = 18 W.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "circuit-lab-u4",
+    "title": "Building and testing circuits",
+    "lesson": "Safe circuit labs use low voltages and checked connections. Meters measure voltage and current, and they must be connected correctly: voltmeters in parallel and ammeters in series. Careful testing and clear data help you find faults such as loose wires or burned-out parts.",
+    "cards": [
+      {
+        "id": "circuit-lab-u4-c1",
+        "front": "How is a voltmeter connected?",
+        "back": "In parallel with the component being measured, across its two ends.",
+        "problems": [
+          {
+            "id": "circuit-lab-u4-c1-p1",
+            "prompt": "How should a voltmeter be connected to measure a resistor’s voltage?",
+            "choices": [
+              "In series in the middle",
+              "Directly to the battery only",
+              "Inside the resistor",
+              "In parallel across the resistor"
+            ],
+            "correctIndex": 3,
+            "explanation": "A voltmeter measures the voltage between two points, so it connects across the component.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u4-c1-p2",
+            "prompt": "How should an ammeter be connected?",
+            "choices": [
+              "In series, so the current passes through it",
+              "In parallel across the battery",
+              "Across the resistor only",
+              "Not connected to the circuit"
+            ],
+            "correctIndex": 0,
+            "explanation": "An ammeter measures current that flows through it, so it is placed in series.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u4-c1-p3",
+            "prompt": "Why should an ammeter not be connected directly across a battery?",
+            "choices": [
+              "It produces light",
+              "It has very low resistance, so it can carry a dangerously large current",
+              "It would stop charging",
+              "It makes voltage zero forever"
+            ],
+            "correctIndex": 1,
+            "explanation": "An ammeter has very low resistance, so connecting it across a battery can draw a damaging current.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u4-c2",
+        "front": "What is a short circuit?",
+        "back": "A path with very low resistance that lets too much current flow, often causing heat or damage.",
+        "problems": [
+          {
+            "id": "circuit-lab-u4-c2-p1",
+            "prompt": "What is a short circuit?",
+            "choices": [
+              "A circuit with no battery",
+              "A circuit with no wires",
+              "A path with very low resistance",
+              "A circuit with very high resistance"
+            ],
+            "correctIndex": 2,
+            "explanation": "A short circuit bypasses the load, letting a large current flow through a low-resistance path.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u4-c2-p2",
+            "prompt": "A circuit with a 1 Ω short has a 6 V battery. About how much current flows? (I = V ÷ R)",
+            "choices": [
+              "0.17 A",
+              "1 A",
+              "6 Ω",
+              "6 A"
+            ],
+            "correctIndex": 3,
+            "explanation": "I = 6 V ÷ 1 Ω = 6 A, a large current compared with a normal circuit.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u4-c2-p3",
+            "prompt": "What should you do first if a wire becomes hot during a lab?",
+            "choices": [
+              "Turn off the power and tell the teacher",
+              "Touch it to see",
+              "Add more batteries",
+              "Cut the wire with your hands"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stop the current and alert the teacher, since heat signals a possible fault.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u4-c3",
+        "front": "How do you troubleshoot a dead circuit?",
+        "back": "Check the battery, connections and components one at a time, using a meter to test each part.",
+        "problems": [
+          {
+            "id": "circuit-lab-u4-c3-p1",
+            "prompt": "A bulb does not light. What is a good first check?",
+            "choices": [
+              "Turn the room lights off",
+              "Check that the battery and connections are secure",
+              "Add a larger bulb",
+              "Remove the battery"
+            ],
+            "correctIndex": 1,
+            "explanation": "Loose connections and a weak battery are the most common causes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u4-c3-p2",
+            "prompt": "Voltage is measured across a bulb and reads 0 V, but the battery reads 6 V. What is a likely cause?",
+            "choices": [
+              "The battery is too new",
+              "The meter is always zero",
+              "The bulb is not connected to the circuit",
+              "The bulb is too bright"
+            ],
+            "correctIndex": 2,
+            "explanation": "If the bulb has no voltage across it, the path to it may be broken or disconnected.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u4-c3-p3",
+            "prompt": "Why is it useful to test one part at a time?",
+            "choices": [
+              "It makes the circuit longer",
+              "It makes the battery stronger",
+              "It removes all resistance",
+              "It isolates the faulty part"
+            ],
+            "correctIndex": 3,
+            "explanation": "Testing one part at a time reveals which one is causing the problem.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

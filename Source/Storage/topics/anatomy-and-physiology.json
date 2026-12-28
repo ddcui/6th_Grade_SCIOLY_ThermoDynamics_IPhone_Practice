@@ -1,0 +1,618 @@
+[
+  {
+    "id": "anatomy-u1",
+    "title": "Heart and blood flow",
+    "lesson": "The heart is a muscular pump with four chambers. Blood carries oxygen and nutrients to body cells and carries carbon dioxide and other wastes away. Arteries carry blood away from the heart, veins carry it back, and capillaries are tiny vessels where exchange happens. Each heartbeat pushes blood into the arteries, and the pulse you feel is that pressure wave passing along an artery.",
+    "cards": [
+      {
+        "id": "anatomy-u1-c1",
+        "front": "What is the job of arteries?",
+        "back": "Arteries carry blood away from the heart to the body. Their walls are thick and elastic so they can handle high pressure.",
+        "problems": [
+          {
+            "id": "anatomy-u1-c1-p1",
+            "prompt": "Which vessels carry blood away from the heart?",
+            "choices": [
+              "Arteries",
+              "Nerves",
+              "Veins",
+              "Capillaries"
+            ],
+            "correctIndex": 0,
+            "explanation": "Arteries carry blood away from the heart. Veins return blood to the heart, and capillaries are where exchange with body cells happens.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u1-c1-p2",
+            "prompt": "Why are capillary walls only one cell thick?",
+            "choices": [
+              "To make blood move faster",
+              "To let oxygen and nutrients pass into body tissues",
+              "To store extra blood",
+              "To hold the heart in place"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thin capillary walls let oxygen, nutrients and wastes diffuse quickly between the blood and body cells.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u1-c1-p3",
+            "prompt": "A runner’s heart beats 150 times per minute, and each beat pushes out 0.07 L of blood. About how much blood leaves the heart in one minute?",
+            "choices": [
+              "150 L",
+              "2.1 L",
+              "10.5 L",
+              "15 L"
+            ],
+            "correctIndex": 2,
+            "explanation": "Multiply the beats by the volume per beat: 150 × 0.07 L = 10.5 L per minute.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "anatomy-u1-c2",
+        "front": "Why does your pulse speed up during exercise?",
+        "back": "Working muscles need more oxygen and fuel. A faster heartbeat delivers blood to them more quickly, so the heart pumps more blood each minute.",
+        "problems": [
+          {
+            "id": "anatomy-u1-c2-p1",
+            "prompt": "What is the pulse?",
+            "choices": [
+              "Air moving in and out of the lungs",
+              "Blood cells moving through veins",
+              "The heart’s electrical signal only",
+              "The pressure wave that travels along arteries with each heartbeat"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each heartbeat sends a pressure wave through the arteries. You can feel it where an artery lies close to the skin.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u1-c2-p2",
+            "prompt": "When you run, why does your heart beat faster?",
+            "choices": [
+              "To deliver more oxygen to busy muscles",
+              "To make the veins larger",
+              "To replace the need to breathe",
+              "To cool the blood"
+            ],
+            "correctIndex": 0,
+            "explanation": "Running muscles use oxygen and fuel quickly, so the heart pumps faster to supply them.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u1-c2-p3",
+            "prompt": "Your resting heart rate is 70 beats per minute. Running raises it to 140. How does the running heart rate compare with the resting rate?",
+            "choices": [
+              "The same",
+              "Twice as fast",
+              "Four times as fast",
+              "Half as fast"
+            ],
+            "correctIndex": 1,
+            "explanation": "140 ÷ 70 = 2, so the heart beats twice as fast while running.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "anatomy-u1-c3",
+        "front": "What do veins do?",
+        "back": "Veins carry blood back to the heart. Many veins have one-way valves that stop blood from flowing backward.",
+        "problems": [
+          {
+            "id": "anatomy-u1-c3-p1",
+            "prompt": "Which blood vessels contain one-way valves?",
+            "choices": [
+              "Capillaries",
+              "Aorta only",
+              "Veins",
+              "Arteries"
+            ],
+            "correctIndex": 2,
+            "explanation": "Many veins have valves that keep blood moving toward the heart. Capillaries are too thin to need them.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u1-c3-p2",
+            "prompt": "Why do the veins in your legs need valves?",
+            "choices": [
+              "Blood flows downward from the head",
+              "Legs do not need any blood",
+              "Valves make the blood warmer",
+              "Blood must flow upward against gravity to return to the heart"
+            ],
+            "correctIndex": 3,
+            "explanation": "Leg veins return blood upward against gravity. Valves stop it from pooling and falling back down.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u1-c3-p3",
+            "prompt": "Which vessels carry blood from the heart to the lungs?",
+            "choices": [
+              "Pulmonary arteries",
+              "Pulmonary veins",
+              "Carotid arteries",
+              "Vena cava"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pulmonary arteries carry blood from the heart to the lungs. Pulmonary veins carry oxygen-rich blood back to the heart.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anatomy-u2",
+    "title": "Lungs and gas exchange",
+    "lesson": "Breathing brings air into the lungs, where oxygen passes into the blood through millions of tiny air sacs called alveoli. Carbon dioxide, a waste made by cells, moves the other way and leaves the body when you exhale. The alveoli have a very large total surface area with thin walls, which makes this exchange fast.",
+    "cards": [
+      {
+        "id": "anatomy-u2-c1",
+        "front": "Where does gas exchange happen in the lungs?",
+        "back": "In alveoli, tiny air sacs wrapped in capillaries. Oxygen moves into the blood and carbon dioxide moves out.",
+        "problems": [
+          {
+            "id": "anatomy-u2-c1-p1",
+            "prompt": "Where does gas exchange happen in the lungs?",
+            "choices": [
+              "Bronchi",
+              "Alveoli",
+              "Trachea",
+              "Diaphragm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Alveoli are tiny air sacs where oxygen enters the blood and carbon dioxide leaves it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u2-c1-p2",
+            "prompt": "Why do alveoli let the lungs exchange gases quickly?",
+            "choices": [
+              "They hold the blood still",
+              "They are thick muscles",
+              "They have a large total surface area and very thin walls",
+              "They make oxygen from carbon dioxide"
+            ],
+            "correctIndex": 2,
+            "explanation": "Millions of alveoli give a large surface area, and their thin walls shorten the distance gases must travel.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u2-c1-p3",
+            "prompt": "Which gas, made by cells as a waste product, do you breathe out?",
+            "choices": [
+              "Helium",
+              "Oxygen",
+              "Nitrogen only",
+              "Carbon dioxide"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cells release carbon dioxide during respiration, and the blood carries it to the lungs to be exhaled.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "anatomy-u2-c2",
+        "front": "What makes you breathe in?",
+        "back": "The diaphragm and rib muscles contract, enlarging the chest. The air pressure inside the lungs drops, so air rushes in.",
+        "problems": [
+          {
+            "id": "anatomy-u2-c2-p1",
+            "prompt": "What happens to the diaphragm when you breathe in?",
+            "choices": [
+              "It contracts and moves down",
+              "It disappears",
+              "It stops moving",
+              "It relaxes and moves up"
+            ],
+            "correctIndex": 0,
+            "explanation": "The diaphragm contracts and flattens downward, which enlarges the chest cavity.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u2-c2-p2",
+            "prompt": "When the chest gets larger, the air pressure inside the lungs becomes what?",
+            "choices": [
+              "Higher than the outside air",
+              "Lower than the outside air, so air flows in",
+              "The same as the blood pressure",
+              "Zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "Air always moves from higher pressure to lower pressure, so a larger chest draws air in.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u2-c2-p3",
+            "prompt": "You breathe 16 times per minute and take in 0.5 L of air each breath. About how much air enters your lungs in 10 minutes?",
+            "choices": [
+              "0.8 L",
+              "160 L",
+              "80 L",
+              "8 L"
+            ],
+            "correctIndex": 2,
+            "explanation": "16 × 0.5 L = 8 L per minute. Over 10 minutes that is 80 L.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "anatomy-u2-c3",
+        "front": "Why do you keep breathing while you sleep?",
+        "back": "Body cells keep using oxygen and making carbon dioxide all the time. Breathing continuously brings in oxygen and removes carbon dioxide.",
+        "problems": [
+          {
+            "id": "anatomy-u2-c3-p1",
+            "prompt": "What do body cells need from the blood all the time?",
+            "choices": [
+              "Salt only",
+              "Air bubbles",
+              "Carbon dioxide",
+              "Oxygen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cells use oxygen continuously to release energy from food.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u2-c3-p2",
+            "prompt": "If carbon dioxide builds up in the blood, what happens to breathing?",
+            "choices": [
+              "It becomes faster and deeper",
+              "It stops entirely",
+              "Nothing changes",
+              "It slows down"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rising carbon dioxide signals the brain to breathe faster and deeper to remove it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u2-c3-p3",
+            "prompt": "Which gas makes up the largest share of the air you breathe in?",
+            "choices": [
+              "Oxygen",
+              "Nitrogen",
+              "Carbon dioxide",
+              "Water vapor"
+            ],
+            "correctIndex": 1,
+            "explanation": "Air is about 78 percent nitrogen and about 21 percent oxygen.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anatomy-u3",
+    "title": "Exercise and energy",
+    "lesson": "Muscles need energy to move. Cells release energy from glucose and oxygen in a process called cellular respiration, which also makes carbon dioxide and water. During hard exercise, muscles need energy faster than oxygen can arrive, so the heart and lungs speed up to keep up.",
+    "cards": [
+      {
+        "id": "anatomy-u3-c1",
+        "front": "What does cellular respiration release?",
+        "back": "Energy that cells use for movement and other work. It uses glucose and oxygen and makes carbon dioxide and water.",
+        "problems": [
+          {
+            "id": "anatomy-u3-c1-p1",
+            "prompt": "Which two substances does cellular respiration use?",
+            "choices": [
+              "Salt and water",
+              "Protein and helium",
+              "Glucose and oxygen",
+              "Carbon dioxide and nitrogen"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cells combine glucose and oxygen to release energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u3-c1-p2",
+            "prompt": "Which products does cellular respiration make?",
+            "choices": [
+              "Oxygen and glucose",
+              "Nitrogen and salt",
+              "Only heat",
+              "Carbon dioxide and water"
+            ],
+            "correctIndex": 3,
+            "explanation": "Respiration releases carbon dioxide and water along with energy. Oxygen and glucose are the reactants, not products.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u3-c1-p3",
+            "prompt": "Why do you breathe harder after a sprint?",
+            "choices": [
+              "Muscles need extra oxygen for energy and must remove carbon dioxide",
+              "Your lungs stopped working",
+              "Your blood became lighter",
+              "Your heart got smaller"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sprinting increases energy use, so muscles need more oxygen and must clear more carbon dioxide.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "anatomy-u3-c2",
+        "front": "Which tissue pulls bones to make them move?",
+        "back": "Skeletal muscle contracts, becoming shorter, and pulls on bones across joints.",
+        "problems": [
+          {
+            "id": "anatomy-u3-c2-p1",
+            "prompt": "Which tissue pulls on bones to move the body?",
+            "choices": [
+              "Fat",
+              "Skeletal muscle",
+              "Cartilage",
+              "Enamel"
+            ],
+            "correctIndex": 1,
+            "explanation": "Skeletal muscles attach to bones and contract to produce movement.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u3-c2-p2",
+            "prompt": "When a muscle contracts, what happens to its length?",
+            "choices": [
+              "It splits",
+              "It gets longer",
+              "It gets shorter",
+              "It stays exactly the same"
+            ],
+            "correctIndex": 2,
+            "explanation": "A contracting muscle shortens and pulls its attached bone toward the other end.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u3-c2-p3",
+            "prompt": "A muscle is 30 cm long when relaxed and 20 cm when fully contracted. How much did it shorten?",
+            "choices": [
+              "20 cm",
+              "30 cm",
+              "50 cm",
+              "10 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "30 cm − 20 cm = 10 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "anatomy-u3-c3",
+        "front": "Why does your heart beat faster during exercise?",
+        "back": "The heart pumps more blood each minute, which delivers oxygen and fuel to working muscles.",
+        "problems": [
+          {
+            "id": "anatomy-u3-c3-p1",
+            "prompt": "Which activity makes your heart beat faster?",
+            "choices": [
+              "Running up stairs",
+              "Sitting still",
+              "Sleeping",
+              "Reading quietly"
+            ],
+            "correctIndex": 0,
+            "explanation": "Running up stairs needs more energy, so heart rate rises.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u3-c3-p2",
+            "prompt": "What is the main purpose of a higher heart rate during exercise?",
+            "choices": [
+              "To cool the skin only",
+              "To deliver more oxygen and fuel to muscles each minute",
+              "To make bones longer",
+              "To store glucose in the lungs"
+            ],
+            "correctIndex": 1,
+            "explanation": "A faster heart rate moves more blood, and that blood carries oxygen and fuel to muscles.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u3-c3-p3",
+            "prompt": "During a jog, your heart beats 120 times per minute and each beat pumps 0.08 L of blood. How much blood is pumped per minute?",
+            "choices": [
+              "0.48 L",
+              "4.8 L",
+              "9.6 L",
+              "7.2 L"
+            ],
+            "correctIndex": 2,
+            "explanation": "120 × 0.08 L = 9.6 L per minute.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anatomy-u4",
+    "title": "Digestion and nutrients",
+    "lesson": "Digestion breaks food into small molecules the body can absorb. Enzymes speed up each step. Amylase in saliva starts breaking down starch in the mouth, and stomach acid and protease enzymes continue the work. Most absorption happens in the small intestine, where villi increase the surface area. Absorbed nutrients travel in the blood to the body’s cells.",
+    "cards": [
+      {
+        "id": "anatomy-u4-c1",
+        "front": "Where does most nutrient absorption happen?",
+        "back": "In the small intestine. Its inner walls have villi, tiny folds that increase surface area for absorption.",
+        "problems": [
+          {
+            "id": "anatomy-u4-c1-p1",
+            "prompt": "Where is most food absorbed into the blood?",
+            "choices": [
+              "Large intestine only",
+              "Mouth",
+              "Stomach",
+              "Small intestine"
+            ],
+            "correctIndex": 3,
+            "explanation": "The small intestine is long and has a large absorptive surface, so most nutrients enter the blood there.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u4-c1-p2",
+            "prompt": "What do villi in the small intestine do?",
+            "choices": [
+              "Increase surface area for absorption",
+              "Pump blood to the heart",
+              "Store food for days",
+              "Make bile"
+            ],
+            "correctIndex": 0,
+            "explanation": "Villi are tiny projections that greatly increase the surface area available for absorbing nutrients.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u4-c1-p3",
+            "prompt": "Why does the small intestine have such a large inner surface?",
+            "choices": [
+              "To hold more food for longer",
+              "To absorb nutrients faster into the blood",
+              "To make enzymes for the lungs",
+              "To make bones stronger"
+            ],
+            "correctIndex": 1,
+            "explanation": "A large surface area lets more nutrients pass into the blood in a given time.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "anatomy-u4-c2",
+        "front": "What does amylase do?",
+        "back": "Amylase is an enzyme in saliva that starts breaking starch into smaller sugar molecules.",
+        "problems": [
+          {
+            "id": "anatomy-u4-c2-p1",
+            "prompt": "Which enzyme starts digesting starch in the mouth?",
+            "choices": [
+              "Lipase",
+              "Keratin",
+              "Amylase",
+              "Protease"
+            ],
+            "correctIndex": 2,
+            "explanation": "Amylase in saliva begins breaking starch into smaller sugars.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u4-c2-p2",
+            "prompt": "What do enzymes do during digestion?",
+            "choices": [
+              "They replace the blood",
+              "They cool the stomach",
+              "They are eaten as food",
+              "They speed up the breakdown of large molecules"
+            ],
+            "correctIndex": 3,
+            "explanation": "Enzymes are catalysts. They speed up chemical reactions without being used up.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u4-c2-p3",
+            "prompt": "Starch is a long chain of sugar units. What does digestion break it into?",
+            "choices": [
+              "Smaller sugar molecules",
+              "Larger proteins",
+              "Salt",
+              "Water only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Digestion breaks long starch chains into smaller sugars that the body can absorb.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "anatomy-u4-c3",
+        "front": "What is the job of stomach acid?",
+        "back": "Stomach acid helps break food down and kills many microbes. Protease enzymes work well in this acidic environment.",
+        "problems": [
+          {
+            "id": "anatomy-u4-c3-p1",
+            "prompt": "What is the main job of stomach acid?",
+            "choices": [
+              "To make bones",
+              "To help break down food and kill some microbes",
+              "To carry oxygen",
+              "To make hair grow"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stomach acid helps digest food and destroys many harmful microbes swallowed with it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u4-c3-p2",
+            "prompt": "After leaving the stomach, where does partly digested food go next?",
+            "choices": [
+              "Kidneys",
+              "Lungs",
+              "Small intestine",
+              "Heart"
+            ],
+            "correctIndex": 2,
+            "explanation": "Partly digested food moves from the stomach into the small intestine.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-u4-c3-p3",
+            "prompt": "A food contains 50 g of protein. Protein provides about 4 kilocalories per gram. About how many kilocalories is that?",
+            "choices": [
+              "2000 kcal",
+              "12.5 kcal",
+              "54 kcal",
+              "200 kcal"
+            ],
+            "correctIndex": 3,
+            "explanation": "50 g × 4 kcal/g = 200 kcal.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

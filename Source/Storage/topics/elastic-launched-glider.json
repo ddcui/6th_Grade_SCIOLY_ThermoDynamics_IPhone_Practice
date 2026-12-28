@@ -1,0 +1,618 @@
+[
+  {
+    "id": "elastic-launched-glider-u1",
+    "title": "Elastic energy",
+    "lesson": "Stretching an elastic band stores elastic potential energy. When the band is released, that energy transfers to the glider as kinetic energy, the energy of motion. Some energy is lost to friction and sound, so a glider always moves less than the stored energy could allow.",
+    "cards": [
+      {
+        "id": "elastic-launched-glider-u1-c1",
+        "front": "Where does a glider get its energy?",
+        "back": "From elastic potential energy stored when the band is stretched.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u1-c1-p1",
+            "prompt": "Where does the glider’s energy come from at launch?",
+            "choices": [
+              "Stretched elastic",
+              "Batteries",
+              "Sunlight only",
+              "A motor inside the glider"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stretching the elastic stores energy that becomes motion at launch.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u1-c1-p2",
+            "prompt": "What type of energy is stored in a stretched band?",
+            "choices": [
+              "Nuclear energy",
+              "Elastic potential energy",
+              "Thermal energy only",
+              "Sound energy only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A stretched elastic stores elastic potential energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u1-c1-p3",
+            "prompt": "When the band snaps back, what energy does the glider gain?",
+            "choices": [
+              "Nuclear energy",
+              "No energy",
+              "Kinetic energy",
+              "Chemical energy"
+            ],
+            "correctIndex": 2,
+            "explanation": "The released elastic energy becomes the glider’s kinetic energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u1-c2",
+        "front": "How does stretching change stored energy?",
+        "back": "Stored elastic energy grows as the band is stretched farther, so a longer stretch can store more energy.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u1-c2-p1",
+            "prompt": "If you stretch a band farther, what happens to the stored energy?",
+            "choices": [
+              "It decreases",
+              "It stays the same",
+              "It turns to sound only",
+              "It increases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Stretching farther stores more elastic energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u1-c2-p2",
+            "prompt": "Elastic energy depends roughly on the square of the stretch. If a band is stretched twice as far, how much energy is stored compared with the first stretch?",
+            "choices": [
+              "4 times as much",
+              "2 times as much",
+              "The same",
+              "Half as much"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy is proportional to stretch squared: 2² = 4 times as much.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u1-c2-p3",
+            "prompt": "Why might overstretching a band be a bad idea?",
+            "choices": [
+              "It makes the glider stop instantly",
+              "It can break or wear out",
+              "It makes the glider heavier",
+              "It stops energy from being stored"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stretching too far can damage the elastic and reduce how well it works.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u1-c3",
+        "front": "Where does stored energy go?",
+        "back": "Most becomes kinetic energy. Some becomes thermal energy from friction and some sound.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u1-c3-p1",
+            "prompt": "Which energy is lost to friction during a launch?",
+            "choices": [
+              "Elastic energy only",
+              "No energy is lost",
+              "Thermal energy",
+              "Kinetic energy only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Friction converts some energy into thermal energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u1-c3-p2",
+            "prompt": "A band stores 10 J. The glider gains 7 J of kinetic energy. How much energy is lost?",
+            "choices": [
+              "7 J",
+              "10 J",
+              "17 J",
+              "3 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "10 J − 7 J = 3 J lost to friction, sound and other effects.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u1-c3-p3",
+            "prompt": "Why does a smooth launch let more energy become motion?",
+            "choices": [
+              "Less friction means less energy is lost",
+              "Smooth surfaces add energy",
+              "Smooth launches make the band stronger",
+              "Smooth launches stop motion"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower friction and smooth motion waste less energy.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elastic-launched-glider-u2",
+    "title": "Motion and speed",
+    "lesson": "Speed is distance divided by time. A glider’s average speed can be found by measuring how far it flies and how long the flight takes. Acceleration happens while the band pushes the glider, and then the glider moves at a steadier speed until friction and air resistance slow it.",
+    "cards": [
+      {
+        "id": "elastic-launched-glider-u2-c1",
+        "front": "How do you calculate speed?",
+        "back": "Speed = distance ÷ time.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u2-c1-p1",
+            "prompt": "A glider flies 6 m in 2 seconds. What is its average speed?",
+            "choices": [
+              "8 m/s",
+              "3 m/s",
+              "12 m/s",
+              "0.33 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Speed = 6 m ÷ 2 s = 3 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u2-c1-p2",
+            "prompt": "A glider moves at 4 m/s for 5 seconds. How far does it travel?",
+            "choices": [
+              "9 m",
+              "1.25 m",
+              "20 m",
+              "0.8 m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Distance = speed × time = 4 m/s × 5 s = 20 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u2-c1-p3",
+            "prompt": "Which unit is a common unit for speed in this lab?",
+            "choices": [
+              "Kilograms",
+              "Newtons",
+              "Seconds per meter only",
+              "Meters per second"
+            ],
+            "correctIndex": 3,
+            "explanation": "Meters per second is a standard speed unit.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u2-c2",
+        "front": "What is acceleration?",
+        "back": "The change in speed divided by time. A glider speeds up during the launch.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u2-c2-p1",
+            "prompt": "A glider speeds up from 0 to 6 m/s in 2 s. What is its acceleration?",
+            "choices": [
+              "3 m/s²",
+              "12 m/s²",
+              "0.33 m/s²",
+              "6 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = change in speed ÷ time = 6 m/s ÷ 2 s = 3 m/s².",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u2-c2-p2",
+            "prompt": "What happens to a glider’s speed when the band stops pushing and friction is small?",
+            "choices": [
+              "It turns into a band",
+              "It keeps moving at a nearly steady speed",
+              "It stops instantly",
+              "It speeds up forever"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without a push and with small friction, the glider keeps moving at nearly the same speed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u2-c2-p3",
+            "prompt": "Why does friction slow a glider?",
+            "choices": [
+              "It adds energy",
+              "It stops gravity",
+              "It opposes the motion",
+              "It pushes the glider forward"
+            ],
+            "correctIndex": 2,
+            "explanation": "Friction acts opposite to the direction of motion and slows the glider.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u2-c3",
+        "front": "How do you average several flights?",
+        "back": "Add the results and divide by the number of trials, then note the range of results.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u2-c3-p1",
+            "prompt": "Flights measure 5.0 m, 5.4 m and 4.8 m. What is the average distance?",
+            "choices": [
+              "4.8 m",
+              "5.4 m",
+              "15.2 m",
+              "5.1 m"
+            ],
+            "correctIndex": 3,
+            "explanation": "(5.0 + 5.4 + 4.8) ÷ 3 = 15.2 ÷ 3 ≈ 5.1 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u2-c3-p2",
+            "prompt": "What is the range of the flights in the previous question?",
+            "choices": [
+              "0.6 m",
+              "5.1 m",
+              "0.2 m",
+              "10.2 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "Range = largest − smallest = 5.4 − 4.8 = 0.6 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u2-c3-p3",
+            "prompt": "Why report both the average and the range of results?",
+            "choices": [
+              "They are never needed",
+              "They show typical performance and how much it varies",
+              "The range replaces the average",
+              "They make the glider faster"
+            ],
+            "correctIndex": 1,
+            "explanation": "The average shows the typical result, and the range shows how consistent it is.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elastic-launched-glider-u3",
+    "title": "Lift and drag",
+    "lesson": "A glider flies because of lift, an upward force from air flowing over its wings. Drag is the air resistance that slows it. Lift must be greater than weight for the glider to rise. A streamlined shape reduces drag, and a larger wing area can increase lift.",
+    "cards": [
+      {
+        "id": "elastic-launched-glider-u3-c1",
+        "front": "What is lift?",
+        "back": "An upward force from air moving over the wing. Lift helps the glider stay up.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u3-c1-p1",
+            "prompt": "What force keeps a glider in the air?",
+            "choices": [
+              "Friction",
+              "Tension",
+              "Lift",
+              "Drag"
+            ],
+            "correctIndex": 2,
+            "explanation": "Lift is the upward force that counteracts weight.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u3-c1-p2",
+            "prompt": "For a glider to rise, which must be true?",
+            "choices": [
+              "Weight is zero",
+              "Drag is greater than lift only",
+              "Lift is zero",
+              "Lift is greater than weight"
+            ],
+            "correctIndex": 3,
+            "explanation": "If lift exceeds weight, the net force is upward and the glider rises.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u3-c1-p3",
+            "prompt": "A glider weighs 0.5 N and generates 0.8 N of lift. What is the net upward force?",
+            "choices": [
+              "0.3 N",
+              "1.3 N",
+              "0.4 N",
+              "0 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "0.8 N − 0.5 N = 0.3 N upward.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u3-c2",
+        "front": "What is drag?",
+        "back": "Air resistance that opposes the glider’s motion. Streamlined shapes reduce drag.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u3-c2-p1",
+            "prompt": "What is drag?",
+            "choices": [
+              "A type of wing",
+              "Air resistance opposing motion",
+              "A force that speeds up motion",
+              "The weight of the glider"
+            ],
+            "correctIndex": 1,
+            "explanation": "Drag is the resistive force of air acting against motion.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u3-c2-p2",
+            "prompt": "Which change would most reduce drag?",
+            "choices": [
+              "A rough, bumpy surface",
+              "A wider flat front",
+              "A smoother, pointed nose",
+              "Adding sharp corners"
+            ],
+            "correctIndex": 2,
+            "explanation": "A smooth, pointed nose lets air flow around the glider more easily.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u3-c2-p3",
+            "prompt": "Two gliders are the same except one has a rough surface. Which will likely fly shorter?",
+            "choices": [
+              "The smooth one",
+              "They are the same",
+              "Neither flies",
+              "The rough one"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rougher surfaces create more drag, which slows the glider.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u3-c3",
+        "front": "How does wing area affect lift?",
+        "back": "Greater wing area can produce more lift, up to a point, because more air is pushed by the wings.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u3-c3-p1",
+            "prompt": "What usually happens to lift if wing area increases?",
+            "choices": [
+              "Lift can increase",
+              "Lift always decreases",
+              "Lift becomes zero",
+              "Lift is unrelated to wings"
+            ],
+            "correctIndex": 0,
+            "explanation": "A larger wing area catches more air, which can increase lift.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u3-c3-p2",
+            "prompt": "A wing has area 0.04 m². A bigger wing has 0.08 m². How many times larger is the bigger wing’s area?",
+            "choices": [
+              "The same",
+              "2 times",
+              "4 times",
+              "0.5 times"
+            ],
+            "correctIndex": 1,
+            "explanation": "0.08 ÷ 0.04 = 2.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u3-c3-p3",
+            "prompt": "Why can a very large wing make a glider heavier and slower?",
+            "choices": [
+              "Large wings stop friction",
+              "Large wings have no mass",
+              "Extra mass and drag can offset the lift gain",
+              "Large wings remove all lift"
+            ],
+            "correctIndex": 2,
+            "explanation": "Trade-offs exist: more area adds mass and drag, which can reduce overall performance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elastic-launched-glider-u4",
+    "title": "Fair launch testing",
+    "lesson": "A fair test changes one variable at a time, such as band stretch or glider mass. Repeated launches show how much results vary. Scientists keep the launch angle, surface and measuring method the same so any difference comes from the variable being tested.",
+    "cards": [
+      {
+        "id": "elastic-launched-glider-u4-c1",
+        "front": "What should stay the same in a launch test?",
+        "back": "The band, launch angle, surface, and measuring method, except for the variable being tested.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u4-c1-p1",
+            "prompt": "In a test of band stretch, what should stay the same?",
+            "choices": [
+              "Only the stretch",
+              "The room color",
+              "Nothing",
+              "The glider, surface and launch angle"
+            ],
+            "correctIndex": 3,
+            "explanation": "Keeping the other conditions the same makes the stretch the only changed variable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u4-c1-p2",
+            "prompt": "What is a controlled variable?",
+            "choices": [
+              "A factor kept the same across trials",
+              "A factor you change on purpose",
+              "A measurement that is always wrong",
+              "A type of glider"
+            ],
+            "correctIndex": 0,
+            "explanation": "Controlled variables are kept constant so they do not affect the results.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u4-c1-p3",
+            "prompt": "Why should the launch angle be the same in every test?",
+            "choices": [
+              "It makes the glider lighter",
+              "It affects the distance, so changing it would make the test unfair",
+              "It changes the color",
+              "It removes friction"
+            ],
+            "correctIndex": 1,
+            "explanation": "Launch angle changes the flight path, so it must be controlled.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u4-c2",
+        "front": "Why repeat each launch?",
+        "back": "Repeats show variation, so you can tell real effects from chance.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u4-c2-p1",
+            "prompt": "Why repeat each test several times?",
+            "choices": [
+              "To change the variable",
+              "To hide the data",
+              "To see how much the results vary",
+              "To make the glider heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeats reveal the spread of results.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u4-c2-p2",
+            "prompt": "Four trials give 2.0 m, 2.2 m, 2.1 m and 2.1 m. What is the average?",
+            "choices": [
+              "2.0 m",
+              "2.2 m",
+              "8.4 m",
+              "2.1 m"
+            ],
+            "correctIndex": 3,
+            "explanation": "(2.0 + 2.2 + 2.1 + 2.1) ÷ 4 = 8.4 ÷ 4 = 2.1 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u4-c2-p3",
+            "prompt": "Band A averages 2.1 m and band B averages 2.2 m, but the ranges overlap a lot. What can you conclude?",
+            "choices": [
+              "The difference may be due to chance",
+              "Band B is definitely better",
+              "Band A is definitely better",
+              "The test is invalid"
+            ],
+            "correctIndex": 0,
+            "explanation": "Overlapping ranges mean the 0.1 m difference may not be reliable without more trials.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u4-c3",
+        "front": "How do you present a launch experiment?",
+        "back": "State the question, the variable changed, the data with units, and a conclusion that matches the data.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u4-c3-p1",
+            "prompt": "Which part of a launch report states the question?",
+            "choices": [
+              "The weather notes",
+              "Introduction or purpose",
+              "The appendix only",
+              "The color chart"
+            ],
+            "correctIndex": 1,
+            "explanation": "The purpose section states the question the experiment answers.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u4-c3-p2",
+            "prompt": "Why include units in a data table?",
+            "choices": [
+              "They change the result",
+              "They are never needed",
+              "They show what was measured",
+              "They make the numbers bigger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Units make the numbers meaningful.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u4-c3-p3",
+            "prompt": "Which conclusion matches data showing longer stretch gave longer flights?",
+            "choices": [
+              "Stretch always destroys flight",
+              "Flight distance never depends on stretch",
+              "Only the color mattered",
+              "Longer stretch was associated with longer flights in these trials"
+            ],
+            "correctIndex": 3,
+            "explanation": "The conclusion stays within what the data show.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

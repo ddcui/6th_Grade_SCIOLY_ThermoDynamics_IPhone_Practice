@@ -1,0 +1,618 @@
+[
+  {
+    "id": "ping-pong-parachute-u1",
+    "title": "Weight, drag and falling",
+    "lesson": "A falling object is pulled down by its weight. Air resistance, or drag, pushes up against it. When drag grows until it equals weight, the net force is zero and the object falls at a steady speed called terminal velocity. A parachute makes the drag larger, so the steady falling speed is lower.",
+    "cards": [
+      {
+        "id": "ping-pong-parachute-u1-c1",
+        "front": "What is terminal velocity?",
+        "back": "The steady speed reached when drag equals weight and the net force is zero.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u1-c1-p1",
+            "prompt": "What happens when an object reaches terminal velocity?",
+            "choices": [
+              "It falls at a steady speed",
+              "It speeds up forever",
+              "It stops falling",
+              "It floats upward"
+            ],
+            "correctIndex": 0,
+            "explanation": "At terminal velocity, drag balances weight, so the speed stays constant.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u1-c1-p2",
+            "prompt": "At terminal velocity, which statement is true?",
+            "choices": [
+              "Drag is greater than weight",
+              "Drag equals weight",
+              "Drag is zero",
+              "Weight is zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "The forces balance when drag equals weight.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u1-c1-p3",
+            "prompt": "What is the net force on a falling object at terminal velocity?",
+            "choices": [
+              "Upward and large",
+              "Infinite",
+              "Zero",
+              "Downward and large"
+            ],
+            "correctIndex": 2,
+            "explanation": "Balanced forces give zero net force and no change in speed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u1-c2",
+        "front": "What is drag?",
+        "back": "A resistance force from air that opposes motion. Drag increases with speed and with the size of the surface facing the air.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u1-c2-p1",
+            "prompt": "What does drag oppose?",
+            "choices": [
+              "The object’s weight",
+              "The object’s color",
+              "The object’s mass",
+              "The object’s motion through air"
+            ],
+            "correctIndex": 3,
+            "explanation": "Drag pushes against motion through air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u1-c2-p2",
+            "prompt": "What happens to drag if an object’s surface area facing the air increases?",
+            "choices": [
+              "Drag increases",
+              "Drag decreases",
+              "Drag stays the same",
+              "Drag becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "A larger surface pushes more air, which creates more drag.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u1-c2-p3",
+            "prompt": "What happens to drag when speed doubles, if drag grows with speed squared?",
+            "choices": [
+              "It stays the same",
+              "It becomes four times larger",
+              "It doubles",
+              "It halves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Drag depends on speed squared, so doubling speed makes drag 2² = 4 times larger.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u1-c3",
+        "front": "What is weight?",
+        "back": "The gravitational force on an object: weight = mass × g, measured in newtons.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u1-c3-p1",
+            "prompt": "A load has a mass of 0.1 kg. What is its weight? (g = 10 m/s²)",
+            "choices": [
+              "10 N",
+              "0.01 N",
+              "1 N",
+              "0.1 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Weight = 0.1 kg × 10 m/s² = 1 N.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u1-c3-p2",
+            "prompt": "Two parachutes carry loads of weight 1 N and 2 N. Which needs more drag to reach terminal velocity?",
+            "choices": [
+              "The 1 N load",
+              "They need the same drag",
+              "Neither needs drag",
+              "The 2 N load"
+            ],
+            "correctIndex": 3,
+            "explanation": "The heavier load has a larger weight, so it needs more drag to balance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u1-c3-p3",
+            "prompt": "Why does a heavier object often fall faster in air?",
+            "choices": [
+              "It must reach a higher drag to balance its weight, so its terminal speed is greater",
+              "Air pushes it down",
+              "Its drag is zero",
+              "Gravity is weaker"
+            ],
+            "correctIndex": 0,
+            "explanation": "A heavier object needs more drag to balance, which happens at a higher speed.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ping-pong-parachute-u2",
+    "title": "Canopy size and speed",
+    "lesson": "A larger parachute canopy catches more air, which creates more drag at the same speed. With the same load, a larger canopy reaches terminal velocity at a lower speed. Shape also matters, because a rounded canopy can let air flow around it more smoothly.",
+    "cards": [
+      {
+        "id": "ping-pong-parachute-u2-c1",
+        "front": "Why does a wider parachute fall more slowly?",
+        "back": "A larger canopy produces more drag at the same speed, so terminal velocity is lower.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u2-c1-p1",
+            "prompt": "Why might a wider parachute fall more slowly?",
+            "choices": [
+              "It has no air",
+              "It creates more drag at the same speed",
+              "It is lighter",
+              "It is hotter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Greater area means more drag, which slows the fall.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u2-c1-p2",
+            "prompt": "Two canopies have areas of 0.2 m² and 0.4 m². If drag is proportional to area at the same speed, how many times more drag does the larger one produce?",
+            "choices": [
+              "0.5 times",
+              "The same",
+              "2 times",
+              "4 times"
+            ],
+            "correctIndex": 2,
+            "explanation": "0.4 ÷ 0.2 = 2, so twice the drag at the same speed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u2-c1-p3",
+            "prompt": "A larger canopy also increases the chance of what?",
+            "choices": [
+              "Having no drag",
+              "Falling faster",
+              "Burning",
+              "Being pushed sideways by wind"
+            ],
+            "correctIndex": 3,
+            "explanation": "A larger surface can catch more wind, which can push it sideways.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u2-c2",
+        "front": "How does the load affect the fall?",
+        "back": "A heavier load needs more drag to balance, so it usually falls faster unless the canopy is larger.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u2-c2-p1",
+            "prompt": "Two parachutes have the same canopy. One carries a heavier load. Which falls faster?",
+            "choices": [
+              "The heavier load",
+              "The lighter load",
+              "They fall at the same speed",
+              "Neither falls"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heavier loads need a higher speed to create enough drag to balance weight.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u2-c2-p2",
+            "prompt": "What can slow a heavier load to a safe speed?",
+            "choices": [
+              "A heavier canopy only",
+              "A larger canopy",
+              "A smaller canopy",
+              "No canopy"
+            ],
+            "correctIndex": 1,
+            "explanation": "A larger canopy increases drag at each speed, so terminal velocity drops.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u2-c2-p3",
+            "prompt": "A 0.5 kg load with a 0.5 m² canopy falls at 4 m/s at terminal velocity. What is the approximate weight? (g = 10 m/s²)",
+            "choices": [
+              "0.5 N",
+              "20 N",
+              "5 N",
+              "2 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Weight = 0.5 kg × 10 m/s² = 5 N, which equals drag at terminal velocity.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u2-c3",
+        "front": "Why does shape matter?",
+        "back": "Smooth, rounded shapes let air flow around more easily, while rough or messy shapes create extra drag.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u2-c3-p1",
+            "prompt": "Which canopy shape is likely to have less turbulence?",
+            "choices": [
+              "A rough, torn canopy",
+              "A canopy with sharp holes",
+              "A canopy with random loose strings",
+              "A smooth, rounded canopy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Smooth shapes let air flow more steadily, reducing turbulent drag.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u2-c3-p2",
+            "prompt": "Why test one canopy shape at a time?",
+            "choices": [
+              "So you know which change caused the result",
+              "So the canopy gets heavier",
+              "So the test is shorter",
+              "So no data is needed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing one feature isolates its effect.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u2-c3-p3",
+            "prompt": "A parachute falls 6 m in 3 seconds and then 6 m in 2 seconds. Which part was faster?",
+            "choices": [
+              "Neither moved",
+              "The second part",
+              "The first part",
+              "They were equal"
+            ],
+            "correctIndex": 1,
+            "explanation": "6 m ÷ 2 s = 3 m/s, faster than 6 m ÷ 3 s = 2 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ping-pong-parachute-u3",
+    "title": "Measuring fall time",
+    "lesson": "To measure how a parachute falls, drop it from a known height and time the fall. Speed equals distance divided by time. Repeated drops reveal variation, and averaging several trials gives a more reliable value. Drops should be made from the same height and in the same conditions.",
+    "cards": [
+      {
+        "id": "ping-pong-parachute-u3-c1",
+        "front": "How do you find fall speed?",
+        "back": "Speed = distance fallen ÷ time.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u3-c1-p1",
+            "prompt": "A parachute falls 3 m in 6 seconds. What is its average speed?",
+            "choices": [
+              "2 m/s",
+              "9 m/s",
+              "0.5 m/s",
+              "18 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Speed = 3 m ÷ 6 s = 0.5 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u3-c1-p2",
+            "prompt": "A parachute falls at 0.8 m/s for 5 s. How far does it fall?",
+            "choices": [
+              "0.16 m",
+              "6.25 m",
+              "5.8 m",
+              "4 m"
+            ],
+            "correctIndex": 3,
+            "explanation": "Distance = 0.8 m/s × 5 s = 4 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u3-c1-p3",
+            "prompt": "Why is a slower fall useful in a challenge?",
+            "choices": [
+              "It gives a gentler landing for a load",
+              "It makes the load heavier",
+              "It removes all drag",
+              "It stops gravity"
+            ],
+            "correctIndex": 0,
+            "explanation": "A slower terminal speed reduces the impact when landing.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u3-c2",
+        "front": "Why drop from the same height?",
+        "back": "A fixed height makes each trial fair so that differences come from the parachute design.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u3-c2-p1",
+            "prompt": "Why should every drop start from the same height?",
+            "choices": [
+              "So the drop is faster",
+              "So the distance is the same for each trial",
+              "So the parachute is heavier",
+              "So the air is hotter"
+            ],
+            "correctIndex": 1,
+            "explanation": "A fixed distance makes trial times directly comparable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u3-c2-p2",
+            "prompt": "Three drops take 4.0 s, 4.4 s and 4.2 s over 2 m. What is the average time?",
+            "choices": [
+              "4.4 s",
+              "12.6 s",
+              "4.2 s",
+              "4.0 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "(4.0 + 4.4 + 4.2) ÷ 3 = 4.2 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u3-c2-p3",
+            "prompt": "The average time over 2 m is 4.2 s. What is the average speed?",
+            "choices": [
+              "About 2.1 m/s",
+              "About 8.4 m/s",
+              "About 4.2 m/s",
+              "About 0.48 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "2 m ÷ 4.2 s ≈ 0.48 m/s.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u3-c3",
+        "front": "How do you handle an unusual drop?",
+        "back": "Check it for a mistake, such as a gust of wind, before deciding to keep or repeat it.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u3-c3-p1",
+            "prompt": "One drop is much slower than the others because of a gust of wind. What is the best response?",
+            "choices": [
+              "Note the gust and repeat the drop",
+              "Average it in without comment",
+              "Delete all the other drops",
+              "Change the parachute color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Recording the cause and repeating the trial keeps the data honest and fair.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u3-c3-p2",
+            "prompt": "Why repeat drops in calm air?",
+            "choices": [
+              "To remove drag",
+              "To reduce the effect of wind on the results",
+              "To make the parachute heavier",
+              "To avoid all measuring"
+            ],
+            "correctIndex": 1,
+            "explanation": "Calm conditions reduce random effects from air movement.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u3-c3-p3",
+            "prompt": "Trials give 3.0 s, 3.2 s and 5.0 s, where 5.0 s was caused by wind. What is the average of the first two trials?",
+            "choices": [
+              "3.2 s",
+              "11.2 s",
+              "3.1 s",
+              "3.0 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "(3.0 + 3.2) ÷ 2 = 3.1 s, after excluding the windy trial and recording the reason.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ping-pong-parachute-u4",
+    "title": "Improving a parachute",
+    "lesson": "Improving a parachute means changing one feature at a time and measuring the result. Canopy size, shape, string length and load all affect the fall. Designers keep records of each change and compare results with a control parachute.",
+    "cards": [
+      {
+        "id": "ping-pong-parachute-u4-c1",
+        "front": "What is a control parachute?",
+        "back": "A standard parachute kept the same as a baseline, so improvements can be measured against it.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u4-c1-p1",
+            "prompt": "Why include a control parachute?",
+            "choices": [
+              "To make the design heavier",
+              "To remove the need for tests",
+              "To change the load",
+              "To provide a baseline for comparison"
+            ],
+            "correctIndex": 3,
+            "explanation": "A control gives a reference to judge whether a change helps.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u4-c1-p2",
+            "prompt": "The control falls in 4.0 s and the improved design falls in 3.2 s over the same height. How much faster is the improved design?",
+            "choices": [
+              "0.8 s",
+              "1.25 s",
+              "20%",
+              "4 s"
+            ],
+            "correctIndex": 0,
+            "explanation": "4.0 s − 3.2 s = 0.8 s faster in time. Note the improved design falls faster in time, so it is 0.8 s quicker.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u4-c1-p3",
+            "prompt": "A design is slower than the control and was made by changing several features at once. What is the problem?",
+            "choices": [
+              "It breaks the physics",
+              "It is unclear which feature caused the change",
+              "It is always better",
+              "It proves nothing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Several changes at once make it impossible to know which one caused the result.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u4-c2",
+        "front": "What is a good record of a design change?",
+        "back": "The change made, the measured results with units, and whether it helped.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u4-c2-p1",
+            "prompt": "Which record is most useful?",
+            "choices": [
+              "A drawing of a cat",
+              "Nothing",
+              "Canopy 0.5 m², fall time 4.1 s, larger than control",
+              "Canopy big, fell well"
+            ],
+            "correctIndex": 2,
+            "explanation": "Specific changes with measured results make a useful record.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u4-c2-p2",
+            "prompt": "Why record changes that did not help?",
+            "choices": [
+              "They should be erased",
+              "They make the record shorter",
+              "They prove the design is perfect",
+              "They show what to avoid next time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Failed attempts are useful information.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u4-c2-p3",
+            "prompt": "A design falls in 3.6 s and the control falls in 4.2 s. What percent faster in time is the design, relative to the control time?",
+            "choices": [
+              "About 14%",
+              "About 17%",
+              "About 60%",
+              "About 4%"
+            ],
+            "correctIndex": 0,
+            "explanation": "The time saved is 0.6 s. 0.6 ÷ 4.2 ≈ 0.14, or about 14%.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u4-c3",
+        "front": "When is a parachute design good enough?",
+        "back": "When it meets the goal reliably across repeated drops.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u4-c3-p1",
+            "prompt": "A parachute meets the goal in 9 of 10 drops. What is its success rate?",
+            "choices": [
+              "1%",
+              "90%",
+              "9%",
+              "10%"
+            ],
+            "correctIndex": 1,
+            "explanation": "9 ÷ 10 = 0.90, which is 90%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u4-c3-p2",
+            "prompt": "What is a sign a design is reliable?",
+            "choices": [
+              "A pretty color",
+              "Heavy weight",
+              "Consistent results across repeated drops",
+              "A single lucky drop"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reliability means consistent performance.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u4-c3-p3",
+            "prompt": "Why report both the average and the range of drop times?",
+            "choices": [
+              "The range replaces the average",
+              "The average is never useful",
+              "Only the range matters",
+              "They show typical performance and how much it varies"
+            ],
+            "correctIndex": 3,
+            "explanation": "Average and range together give a complete picture.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

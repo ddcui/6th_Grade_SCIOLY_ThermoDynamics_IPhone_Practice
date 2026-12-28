@@ -1,0 +1,618 @@
+[
+  {
+    "id": "rocks-and-minerals-u1",
+    "title": "What is a mineral?",
+    "lesson": "A mineral is a naturally occurring solid with a set chemical makeup and an orderly internal arrangement of atoms. Rocks are made of one or more minerals. Geologists identify minerals by properties such as hardness, luster, streak, cleavage and density.",
+    "cards": [
+      {
+        "id": "rocks-and-minerals-u1-c1",
+        "front": "What makes a substance a mineral?",
+        "back": "It is naturally occurring, solid, inorganic, and has a definite chemical makeup and ordered atoms.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u1-c1-p1",
+            "prompt": "Which is a mineral?",
+            "choices": [
+              "Quartz",
+              "Wood",
+              "Milk",
+              "Plastic"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quartz is a naturally occurring solid with a definite chemical makeup.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p2",
+            "prompt": "Which property describes a mineral?",
+            "choices": [
+              "It has no set chemical makeup",
+              "It has an orderly internal arrangement of atoms",
+              "It is always a liquid",
+              "It is made by living things"
+            ],
+            "correctIndex": 1,
+            "explanation": "Minerals have crystal structures with atoms arranged in repeating patterns.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p3",
+            "prompt": "What is the difference between a rock and a mineral?",
+            "choices": [
+              "They are the same thing",
+              "A rock is always a liquid",
+              "A rock is usually made of one or more minerals",
+              "A mineral is made of many rocks"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rocks are solid aggregates of minerals, sometimes with organic material or glass.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u1-c2",
+        "front": "What is hardness?",
+        "back": "A mineral’s resistance to scratching. The Mohs scale ranks ten reference minerals from 1, talc, to 10, diamond.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u1-c2-p1",
+            "prompt": "Which mineral is the hardest on the Mohs scale?",
+            "choices": [
+              "Talc",
+              "Calcite",
+              "Quartz",
+              "Diamond"
+            ],
+            "correctIndex": 3,
+            "explanation": "Diamond is 10 on the Mohs scale, the hardest of the reference minerals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p2",
+            "prompt": "What can you infer if mineral A scratches mineral B but B cannot scratch A?",
+            "choices": [
+              "A is harder than B",
+              "B is harder than A",
+              "They are equally hard",
+              "Neither can be tested"
+            ],
+            "correctIndex": 0,
+            "explanation": "The harder mineral makes a scratch on the softer one, and the softer one cannot scratch it back.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p3",
+            "prompt": "Why should you wipe away powder before checking for a scratch?",
+            "choices": [
+              "To remove the hardness",
+              "To see whether a real groove was made",
+              "To make the mineral warmer",
+              "To change the color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Powder left behind can look like a scratch. A true scratch is a groove in the surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u1-c3",
+        "front": "What is streak?",
+        "back": "The color of a mineral’s powder, found by rubbing it across an unglazed white tile. Streak can be different from the mineral’s surface color.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u1-c3-p1",
+            "prompt": "How is streak tested?",
+            "choices": [
+              "Weighing it on a scale",
+              "Tasting it",
+              "Rubbing the mineral on an unglazed white tile",
+              "Heating the mineral in a flame"
+            ],
+            "correctIndex": 2,
+            "explanation": "The streak test uses an unglazed white tile to show the color of the powder.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p2",
+            "prompt": "Why is streak more reliable than surface color?",
+            "choices": [
+              "Streak changes every day",
+              "Surface color is always clear",
+              "Streak is always black",
+              "Surface color can vary due to impurities, but streak is more consistent"
+            ],
+            "correctIndex": 3,
+            "explanation": "Impurities can change the surface color, but the powder color is often more consistent.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p3",
+            "prompt": "A mineral is gold-colored but leaves a black streak. What should you think?",
+            "choices": [
+              "Surface color alone may be misleading",
+              "It must be gold",
+              "It cannot be a mineral",
+              "The tile is broken"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pyrite is a gold-colored mineral with a black streak, which shows why surface color can mislead.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rocks-and-minerals-u2",
+    "title": "Cleavage, luster and density",
+    "lesson": "Cleavage is how a mineral breaks along flat surfaces that follow its atomic structure. Luster describes how the surface reflects light, such as metallic or glassy. Density compares mass to volume. Each property helps identify a mineral when combined with other tests.",
+    "cards": [
+      {
+        "id": "rocks-and-minerals-u2-c1",
+        "front": "What is cleavage?",
+        "back": "A mineral’s tendency to break along smooth, flat planes that follow its internal atomic structure.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u2-c1-p1",
+            "prompt": "What does cleavage describe?",
+            "choices": [
+              "How much it glows",
+              "Breaking along smooth, flat planes",
+              "How heavy a mineral is",
+              "The color of the powder"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cleavage is a clean, flat break that follows the atomic arrangement.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p2",
+            "prompt": "Which mineral splits into flat sheets, like mica?",
+            "choices": [
+              "Obsidian",
+              "Granite",
+              "Mica",
+              "Quartz"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mica has perfect cleavage in one direction, so it splits into thin sheets.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p3",
+            "prompt": "What breaks irregularly instead of in flat planes?",
+            "choices": [
+              "Cleavage",
+              "Streak",
+              "Hardness",
+              "Fracture"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fracture is an irregular break that does not follow flat atomic planes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u2-c2",
+        "front": "What is luster?",
+        "back": "How light reflects from a mineral’s surface. Examples include metallic, glassy, pearly and dull.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u2-c2-p1",
+            "prompt": "Which word describes luster?",
+            "choices": [
+              "Glassy",
+              "Heavy",
+              "Hard",
+              "Streaky"
+            ],
+            "correctIndex": 0,
+            "explanation": "Glassy is a common luster term for shiny, transparent-looking surfaces.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p2",
+            "prompt": "A mineral with a metallic luster most likely looks like what?",
+            "choices": [
+              "Cotton",
+              "Polished metal",
+              "Chalk",
+              "Wet clay"
+            ],
+            "correctIndex": 1,
+            "explanation": "Metallic minerals reflect light like polished metal.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p3",
+            "prompt": "Why is luster described as part of a set of observations?",
+            "choices": [
+              "It measures weight",
+              "It changes with temperature only",
+              "It helps narrow the list of possible minerals",
+              "It is the only test ever needed"
+            ],
+            "correctIndex": 2,
+            "explanation": "Luster is one property among several, so combining properties gives a more reliable identification.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u2-c3",
+        "front": "What is density?",
+        "back": "Mass divided by volume. Density can help separate minerals that look similar.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u2-c3-p1",
+            "prompt": "A mineral has a mass of 30 g and a volume of 10 cm³. What is its density?",
+            "choices": [
+              "300 g/cm³",
+              "0.33 g/cm³",
+              "40 g/cm³",
+              "3 g/cm³"
+            ],
+            "correctIndex": 3,
+            "explanation": "Density = mass ÷ volume = 30 g ÷ 10 cm³ = 3 g/cm³.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p2",
+            "prompt": "Two minerals have the same size, but one is much heavier. Which has the higher density?",
+            "choices": [
+              "The heavier one",
+              "The lighter one",
+              "They are equal",
+              "Density cannot be compared"
+            ],
+            "correctIndex": 0,
+            "explanation": "For equal volumes, the heavier mineral has the greater mass per volume, so its density is higher.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p3",
+            "prompt": "A rock has density 2.5 g/cm³ and volume 40 cm³. What is its mass?",
+            "choices": [
+              "16 g",
+              "100 g",
+              "10 g",
+              "42.5 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mass = density × volume = 2.5 × 40 = 100 g.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rocks-and-minerals-u3",
+    "title": "Common minerals in rocks",
+    "lesson": "Many rocks are mostly made of a few common minerals. Quartz is hard and common in sand and granite. Feldspar is common in many igneous rocks. Calcite makes up limestone and marble. Knowing common minerals helps you predict what a rock is made of.",
+    "cards": [
+      {
+        "id": "rocks-and-minerals-u3-c1",
+        "front": "Which mineral is common in sand?",
+        "back": "Quartz. It is hard and resists weathering, so it remains after other minerals break down.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u3-c1-p1",
+            "prompt": "Which mineral is the main part of most beach sand?",
+            "choices": [
+              "Diamond",
+              "Mica only",
+              "Quartz",
+              "Calcite only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Quartz is hard and resists weathering, so it dominates many sands.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p2",
+            "prompt": "Why does quartz survive weathering better than many minerals?",
+            "choices": [
+              "It is soft and melts easily",
+              "It dissolves quickly in rain",
+              "It is always wet",
+              "It is very hard and chemically stable"
+            ],
+            "correctIndex": 3,
+            "explanation": "Quartz is hard and does not easily dissolve, so it lasts through weathering.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p3",
+            "prompt": "Quartz scratches glass. Which hardness on the Mohs scale is quartz?",
+            "choices": [
+              "7",
+              "3",
+              "1",
+              "10"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quartz is 7 on the Mohs scale, which is hard enough to scratch glass.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u3-c2",
+        "front": "Which minerals make up limestone?",
+        "back": "Mainly calcite, a mineral of calcium carbonate that can form from shells and skeletons.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u3-c2-p1",
+            "prompt": "What is the main mineral in limestone?",
+            "choices": [
+              "Diamond",
+              "Calcite",
+              "Quartz",
+              "Talc"
+            ],
+            "correctIndex": 1,
+            "explanation": "Limestone is mostly calcite, a calcium carbonate mineral.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p2",
+            "prompt": "Calcite fizzes when dilute acid is added. What does that suggest?",
+            "choices": [
+              "It is made of ice",
+              "It is a metal",
+              "It contains carbonate",
+              "It is pure gold"
+            ],
+            "correctIndex": 2,
+            "explanation": "Carbonate reacts with acid to release carbon dioxide gas, which makes it fizz.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p3",
+            "prompt": "Calcite has a Mohs hardness of 3. Quartz has 7. Which can scratch the other?",
+            "choices": [
+              "Calcite can scratch quartz",
+              "Neither can scratch the other",
+              "They scratch each other equally",
+              "Quartz can scratch calcite"
+            ],
+            "correctIndex": 3,
+            "explanation": "The harder mineral, quartz, scratches the softer calcite.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u3-c3",
+        "front": "What minerals are common in granite?",
+        "back": "Quartz, feldspar and mica, along with some other minerals. Granite is an igneous rock with visible crystals.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u3-c3-p1",
+            "prompt": "Which of these minerals is common in granite?",
+            "choices": [
+              "Feldspar",
+              "Calcite only",
+              "Halite only",
+              "Gypsum only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Feldspar is one of the most common minerals in granite.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p2",
+            "prompt": "Granite has large visible crystals. What does that suggest about how it formed?",
+            "choices": [
+              "It was formed from ice",
+              "It cooled slowly underground",
+              "It cooled instantly on the surface",
+              "It was deposited as sand"
+            ],
+            "correctIndex": 1,
+            "explanation": "Large crystals form when magma cools slowly, usually deep underground.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p3",
+            "prompt": "A rock contains 40% quartz, 30% feldspar and 10% mica. What percent is left for other minerals?",
+            "choices": [
+              "60%",
+              "80%",
+              "20%",
+              "40%"
+            ],
+            "correctIndex": 2,
+            "explanation": "100% − 40% − 30% − 10% = 20%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rocks-and-minerals-u4",
+    "title": "Using minerals",
+    "lesson": "People use minerals for building, electronics, jewelry and farming. Mining must be managed carefully because it affects land and water. Recycling and wise use reduce the need for new mining. Understanding a mineral’s properties helps choose the right use for it.",
+    "cards": [
+      {
+        "id": "rocks-and-minerals-u4-c1",
+        "front": "Why is a mineral’s hardness useful?",
+        "back": "Hard minerals resist wear, so they are used for cutting tools, abrasives and durable surfaces.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u4-c1-p1",
+            "prompt": "Which mineral is used for cutting and grinding because it is very hard?",
+            "choices": [
+              "Talc",
+              "Gypsum",
+              "Chalk",
+              "Diamond"
+            ],
+            "correctIndex": 3,
+            "explanation": "Diamond is the hardest common mineral, so it is used in cutting and grinding tools.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p2",
+            "prompt": "Talc is very soft. Where might talc be useful?",
+            "choices": [
+              "In powder for products that need smooth texture",
+              "In cutting blades",
+              "In drill bits",
+              "In armor plates"
+            ],
+            "correctIndex": 0,
+            "explanation": "Talc’s softness and slippery feel make it useful in powders.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p3",
+            "prompt": "Why would a builder choose a harder stone for a stair step?",
+            "choices": [
+              "It is always lighter",
+              "It resists wear from many feet",
+              "It melts in the sun",
+              "It dissolves in water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hard stone resists scratching and wear from repeated use.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u4-c2",
+        "front": "Why is mining managed carefully?",
+        "back": "Mining can disturb land, pollute water and use energy, so communities plan safe methods and cleanup.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u4-c2-p1",
+            "prompt": "Which is a possible impact of mining?",
+            "choices": [
+              "Cooler air everywhere",
+              "No effect on the environment",
+              "Disturbed land and water quality changes",
+              "More rain in all areas"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mining can change land, soil and water, so it requires careful management.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p2",
+            "prompt": "Why does recycling metals reduce mining?",
+            "choices": [
+              "It makes metals disappear",
+              "It creates new metal from air",
+              "It makes ore heavier",
+              "Less new ore needs to be dug up"
+            ],
+            "correctIndex": 3,
+            "explanation": "Recycled metal replaces some of the metal that would otherwise come from new ore.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p3",
+            "prompt": "A mine produces 500 tons of ore, and 20% of the ore is the useful mineral. How many tons of useful mineral are produced?",
+            "choices": [
+              "100 tons",
+              "20 tons",
+              "400 tons",
+              "25 tons"
+            ],
+            "correctIndex": 0,
+            "explanation": "20% of 500 = 0.20 × 500 = 100 tons.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u4-c3",
+        "front": "How can you identify a mineral at home?",
+        "back": "Observe its color, streak, hardness, luster and cleavage, and compare with a reference chart.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u4-c3-p1",
+            "prompt": "Which set of tests is a good home identification plan?",
+            "choices": [
+              "Weight of the whole rock only",
+              "Streak, hardness, luster and cleavage",
+              "Taste only",
+              "Smell only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Using several properties together gives a more reliable identification.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p2",
+            "prompt": "Why should you never taste or lick an unknown mineral?",
+            "choices": [
+              "Minerals are too hot",
+              "Minerals melt on contact",
+              "Some minerals are toxic",
+              "Minerals are always sweet"
+            ],
+            "correctIndex": 2,
+            "explanation": "Some minerals are toxic, so tasting unknown minerals is unsafe.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p3",
+            "prompt": "A mineral is scratched by a steel nail (hardness about 5.5) but not by a copper coin (about 3). What is its hardness range?",
+            "choices": [
+              "Above 7",
+              "Below 1",
+              "Exactly 10",
+              "Between 3 and 5.5"
+            ],
+            "correctIndex": 3,
+            "explanation": "It is harder than the coin (3) but softer than the nail (5.5), so it is between 3 and 5.5.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "disease-detectives-u1",
+    "title": "Counting cases",
+    "lesson": "Disease detectives track illness by counting people who got sick and people who were exposed. The attack rate is the number who became ill divided by the number exposed. Rates make it easier to compare groups of different sizes. A clear case definition helps everyone count the same way.",
+    "cards": [
+      {
+        "id": "disease-detectives-u1-c1",
+        "front": "What is an attack rate?",
+        "back": "The number of people who became ill divided by the number who were exposed. It is often written as a percentage.",
+        "problems": [
+          {
+            "id": "disease-detectives-u1-c1-p1",
+            "prompt": "Of 20 campers who ate a snack, 5 got sick. What was the attack rate?",
+            "choices": [
+              "25%",
+              "75%",
+              "5%",
+              "20%"
+            ],
+            "correctIndex": 0,
+            "explanation": "5 ÷ 20 = 0.25, which is 25%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u1-c1-p2",
+            "prompt": "Group A has 8 sick out of 40 exposed. Group B has 6 sick out of 10 exposed. Which group has the higher attack rate?",
+            "choices": [
+              "Group A, 20%",
+              "Group B, 60%",
+              "They are equal",
+              "Group A, 80%"
+            ],
+            "correctIndex": 1,
+            "explanation": "Group A is 8 ÷ 40 = 20%. Group B is 6 ÷ 10 = 60%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u1-c1-p3",
+            "prompt": "Why are rates better than raw counts for comparing groups?",
+            "choices": [
+              "Rates remove all sick people",
+              "Rates only work for animals",
+              "Groups of different sizes can be compared fairly",
+              "Counts are always wrong"
+            ],
+            "correctIndex": 2,
+            "explanation": "A rate divides by group size, so a large group and a small group can be compared on equal terms.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u1-c2",
+        "front": "What is a case definition?",
+        "back": "A clear rule for who counts as a case, such as a set of symptoms and a time window.",
+        "problems": [
+          {
+            "id": "disease-detectives-u1-c2-p1",
+            "prompt": "Why do investigators write a case definition before counting?",
+            "choices": [
+              "So the disease can be ignored",
+              "So the count is always larger",
+              "So no test is needed",
+              "So everyone counts the same way"
+            ],
+            "correctIndex": 3,
+            "explanation": "A consistent definition keeps counts comparable across people and days.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u1-c2-p2",
+            "prompt": "A case definition says: fever and a rash within 3 days of the picnic. Which person is a case?",
+            "choices": [
+              "Fever and rash on day 2",
+              "Fever only",
+              "Rash on day 10",
+              "Headache only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Only the first person meets both symptoms within the 3-day window.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u1-c2-p3",
+            "prompt": "Why should investigators watch for cases with unclear symptoms?",
+            "choices": [
+              "Symptoms always match perfectly",
+              "Some illnesses have mild or unclear signs",
+              "All illnesses are obvious",
+              "Mild cases never matter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mild or unusual symptoms can hide real cases, so the case definition must be applied with judgment.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u1-c3",
+        "front": "What does an epidemic curve show?",
+        "back": "A bar chart of when cases started. It helps show the likely time of exposure and how the outbreak spread.",
+        "problems": [
+          {
+            "id": "disease-detectives-u1-c3-p1",
+            "prompt": "What does an epidemic curve show on its horizontal axis?",
+            "choices": [
+              "Weight of food",
+              "Name of the disease",
+              "Time of illness onset",
+              "Number of ill people"
+            ],
+            "correctIndex": 2,
+            "explanation": "The horizontal axis shows the dates or times when people became ill.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u1-c3-p2",
+            "prompt": "A single sharp peak of cases in one day suggests what?",
+            "choices": [
+              "Ongoing person-to-person spread",
+              "Cases that never happened",
+              "A problem with the chart",
+              "A single common exposure"
+            ],
+            "correctIndex": 3,
+            "explanation": "A single peak usually points to one shared exposure, such as one contaminated meal.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u1-c3-p3",
+            "prompt": "Cases start 2 days after a meal and last about 3 days. Which exposure is most likely?",
+            "choices": [
+              "The meal eaten on day 0",
+              "A meal eaten 2 weeks later",
+              "A sunny day with no food",
+              "A bike ride after the illness"
+            ],
+            "correctIndex": 0,
+            "explanation": "Onset 2 days after the meal fits a single exposure at that meal, so the meal is the likely source.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disease-detectives-u2",
+    "title": "How diseases spread",
+    "lesson": "Some diseases spread from person to person, some through food or water and some through insects or animals. An infectious agent must reach a host, get in, and multiply. Hand washing, clean water and vaccines break these chains. Knowing how a disease spreads guides how to stop it.",
+    "cards": [
+      {
+        "id": "disease-detectives-u2-c1",
+        "front": "What is an infectious agent?",
+        "back": "A germ such as a virus, bacterium, fungus or parasite that can cause disease.",
+        "problems": [
+          {
+            "id": "disease-detectives-u2-c1-p1",
+            "prompt": "Which of these is an example of an infectious agent?",
+            "choices": [
+              "A sheet of paper",
+              "A bacterium",
+              "A rock",
+              "A cup of water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bacteria are microbes that can cause infections in people.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u2-c1-p2",
+            "prompt": "Which is a virus?",
+            "choices": [
+              "A bacterium",
+              "A fungus",
+              "A virus particle that needs a host cell to reproduce",
+              "A protozoan"
+            ],
+            "correctIndex": 2,
+            "explanation": "Viruses need a host cell to make more viruses. Bacteria, fungi and protozoa are separate kinds of organisms.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u2-c1-p3",
+            "prompt": "What is a host in disease spread?",
+            "choices": [
+              "The insect that bites",
+              "The water supply",
+              "The doctor",
+              "The organism the agent infects"
+            ],
+            "correctIndex": 3,
+            "explanation": "A host is the organism that an infectious agent lives in or on, such as a person.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u2-c2",
+        "front": "How does a food-borne illness spread?",
+        "back": "Germs get onto food, often from hands, surfaces or contaminated water, and then grow or survive until someone eats it.",
+        "problems": [
+          {
+            "id": "disease-detectives-u2-c2-p1",
+            "prompt": "Which step most reduces food-borne illness at home?",
+            "choices": [
+              "Washing hands before preparing food",
+              "Leaving food out all day",
+              "Not washing produce",
+              "Sharing knives"
+            ],
+            "correctIndex": 0,
+            "explanation": "Clean hands keep germs from reaching food.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u2-c2-p2",
+            "prompt": "Why are cooked foods kept cold or hot rather than at room temperature?",
+            "choices": [
+              "Room temperature kills germs",
+              "Germs grow fastest at room temperature",
+              "Cold food tastes better only",
+              "Hot food never spoils"
+            ],
+            "correctIndex": 1,
+            "explanation": "Germs grow fastest in warm conditions, so food is kept out of that range.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u2-c2-p3",
+            "prompt": "A raw chicken and a salad share one cutting board without washing. What risk is created?",
+            "choices": [
+              "The board gets colder",
+              "Nothing changes",
+              "Germs from raw meat can reach the salad",
+              "The salad becomes stronger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cross-contamination moves germs from raw meat to foods that are not cooked.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u2-c3",
+        "front": "How do vaccines help stop spread?",
+        "back": "Vaccines train the immune system to fight a germ. Enough vaccinated people can protect others who cannot be vaccinated.",
+        "problems": [
+          {
+            "id": "disease-detectives-u2-c3-p1",
+            "prompt": "What is the main purpose of a vaccine?",
+            "choices": [
+              "To make the germ stronger",
+              "To remove all bacteria from the body",
+              "To replace the heart",
+              "To train the immune system to fight a germ"
+            ],
+            "correctIndex": 3,
+            "explanation": "A vaccine prepares the immune system so it can respond quickly to the real germ.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u2-c3-p2",
+            "prompt": "What is herd immunity?",
+            "choices": [
+              "Protection that spreads when many people are immune",
+              "A herd of animals that never gets sick",
+              "A type of blood cell",
+              "A word for a sick population"
+            ],
+            "correctIndex": 0,
+            "explanation": "When enough people are immune, a germ has trouble spreading and can protect those who are not immune.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u2-c3-p3",
+            "prompt": "In a town of 1,000 people, 900 are immune. What percent are immune?",
+            "choices": [
+              "9%",
+              "90%",
+              "10%",
+              "900%"
+            ],
+            "correctIndex": 1,
+            "explanation": "900 ÷ 1,000 = 0.90, which is 90%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disease-detectives-u3",
+    "title": "Finding the source",
+    "lesson": "Investigators interview people, check what they ate or did, and look for patterns. They compare who got sick with who did not. If the sick people shared an exposure and the healthy people did not, that exposure is a strong suspect. Investigators then test the suspect to confirm it.",
+    "cards": [
+      {
+        "id": "disease-detectives-u3-c1",
+        "front": "What is a risk factor?",
+        "back": "An exposure that is linked to a higher chance of illness.",
+        "problems": [
+          {
+            "id": "disease-detectives-u3-c1-p1",
+            "prompt": "Which statement describes a risk factor?",
+            "choices": [
+              "A person who never gets sick",
+              "A safe food",
+              "An exposure linked to a higher chance of illness",
+              "A cure for an illness"
+            ],
+            "correctIndex": 2,
+            "explanation": "A risk factor increases the likelihood of getting sick.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u3-c1-p2",
+            "prompt": "Among 30 people who ate potato salad, 12 got sick. Among 20 who did not, 2 got sick. What is the attack rate in the potato salad group?",
+            "choices": [
+              "60%",
+              "10%",
+              "12%",
+              "40%"
+            ],
+            "correctIndex": 3,
+            "explanation": "12 ÷ 30 = 0.40, which is 40%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u3-c1-p3",
+            "prompt": "Using the same data, what is the attack rate among people who did not eat potato salad?",
+            "choices": [
+              "10%",
+              "20%",
+              "2 out of 30",
+              "2%"
+            ],
+            "correctIndex": 0,
+            "explanation": "2 ÷ 20 = 0.10, which is 10%. The potato salad group is much higher.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u3-c2",
+        "front": "What is a control group?",
+        "back": "A comparison group that did not have the suspected exposure. It shows how common illness is without that exposure.",
+        "problems": [
+          {
+            "id": "disease-detectives-u3-c2-p1",
+            "prompt": "Why do investigators compare with a control group?",
+            "choices": [
+              "To count only the exposed",
+              "To see how common illness is without the exposure",
+              "To make the exposure look worse",
+              "To remove sick people"
+            ],
+            "correctIndex": 1,
+            "explanation": "A control group gives a baseline, so differences can be judged fairly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u3-c2-p2",
+            "prompt": "Which group would be a good control in a snack study?",
+            "choices": [
+              "Only people who got sick",
+              "Nobody at all",
+              "People who did not eat the snack",
+              "People who ate only the snack"
+            ],
+            "correctIndex": 2,
+            "explanation": "The control should differ from the exposed group only in not having the snack.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u3-c2-p3",
+            "prompt": "What is a strong reason to recheck an investigation?",
+            "choices": [
+              "The exposure list is complete",
+              "All cases were checked",
+              "The illness has ended",
+              "The control group is too small to compare"
+            ],
+            "correctIndex": 3,
+            "explanation": "A very small comparison group can make rates unreliable, so investigators may need more people.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u3-c3",
+        "front": "Why is correlation not proof of cause?",
+        "back": "Two things can occur together without one causing the other. Investigators test suspects before concluding.",
+        "problems": [
+          {
+            "id": "disease-detectives-u3-c3-p1",
+            "prompt": "Ice cream sales and sunburns both rise in summer. What is the best explanation?",
+            "choices": [
+              "Summer weather affects both",
+              "Both are unrelated and random",
+              "Ice cream causes sunburns",
+              "Sunburns cause ice cream sales"
+            ],
+            "correctIndex": 0,
+            "explanation": "A third factor, warm sunny weather, increases both.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u3-c3-p2",
+            "prompt": "What is the best next step after finding a suspected source?",
+            "choices": [
+              "Wait for the illness to end",
+              "Test the suspected food or water",
+              "Declare the case closed without testing",
+              "Ignore all sick people"
+            ],
+            "correctIndex": 1,
+            "explanation": "Testing the suspect helps confirm or rule it out.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u3-c3-p3",
+            "prompt": "Ten people who drank from a well got sick. Ten who drank bottled water did not. Which conclusion is most supported?",
+            "choices": [
+              "Illness has no cause",
+              "Wells are always safe",
+              "The well water may be the source",
+              "Bottled water causes illness"
+            ],
+            "correctIndex": 2,
+            "explanation": "The well is a suspect because the sick group shared that exposure. Testing the water would confirm it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disease-detectives-u4",
+    "title": "Reporting and responding",
+    "lesson": "When investigators find an outbreak, they report it, warn the public and stop the source. Good records of dates, places and symptoms help the response. Reports should be clear, accurate and private for each person involved.",
+    "cards": [
+      {
+        "id": "disease-detectives-u4-c1",
+        "front": "What is an outbreak?",
+        "back": "More cases of an illness in one place or group than normally expected.",
+        "problems": [
+          {
+            "id": "disease-detectives-u4-c1-p1",
+            "prompt": "What is an outbreak?",
+            "choices": [
+              "A single case in a new country",
+              "A healthy population",
+              "A vaccine trial",
+              "More cases than normally expected"
+            ],
+            "correctIndex": 3,
+            "explanation": "An outbreak is a higher-than-expected number of cases in a place or group.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u4-c1-p2",
+            "prompt": "A school usually has 2 cases of flu a month. This month it has 14. Roughly how many times higher is this?",
+            "choices": [
+              "7 times",
+              "12 times",
+              "14 times",
+              "2 times"
+            ],
+            "correctIndex": 0,
+            "explanation": "14 ÷ 2 = 7 times as many cases as usual.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u4-c1-p3",
+            "prompt": "Why should investigators act quickly when an outbreak is found?",
+            "choices": [
+              "Records are not needed",
+              "Early action can stop more people from getting sick",
+              "Speed makes the disease stronger",
+              "Cases always stop by themselves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stopping the source early limits how many people are exposed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u4-c2",
+        "front": "What information should a case record include?",
+        "back": "Date of onset, symptoms, where the person was and what they were exposed to.",
+        "problems": [
+          {
+            "id": "disease-detectives-u4-c2-p1",
+            "prompt": "Which detail is most useful in a case record?",
+            "choices": [
+              "The weather on another continent",
+              "The car brand",
+              "Date symptoms started",
+              "The person’s favorite color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Onset dates help build an epidemic curve and find the time of exposure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u4-c2-p2",
+            "prompt": "Why should case records avoid unnecessary personal details?",
+            "choices": [
+              "To make the records longer",
+              "Because personal details are always false",
+              "To hide the outbreak",
+              "To protect privacy while still helping the investigation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Investigators collect only what they need and keep personal information private.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u4-c2-p3",
+            "prompt": "Which trio of details best helps find a common exposure?",
+            "choices": [
+              "Onset date, place visited, food eaten",
+              "Shoe size, hair color, age only",
+              "Favorite sport, school colors, lunch time",
+              "Name, address and phone only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Onset date, places and food eaten are the clues that link cases to one exposure.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u4-c3",
+        "front": "Why is public warning important?",
+        "back": "People can take simple steps, such as washing hands or avoiding a food, to protect themselves and others.",
+        "problems": [
+          {
+            "id": "disease-detectives-u4-c3-p1",
+            "prompt": "What is a good public health message?",
+            "choices": [
+              "A message with no date",
+              "Clear steps people can take now",
+              "A long list of unrelated facts",
+              "Rumors without sources"
+            ],
+            "correctIndex": 1,
+            "explanation": "A useful message tells people what to do and when, clearly and accurately.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u4-c3-p2",
+            "prompt": "Why should warnings be based on evidence?",
+            "choices": [
+              "Warnings should always be exaggerated",
+              "Warnings should be kept secret",
+              "Accurate information builds trust and helps people act",
+              "Evidence is never needed"
+            ],
+            "correctIndex": 2,
+            "explanation": "Evidence-based messages are more trustworthy and lead people to take the right actions.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u4-c3-p3",
+            "prompt": "After a contaminated water source is shut off, cases drop sharply. What does this most support?",
+            "choices": [
+              "The illness had no cause",
+              "The shutoff caused new cases",
+              "Nothing can be concluded",
+              "The water was the source"
+            ],
+            "correctIndex": 3,
+            "explanation": "A sharp drop after removing the suspected source supports that source as the cause.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

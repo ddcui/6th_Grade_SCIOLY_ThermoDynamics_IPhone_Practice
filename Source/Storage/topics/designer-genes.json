@@ -1,0 +1,618 @@
+[
+  {
+    "id": "designer-genes-u1",
+    "title": "DNA and genes",
+    "lesson": "DNA is a long molecule that carries instructions for living things. A gene is a segment of DNA. Cells read genes to make RNA, and many RNA molecules are used to build proteins. Proteins do most of the work in cells and help determine a trait, such as eye color or leaf shape.",
+    "cards": [
+      {
+        "id": "designer-genes-u1-c1",
+        "front": "What does a gene do?",
+        "back": "A gene is a stretch of DNA with instructions a cell uses to make an RNA or protein product.",
+        "problems": [
+          {
+            "id": "designer-genes-u1-c1-p1",
+            "prompt": "What is a gene?",
+            "choices": [
+              "A stretch of DNA with instructions",
+              "A type of cell membrane",
+              "A small blood vessel",
+              "A bone in the arm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Genes are segments of DNA that carry instructions for making molecules the cell needs.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u1-c1-p2",
+            "prompt": "What is a gene’s instruction most often used to make?",
+            "choices": [
+              "Sunlight",
+              "An RNA or a protein",
+              "Only water",
+              "A new cell wall for plants only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A gene is read to make an RNA molecule, and many RNAs direct protein production.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u1-c1-p3",
+            "prompt": "Where is most of a cell’s DNA found in a eukaryotic cell?",
+            "choices": [
+              "In the mitochondrial lumen only",
+              "In the vacuole only",
+              "In the nucleus",
+              "In the cell membrane"
+            ],
+            "correctIndex": 2,
+            "explanation": "Most DNA is stored in the nucleus, where it is protected.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u1-c2",
+        "front": "What do proteins do?",
+        "back": "Proteins do most of the work in cells, including building structures and speeding up chemical reactions as enzymes.",
+        "problems": [
+          {
+            "id": "designer-genes-u1-c2-p1",
+            "prompt": "Which molecule speeds up chemical reactions in cells?",
+            "choices": [
+              "Salt",
+              "Water",
+              "Glucose only",
+              "Enzyme (a protein)"
+            ],
+            "correctIndex": 3,
+            "explanation": "Enzymes are proteins that speed up reactions without being used up.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u1-c2-p2",
+            "prompt": "What are proteins built from?",
+            "choices": [
+              "Amino acids",
+              "Fatty acids only",
+              "Nucleotides only",
+              "Sugar alone"
+            ],
+            "correctIndex": 0,
+            "explanation": "Proteins are chains of amino acids folded into specific shapes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u1-c2-p3",
+            "prompt": "A gene’s instructions change so that a protein’s shape changes. What most likely happens to the protein’s job?",
+            "choices": [
+              "Nothing changes ever",
+              "It may work differently",
+              "It always works better",
+              "It stops being made in every case"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shape is linked to function, so a changed shape can change how well a protein does its job.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u1-c3",
+        "front": "Why do most body cells have the same genes?",
+        "back": "Nearly every cell of an organism contains the same DNA. Different cells use different genes, so they specialize.",
+        "problems": [
+          {
+            "id": "designer-genes-u1-c3-p1",
+            "prompt": "What usually makes a muscle cell different from a skin cell?",
+            "choices": [
+              "One has no nucleus",
+              "One has no proteins",
+              "They use different sets of active genes",
+              "They have totally different DNA"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cells in one organism share the same DNA, but each cell type turns on different genes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u1-c3-p2",
+            "prompt": "What is a trait?",
+            "choices": [
+              "A type of gene mutation only",
+              "A cell membrane",
+              "A kind of RNA only",
+              "A visible or measurable characteristic"
+            ],
+            "correctIndex": 3,
+            "explanation": "A trait is a characteristic, such as height or eye color, that results from genes and the environment.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u1-c3-p3",
+            "prompt": "Why can identical twins look slightly different?",
+            "choices": [
+              "Environment and experience also affect traits",
+              "Their DNA is always completely different",
+              "They have no genes",
+              "Genes never affect looks"
+            ],
+            "correctIndex": 0,
+            "explanation": "Traits come from genes and environment together, so identical genes can still produce small differences.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "designer-genes-u2",
+    "title": "Alleles and inheritance",
+    "lesson": "Each gene can exist in different versions called alleles. You inherit one allele from each parent. An allele that shows its trait when only one copy is present is dominant. A recessive allele shows its trait only when two copies are present. A Punnett square shows the possible genotypes of offspring.",
+    "cards": [
+      {
+        "id": "designer-genes-u2-c1",
+        "front": "What is an allele?",
+        "back": "A version of a gene. Different alleles of the same gene can produce different versions of a trait.",
+        "problems": [
+          {
+            "id": "designer-genes-u2-c1-p1",
+            "prompt": "What is an allele?",
+            "choices": [
+              "A whole chromosome",
+              "A version of a gene",
+              "A type of cell",
+              "A kind of protein only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Alleles are alternative forms of the same gene.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u2-c1-p2",
+            "prompt": "How many alleles for one gene does a person usually inherit?",
+            "choices": [
+              "Ten",
+              "None",
+              "One from each parent, two total",
+              "Four"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each parent gives one allele, so offspring have two alleles for each gene.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u2-c1-p3",
+            "prompt": "Two alleles for the same gene are written as Aa. What does this combination show?",
+            "choices": [
+              "A phenotype only",
+              "A cell membrane",
+              "A type of enzyme",
+              "A genotype"
+            ],
+            "correctIndex": 3,
+            "explanation": "The letters show the genotype, which is the allele combination an organism carries.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u2-c2",
+        "front": "What does dominant mean?",
+        "back": "A dominant allele shows its trait when at least one copy is present. A recessive allele shows its trait only when two copies are present.",
+        "problems": [
+          {
+            "id": "designer-genes-u2-c2-p1",
+            "prompt": "Which allele is shown with a capital letter, such as A?",
+            "choices": [
+              "The dominant allele",
+              "The recessive allele",
+              "The only allele",
+              "A mutation"
+            ],
+            "correctIndex": 0,
+            "explanation": "By convention, the dominant allele is written with a capital letter.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u2-c2-p2",
+            "prompt": "For genotype Aa, which trait is seen if A is dominant?",
+            "choices": [
+              "Both traits blended perfectly",
+              "The dominant trait",
+              "The recessive trait",
+              "Neither trait"
+            ],
+            "correctIndex": 1,
+            "explanation": "One dominant allele is enough to show the dominant trait.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u2-c2-p3",
+            "prompt": "Which genotype shows a recessive trait?",
+            "choices": [
+              "AA",
+              "Aa",
+              "aa",
+              "AA or Aa"
+            ],
+            "correctIndex": 2,
+            "explanation": "The recessive trait appears only when both alleles are recessive: aa.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u2-c3",
+        "front": "What is a Punnett square?",
+        "back": "A grid that shows all the combinations of alleles two parents can pass to their offspring.",
+        "problems": [
+          {
+            "id": "designer-genes-u2-c3-p1",
+            "prompt": "Parents are Aa and Aa. How many of the four possible boxes in a Punnett square show aa?",
+            "choices": [
+              "2",
+              "4",
+              "0",
+              "1"
+            ],
+            "correctIndex": 3,
+            "explanation": "Of AA, Aa, Aa and aa, only one box is aa.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u2-c3-p2",
+            "prompt": "Parents are AA and aa. What fraction of their children will be Aa?",
+            "choices": [
+              "All of them",
+              "0",
+              "1/4",
+              "1/2"
+            ],
+            "correctIndex": 0,
+            "explanation": "Every child receives one A from the AA parent and one a from the aa parent, so all are Aa.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u2-c3-p3",
+            "prompt": "Parents are Aa and aa. What is the chance a child is aa?",
+            "choices": [
+              "1/4",
+              "1/2",
+              "3/4",
+              "1"
+            ],
+            "correctIndex": 1,
+            "explanation": "Half of the child’s alleles come from the aa parent, and half the children receive an a from the Aa parent, so 1/2 are aa.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "designer-genes-u3",
+    "title": "Mutations and variation",
+    "lesson": "A mutation is a change in DNA. Some mutations have no effect, some change a protein, and a few are helpful. Variation in a population comes from mutation, reshuffled alleles during reproduction and environment. Natural selection favors traits that help organisms survive and reproduce in their environment.",
+    "cards": [
+      {
+        "id": "designer-genes-u3-c1",
+        "front": "What is a mutation?",
+        "back": "A change in the DNA sequence. It can be harmless, harmful or helpful.",
+        "problems": [
+          {
+            "id": "designer-genes-u3-c1-p1",
+            "prompt": "What is a mutation?",
+            "choices": [
+              "A kind of sugar",
+              "A plant root",
+              "A change in DNA",
+              "A type of red blood cell"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mutations change the sequence of DNA, which can change genes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u3-c1-p2",
+            "prompt": "Which statement about mutations is correct?",
+            "choices": [
+              "Mutations never happen",
+              "Mutations only affect plants",
+              "Every mutation is harmful",
+              "Some mutations have no effect"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many mutations have no visible effect, while a few are harmful or helpful.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u3-c1-p3",
+            "prompt": "Why can a single changed DNA letter sometimes matter?",
+            "choices": [
+              "It can change the amino acid in a protein",
+              "It removes the cell membrane",
+              "It changes the color of sunlight",
+              "It makes water boil"
+            ],
+            "correctIndex": 0,
+            "explanation": "A changed DNA letter can change the amino acid a protein uses, which can change its shape.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u3-c2",
+        "front": "What is variation?",
+        "back": "Differences in traits among individuals of the same species.",
+        "problems": [
+          {
+            "id": "designer-genes-u3-c2-p1",
+            "prompt": "What is variation in a population?",
+            "choices": [
+              "A kind of enzyme",
+              "Differences among individuals",
+              "Identical copies only",
+              "A single trait in all"
+            ],
+            "correctIndex": 1,
+            "explanation": "Variation means individuals in a population differ in traits.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u3-c2-p2",
+            "prompt": "Which process creates new combinations of alleles in offspring?",
+            "choices": [
+              "Erosion",
+              "Combustion",
+              "Sexual reproduction",
+              "Evaporation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sexual reproduction mixes alleles from two parents, creating new combinations.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u3-c2-p3",
+            "prompt": "Two students have the same genes for height but different diets. Which factor could explain height differences?",
+            "choices": [
+              "Their DNA letters are random",
+              "They have no bones",
+              "Gravity alone",
+              "Environment such as nutrition"
+            ],
+            "correctIndex": 3,
+            "explanation": "Nutrition is an environmental factor that affects growth along with genes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u3-c3",
+        "front": "What is natural selection?",
+        "back": "Individuals with traits that help them survive and reproduce tend to leave more offspring, so those traits become more common over generations.",
+        "problems": [
+          {
+            "id": "designer-genes-u3-c3-p1",
+            "prompt": "Which trait would natural selection tend to favor in a cold environment?",
+            "choices": [
+              "Thick fur or insulation",
+              "Lack of body heat",
+              "Thin, bare skin only",
+              "Fewer red blood cells"
+            ],
+            "correctIndex": 0,
+            "explanation": "Insulation helps organisms keep warm and survive, so the trait is more likely to spread.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u3-c3-p2",
+            "prompt": "Why does natural selection change a population over many generations?",
+            "choices": [
+              "Mutations stop happening",
+              "Helpful traits are passed on more often",
+              "Individuals change their genes during life",
+              "All traits disappear at once"
+            ],
+            "correctIndex": 1,
+            "explanation": "Individuals inherit their DNA. Those with helpful traits leave more offspring, so the trait spreads.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u3-c3-p3",
+            "prompt": "A beetle population has 80 green and 20 brown beetles. A bird eats brown beetles 3 times as often as green ones. Over time, which color would you expect to become more common?",
+            "choices": [
+              "Neither, they disappear",
+              "Brown",
+              "Green",
+              "Neither, they stay equal"
+            ],
+            "correctIndex": 2,
+            "explanation": "Brown beetles are eaten more, so fewer survive to reproduce, and green beetles become more common.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "designer-genes-u4",
+    "title": "Reading and using genetic information",
+    "lesson": "Scientists use DNA to study relationships between organisms, identify species and diagnose some diseases. Genetic tests compare sequences. Because many traits depend on several genes and on the environment, simple one-gene predictions are often only part of the story.",
+    "cards": [
+      {
+        "id": "designer-genes-u4-c1",
+        "front": "What is a DNA sequence?",
+        "back": "The order of the bases A, T, C and G along a DNA strand. The order carries genetic information.",
+        "problems": [
+          {
+            "id": "designer-genes-u4-c1-p1",
+            "prompt": "Which four bases make up DNA?",
+            "choices": [
+              "A, B, C and D",
+              "X, Y, Z and W",
+              "R, N, S and P",
+              "A, T, C and G"
+            ],
+            "correctIndex": 3,
+            "explanation": "DNA is built from adenine, thymine, cytosine and guanine.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u4-c1-p2",
+            "prompt": "If two DNA sequences are identical in a gene, what can you conclude?",
+            "choices": [
+              "The organisms are closely related",
+              "The organisms are unrelated",
+              "They cannot be from the same species",
+              "They have no proteins"
+            ],
+            "correctIndex": 0,
+            "explanation": "Similar DNA sequences suggest close relationships, though other evidence is also used.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u4-c1-p3",
+            "prompt": "Why do scientists compare the same gene across different organisms?",
+            "choices": [
+              "To stop cells from dividing",
+              "To study evolutionary relationships",
+              "To change the organisms’ colors",
+              "To remove all mutations"
+            ],
+            "correctIndex": 1,
+            "explanation": "Comparing the same gene shows how closely organisms are related through shared ancestors.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u4-c2",
+        "front": "Why are many traits harder to predict?",
+        "back": "Many traits depend on several genes and on environment, not on one gene alone.",
+        "problems": [
+          {
+            "id": "designer-genes-u4-c2-p1",
+            "prompt": "Which kind of trait usually involves more than one gene?",
+            "choices": [
+              "Single-letter DNA",
+              "A cell membrane",
+              "Height",
+              "Blood type ABO only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Height depends on many genes and on nutrition and health.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u4-c2-p2",
+            "prompt": "Why is a one-gene Punnett square an incomplete prediction for many traits?",
+            "choices": [
+              "Punnett squares can only show plants",
+              "Genes have no effect",
+              "Alleles are never inherited",
+              "Environment and other genes also matter"
+            ],
+            "correctIndex": 3,
+            "explanation": "Real traits can also depend on environment and other genes, so simple ratios may not match exactly.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u4-c2-p3",
+            "prompt": "Two people share the same two-allele genotype for a gene. What can you say about all their traits?",
+            "choices": [
+              "They might still differ because of other genes and environment",
+              "Their proteins are the same length",
+              "Nothing can differ",
+              "They must look identical in every way"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shared alleles do not guarantee identical traits, because other genes and environment also matter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u4-c3",
+        "front": "What is a genetic test?",
+        "back": "A test that checks DNA for a specific sequence or change, often to find out whether a person carries a particular allele.",
+        "problems": [
+          {
+            "id": "designer-genes-u4-c3-p1",
+            "prompt": "What does a genetic test usually look for?",
+            "choices": [
+              "The number of bones",
+              "A specific DNA sequence or change",
+              "The color of the sky",
+              "The weight of a cell"
+            ],
+            "correctIndex": 1,
+            "explanation": "Genetic tests look for particular DNA sequences or changes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u4-c3-p2",
+            "prompt": "Why should genetic results be interpreted carefully?",
+            "choices": [
+              "Only plants can be tested",
+              "Results never involve DNA",
+              "A result depends on the test and the context",
+              "All tests are always perfect"
+            ],
+            "correctIndex": 2,
+            "explanation": "A result must be read with the test’s limits and the person’s overall information in mind.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u4-c3-p3",
+            "prompt": "A gene has 1,200 base pairs. How many base pairs are in 3 copies of this gene?",
+            "choices": [
+              "4,800",
+              "1,200",
+              "2,400",
+              "3,600"
+            ],
+            "correctIndex": 3,
+            "explanation": "3 × 1,200 = 3,600 base pairs.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

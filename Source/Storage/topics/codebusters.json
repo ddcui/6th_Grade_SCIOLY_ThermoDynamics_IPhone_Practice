@@ -1,0 +1,618 @@
+[
+  {
+    "id": "codebusters-u1",
+    "title": "Letter patterns and substitution",
+    "lesson": "A substitution cipher replaces each letter with another letter or symbol using a fixed rule. Codebreakers look for patterns: common letters such as E, T and A appear often in English, and short words such as A and I stand alone. Repeated letter patterns can reveal which symbols match which letters.",
+    "cards": [
+      {
+        "id": "codebusters-u1-c1",
+        "front": "What is a substitution cipher?",
+        "back": "A code in which each letter is replaced by another letter or symbol using a fixed rule.",
+        "problems": [
+          {
+            "id": "codebusters-u1-c1-p1",
+            "prompt": "In a Caesar shift of 1, what letter replaces A?",
+            "choices": [
+              "B",
+              "Z",
+              "C",
+              "A"
+            ],
+            "correctIndex": 0,
+            "explanation": "A shifted forward by one place is B.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u1-c1-p2",
+            "prompt": "In a Caesar shift of 3, what letter replaces D?",
+            "choices": [
+              "C",
+              "G",
+              "A",
+              "E"
+            ],
+            "correctIndex": 1,
+            "explanation": "D moved forward 3 places is G.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u1-c1-p3",
+            "prompt": "What is a key feature of a substitution cipher?",
+            "choices": [
+              "Letters are reversed only",
+              "Letters are sorted alphabetically",
+              "Each letter is replaced by a consistent substitute",
+              "Letters are randomly erased"
+            ],
+            "correctIndex": 2,
+            "explanation": "A consistent rule means the same letter always maps to the same substitute.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u1-c2",
+        "front": "Which letters appear most often in English?",
+        "back": "E, T, A, O, I and N are among the most common letters, so their substitutes are often frequent in a cipher.",
+        "problems": [
+          {
+            "id": "codebusters-u1-c2-p1",
+            "prompt": "Which letter is most common in English text?",
+            "choices": [
+              "Q",
+              "Z",
+              "X",
+              "E"
+            ],
+            "correctIndex": 3,
+            "explanation": "E is the most common letter in English.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u1-c2-p2",
+            "prompt": "In a cipher, the most frequent symbol probably replaces which letter?",
+            "choices": [
+              "E",
+              "Q",
+              "Z",
+              "J"
+            ],
+            "correctIndex": 0,
+            "explanation": "The most frequent symbol often replaces E, since E is the most common letter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u1-c2-p3",
+            "prompt": "Which letter is rare in English and often appears less in codes?",
+            "choices": [
+              "A",
+              "Z",
+              "E",
+              "T"
+            ],
+            "correctIndex": 1,
+            "explanation": "Z is one of the least frequent letters in English.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u1-c3",
+        "front": "What are common short words?",
+        "back": "A, I, and short words such as IS, IT, TO and OF are common in English messages.",
+        "problems": [
+          {
+            "id": "codebusters-u1-c3-p1",
+            "prompt": "Which single-letter English word is very common?",
+            "choices": [
+              "X",
+              "Z",
+              "A",
+              "Q"
+            ],
+            "correctIndex": 2,
+            "explanation": "A is a common single-letter word.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u1-c3-p2",
+            "prompt": "Which two-letter word is very common in English?",
+            "choices": [
+              "QZ",
+              "XJ",
+              "KV",
+              "TO"
+            ],
+            "correctIndex": 3,
+            "explanation": "TO is a very common two-letter word.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u1-c3-p3",
+            "prompt": "A cipher message has a repeated two-symbol word. Why is that useful?",
+            "choices": [
+              "It may be a common short word like TO or OF",
+              "It proves the message is random",
+              "It shows the code is impossible",
+              "It means there are no letters"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeated short words often match frequent English words, which helps a codebreaker guess.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "codebusters-u2",
+    "title": "Counting arrangements",
+    "lesson": "Counting arrangements helps you know how many ways letters or tiles can be placed. With distinct items, the number of arrangements is found by multiplying choices: n items can be arranged in n × (n − 1) × … × 1 ways, written n!. Knowing this helps estimate how many codes are possible.",
+    "cards": [
+      {
+        "id": "codebusters-u2-c1",
+        "front": "How many arrangements of four distinct tiles are there?",
+        "back": "4 × 3 × 2 × 1 = 24, which is written 4!.",
+        "problems": [
+          {
+            "id": "codebusters-u2-c1-p1",
+            "prompt": "How many ways can four distinct letter tiles be arranged in a row?",
+            "choices": [
+              "16",
+              "24",
+              "4",
+              "12"
+            ],
+            "correctIndex": 1,
+            "explanation": "There are 4 choices, then 3, then 2, then 1: 4 × 3 × 2 × 1 = 24.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u2-c1-p2",
+            "prompt": "How many ways can three distinct tiles be arranged?",
+            "choices": [
+              "9",
+              "12",
+              "6",
+              "3"
+            ],
+            "correctIndex": 2,
+            "explanation": "3 × 2 × 1 = 6 arrangements.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u2-c1-p3",
+            "prompt": "What is 5!?",
+            "choices": [
+              "25",
+              "60",
+              "24",
+              "120"
+            ],
+            "correctIndex": 3,
+            "explanation": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u2-c2",
+        "front": "What is a permutation with repeated items?",
+        "back": "If some items are identical, divide by the factorial of the repeats to avoid counting the same arrangement twice.",
+        "problems": [
+          {
+            "id": "codebusters-u2-c2-p1",
+            "prompt": "How many distinct arrangements are there of the letters in the word BOO?",
+            "choices": [
+              "3",
+              "6",
+              "2",
+              "1"
+            ],
+            "correctIndex": 0,
+            "explanation": "3! ÷ 2! = 6 ÷ 2 = 3 arrangements: BOO, OBO and OOB.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u2-c2-p2",
+            "prompt": "Why divide by 2! for the two identical O’s?",
+            "choices": [
+              "The letters are not a word",
+              "Swapping the two O’s gives the same arrangement",
+              "Two O’s are never arranged",
+              "Divide by 2 to double the count"
+            ],
+            "correctIndex": 1,
+            "explanation": "Swapping identical letters does not create a new arrangement, so duplicates are removed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u2-c2-p3",
+            "prompt": "How many arrangements are there of the letters in the word TOOL?",
+            "choices": [
+              "6",
+              "4",
+              "12",
+              "24"
+            ],
+            "correctIndex": 2,
+            "explanation": "4! ÷ 2! = 24 ÷ 2 = 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u2-c3",
+        "front": "How many codes can a short cipher have?",
+        "back": "If each letter can map to any of 26 letters, the number of possible keys is much larger than the number of messages you need to test.",
+        "problems": [
+          {
+            "id": "codebusters-u2-c3-p1",
+            "prompt": "If a code uses 2 positions, each with 10 choices, how many codes are possible?",
+            "choices": [
+              "20",
+              "1,000",
+              "10",
+              "100"
+            ],
+            "correctIndex": 3,
+            "explanation": "10 × 10 = 100 possible codes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u2-c3-p2",
+            "prompt": "If a 3-letter code uses 4 choices for each position, how many codes exist?",
+            "choices": [
+              "64",
+              "12",
+              "7",
+              "81"
+            ],
+            "correctIndex": 0,
+            "explanation": "4 × 4 × 4 = 64.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u2-c3-p3",
+            "prompt": "Why is it helpful to know how many codes are possible?",
+            "choices": [
+              "It always proves the code is safe",
+              "It shows whether guessing every code is practical",
+              "It makes the code longer",
+              "It removes the need for patterns"
+            ],
+            "correctIndex": 1,
+            "explanation": "Knowing the total helps decide whether testing every option is practical or whether patterns are needed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "codebusters-u3",
+    "title": "Logic and deduction",
+    "lesson": "Codebreakers use logic. They test a guess, check whether it creates contradictions, and narrow the possibilities. A clue that rules out options helps find the answer. Careful notes show each step, so a reasoning chain can be checked.",
+    "cards": [
+      {
+        "id": "codebusters-u3-c1",
+        "front": "What is deduction?",
+        "back": "Reasoning from clues to a conclusion that must follow from them.",
+        "problems": [
+          {
+            "id": "codebusters-u3-c1-p1",
+            "prompt": "Clue: the code is either 1 or 2. Clue: it is not 1. What must it be?",
+            "choices": [
+              "3",
+              "It cannot be known",
+              "2",
+              "1"
+            ],
+            "correctIndex": 2,
+            "explanation": "The only remaining option after ruling out 1 is 2.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u3-c1-p2",
+            "prompt": "Clue: the symbol X is never in the middle. Which position is X most likely in?",
+            "choices": [
+              "The middle",
+              "Nowhere",
+              "Everywhere",
+              "Not the middle"
+            ],
+            "correctIndex": 3,
+            "explanation": "A clue rules out the middle, so X must be in another position.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u3-c1-p3",
+            "prompt": "Why are notes helpful when deducing a code?",
+            "choices": [
+              "They show each step so you can check the logic",
+              "They make the code longer",
+              "They remove the clues",
+              "They are never needed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Notes make the reasoning chain visible and easy to verify.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u3-c2",
+        "front": "What is a contradiction?",
+        "back": "When a guess leads to a result that breaks a clue, the guess must be wrong.",
+        "problems": [
+          {
+            "id": "codebusters-u3-c2-p1",
+            "prompt": "If assuming Q = A leads to a word that breaks a clue, what does this show?",
+            "choices": [
+              "Nothing",
+              "Q is not A",
+              "Q is definitely A",
+              "The clue is wrong"
+            ],
+            "correctIndex": 1,
+            "explanation": "A contradiction shows that the assumption is false.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u3-c2-p2",
+            "prompt": "Which action is a good way to test a guess?",
+            "choices": [
+              "Ignore all clues",
+              "Change the clues",
+              "Check whether it creates a contradiction",
+              "Accept it without testing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Testing for contradictions is a standard way to check a guess.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u3-c2-p3",
+            "prompt": "Why does one contradiction eliminate a guess?",
+            "choices": [
+              "Guesses are always correct",
+              "Contradictions make the code longer",
+              "Clues can be ignored",
+              "A valid solution cannot break any clue"
+            ],
+            "correctIndex": 3,
+            "explanation": "A correct solution must satisfy every clue, so a contradiction rules it out.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u3-c3",
+        "front": "How do you narrow down options?",
+        "back": "Each clue removes some possibilities, until only one or a few remain.",
+        "problems": [
+          {
+            "id": "codebusters-u3-c3-p1",
+            "prompt": "There are 8 possible codes. A clue removes 6 of them. How many remain?",
+            "choices": [
+              "2",
+              "6",
+              "8",
+              "0"
+            ],
+            "correctIndex": 0,
+            "explanation": "8 − 6 = 2 codes remain.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u3-c3-p2",
+            "prompt": "Two clues each remove half of the remaining options. Starting with 16 options, how many remain after both clues?",
+            "choices": [
+              "1",
+              "4",
+              "8",
+              "2"
+            ],
+            "correctIndex": 1,
+            "explanation": "16 ÷ 2 = 8, then 8 ÷ 2 = 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u3-c3-p3",
+            "prompt": "Why look for the clue that removes the most options first?",
+            "choices": [
+              "It is always the first clue",
+              "It adds options",
+              "It narrows the search fastest",
+              "It makes the clue longer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Strong clues make the search shorter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "codebusters-u4",
+    "title": "Checking and explaining",
+    "lesson": "A codebreaker checks the final answer against every clue and explains the steps clearly. A good explanation shows the assumptions, the tests and the final result. Others can then follow and check the reasoning.",
+    "cards": [
+      {
+        "id": "codebusters-u4-c1",
+        "front": "How do you check a solution?",
+        "back": "Test the answer against every clue and make sure no clue is broken.",
+        "problems": [
+          {
+            "id": "codebusters-u4-c1-p1",
+            "prompt": "What is the first step in checking a solved code?",
+            "choices": [
+              "Erase the clues",
+              "Change the answer",
+              "Stop checking",
+              "Test it against every clue"
+            ],
+            "correctIndex": 3,
+            "explanation": "Every clue should support the answer.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u4-c1-p2",
+            "prompt": "A solution satisfies 9 clues but breaks 1. What should you do?",
+            "choices": [
+              "Revisit the reasoning and find the error",
+              "Ignore the one broken clue",
+              "Claim the solution is perfect",
+              "Delete all the clues"
+            ],
+            "correctIndex": 0,
+            "explanation": "A broken clue means the solution or reasoning needs correction.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u4-c1-p3",
+            "prompt": "How many clues are satisfied if 9 out of 10 clues hold?",
+            "choices": [
+              "0",
+              "9",
+              "10",
+              "1"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nine clues are satisfied and one is not.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u4-c2",
+        "front": "What makes an explanation clear?",
+        "back": "State assumptions, show each test, and explain why each step follows.",
+        "problems": [
+          {
+            "id": "codebusters-u4-c2-p1",
+            "prompt": "Which part of an explanation states the starting ideas?",
+            "choices": [
+              "The decoration",
+              "The time of day",
+              "Assumptions",
+              "The final signature only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stating assumptions makes it clear what was taken as given.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u4-c2-p2",
+            "prompt": "Why show each test in a solution?",
+            "choices": [
+              "To make the solution longer only",
+              "To hide the answer",
+              "To avoid mistakes",
+              "So others can follow and check the logic"
+            ],
+            "correctIndex": 3,
+            "explanation": "Showing tests lets others verify each conclusion.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u4-c2-p3",
+            "prompt": "Why is it important to explain why a step follows?",
+            "choices": [
+              "It shows the reasoning is valid",
+              "It makes the code harder",
+              "It proves the answer is random",
+              "It changes the code"
+            ],
+            "correctIndex": 0,
+            "explanation": "Explaining each step shows the logic rather than just the result.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u4-c3",
+        "front": "How do you handle more than one possible answer?",
+        "back": "List the remaining options and state what extra clue would decide between them.",
+        "problems": [
+          {
+            "id": "codebusters-u4-c3-p1",
+            "prompt": "Two codes still fit all the clues. What is the best report?",
+            "choices": [
+              "Erase one option",
+              "List both options and note what clue would decide",
+              "Pick one at random without explanation",
+              "Claim there is no answer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reporting both options and what would separate them is honest and useful.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u4-c3-p2",
+            "prompt": "Why is it useful to name the next clue that would decide?",
+            "choices": [
+              "It always ends the puzzle",
+              "It is never needed",
+              "It shows exactly what evidence is still needed",
+              "It removes the need for evidence"
+            ],
+            "correctIndex": 2,
+            "explanation": "A decisive clue points to the next step in the investigation.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u4-c3-p3",
+            "prompt": "If there are 3 possible codes and each is equally likely, what is the chance of picking the right one by guessing?",
+            "choices": [
+              "1/2",
+              "1/6",
+              "3",
+              "1/3"
+            ],
+            "correctIndex": 3,
+            "explanation": "One correct option out of three equally likely options is 1/3.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "crime-busters-u1",
+    "title": "Evidence and observation",
+    "lesson": "Crime scene investigators collect evidence carefully and record what they observe. Physical evidence can include fibers, fingerprints and paint chips. Careful records, photographs and sketches keep the evidence reliable. Samples must be handled without contamination so that results can be trusted.",
+    "cards": [
+      {
+        "id": "crime-busters-u1-c1",
+        "front": "Why record evidence carefully?",
+        "back": "Clear notes, photos and sketches show where evidence was found and how it looked, which keeps the investigation reliable.",
+        "problems": [
+          {
+            "id": "crime-busters-u1-c1-p1",
+            "prompt": "What is the main purpose of photographing a crime scene before collecting evidence?",
+            "choices": [
+              "To record the original arrangement",
+              "To make the scene look neater",
+              "To remove fingerprints",
+              "To change the evidence"
+            ],
+            "correctIndex": 0,
+            "explanation": "Photos capture where evidence was and how it looked before anything was moved.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u1-c1-p2",
+            "prompt": "Why are sketches useful at a scene?",
+            "choices": [
+              "They change the color of evidence",
+              "They show positions and distances of items",
+              "They replace the need for evidence",
+              "They make items heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "A sketch shows where each item lies relative to others.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u1-c1-p3",
+            "prompt": "Why should investigators wear gloves when collecting evidence?",
+            "choices": [
+              "To lower the temperature",
+              "To change the color of the samples",
+              "To avoid contaminating the samples with their own materials",
+              "To make their hands warmer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gloves prevent the investigator’s own fibers and skin from mixing with the evidence.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u1-c2",
+        "front": "What is contamination?",
+        "back": "When foreign material gets into a sample and changes the results.",
+        "problems": [
+          {
+            "id": "crime-busters-u1-c2-p1",
+            "prompt": "What is contamination of a sample?",
+            "choices": [
+              "Freezing the sample",
+              "Labeling the sample",
+              "Counting the sample",
+              "Foreign material mixing into it"
+            ],
+            "correctIndex": 3,
+            "explanation": "Contamination adds unwanted material that can change the test results.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u1-c2-p2",
+            "prompt": "Two fibers are collected in one bag and then tested. What could go wrong?",
+            "choices": [
+              "They might mix and give false matches",
+              "They will evaporate",
+              "They will become metal",
+              "They will grow"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mixing samples can cause false matches, so each sample needs its own container.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u1-c2-p3",
+            "prompt": "Why is a control sample useful?",
+            "choices": [
+              "It is needed only in court",
+              "It shows what a clean, unaffected sample looks like",
+              "It makes the test faster",
+              "It replaces the evidence"
+            ],
+            "correctIndex": 1,
+            "explanation": "A control sample helps show whether differences come from the evidence or from the test.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u1-c3",
+        "front": "What is chain of custody?",
+        "back": "A written record of who handled evidence, when, and what they did with it.",
+        "problems": [
+          {
+            "id": "crime-busters-u1-c3-p1",
+            "prompt": "What is chain of custody?",
+            "choices": [
+              "A type of fingerprint",
+              "A kind of microscope",
+              "A record of who handled evidence and when",
+              "A chain used to hold evidence"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chain of custody tracks evidence from collection to analysis.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u1-c3-p2",
+            "prompt": "Why does a gap in chain of custody matter?",
+            "choices": [
+              "It makes the evidence heavier",
+              "It removes the crime",
+              "It has no effect",
+              "It can make evidence seem unreliable"
+            ],
+            "correctIndex": 3,
+            "explanation": "Unknown handling can raise doubts about whether the evidence is intact.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u1-c3-p3",
+            "prompt": "Which information belongs in a chain of custody log?",
+            "choices": [
+              "Who collected the item, when, and where it was stored",
+              "The weather on another planet",
+              "The favorite color of the investigator",
+              "The number of stars in the sky"
+            ],
+            "correctIndex": 0,
+            "explanation": "A log records each handler, date and storage location.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crime-busters-u2",
+    "title": "Chromatography",
+    "lesson": "Chromatography separates a mixture. In paper chromatography, a liquid carries the mixture’s parts up a strip of paper. Parts that stick less to the paper travel farther. A pattern of colored bands forms, and the pattern can be compared with known samples.",
+    "cards": [
+      {
+        "id": "crime-busters-u2-c1",
+        "front": "How does paper chromatography separate a mixture?",
+        "back": "A solvent travels up paper and carries the parts of the sample at different speeds, so they separate into bands.",
+        "problems": [
+          {
+            "id": "crime-busters-u2-c1-p1",
+            "prompt": "What moves the parts of a sample up the paper in chromatography?",
+            "choices": [
+              "Light only",
+              "A solvent",
+              "Gravity alone",
+              "Heat only"
+            ],
+            "correctIndex": 1,
+            "explanation": "The solvent carries the sample up the paper, and the parts separate as they move.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u2-c1-p2",
+            "prompt": "Parts of a sample that stick less to the paper will do what?",
+            "choices": [
+              "Turn into water",
+              "Disappear",
+              "Travel farther up the paper",
+              "Stay at the bottom"
+            ],
+            "correctIndex": 2,
+            "explanation": "Less sticking means the part moves farther with the solvent.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u2-c1-p3",
+            "prompt": "Why must the starting line stay above the solvent in chromatography?",
+            "choices": [
+              "So the paper can be folded",
+              "So the paper gets colder",
+              "So the color changes",
+              "So the sample does not dissolve away into the solvent pool"
+            ],
+            "correctIndex": 3,
+            "explanation": "If the sample starts below the solvent, it washes off instead of separating.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u2-c2",
+        "front": "What does a black ink chromatogram show?",
+        "back": "Several colored bands mean the ink contains several dyes. Each dye travels a different distance.",
+        "problems": [
+          {
+            "id": "crime-busters-u2-c2-p1",
+            "prompt": "A black ink separates into blue, red and yellow bands. What does this suggest?",
+            "choices": [
+              "The ink contains several dyes",
+              "The ink is pure black dye",
+              "The ink has no color",
+              "The ink is water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Separated bands show that the black ink is made of several different dyes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u2-c2-p2",
+            "prompt": "Two inks show identical band patterns. What can you conclude?",
+            "choices": [
+              "They were printed on the same day",
+              "They are likely made of the same dyes",
+              "They are definitely the same pen",
+              "They have the same weight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Matching patterns suggest the same dyes, but other evidence is usually needed to confirm.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u2-c2-p3",
+            "prompt": "Which result would most strongly suggest the inks are different?",
+            "choices": [
+              "Equal colors in every band",
+              "The same drying time",
+              "Different numbers and positions of bands",
+              "Same number and position of bands"
+            ],
+            "correctIndex": 2,
+            "explanation": "Different band patterns indicate that the inks contain different dyes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u2-c3",
+        "front": "How is a Rf value used?",
+        "back": "Rf = distance the dye moved ÷ distance the solvent moved. It helps compare dyes under the same conditions.",
+        "problems": [
+          {
+            "id": "crime-busters-u2-c3-p1",
+            "prompt": "The solvent moves 10 cm. A dye moves 5 cm. What is its Rf?",
+            "choices": [
+              "2",
+              "0.05",
+              "15",
+              "0.5"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rf = 5 cm ÷ 10 cm = 0.5.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u2-c3-p2",
+            "prompt": "Two dyes have Rf values of 0.3 and 0.7 under the same conditions. Which one moved farther?",
+            "choices": [
+              "The dye with 0.7",
+              "The dye with 0.3",
+              "They moved the same distance",
+              "Neither moved"
+            ],
+            "correctIndex": 0,
+            "explanation": "A higher Rf means the dye traveled a larger fraction of the solvent’s distance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u2-c3-p3",
+            "prompt": "Why must the solvent and paper be the same when comparing Rf values?",
+            "choices": [
+              "Paper has no effect",
+              "Changing them changes how far dyes move",
+              "They must be different to compare",
+              "Rf needs no solvent"
+            ],
+            "correctIndex": 1,
+            "explanation": "Different solvents or paper change travel distances, so Rf values are only comparable under the same conditions.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crime-busters-u3",
+    "title": "Fingerprints and fibers",
+    "lesson": "Fingerprints form from ridges on the skin, and their patterns are different for each person. Fibers from clothing and fabric can be compared under a microscope. Investigators examine pattern, color and structure, and they remember that a match is a strong clue, not proof on its own.",
+    "cards": [
+      {
+        "id": "crime-busters-u3-c1",
+        "front": "What are the three main fingerprint patterns?",
+        "back": "Loops, whorls and arches. Each is a common ridge pattern used to classify prints.",
+        "problems": [
+          {
+            "id": "crime-busters-u3-c1-p1",
+            "prompt": "Which is a main fingerprint pattern?",
+            "choices": [
+              "Cube",
+              "Triangle",
+              "Whorl",
+              "Sphere"
+            ],
+            "correctIndex": 2,
+            "explanation": "Whorls, loops and arches are the common basic patterns.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u3-c1-p2",
+            "prompt": "What are fingerprint ridges?",
+            "choices": [
+              "Lines of ink on paper",
+              "Cracks in glass",
+              "Veins in the hand",
+              "Raised lines on the skin"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fingerprint ridges are raised lines on the skin that leave the pattern.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u3-c1-p3",
+            "prompt": "Why do investigators use fingerprint powder?",
+            "choices": [
+              "To make invisible prints visible",
+              "To wash the prints away",
+              "To change the print’s pattern",
+              "To heat the surface"
+            ],
+            "correctIndex": 0,
+            "explanation": "Powder sticks to the oils left by fingers and reveals the print.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u3-c2",
+        "front": "How are fibers compared?",
+        "back": "By color, thickness, structure and how they respond to dyes, using a microscope.",
+        "problems": [
+          {
+            "id": "crime-busters-u3-c2-p1",
+            "prompt": "Which feature helps compare fibers?",
+            "choices": [
+              "Their taste",
+              "Color and thickness under a microscope",
+              "Their weight in a balloon",
+              "Their sound"
+            ],
+            "correctIndex": 1,
+            "explanation": "Microscopic features like color, thickness and structure can be compared.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u3-c2-p2",
+            "prompt": "Two fibers match in color but differ in thickness. What is the best conclusion?",
+            "choices": [
+              "Color is the only thing that matters",
+              "Thickness cannot be measured",
+              "They are probably not from the same source",
+              "They are definitely from the same shirt"
+            ],
+            "correctIndex": 2,
+            "explanation": "A difference in thickness is evidence against a match, even though color matches.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u3-c2-p3",
+            "prompt": "Why should you compare fibers with a known sample from the same source?",
+            "choices": [
+              "To make the fibers thicker",
+              "To remove their color",
+              "To test their smell",
+              "To check whether they could have come from it"
+            ],
+            "correctIndex": 3,
+            "explanation": "A known sample provides a direct comparison to judge whether the fibers could match.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u3-c3",
+        "front": "Why is a match not proof on its own?",
+        "back": "Many people may share a pattern or color, so investigators combine evidence before drawing conclusions.",
+        "problems": [
+          {
+            "id": "crime-busters-u3-c3-p1",
+            "prompt": "A fiber matches one shirt, but many shirts are made of the same fabric. What is the best next step?",
+            "choices": [
+              "Look for other evidence that supports the match",
+              "Assume the shirt is guilty",
+              "Ignore the fiber",
+              "Destroy the shirt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Combining multiple lines of evidence makes conclusions more reliable.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u3-c3-p2",
+            "prompt": "Why should a scientist report how common a pattern is?",
+            "choices": [
+              "It changes the evidence",
+              "It shows how strong or weak the match really is",
+              "It makes the report shorter",
+              "It removes the need for testing"
+            ],
+            "correctIndex": 1,
+            "explanation": "If a pattern is common, a match carries less weight.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u3-c3-p3",
+            "prompt": "If 1 in 50 people have a certain pattern, what fraction of people have it?",
+            "choices": [
+              "50/1",
+              "1/500",
+              "1/50",
+              "1/5"
+            ],
+            "correctIndex": 2,
+            "explanation": "One out of fifty is 1/50.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crime-busters-u4",
+    "title": "Making fair comparisons",
+    "lesson": "Forensic science depends on fair comparisons. Investigators test known and unknown samples under the same conditions, record every step, and check their results. A fair test changes only what is being compared, so that any difference can be explained.",
+    "cards": [
+      {
+        "id": "crime-busters-u4-c1",
+        "front": "What is a fair test?",
+        "back": "A test where only the factor being studied changes and the other conditions stay the same.",
+        "problems": [
+          {
+            "id": "crime-busters-u4-c1-p1",
+            "prompt": "In a fair comparison of two inks, what should stay the same?",
+            "choices": [
+              "Only the color of the paper",
+              "The room lights only",
+              "Nothing",
+              "Solvent, paper and timing"
+            ],
+            "correctIndex": 3,
+            "explanation": "The solvent, paper and timing must match so the inks are compared fairly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u4-c1-p2",
+            "prompt": "Why is a fair test important in forensics?",
+            "choices": [
+              "Differences can be explained by the samples, not the conditions",
+              "It makes results longer",
+              "It makes evidence disappear",
+              "It changes the crime"
+            ],
+            "correctIndex": 0,
+            "explanation": "Keeping conditions constant means any difference likely comes from the samples.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u4-c1-p3",
+            "prompt": "Two samples are tested with different solvents. Why might the results be unfair?",
+            "choices": [
+              "Solvents only affect color names",
+              "Different solvents change how far dyes move",
+              "Solvents are always the same",
+              "Solvents make no difference"
+            ],
+            "correctIndex": 1,
+            "explanation": "The solvent changes the separation, so the comparison is not fair.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u4-c2",
+        "front": "Why keep a detailed lab record?",
+        "back": "Records let others check and repeat the work, and they show exactly what was done.",
+        "problems": [
+          {
+            "id": "crime-busters-u4-c2-p1",
+            "prompt": "What is the main reason to keep detailed notes in a forensic lab?",
+            "choices": [
+              "To make the lab look busy",
+              "To avoid testing",
+              "So others can check and repeat the work",
+              "To fill space"
+            ],
+            "correctIndex": 2,
+            "explanation": "Detailed records allow independent checks and repeatable results.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u4-c2-p2",
+            "prompt": "Which detail is most important to record for a chromatography test?",
+            "choices": [
+              "The color of the lab walls",
+              "The shoes of the analyst",
+              "The weather in another city",
+              "The solvent and its time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Solvent type and timing affect results, so they must be recorded.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u4-c2-p3",
+            "prompt": "A test is repeated 3 times and gives matching results each time. What does this suggest?",
+            "choices": [
+              "The result is consistent",
+              "The result is random",
+              "The test was not done",
+              "The evidence was lost"
+            ],
+            "correctIndex": 0,
+            "explanation": "Consistent repeated results support the reliability of the test.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u4-c3",
+        "front": "How should investigators report uncertainty?",
+        "back": "They explain what matches, what does not, and what could change the conclusion.",
+        "problems": [
+          {
+            "id": "crime-busters-u4-c3-p1",
+            "prompt": "What is the best way to report a result that is not conclusive?",
+            "choices": [
+              "Leave the report blank",
+              "Explain what is known and what is uncertain",
+              "Claim it is certain",
+              "Hide the uncertainty"
+            ],
+            "correctIndex": 1,
+            "explanation": "Honest reports explain the strength of the evidence and its limits.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u4-c3-p2",
+            "prompt": "Why is it important to state how sure you are about a match?",
+            "choices": [
+              "It is never needed",
+              "It changes the samples",
+              "It helps others judge the evidence fairly",
+              "It makes the match disappear"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stating confidence helps others weigh the evidence correctly.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u4-c3-p3",
+            "prompt": "Which conclusion is best supported by two matching chromatograms run under the same conditions?",
+            "choices": [
+              "The inks were definitely made in the same factory",
+              "The inks are impossible to compare",
+              "The inks have the same owner",
+              "The inks may share the same dyes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Matching patterns suggest shared dyes, but do not prove the same source.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

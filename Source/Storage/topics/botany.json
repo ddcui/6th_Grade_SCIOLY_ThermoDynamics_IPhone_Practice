@@ -1,0 +1,618 @@
+[
+  {
+    "id": "botany-u1",
+    "title": "Photosynthesis",
+    "lesson": "Plants make their own food. Leaves capture light energy with chlorophyll, and chloroplasts use that energy to combine carbon dioxide and water into glucose, a sugar. Oxygen is released as a byproduct. Glucose gives the plant energy and building material for growth.",
+    "cards": [
+      {
+        "id": "botany-u1-c1",
+        "front": "What does photosynthesis produce?",
+        "back": "Glucose, a sugar, and oxygen. Plants use light energy to combine carbon dioxide and water.",
+        "problems": [
+          {
+            "id": "botany-u1-c1-p1",
+            "prompt": "What do plants need for photosynthesis?",
+            "choices": [
+              "Carbon dioxide, water and light",
+              "Oxygen and salt",
+              "Soil and iron only",
+              "Darkness and heat"
+            ],
+            "correctIndex": 0,
+            "explanation": "Photosynthesis uses carbon dioxide and water, powered by light energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u1-c1-p2",
+            "prompt": "Which gas is released as a byproduct of photosynthesis?",
+            "choices": [
+              "Nitrogen",
+              "Oxygen",
+              "Hydrogen sulfide",
+              "Carbon dioxide"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water is split during photosynthesis, and oxygen is released into the air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u1-c1-p3",
+            "prompt": "In 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, how many oxygen molecules are released for each glucose molecule made?",
+            "choices": [
+              "1",
+              "3",
+              "6",
+              "12"
+            ],
+            "correctIndex": 2,
+            "explanation": "The equation shows six O₂ molecules released for each glucose molecule.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u1-c2",
+        "front": "Why are leaves green?",
+        "back": "Leaves contain chlorophyll, a pigment that absorbs red and blue light well and reflects green light.",
+        "problems": [
+          {
+            "id": "botany-u1-c2-p1",
+            "prompt": "Which pigment captures light for photosynthesis?",
+            "choices": [
+              "Hemoglobin",
+              "Melanin",
+              "Keratin",
+              "Chlorophyll"
+            ],
+            "correctIndex": 3,
+            "explanation": "Chlorophyll absorbs light energy inside chloroplasts.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u1-c2-p2",
+            "prompt": "Why do leaves look green?",
+            "choices": [
+              "They reflect mostly green light",
+              "They make green light",
+              "They absorb all light equally",
+              "They absorb mostly green light"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chlorophyll reflects green light, and that reflected light reaches your eyes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u1-c2-p3",
+            "prompt": "Which color of light does chlorophyll absorb least?",
+            "choices": [
+              "Red",
+              "Green",
+              "Violet",
+              "Blue"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chlorophyll absorbs blue and red light strongly but reflects most green light.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u1-c3",
+        "front": "Where does photosynthesis mainly take place?",
+        "back": "In chloroplasts, mostly inside the leaf’s mesophyll cells.",
+        "problems": [
+          {
+            "id": "botany-u1-c3-p1",
+            "prompt": "Which organelle carries out photosynthesis?",
+            "choices": [
+              "Ribosome",
+              "Mitochondrion",
+              "Chloroplast",
+              "Nucleus"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chloroplasts contain chlorophyll and the machinery for photosynthesis.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u1-c3-p2",
+            "prompt": "Why is a broad, flat leaf useful for photosynthesis?",
+            "choices": [
+              "It makes the plant heavier",
+              "It stores water in the roots",
+              "It only protects against wind",
+              "It captures more light"
+            ],
+            "correctIndex": 3,
+            "explanation": "A large surface area intercepts more sunlight, which powers more photosynthesis.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u1-c3-p3",
+            "prompt": "A plant is kept in total darkness for a week. What is most likely to happen?",
+            "choices": [
+              "Less glucose is made by photosynthesis",
+              "More glucose is made by photosynthesis",
+              "Pollination speeds up",
+              "Seeds grow larger"
+            ],
+            "correctIndex": 0,
+            "explanation": "Without light, photosynthesis slows or stops, so less glucose is made.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "botany-u2",
+    "title": "Leaves and gas exchange",
+    "lesson": "Stomata are tiny pores, mostly on the underside of leaves. Two guard cells open and close each pore. Open stomata let in carbon dioxide for photosynthesis, but water vapor also escapes. This water loss, called transpiration, helps pull water up from the roots.",
+    "cards": [
+      {
+        "id": "botany-u2-c1",
+        "front": "What are stomata?",
+        "back": "Tiny pores on leaves that open and close to control gas exchange. Guard cells surround each pore.",
+        "problems": [
+          {
+            "id": "botany-u2-c1-p1",
+            "prompt": "What are stomata?",
+            "choices": [
+              "Cells that store glucose only",
+              "Tiny pores on leaves that control gas exchange",
+              "Roots that absorb water",
+              "Flowers that make seeds"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stomata are openings in the leaf surface. Guard cells control their size.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u2-c1-p2",
+            "prompt": "Which gas enters a leaf through open stomata for photosynthesis?",
+            "choices": [
+              "Ozone",
+              "Oxygen",
+              "Carbon dioxide",
+              "Methane"
+            ],
+            "correctIndex": 2,
+            "explanation": "Photosynthesis needs carbon dioxide from the air, which enters through the stomata.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u2-c1-p3",
+            "prompt": "Stomata open in bright light. What is the benefit?",
+            "choices": [
+              "Less carbon dioxide enters",
+              "The plant stops making sugar",
+              "Roots grow faster",
+              "More carbon dioxide enters for photosynthesis"
+            ],
+            "correctIndex": 3,
+            "explanation": "Open stomata supply carbon dioxide when light is available to drive photosynthesis.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u2-c2",
+        "front": "What is transpiration?",
+        "back": "Loss of water vapor from a plant, mostly through open stomata. It helps pull water upward through the plant.",
+        "problems": [
+          {
+            "id": "botany-u2-c2-p1",
+            "prompt": "What is transpiration?",
+            "choices": [
+              "Water vapor loss from a plant",
+              "Making sugar from light",
+              "Seed dispersal by wind",
+              "Root growth"
+            ],
+            "correctIndex": 0,
+            "explanation": "Transpiration is the loss of water vapor from the leaves and other plant parts.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u2-c2-p2",
+            "prompt": "How does transpiration help a plant?",
+            "choices": [
+              "It turns water into sugar",
+              "It pulls water up from the roots",
+              "It makes the leaves fall",
+              "It produces oxygen directly"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water evaporating from leaves creates a pull that draws more water up through the xylem.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u2-c2-p3",
+            "prompt": "Which condition would most increase transpiration?",
+            "choices": [
+              "Total darkness",
+              "Cold soil only",
+              "Dry, windy air",
+              "Humid, still air"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dry, moving air takes water vapor away from leaves faster, which increases transpiration.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u2-c3",
+        "front": "Why do many leaves have most stomata on the underside?",
+        "back": "The underside is often shaded and cooler, which slows water loss while still allowing gas exchange.",
+        "problems": [
+          {
+            "id": "botany-u2-c3-p1",
+            "prompt": "Where are stomata most commonly found on many leaves?",
+            "choices": [
+              "Stems only",
+              "Roots only",
+              "Upper surface only",
+              "Underside of the leaf"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many plants keep most stomata on the underside, where they lose less water.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u2-c3-p2",
+            "prompt": "Why might a plant close its stomata during a drought?",
+            "choices": [
+              "To keep water in and save it",
+              "To let in more water",
+              "To make more oxygen",
+              "To grow taller"
+            ],
+            "correctIndex": 0,
+            "explanation": "Closing stomata reduces water loss when water is scarce.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u2-c3-p3",
+            "prompt": "A cactus has spines instead of broad leaves. What does this adaptation mainly reduce?",
+            "choices": [
+              "Pollination",
+              "Water loss",
+              "Carbon dioxide intake",
+              "Root growth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Small or spiny leaves have less surface area for transpiration, which conserves water.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "botany-u3",
+    "title": "Roots, water and nutrients",
+    "lesson": "Roots anchor a plant and absorb water and minerals from the soil. Root hairs give roots a large surface area. Xylem tubes carry water and minerals upward from roots to leaves. Phloem tubes carry sugar made in the leaves to the rest of the plant.",
+    "cards": [
+      {
+        "id": "botany-u3-c1",
+        "front": "What do root hairs do?",
+        "back": "They increase the surface area of roots, helping them absorb water and minerals from the soil.",
+        "problems": [
+          {
+            "id": "botany-u3-c1-p1",
+            "prompt": "What is the main job of root hairs?",
+            "choices": [
+              "Attract insects",
+              "Produce seeds",
+              "Absorb water and minerals",
+              "Make sugar"
+            ],
+            "correctIndex": 2,
+            "explanation": "Root hairs are thin extensions that take in water and dissolved minerals from soil.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u3-c1-p2",
+            "prompt": "Why do root hairs help a plant absorb more water?",
+            "choices": [
+              "They release oxygen into the soil",
+              "They make roots shorter",
+              "They make the soil hotter",
+              "They increase the surface area touching soil water"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many thin root hairs add surface area, so more water and minerals can enter the root.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u3-c1-p3",
+            "prompt": "Which part of a plant mainly anchors it in the soil?",
+            "choices": [
+              "Roots",
+              "Flowers",
+              "Seeds",
+              "Leaves"
+            ],
+            "correctIndex": 0,
+            "explanation": "Roots hold the plant in place and absorb water and minerals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u3-c2",
+        "front": "Which tissue carries water up a plant?",
+        "back": "Xylem. It carries water and dissolved minerals from roots to stems and leaves.",
+        "problems": [
+          {
+            "id": "botany-u3-c2-p1",
+            "prompt": "Which tissue carries water from roots to leaves?",
+            "choices": [
+              "Phloem",
+              "Xylem",
+              "Epidermis",
+              "Cambium"
+            ],
+            "correctIndex": 1,
+            "explanation": "Xylem transports water and minerals upward from the roots.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u3-c2-p2",
+            "prompt": "Which tissue carries sugar made in the leaves to other parts?",
+            "choices": [
+              "Stomata",
+              "Xylem",
+              "Phloem",
+              "Root hairs"
+            ],
+            "correctIndex": 2,
+            "explanation": "Phloem moves sugars from leaves to roots, fruit and growing tissues.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u3-c2-p3",
+            "prompt": "What is the name for xylem and phloem grouped together?",
+            "choices": [
+              "Reproductive organs",
+              "Pigments",
+              "Fruits",
+              "Vascular tissues"
+            ],
+            "correctIndex": 3,
+            "explanation": "Xylem and phloem together form the plant’s vascular tissue.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u3-c3",
+        "front": "Where do plants get the sugar that phloem transports?",
+        "back": "From photosynthesis in the leaves. Phloem moves sugar from the leaves to roots, fruit and growing parts.",
+        "problems": [
+          {
+            "id": "botany-u3-c3-p1",
+            "prompt": "Where is sugar mostly made in a plant?",
+            "choices": [
+              "Leaves",
+              "Seeds",
+              "Bark only",
+              "Roots"
+            ],
+            "correctIndex": 0,
+            "explanation": "Photosynthesis happens mainly in leaves, so most sugar is made there.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u3-c3-p2",
+            "prompt": "Which tissue would carry sugar from the leaves down to the roots?",
+            "choices": [
+              "Xylem",
+              "Phloem",
+              "Stomata",
+              "Root hairs"
+            ],
+            "correctIndex": 1,
+            "explanation": "Phloem carries sugar in both directions, including down toward the roots.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u3-c3-p3",
+            "prompt": "A plant takes in 40 mL of water through its roots each hour and loses 25 mL by transpiration. How much water is kept in the plant each hour?",
+            "choices": [
+              "40 mL",
+              "25 mL",
+              "15 mL",
+              "65 mL"
+            ],
+            "correctIndex": 2,
+            "explanation": "40 mL − 25 mL = 15 mL is kept in the plant.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "botany-u4",
+    "title": "Flowers, seeds and germination",
+    "lesson": "Flowering plants make seeds. In pollination, pollen moves from an anther to a stigma, often carried by insects or wind. After fertilization, the ovule becomes a seed and the ovary grows into a fruit. A seed germinates when it has water, a suitable temperature and oxygen.",
+    "cards": [
+      {
+        "id": "botany-u4-c1",
+        "front": "What does a fruit develop from?",
+        "back": "The ovary of a flower. After fertilization, the ovary grows into a fruit that protects the seeds.",
+        "problems": [
+          {
+            "id": "botany-u4-c1-p1",
+            "prompt": "Which part of the flower becomes the fruit?",
+            "choices": [
+              "Stamen",
+              "Sepal only",
+              "Petal",
+              "Ovary"
+            ],
+            "correctIndex": 3,
+            "explanation": "The ovary swells after fertilization and becomes the fruit.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u4-c1-p2",
+            "prompt": "What develops from the ovule after fertilization?",
+            "choices": [
+              "A seed",
+              "A root",
+              "A leaf",
+              "A petal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each fertilized ovule develops into a seed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u4-c1-p3",
+            "prompt": "Which process moves pollen from an anther to a stigma?",
+            "choices": [
+              "Germination",
+              "Pollination",
+              "Transpiration",
+              "Photosynthesis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pollination is the transfer of pollen to the stigma of a flower.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u4-c2",
+        "front": "What does a seed need to germinate?",
+        "back": "Water, a suitable temperature and oxygen. Many seeds do not need light to start growing.",
+        "problems": [
+          {
+            "id": "botany-u4-c2-p1",
+            "prompt": "Which set best describes what a seed needs to germinate?",
+            "choices": [
+              "Sunlight only",
+              "Dry air and cold",
+              "Water, warmth and oxygen",
+              "Salt, iron and darkness"
+            ],
+            "correctIndex": 2,
+            "explanation": "Most seeds need water, a suitable temperature and oxygen to begin growing.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u4-c2-p2",
+            "prompt": "Why does a seed need water to germinate?",
+            "choices": [
+              "Water makes the seed fly",
+              "Water hardens the seed",
+              "Water removes oxygen",
+              "Water softens the seed coat and starts growth"
+            ],
+            "correctIndex": 3,
+            "explanation": "Water is absorbed by the seed, which swells, softens the coat and starts metabolism.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u4-c2-p3",
+            "prompt": "A seed is planted in a dry pot kept warm. What is most likely to happen?",
+            "choices": [
+              "It will not germinate without water",
+              "It will grow into a fruit",
+              "It will turn into pollen",
+              "It will germinate quickly"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warmth alone is not enough. Without water, the seed usually cannot germinate.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u4-c3",
+        "front": "How are seeds spread?",
+        "back": "By wind, water, animals, or by seed pods that burst open. Spreading seeds away from the parent reduces competition for light and water.",
+        "problems": [
+          {
+            "id": "botany-u4-c3-p1",
+            "prompt": "Which kind of seed dispersal relies on an animal?",
+            "choices": [
+              "Stomata opening",
+              "Fruit eaten and carried away",
+              "Pollen blown by wind",
+              "Roots stretching"
+            ],
+            "correctIndex": 1,
+            "explanation": "Animals eat fruit and carry or drop the seeds elsewhere.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u4-c3-p2",
+            "prompt": "Why is seed dispersal helpful to a plant?",
+            "choices": [
+              "It makes the parent plant heavier",
+              "It prevents all growth",
+              "It reduces crowding and competition",
+              "It stops photosynthesis"
+            ],
+            "correctIndex": 2,
+            "explanation": "Seeds that land farther away have less competition with the parent for light, water and nutrients.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u4-c3-p3",
+            "prompt": "A plant makes 120 seeds per year. If about 1 in 40 seeds grows into a new plant, how many new plants come from one year’s seeds?",
+            "choices": [
+              "4",
+              "30",
+              "120",
+              "3"
+            ],
+            "correctIndex": 3,
+            "explanation": "120 ÷ 40 = 3 new plants.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

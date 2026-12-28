@@ -1,0 +1,618 @@
+[
+  {
+    "id": "engineering-cad-u1",
+    "title": "Dimensions and scale",
+    "lesson": "Engineering drawings describe real objects with dimensions. Length, width and height are measured in units such as millimeters. A scale drawing shows a real object smaller or larger by a fixed ratio. Accurate dimensions are needed so that parts fit and work together.",
+    "cards": [
+      {
+        "id": "engineering-cad-u1-c1",
+        "front": "What does a scale of 1:2 mean?",
+        "back": "Each length on the drawing is half the real length.",
+        "problems": [
+          {
+            "id": "engineering-cad-u1-c1-p1",
+            "prompt": "A drawing uses a scale of 1:2. A line is 6 cm on the drawing. How long is the real part?",
+            "choices": [
+              "12 cm",
+              "3 cm",
+              "6 cm",
+              "18 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "At 1:2, the real length is twice the drawing length: 6 × 2 = 12 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u1-c1-p2",
+            "prompt": "A real part is 40 mm long and is drawn at 1:4. How long is it on the drawing?",
+            "choices": [
+              "44 mm",
+              "10 mm",
+              "160 mm",
+              "4 mm"
+            ],
+            "correctIndex": 1,
+            "explanation": "At 1:4, the drawing is one-fourth of real size: 40 ÷ 4 = 10 mm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u1-c1-p3",
+            "prompt": "Why use a scale drawing?",
+            "choices": [
+              "It changes the material",
+              "It removes all dimensions",
+              "It shows large or small objects at a manageable size",
+              "It makes the object heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Scale drawings let engineers show very large or small things on paper or screen.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u1-c2",
+        "front": "How do you read a dimension?",
+        "back": "A dimension line with an arrow shows the measured length, usually with units such as mm or cm.",
+        "problems": [
+          {
+            "id": "engineering-cad-u1-c2-p1",
+            "prompt": "Why should every dimension on a drawing include units?",
+            "choices": [
+              "So the drawing looks longer",
+              "So the scale changes",
+              "So the part gets heavier",
+              "So the size is clear and not ambiguous"
+            ],
+            "correctIndex": 3,
+            "explanation": "Units prevent confusion between millimeters, centimeters and inches.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u1-c2-p2",
+            "prompt": "A rectangle is 12 cm by 5 cm. What is its perimeter?",
+            "choices": [
+              "34 cm",
+              "60 cm",
+              "17 cm",
+              "24 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Perimeter = 2 × (12 + 5) = 34 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u1-c2-p3",
+            "prompt": "A part is 3 cm thick, but the drawing says 30 mm. Are these consistent?",
+            "choices": [
+              "Only if the scale is 1:2",
+              "Yes, 3 cm equals 30 mm",
+              "No, 3 cm is much larger",
+              "No, 30 mm is much larger"
+            ],
+            "correctIndex": 1,
+            "explanation": "1 cm = 10 mm, so 3 cm = 30 mm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u1-c3",
+        "front": "Why must dimensions be accurate?",
+        "back": "Parts must fit together, and small errors can cause a design to fail.",
+        "problems": [
+          {
+            "id": "engineering-cad-u1-c3-p1",
+            "prompt": "Why can a small dimension error cause a problem?",
+            "choices": [
+              "It adds color",
+              "It has no effect",
+              "Parts may not fit or may fail under load",
+              "It makes the design prettier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Even small errors can stop parts from fitting or cause weak points.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u1-c3-p2",
+            "prompt": "A hole is 10.0 mm wide but the peg is 10.3 mm. Will the peg fit?",
+            "choices": [
+              "Yes, it is smaller",
+              "Yes, exactly",
+              "Only if heated",
+              "No, it is too large"
+            ],
+            "correctIndex": 3,
+            "explanation": "The peg is larger than the hole, so it will not fit without changes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u1-c3-p3",
+            "prompt": "A tolerance of ±0.2 mm is given for a 25 mm part. What is the smallest acceptable size?",
+            "choices": [
+              "24.8 mm",
+              "25.2 mm",
+              "24.2 mm",
+              "25.0 mm"
+            ],
+            "correctIndex": 0,
+            "explanation": "25 − 0.2 = 24.8 mm.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engineering-cad-u2",
+    "title": "Circles and radius",
+    "lesson": "A circle is defined by its center and radius. The diameter is twice the radius. The circumference is π times the diameter, and the area is π times the radius squared. Engineers use these relationships to design holes, wheels and round parts.",
+    "cards": [
+      {
+        "id": "engineering-cad-u2-c1",
+        "front": "What is the relationship between radius and diameter?",
+        "back": "Diameter = 2 × radius, so radius = diameter ÷ 2.",
+        "problems": [
+          {
+            "id": "engineering-cad-u2-c1-p1",
+            "prompt": "A circular hole has a radius of 4 mm. What is its diameter?",
+            "choices": [
+              "16 mm",
+              "8 mm",
+              "4 mm",
+              "2 mm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Diameter = 2 × 4 mm = 8 mm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u2-c1-p2",
+            "prompt": "A wheel has a diameter of 18 cm. What is its radius?",
+            "choices": [
+              "36 cm",
+              "4.5 cm",
+              "9 cm",
+              "18 cm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Radius = 18 cm ÷ 2 = 9 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u2-c1-p3",
+            "prompt": "What does a radius of 4 mm tell you about a circular hole?",
+            "choices": [
+              "It is 4 mm across",
+              "It has no center",
+              "It is a square",
+              "The edge is 4 mm from the center, so it is 8 mm across"
+            ],
+            "correctIndex": 3,
+            "explanation": "Radius is measured from the center to the edge. Across the hole is twice that.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u2-c2",
+        "front": "How do you find circumference?",
+        "back": "Circumference = π × diameter = 2 × π × radius.",
+        "problems": [
+          {
+            "id": "engineering-cad-u2-c2-p1",
+            "prompt": "A wheel has a diameter of 10 cm. Using π ≈ 3.14, what is its circumference?",
+            "choices": [
+              "31.4 cm",
+              "15.7 cm",
+              "314 cm",
+              "10 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Circumference = 3.14 × 10 cm = 31.4 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u2-c2-p2",
+            "prompt": "A circle has a radius of 5 cm. What is its circumference, using π ≈ 3.14?",
+            "choices": [
+              "10 cm",
+              "31.4 cm",
+              "15.7 cm",
+              "78.5 cm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Circumference = 2 × 3.14 × 5 = 31.4 cm.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u2-c2-p3",
+            "prompt": "A pipe needs a strip of metal equal to its outside circumference. The pipe has diameter 20 cm. About how long is the strip? (π ≈ 3.14)",
+            "choices": [
+              "20 cm",
+              "125.6 cm",
+              "62.8 cm",
+              "31.4 cm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Circumference = 3.14 × 20 = 62.8 cm.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u2-c3",
+        "front": "How do you find the area of a circle?",
+        "back": "Area = π × radius².",
+        "problems": [
+          {
+            "id": "engineering-cad-u2-c3-p1",
+            "prompt": "A circle has a radius of 2 cm. Using π ≈ 3.14, what is its area?",
+            "choices": [
+              "6.28 cm²",
+              "4 cm²",
+              "3.14 cm²",
+              "12.56 cm²"
+            ],
+            "correctIndex": 3,
+            "explanation": "Area = 3.14 × 2² = 3.14 × 4 = 12.56 cm².",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u2-c3-p2",
+            "prompt": "If the radius doubles, what happens to the area?",
+            "choices": [
+              "It becomes four times larger",
+              "It doubles",
+              "It stays the same",
+              "It halves"
+            ],
+            "correctIndex": 0,
+            "explanation": "Area depends on radius squared, so doubling radius makes area 2² = 4 times larger.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u2-c3-p3",
+            "prompt": "A round hole has a radius of 3 mm. Using π ≈ 3.14, what is its area?",
+            "choices": [
+              "3.14 mm²",
+              "28.26 mm²",
+              "9.42 mm²",
+              "6 mm²"
+            ],
+            "correctIndex": 1,
+            "explanation": "Area = 3.14 × 3² = 3.14 × 9 = 28.26 mm².",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engineering-cad-u3",
+    "title": "Drawing views and layers",
+    "lesson": "Engineers show a part with several views, such as front, top and side. Each view shows different features. Layers organize lines, such as visible edges, hidden edges and dimensions, so the drawing stays clear.",
+    "cards": [
+      {
+        "id": "engineering-cad-u3-c1",
+        "front": "Why use several views?",
+        "back": "Each view shows different features. Together they describe the full shape.",
+        "problems": [
+          {
+            "id": "engineering-cad-u3-c1-p1",
+            "prompt": "Why do drawings use several views of a part?",
+            "choices": [
+              "To remove dimensions",
+              "To change the scale",
+              "To show all features that one view may hide",
+              "To make the drawing larger"
+            ],
+            "correctIndex": 2,
+            "explanation": "A single view can hide features, so several views show the complete shape.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u3-c1-p2",
+            "prompt": "Which views are most common in a technical drawing?",
+            "choices": [
+              "Only the color view",
+              "Only the back view",
+              "Only a cross-section of water",
+              "Front, top and side"
+            ],
+            "correctIndex": 3,
+            "explanation": "Front, top and side views are the standard three views.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u3-c1-p3",
+            "prompt": "A hole is visible in the top view but not the front. What does this suggest?",
+            "choices": [
+              "The hole goes through the top surface",
+              "The hole is not real",
+              "The front view is wrong",
+              "The hole is outside the part"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different views show different features, so the top view shows the hole’s opening.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u3-c2",
+        "front": "What are hidden lines?",
+        "back": "Dashed lines showing edges that are behind the surface and cannot be seen from that view.",
+        "problems": [
+          {
+            "id": "engineering-cad-u3-c2-p1",
+            "prompt": "What do hidden lines usually show?",
+            "choices": [
+              "The name of the designer",
+              "Edges behind the visible surface",
+              "The color of the part",
+              "The weight of the part"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hidden lines show edges that cannot be seen from that angle.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u3-c2-p2",
+            "prompt": "Why are hidden lines useful?",
+            "choices": [
+              "They change the scale",
+              "They show the material only",
+              "They show internal features such as holes",
+              "They replace dimensions"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hidden lines show internal features needed for manufacturing.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u3-c2-p3",
+            "prompt": "Why separate dimensions onto their own layer?",
+            "choices": [
+              "So the dimensions change size",
+              "So the drawing becomes heavier",
+              "So no one can read them",
+              "So the drawing can be shown or hidden without changing the shapes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Layers let you control which information is visible.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u3-c3",
+        "front": "What is a cross-section?",
+        "back": "A view that cuts through a part to show its inside shape.",
+        "problems": [
+          {
+            "id": "engineering-cad-u3-c3-p1",
+            "prompt": "What does a cross-section view show?",
+            "choices": [
+              "The inside shape of a part",
+              "The outside color only",
+              "The packaging",
+              "The price"
+            ],
+            "correctIndex": 0,
+            "explanation": "A cross-section cuts through the part to reveal internal shapes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u3-c3-p2",
+            "prompt": "A pipe has an outer diameter of 20 mm and an inner diameter of 16 mm. What is the wall thickness?",
+            "choices": [
+              "36 mm",
+              "2 mm",
+              "4 mm",
+              "18 mm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Wall thickness = (20 − 16) ÷ 2 = 2 mm.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u3-c3-p3",
+            "prompt": "Why would an engineer need a cross-section of a bridge beam?",
+            "choices": [
+              "To shorten the beam",
+              "To remove the need for drawings",
+              "To check the strength of its internal shape",
+              "To change its color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Internal shape affects strength, so cross-sections help engineers judge it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engineering-cad-u4",
+    "title": "Reviewing a design",
+    "lesson": "Designers review drawings for errors, missing dimensions and unclear notes. A good review checks units, scale, tolerances and whether the parts fit. Reviewers record changes so the design history stays clear.",
+    "cards": [
+      {
+        "id": "engineering-cad-u4-c1",
+        "front": "What should a design review check?",
+        "back": "Units, scale, dimensions, tolerances, and whether the parts fit together.",
+        "problems": [
+          {
+            "id": "engineering-cad-u4-c1-p1",
+            "prompt": "Which item is part of a design review?",
+            "choices": [
+              "Choosing a favorite color only",
+              "Ignoring the scale",
+              "Deleting all notes",
+              "Checking units and dimensions"
+            ],
+            "correctIndex": 3,
+            "explanation": "A review checks dimensions, units and fit to catch problems early.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u4-c1-p2",
+            "prompt": "A drawing lists a dimension without units. What should the reviewer do?",
+            "choices": [
+              "Ask for units to be added",
+              "Guess the units",
+              "Remove the dimension",
+              "Ignore it"
+            ],
+            "correctIndex": 0,
+            "explanation": "Missing units can cause serious errors, so they must be added.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u4-c1-p3",
+            "prompt": "Two parts are designed to be 50 mm apart but the drawing shows 5 cm. Are they consistent?",
+            "choices": [
+              "They are never consistent",
+              "Yes, 5 cm equals 50 mm",
+              "No, 5 cm is much farther",
+              "Only if the scale is 1:2"
+            ],
+            "correctIndex": 1,
+            "explanation": "1 cm = 10 mm, so 5 cm = 50 mm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u4-c2",
+        "front": "How do you record a design change?",
+        "back": "Note what changed, why, the date, and who approved it.",
+        "problems": [
+          {
+            "id": "engineering-cad-u4-c2-p1",
+            "prompt": "Why keep a record of design changes?",
+            "choices": [
+              "To make the drawing longer",
+              "To avoid testing",
+              "So the design history can be understood",
+              "To hide mistakes"
+            ],
+            "correctIndex": 2,
+            "explanation": "A clear change record explains how the design evolved.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u4-c2-p2",
+            "prompt": "A hole’s diameter changes from 8 mm to 10 mm. What is the increase?",
+            "choices": [
+              "18 mm",
+              "25%",
+              "1 mm",
+              "2 mm"
+            ],
+            "correctIndex": 3,
+            "explanation": "10 − 8 = 2 mm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u4-c2-p3",
+            "prompt": "What percent larger is the 10 mm hole than the 8 mm hole?",
+            "choices": [
+              "25%",
+              "20%",
+              "80%",
+              "2%"
+            ],
+            "correctIndex": 0,
+            "explanation": "(10 − 8) ÷ 8 = 0.25, which is 25%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u4-c3",
+        "front": "How do you present a final drawing?",
+        "back": "Include all views, dimensions with units, notes, the scale and a title block.",
+        "problems": [
+          {
+            "id": "engineering-cad-u4-c3-p1",
+            "prompt": "Which item belongs in a title block?",
+            "choices": [
+              "Nothing",
+              "Scale and drawing name",
+              "A doodle of a cat",
+              "A random poem"
+            ],
+            "correctIndex": 1,
+            "explanation": "A title block records essential information such as the scale and drawing name.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u4-c3-p2",
+            "prompt": "Why include the scale on a drawing?",
+            "choices": [
+              "To make it heavier",
+              "To hide the views",
+              "So readers can judge real sizes",
+              "To change the part"
+            ],
+            "correctIndex": 2,
+            "explanation": "The scale tells readers how the drawing relates to the real part.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u4-c3-p3",
+            "prompt": "A drawing is at scale 1:5. A feature measures 8 cm on the drawing. What is its real size?",
+            "choices": [
+              "1.6 cm",
+              "13 cm",
+              "8 cm",
+              "40 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "8 × 5 = 40 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

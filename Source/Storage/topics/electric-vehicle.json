@@ -1,0 +1,618 @@
+[
+  {
+    "id": "electric-vehicle-u1",
+    "title": "Wheels, distance and turns",
+    "lesson": "A wheel that rolls without slipping moves one circumference for each full turn. Circumference is π times the diameter. Distance equals the number of turns times the circumference. Gears change how many turns the wheel makes for each turn of the motor, which changes speed and force.",
+    "cards": [
+      {
+        "id": "electric-vehicle-u1-c1",
+        "front": "How far does a wheel travel in one turn?",
+        "back": "One circumference, which is π times the diameter.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u1-c1-p1",
+            "prompt": "A wheel has a circumference of 20 cm. How far does it travel in 10 turns, if it does not slip?",
+            "choices": [
+              "200 cm",
+              "2 cm",
+              "20 cm",
+              "30 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each turn covers 20 cm, so 10 turns cover 200 cm, or 2 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u1-c1-p2",
+            "prompt": "A wheel has a diameter of 10 cm. What is its circumference, using π ≈ 3.14?",
+            "choices": [
+              "10 cm",
+              "31.4 cm",
+              "314 cm",
+              "15.7 cm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Circumference = π × diameter ≈ 3.14 × 10 cm = 31.4 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u1-c1-p3",
+            "prompt": "Why might a wheel travel less than its circumference per turn?",
+            "choices": [
+              "It is made of metal",
+              "It has too many spokes",
+              "It slips on the surface",
+              "It is too round"
+            ],
+            "correctIndex": 2,
+            "explanation": "If the wheel slips, it turns without moving the full circumference forward.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u1-c2",
+        "front": "What is a gear ratio?",
+        "back": "The number of turns of the driven gear compared with the driving gear. A bigger driven gear slows the wheel and increases force.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u1-c2-p1",
+            "prompt": "A motor gear with 10 teeth drives a wheel gear with 20 teeth. How many turns does the wheel gear make for each motor turn?",
+            "choices": [
+              "2",
+              "10",
+              "30",
+              "0.5"
+            ],
+            "correctIndex": 3,
+            "explanation": "The driving gear turns 10 teeth per turn, so the wheel gear turns 10/20 = 0.5 turn per motor turn.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u1-c2-p2",
+            "prompt": "A small driving gear turns a large driven gear. Which result is more likely?",
+            "choices": [
+              "The wheel turns slower but with more force",
+              "The wheel turns faster with less force",
+              "The wheel stops",
+              "Nothing changes"
+            ],
+            "correctIndex": 0,
+            "explanation": "A larger driven gear turns more slowly, but it provides more torque to the wheel.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u1-c2-p3",
+            "prompt": "A gear with 15 teeth drives a gear with 30 teeth. What is the gear ratio (driven to driving)?",
+            "choices": [
+              "45",
+              "2",
+              "0.5",
+              "15"
+            ],
+            "correctIndex": 1,
+            "explanation": "30 ÷ 15 = 2.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u1-c3",
+        "front": "How do you find the number of turns for a distance?",
+        "back": "Divide the distance by the circumference.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u1-c3-p1",
+            "prompt": "A wheel with 40 cm circumference must travel 3 m. How many turns are needed?",
+            "choices": [
+              "0.75",
+              "75",
+              "7.5",
+              "120"
+            ],
+            "correctIndex": 2,
+            "explanation": "3 m = 300 cm. 300 ÷ 40 = 7.5 turns.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u1-c3-p2",
+            "prompt": "A wheel with 25 cm circumference turns 8 times. How far does it travel?",
+            "choices": [
+              "33 cm",
+              "25 cm",
+              "8 cm",
+              "200 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "8 × 25 cm = 200 cm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u1-c3-p3",
+            "prompt": "Why do engineers measure circumference rather than diameter for distance?",
+            "choices": [
+              "Circumference is the distance covered in one full turn",
+              "Diameter is always wrong",
+              "Circumference is the weight",
+              "Diameter is for color"
+            ],
+            "correctIndex": 0,
+            "explanation": "The circumference is the forward distance for one full turn of a non-slipping wheel.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electric-vehicle-u2",
+    "title": "Energy from batteries",
+    "lesson": "A battery stores chemical energy and changes it into electrical energy. The motor changes electrical energy into mechanical energy. Some energy is lost as thermal energy in the wires, the motor and the gears. Efficiency compares the useful energy output with the energy input.",
+    "cards": [
+      {
+        "id": "electric-vehicle-u2-c1",
+        "front": "What does a battery change energy into?",
+        "back": "Electrical energy, which can then power a motor.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u2-c1-p1",
+            "prompt": "What energy form does a battery store?",
+            "choices": [
+              "Nuclear energy",
+              "Chemical energy",
+              "Sound energy only",
+              "Light energy only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Batteries store chemical energy and release it as electrical energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u2-c1-p2",
+            "prompt": "What does a motor change electrical energy into?",
+            "choices": [
+              "Light only",
+              "Gravity",
+              "Mechanical (motion) energy",
+              "Chemical energy only"
+            ],
+            "correctIndex": 2,
+            "explanation": "An electric motor converts electrical energy into rotational motion.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u2-c1-p3",
+            "prompt": "What energy is most often wasted in a motor and its wires?",
+            "choices": [
+              "Kinetic energy only",
+              "Potential energy only",
+              "Chemical energy only",
+              "Thermal energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Resistance and friction turn some energy into thermal energy, which is lost.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u2-c2",
+        "front": "What is efficiency?",
+        "back": "Useful energy output divided by total energy input, often written as a percent.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u2-c2-p1",
+            "prompt": "A device takes in 100 J and produces 60 J of useful motion. What is its efficiency?",
+            "choices": [
+              "60%",
+              "40%",
+              "160%",
+              "100%"
+            ],
+            "correctIndex": 0,
+            "explanation": "Efficiency = 60 J ÷ 100 J = 0.60, which is 60%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u2-c2-p2",
+            "prompt": "Which change would most likely raise a vehicle’s efficiency?",
+            "choices": [
+              "Adding heavy weights",
+              "Reducing friction in the axles",
+              "Adding more loose parts",
+              "Making the wheels rougher"
+            ],
+            "correctIndex": 1,
+            "explanation": "Less friction means less energy is wasted, so more energy becomes motion.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u2-c2-p3",
+            "prompt": "Could a real machine have 100% efficiency?",
+            "choices": [
+              "Only in a vacuum",
+              "Only with batteries",
+              "No, some energy is always lost",
+              "Yes, always"
+            ],
+            "correctIndex": 2,
+            "explanation": "Real machines always lose some energy, usually as thermal energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u2-c3",
+        "front": "How much energy does a device use?",
+        "back": "Energy = power × time. Electrical power = voltage × current.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u2-c3-p1",
+            "prompt": "A motor uses 6 V and 2 A. What is its power?",
+            "choices": [
+              "3 W",
+              "8 W",
+              "4 W",
+              "12 W"
+            ],
+            "correctIndex": 3,
+            "explanation": "P = V × I = 6 V × 2 A = 12 W.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u2-c3-p2",
+            "prompt": "A 12 W motor runs for 30 seconds. How much energy does it use?",
+            "choices": [
+              "360 J",
+              "42 J",
+              "2.5 J",
+              "12 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy = 12 W × 30 s = 360 J.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u2-c3-p3",
+            "prompt": "A motor uses 360 J of electrical energy and delivers 270 J of motion. What is its efficiency?",
+            "choices": [
+              "133%",
+              "75%",
+              "25%",
+              "90%"
+            ],
+            "correctIndex": 1,
+            "explanation": "270 ÷ 360 = 0.75, which is 75%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electric-vehicle-u3",
+    "title": "Speed and acceleration",
+    "lesson": "Speed is distance divided by time. Acceleration is the change in speed divided by time. A vehicle with a higher average speed covers more distance in the same time. A test track measures speed by timing the vehicle over a known distance.",
+    "cards": [
+      {
+        "id": "electric-vehicle-u3-c1",
+        "front": "How do you find average speed?",
+        "back": "Speed = distance ÷ time.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u3-c1-p1",
+            "prompt": "A car travels 10 m in 4 seconds. What is its average speed?",
+            "choices": [
+              "0.4 m/s",
+              "14 m/s",
+              "2.5 m/s",
+              "40 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Speed = 10 m ÷ 4 s = 2.5 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u3-c1-p2",
+            "prompt": "A vehicle moves at 3 m/s for 12 seconds. How far does it go?",
+            "choices": [
+              "4 m",
+              "9 m",
+              "15 m",
+              "36 m"
+            ],
+            "correctIndex": 3,
+            "explanation": "Distance = 3 m/s × 12 s = 36 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u3-c1-p3",
+            "prompt": "Two vehicles cover the same distance. The faster one takes less time. True or false?",
+            "choices": [
+              "True",
+              "False",
+              "Only on hills",
+              "Only in summer"
+            ],
+            "correctIndex": 0,
+            "explanation": "For a fixed distance, higher speed means less time.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u3-c2",
+        "front": "What is acceleration?",
+        "back": "Change in speed divided by time. Acceleration is measured in m/s².",
+        "problems": [
+          {
+            "id": "electric-vehicle-u3-c2-p1",
+            "prompt": "A vehicle speeds up from 0 to 8 m/s in 4 seconds. What is its acceleration?",
+            "choices": [
+              "8 m/s²",
+              "2 m/s²",
+              "32 m/s²",
+              "0.5 m/s²"
+            ],
+            "correctIndex": 1,
+            "explanation": "a = (8 − 0) ÷ 4 = 2 m/s².",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u3-c2-p2",
+            "prompt": "A vehicle slows from 6 m/s to 0 in 3 seconds. What is its acceleration?",
+            "choices": [
+              "18 m/s²",
+              "0 m/s²",
+              "−2 m/s²",
+              "2 m/s²"
+            ],
+            "correctIndex": 2,
+            "explanation": "a = (0 − 6) ÷ 3 = −2 m/s². The negative sign means slowing.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u3-c2-p3",
+            "prompt": "A stronger motor gives what change to acceleration?",
+            "choices": [
+              "A smaller acceleration",
+              "No change",
+              "A zero acceleration",
+              "A larger acceleration"
+            ],
+            "correctIndex": 3,
+            "explanation": "More net force gives more acceleration.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u3-c3",
+        "front": "How do engineers time a test run?",
+        "back": "They measure the time over a known distance and calculate speed from distance ÷ time.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u3-c3-p1",
+            "prompt": "A test track is 20 m long. A vehicle takes 5 seconds to cross it. What is its average speed?",
+            "choices": [
+              "4 m/s",
+              "100 m/s",
+              "0.25 m/s",
+              "15 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "20 m ÷ 5 s = 4 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u3-c3-p2",
+            "prompt": "Three runs take 5.0 s, 5.2 s and 4.8 s over the same 20 m track. What is the average time?",
+            "choices": [
+              "15.0 s",
+              "5.0 s",
+              "4.8 s",
+              "5.2 s"
+            ],
+            "correctIndex": 1,
+            "explanation": "(5.0 + 5.2 + 4.8) ÷ 3 = 15.0 ÷ 3 = 5.0 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u3-c3-p3",
+            "prompt": "Why repeat timed runs?",
+            "choices": [
+              "The vehicle gets heavier",
+              "Repeats remove friction",
+              "Timing and starting can vary from run to run",
+              "The track gets longer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Small timing differences add up, so repeats give a more reliable average.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electric-vehicle-u4",
+    "title": "Designing for a challenge",
+    "lesson": "Vehicle challenges often reward a design that meets a goal, such as traveling far, carrying a load or stopping at a target. Designers balance speed, force, energy use and reliability. Testing a design and changing one feature at a time shows what truly helps.",
+    "cards": [
+      {
+        "id": "electric-vehicle-u4-c1",
+        "front": "What trade-off does a gear choice make?",
+        "back": "A fast gear gives more speed but less force. A slow gear gives more force but less speed.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u4-c1-p1",
+            "prompt": "Which gear setting helps a vehicle climb a steep hill?",
+            "choices": [
+              "A faster gear with less force",
+              "No gear at all",
+              "A gear that adds mass",
+              "A slower gear with more force"
+            ],
+            "correctIndex": 3,
+            "explanation": "Climbing a hill needs more force, which a slower gear provides.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u4-c1-p2",
+            "prompt": "Which gear setting gives the highest top speed on a flat track?",
+            "choices": [
+              "A faster gear",
+              "A slower gear",
+              "The gear does not matter",
+              "A smaller wheel"
+            ],
+            "correctIndex": 0,
+            "explanation": "A faster gear lets the wheel turn more quickly for the same motor speed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u4-c1-p3",
+            "prompt": "A design needs to climb a steep ramp and then move fast on a flat track. What is a sensible plan?",
+            "choices": [
+              "Add a heavy load",
+              "Choose a gear that balances force and speed for the challenge",
+              "Use the fastest gear only",
+              "Remove the gears"
+            ],
+            "correctIndex": 1,
+            "explanation": "Designers choose a balance that meets the whole challenge.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u4-c2",
+        "front": "How do you test one change at a time?",
+        "back": "Keep all other parts the same and compare the results from repeated runs.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u4-c2-p1",
+            "prompt": "Why change only one feature at a time?",
+            "choices": [
+              "So the test is faster",
+              "So the track changes",
+              "So you know which change caused the result",
+              "So the vehicle is slower"
+            ],
+            "correctIndex": 2,
+            "explanation": "Changing one feature isolates its effect.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u4-c2-p2",
+            "prompt": "Design A averages 4.0 m/s and design B averages 4.6 m/s, with small variation. What can you conclude?",
+            "choices": [
+              "Design A is always faster",
+              "Speed does not matter",
+              "The test is impossible to judge",
+              "Design B is faster in these trials"
+            ],
+            "correctIndex": 3,
+            "explanation": "The difference is larger than the small variation, so design B is faster in these trials.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u4-c2-p3",
+            "prompt": "What percent faster is design B than design A in the previous question?",
+            "choices": [
+              "15%",
+              "0.6%",
+              "60%",
+              "4.6%"
+            ],
+            "correctIndex": 0,
+            "explanation": "(4.6 − 4.0) ÷ 4.0 = 0.15, which is 15%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u4-c3",
+        "front": "What should a design report include?",
+        "back": "The goal, design choices, test data with units, the trade-offs, and the final conclusion.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u4-c3-p1",
+            "prompt": "Why report trade-offs?",
+            "choices": [
+              "They replace the data",
+              "They show what was gained and what was given up",
+              "They hide the weakness of the design",
+              "They make the report shorter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Trade-offs explain why the final design was chosen.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u4-c3-p2",
+            "prompt": "Which data should appear with a speed claim?",
+            "choices": [
+              "Only a picture of the vehicle",
+              "Only the word fast",
+              "Distance, time and units",
+              "Only the designer’s name"
+            ],
+            "correctIndex": 2,
+            "explanation": "Speed needs distance, time and units to be meaningful.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u4-c3-p3",
+            "prompt": "A design travels 25 m in 5 s and uses 500 J. Another travels 25 m in 4 s and uses 600 J. Which is faster?",
+            "choices": [
+              "The first design",
+              "They are equally fast",
+              "Neither can be timed",
+              "The second design"
+            ],
+            "correctIndex": 3,
+            "explanation": "25 m ÷ 4 s = 6.25 m/s, faster than 25 m ÷ 5 s = 5 m/s.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

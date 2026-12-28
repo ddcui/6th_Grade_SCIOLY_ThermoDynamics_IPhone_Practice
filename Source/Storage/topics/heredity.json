@@ -1,0 +1,618 @@
+[
+  {
+    "id": "heredity-u1",
+    "title": "Genes, alleles and traits",
+    "lesson": "A gene controls a trait. Different versions of a gene are called alleles. Each parent passes one allele to each child, so a child has two alleles for each gene. The genotype is the pair of alleles. The phenotype is the trait you can observe, which depends on the genotype and sometimes on the environment.",
+    "cards": [
+      {
+        "id": "heredity-u1-c1",
+        "front": "What is a genotype?",
+        "back": "The pair of alleles an organism carries for a gene, such as Aa or BB.",
+        "problems": [
+          {
+            "id": "heredity-u1-c1-p1",
+            "prompt": "Which term describes the allele pair an organism carries?",
+            "choices": [
+              "Genotype",
+              "Phenotype",
+              "Habitat",
+              "Fossil"
+            ],
+            "correctIndex": 0,
+            "explanation": "The genotype is the genetic makeup, written as two letters.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u1-c1-p2",
+            "prompt": "Which term describes an observable trait such as brown eyes?",
+            "choices": [
+              "Genotype",
+              "Phenotype",
+              "Mutation",
+              "Allele pair"
+            ],
+            "correctIndex": 1,
+            "explanation": "The phenotype is the trait you can see or measure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u1-c1-p3",
+            "prompt": "Two organisms have the same genotype for a gene. Which must be true?",
+            "choices": [
+              "They have the same number of cells",
+              "They always have the same phenotype",
+              "They have the same alleles for that gene",
+              "They are the same species"
+            ],
+            "correctIndex": 2,
+            "explanation": "Same genotype means same alleles for that gene. Environment or other genes can still change the phenotype.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u1-c2",
+        "front": "What is a dominant allele?",
+        "back": "An allele that shows its trait when at least one copy is present. It is often written with a capital letter.",
+        "problems": [
+          {
+            "id": "heredity-u1-c2-p1",
+            "prompt": "In genotype Tt, which allele is dominant if tall (T) is dominant?",
+            "choices": [
+              "Short (t)",
+              "Neither",
+              "Both alleles are recessive",
+              "Tall (T)"
+            ],
+            "correctIndex": 3,
+            "explanation": "The capital letter T is dominant, so one copy is enough for the tall trait.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u1-c2-p2",
+            "prompt": "Which genotype would show the recessive trait for short plants, given T is dominant?",
+            "choices": [
+              "tt",
+              "TT or Tt",
+              "TT",
+              "Tt"
+            ],
+            "correctIndex": 0,
+            "explanation": "The recessive trait shows only when both alleles are recessive: tt.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u1-c2-p3",
+            "prompt": "Why can a person who carries one recessive allele look normal?",
+            "choices": [
+              "Alleles do not affect traits",
+              "A dominant allele masks the recessive one",
+              "Recessive alleles are never present",
+              "Recessive alleles become dominant at birth"
+            ],
+            "correctIndex": 1,
+            "explanation": "When a dominant allele is present, it determines the trait, so the recessive trait is hidden.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u1-c3",
+        "front": "Where does each allele come from?",
+        "back": "One allele comes from each parent, through the sperm or egg cell.",
+        "problems": [
+          {
+            "id": "heredity-u1-c3-p1",
+            "prompt": "How does a child get its alleles?",
+            "choices": [
+              "From the environment only",
+              "Randomly from the sky",
+              "One allele from each parent",
+              "Both alleles from one parent"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each parent contributes one allele for each gene.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u1-c3-p2",
+            "prompt": "Which cells carry one allele from a parent to a child?",
+            "choices": [
+              "Red blood cells",
+              "Skin cells",
+              "Bone cells",
+              "Sperm and egg cells"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sex cells, sperm and egg, each carry one allele per gene.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u1-c3-p3",
+            "prompt": "A parent has genotype Bb. How many alleles of the B gene does a sex cell from this parent carry?",
+            "choices": [
+              "1",
+              "2",
+              "4",
+              "0"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each sex cell carries one allele, either B or b.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heredity-u2",
+    "title": "Punnett squares",
+    "lesson": "A Punnett square predicts the possible genotypes of offspring. Write one parent’s alleles across the top and the other parent’s alleles down the side. Each box combines one allele from each parent. Count the boxes to find the chance of each genotype. Each box has an equal chance when the parents are fixed for each allele.",
+    "cards": [
+      {
+        "id": "heredity-u2-c1",
+        "front": "How many boxes are in a one-gene Punnett square?",
+        "back": "Four. Two alleles from one parent are crossed with two from the other.",
+        "problems": [
+          {
+            "id": "heredity-u2-c1-p1",
+            "prompt": "How many boxes are in a standard one-gene Punnett square?",
+            "choices": [
+              "2",
+              "4",
+              "8",
+              "16"
+            ],
+            "correctIndex": 1,
+            "explanation": "Two alleles across times two alleles down gives four boxes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u2-c1-p2",
+            "prompt": "Parents are Tt and tt. What is the chance a child is tt?",
+            "choices": [
+              "0",
+              "1/4",
+              "1/2",
+              "3/4"
+            ],
+            "correctIndex": 2,
+            "explanation": "Two of the four boxes are tt, so the chance is 2 out of 4, or 1/2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u2-c1-p3",
+            "prompt": "Parents are TT and tt. What genotype will every child have?",
+            "choices": [
+              "Different in each box",
+              "TT",
+              "tt",
+              "Tt"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each child gets T from the TT parent and t from the tt parent, so every child is Tt.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u2-c2",
+        "front": "What is a 3-to-1 ratio?",
+        "back": "A common phenotype ratio when two heterozygous parents, Aa and Aa, are crossed and A is dominant.",
+        "problems": [
+          {
+            "id": "heredity-u2-c2-p1",
+            "prompt": "Parents are Aa and Aa, and A is dominant. What is the expected phenotype ratio?",
+            "choices": [
+              "3 to 1",
+              "2 to 2",
+              "4 to 0",
+              "1 to 1"
+            ],
+            "correctIndex": 0,
+            "explanation": "Three boxes (AA, Aa, Aa) show the dominant trait, and one box (aa) shows the recessive trait: 3 to 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u2-c2-p2",
+            "prompt": "Out of 40 offspring from Aa × Aa, about how many would you expect to show the recessive trait?",
+            "choices": [
+              "40",
+              "10",
+              "20",
+              "30"
+            ],
+            "correctIndex": 1,
+            "explanation": "One of every four children is expected to be aa, so 40 ÷ 4 = 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u2-c2-p3",
+            "prompt": "Why might a real family show a different ratio from the expected one?",
+            "choices": [
+              "Genes never follow rules",
+              "Parents always choose the traits",
+              "Small numbers can vary by chance",
+              "Punnett squares are always wrong"
+            ],
+            "correctIndex": 2,
+            "explanation": "Probabilities are predictions, and small samples can differ from the expected ratio.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u2-c3",
+        "front": "What is a homozygous genotype?",
+        "back": "A genotype with two identical alleles, such as AA or aa. A heterozygous genotype has two different alleles, such as Aa.",
+        "problems": [
+          {
+            "id": "heredity-u2-c3-p1",
+            "prompt": "Which genotype is heterozygous?",
+            "choices": [
+              "BB",
+              "AA",
+              "aa",
+              "Aa"
+            ],
+            "correctIndex": 3,
+            "explanation": "Aa has two different alleles, so it is heterozygous.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u2-c3-p2",
+            "prompt": "Which genotype is homozygous recessive?",
+            "choices": [
+              "aa",
+              "Bb",
+              "AA",
+              "Aa"
+            ],
+            "correctIndex": 0,
+            "explanation": "aa has two identical recessive alleles.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u2-c3-p3",
+            "prompt": "Parents are AA and Aa. What fraction of their children are heterozygous?",
+            "choices": [
+              "1/4",
+              "1/2",
+              "1",
+              "0"
+            ],
+            "correctIndex": 1,
+            "explanation": "Two of four boxes are Aa, so half the children are heterozygous.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heredity-u3",
+    "title": "Probability in genetics",
+    "lesson": "Probability describes how likely an outcome is. In genetics, each child has a fixed chance for each genotype. The chance of two independent events is found by multiplying their probabilities. Each new child is independent of earlier children.",
+    "cards": [
+      {
+        "id": "heredity-u3-c1",
+        "front": "How do you find the chance of an outcome?",
+        "back": "Count the favorable outcomes and divide by the total number of possible outcomes.",
+        "problems": [
+          {
+            "id": "heredity-u3-c1-p1",
+            "prompt": "A Punnett square has 4 boxes, and 1 box is aa. What is the chance of aa?",
+            "choices": [
+              "3/4",
+              "1/8",
+              "1/4",
+              "1/2"
+            ],
+            "correctIndex": 2,
+            "explanation": "One favorable box out of four total boxes is 1/4.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u3-c1-p2",
+            "prompt": "What is the chance of getting heads on a fair coin?",
+            "choices": [
+              "1",
+              "1/4",
+              "1/3",
+              "1/2"
+            ],
+            "correctIndex": 3,
+            "explanation": "There are two equal outcomes, so the chance of heads is 1/2.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u3-c1-p3",
+            "prompt": "What is the chance of rolling a 3 on a six-sided die?",
+            "choices": [
+              "1/6",
+              "1/3",
+              "1/2",
+              "3/6 only"
+            ],
+            "correctIndex": 0,
+            "explanation": "One favorable face out of six equal faces is 1/6.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u3-c2",
+        "front": "How do you find the chance of two independent events?",
+        "back": "Multiply their chances. For example, 1/2 × 1/2 = 1/4.",
+        "problems": [
+          {
+            "id": "heredity-u3-c2-p1",
+            "prompt": "A child is aa with a chance of 1/2 in one family. What is the chance that two children are both aa?",
+            "choices": [
+              "1/2",
+              "1/4",
+              "1/8",
+              "1"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each child has a 1/2 chance, so the two independent events have 1/2 × 1/2 = 1/4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u3-c2-p2",
+            "prompt": "Parents are Aa and Aa. What is the chance that two children are both Aa?",
+            "choices": [
+              "1/8",
+              "1/16",
+              "1/4",
+              "1/2"
+            ],
+            "correctIndex": 2,
+            "explanation": "The chance for one child to be Aa is 2/4 = 1/2. Two children: 1/2 × 1/2 = 1/4.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u3-c2-p3",
+            "prompt": "A coin lands heads twice in a row. What is the chance it lands heads on the next flip?",
+            "choices": [
+              "1",
+              "1/8",
+              "1/4",
+              "1/2"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each flip is independent, so the next flip is still 1/2 for heads.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u3-c3",
+        "front": "Why don’t past children change the next child’s chance?",
+        "back": "Each child receives alleles independently, so previous results do not change the probability.",
+        "problems": [
+          {
+            "id": "heredity-u3-c3-p1",
+            "prompt": "A family has three girls. What is the chance the next child is a girl?",
+            "choices": [
+              "1/2",
+              "More than 1/2",
+              "Zero",
+              "Less than 1/2"
+            ],
+            "correctIndex": 0,
+            "explanation": "Earlier births do not change the chance. It is still 1/2 for each new child.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u3-c3-p2",
+            "prompt": "Which idea is the gambler’s fallacy?",
+            "choices": [
+              "Counting favorable outcomes",
+              "Believing a past run changes the chance of the next independent event",
+              "Multiplying independent probabilities",
+              "Using a Punnett square"
+            ],
+            "correctIndex": 1,
+            "explanation": "The gambler’s fallacy wrongly assumes outcomes must balance out after a streak.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u3-c3-p3",
+            "prompt": "What is the chance of getting three heads in a row with a fair coin?",
+            "choices": [
+              "1/3",
+              "1/6",
+              "1/8",
+              "3/8"
+            ],
+            "correctIndex": 2,
+            "explanation": "1/2 × 1/2 × 1/2 = 1/8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heredity-u4",
+    "title": "Pedigree charts",
+    "lesson": "A pedigree is a family tree that shows how a trait passes through generations. Squares are males and circles are females. A filled shape shows a person with the trait. A pedigree can help show whether a trait is dominant or recessive and how likely it is to be passed on.",
+    "cards": [
+      {
+        "id": "heredity-u4-c1",
+        "front": "What do squares and circles mean in a pedigree?",
+        "back": "Squares are males and circles are females. Shaded shapes show individuals with the trait.",
+        "problems": [
+          {
+            "id": "heredity-u4-c1-p1",
+            "prompt": "In a pedigree, what does a square usually represent?",
+            "choices": [
+              "A female",
+              "A parent who died",
+              "A pair of twins",
+              "A male"
+            ],
+            "correctIndex": 3,
+            "explanation": "By convention, squares are males and circles are females.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u4-c1-p2",
+            "prompt": "What does a shaded shape show in a pedigree?",
+            "choices": [
+              "The individual has the trait",
+              "The individual is missing",
+              "The individual is a parent",
+              "The individual is older"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shading marks individuals who show the trait being studied.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u4-c1-p3",
+            "prompt": "Two unaffected parents have an affected child. What can you conclude?",
+            "choices": [
+              "The trait is on the parents only",
+              "The trait is recessive",
+              "The trait is dominant",
+              "The child is not related"
+            ],
+            "correctIndex": 1,
+            "explanation": "Two unaffected parents can have an affected child only if both carry a recessive allele.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u4-c2",
+        "front": "How can a pedigree show a dominant trait?",
+        "back": "If an affected parent has unaffected children, or the trait skips no generations, a dominant trait is likely.",
+        "problems": [
+          {
+            "id": "heredity-u4-c2-p1",
+            "prompt": "A trait appears in every generation of a family. What type of inheritance is most likely?",
+            "choices": [
+              "Random",
+              "Not inherited",
+              "Dominant",
+              "Recessive"
+            ],
+            "correctIndex": 2,
+            "explanation": "A dominant trait usually appears in every generation because one copy is enough.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u4-c2-p2",
+            "prompt": "A trait skips a generation but reappears. Which inheritance is more likely?",
+            "choices": [
+              "Dominant",
+              "Mitochondrial only",
+              "Caused by sunlight",
+              "Recessive"
+            ],
+            "correctIndex": 3,
+            "explanation": "A recessive trait can skip generations when carriers have children with unaffected partners.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u4-c2-p3",
+            "prompt": "Why might a pedigree be incomplete?",
+            "choices": [
+              "Some family members are unknown or unavailable",
+              "Pedigrees never show families",
+              "Traits are always visible",
+              "Pedigrees show only pets"
+            ],
+            "correctIndex": 0,
+            "explanation": "Missing family information can make the pattern harder to read.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u4-c3",
+        "front": "What is a carrier?",
+        "back": "A person who has one copy of a recessive allele and usually does not show the trait.",
+        "problems": [
+          {
+            "id": "heredity-u4-c3-p1",
+            "prompt": "Which genotype describes a carrier of a recessive disorder?",
+            "choices": [
+              "No alleles",
+              "Aa, where a is the recessive allele",
+              "aa",
+              "AA"
+            ],
+            "correctIndex": 1,
+            "explanation": "A carrier has one recessive allele and one dominant allele, so the trait is usually hidden.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u4-c3-p2",
+            "prompt": "Two carriers, Aa and Aa, have a child. What is the chance the child shows the recessive trait?",
+            "choices": [
+              "3/4",
+              "0",
+              "1/4",
+              "1/2"
+            ],
+            "correctIndex": 2,
+            "explanation": "One of four Punnett boxes is aa, so the chance is 1/4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u4-c3-p3",
+            "prompt": "Why can a carrier pass on a recessive allele without showing the trait?",
+            "choices": [
+              "The carrier has no genes",
+              "Recessive alleles vanish",
+              "Carriers are always sick",
+              "The dominant allele hides the recessive trait"
+            ],
+            "correctIndex": 3,
+            "explanation": "With one dominant allele present, the trait is not expressed, but the recessive allele can still be passed on.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

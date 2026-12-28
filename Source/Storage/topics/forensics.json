@@ -1,0 +1,618 @@
+[
+  {
+    "id": "forensics-u1",
+    "title": "Comparing samples",
+    "lesson": "Forensic scientists compare an unknown sample with a known sample. A fair comparison tests both under the same conditions. Matching properties suggest the samples may be related, while differences can rule out a match. Scientists use several properties together rather than relying on a single test.",
+    "cards": [
+      {
+        "id": "forensics-u1-c1",
+        "front": "Why compare an unknown sample with a known one?",
+        "back": "The known sample gives a standard to judge whether the unknown sample could have come from the same source.",
+        "problems": [
+          {
+            "id": "forensics-u1-c1-p1",
+            "prompt": "What is the purpose of a known sample in forensics?",
+            "choices": [
+              "To serve as a standard for comparison",
+              "To replace the unknown sample",
+              "To destroy evidence",
+              "To count the number of people"
+            ],
+            "correctIndex": 0,
+            "explanation": "A known sample provides the reference needed to judge a match.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u1-c1-p2",
+            "prompt": "What does a difference between an unknown and a known sample suggest?",
+            "choices": [
+              "The samples are the same age",
+              "They are probably not from the same source",
+              "They are always from the same source",
+              "The test is broken"
+            ],
+            "correctIndex": 1,
+            "explanation": "A clear difference in a fair test is evidence against a common source.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u1-c1-p3",
+            "prompt": "Why should both samples be tested the same way?",
+            "choices": [
+              "So the tests take longer",
+              "So the samples can be mixed",
+              "So differences come from the samples, not from the methods",
+              "So the samples look the same"
+            ],
+            "correctIndex": 2,
+            "explanation": "Identical methods make a fair comparison possible.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u1-c2",
+        "front": "What is a control in a forensic test?",
+        "back": "A sample of known composition tested alongside the evidence, to check that the test is working properly.",
+        "problems": [
+          {
+            "id": "forensics-u1-c2-p1",
+            "prompt": "What does a control sample check?",
+            "choices": [
+              "The color of the evidence",
+              "The weight of the lab",
+              "The mood of the scientist",
+              "That the test is working properly"
+            ],
+            "correctIndex": 3,
+            "explanation": "A control shows whether the test produces the expected result under known conditions.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u1-c2-p2",
+            "prompt": "A control that should be positive gives a negative result. What does that suggest?",
+            "choices": [
+              "The test may have a problem",
+              "The evidence is guilty",
+              "The evidence is gone",
+              "The control is always wrong"
+            ],
+            "correctIndex": 0,
+            "explanation": "A failed control suggests a problem with the test, so the results cannot be trusted yet.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u1-c2-p3",
+            "prompt": "Why run a blank sample in some tests?",
+            "choices": [
+              "To change the color",
+              "To check for contamination or background signals",
+              "To make the test faster",
+              "To remove the evidence"
+            ],
+            "correctIndex": 1,
+            "explanation": "A blank shows what the test reads when no sample is present, which helps detect contamination.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u1-c3",
+        "front": "Why use several properties to compare?",
+        "back": "One property can match by chance. Matching several properties makes the comparison stronger.",
+        "problems": [
+          {
+            "id": "forensics-u1-c3-p1",
+            "prompt": "Why is using several properties more convincing than one?",
+            "choices": [
+              "Several properties cancel each other",
+              "Only one property can be measured",
+              "A single property can match by chance",
+              "One property is always wrong"
+            ],
+            "correctIndex": 2,
+            "explanation": "Several matching properties make a chance match less likely.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u1-c3-p2",
+            "prompt": "If three independent properties each match by chance with probability 1/10, what is the chance all three match by chance?",
+            "choices": [
+              "3/10",
+              "1/30",
+              "1/100",
+              "1/1,000"
+            ],
+            "correctIndex": 3,
+            "explanation": "1/10 × 1/10 × 1/10 = 1/1,000.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u1-c3-p3",
+            "prompt": "Which kind of properties might a scientist compare for a paint chip?",
+            "choices": [
+              "Color, layers and composition",
+              "Only the sound it makes",
+              "Only its smell",
+              "Only the shape of the room"
+            ],
+            "correctIndex": 0,
+            "explanation": "Paint can be compared by its color, layer structure and chemical makeup.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forensics-u2",
+    "title": "Evidence that changes",
+    "lesson": "Some evidence changes over time, such as blood drying or ink fading. Scientists record conditions like temperature and humidity, because these affect results. Storing evidence in stable conditions helps preserve it until testing.",
+    "cards": [
+      {
+        "id": "forensics-u2-c1",
+        "front": "Why do temperature and humidity matter for evidence?",
+        "back": "They can speed up or slow down changes in evidence, such as drying, mold growth or decay.",
+        "problems": [
+          {
+            "id": "forensics-u2-c1-p1",
+            "prompt": "Which condition can speed up the decay of biological evidence?",
+            "choices": [
+              "Total darkness only",
+              "Warm, humid conditions",
+              "Cold, dry conditions",
+              "Sealed freezing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Warm, humid conditions favor microbial growth, which speeds decay.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u2-c1-p2",
+            "prompt": "Why should evidence storage conditions be recorded?",
+            "choices": [
+              "They change the crime",
+              "They are not needed",
+              "They can affect how the evidence changes",
+              "They make the evidence heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Storage conditions affect the evidence, so they must be recorded for interpretation.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u2-c1-p3",
+            "prompt": "Which storage method helps preserve evidence before testing?",
+            "choices": [
+              "Open air in sunlight",
+              "Mixed with other items",
+              "Left in a warm car",
+              "Dry, sealed and cool storage"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dry, sealed and cool storage limits changes and contamination.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u2-c2",
+        "front": "What is evaporation’s effect on a liquid sample?",
+        "back": "Evaporation removes solvent and concentrates the remaining solute, which can change test results.",
+        "problems": [
+          {
+            "id": "forensics-u2-c2-p1",
+            "prompt": "A solution loses half its water through evaporation. What happens to the concentration of the dissolved solid?",
+            "choices": [
+              "It doubles",
+              "It halves",
+              "It stays the same",
+              "It becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "The same solid is in half the water, so its concentration doubles.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u2-c2-p2",
+            "prompt": "Why should containers be sealed when storing liquid evidence?",
+            "choices": [
+              "To change the color",
+              "To prevent evaporation and contamination",
+              "To make liquids warmer",
+              "To make liquids lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sealing keeps the sample from changing and from being contaminated.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u2-c2-p3",
+            "prompt": "A sample starts at 50 mL and evaporates to 25 mL. What percent of the volume remains?",
+            "choices": [
+              "75%",
+              "100%",
+              "50%",
+              "25%"
+            ],
+            "correctIndex": 2,
+            "explanation": "25 ÷ 50 = 0.50, which is 50%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u2-c3",
+        "front": "Why do scientists note the time between collection and testing?",
+        "back": "Longer delays can allow changes that affect results, so the timing must be known.",
+        "problems": [
+          {
+            "id": "forensics-u2-c3-p1",
+            "prompt": "Why does the time between collecting and testing matter?",
+            "choices": [
+              "Time has no effect on any sample",
+              "Time changes the lab’s location",
+              "Time makes the test invalid always",
+              "Some samples change over time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Some samples change over time, so the delay must be recorded and considered.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u2-c3-p2",
+            "prompt": "A sample is collected at 9:00 a.m. and tested at 3:00 p.m. How many hours passed?",
+            "choices": [
+              "6 hours",
+              "12 hours",
+              "3 hours",
+              "9 hours"
+            ],
+            "correctIndex": 0,
+            "explanation": "From 9:00 a.m. to 3:00 p.m. is 6 hours.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u2-c3-p3",
+            "prompt": "Two samples are tested, one immediately and one after two days in a warm room. Why might their results differ?",
+            "choices": [
+              "The room changed the tests",
+              "The sample left in the warm room may have changed",
+              "The immediate sample changed more",
+              "Time makes no difference"
+            ],
+            "correctIndex": 1,
+            "explanation": "The sample stored warm for two days may have changed, so the comparison may not be fair.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forensics-u3",
+    "title": "Measuring and recording results",
+    "lesson": "Forensic work depends on accurate measurements. Scientists use balances, scales and rulers, and they record units and uncertainty. Repeated tests and clear tables help others check the results. Good records make it possible to explain how a conclusion was reached.",
+    "cards": [
+      {
+        "id": "forensics-u3-c1",
+        "front": "Why record units every time?",
+        "back": "Units tell others exactly what was measured, so results can be compared and checked.",
+        "problems": [
+          {
+            "id": "forensics-u3-c1-p1",
+            "prompt": "Which is the clearest measurement?",
+            "choices": [
+              "twelve",
+              "about heavy",
+              "12.5 mg",
+              "12.5"
+            ],
+            "correctIndex": 2,
+            "explanation": "12.5 mg includes both a number and a unit, so it is complete and clear.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u3-c1-p2",
+            "prompt": "A sample weighs 0.25 g. How many milligrams is that?",
+            "choices": [
+              "25 mg",
+              "2.5 mg",
+              "0.025 mg",
+              "250 mg"
+            ],
+            "correctIndex": 3,
+            "explanation": "1 g = 1,000 mg, so 0.25 g = 250 mg.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u3-c1-p3",
+            "prompt": "What unit would you use to measure the length of a fiber?",
+            "choices": [
+              "Millimeters",
+              "Kilograms",
+              "Liters",
+              "Seconds"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fibers are short, so millimeters are an appropriate length unit.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u3-c2",
+        "front": "What is measurement uncertainty?",
+        "back": "The range within which the true value is expected to fall, due to limits of the tool and method.",
+        "problems": [
+          {
+            "id": "forensics-u3-c2-p1",
+            "prompt": "A balance reads 5.2 g with an uncertainty of ±0.1 g. What is the likely range?",
+            "choices": [
+              "5.2 g only",
+              "5.1 g to 5.3 g",
+              "5.0 g to 6.0 g",
+              "4.2 g to 5.2 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "5.2 ± 0.1 g gives a range of 5.1 g to 5.3 g.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u3-c2-p2",
+            "prompt": "Why report uncertainty with a result?",
+            "choices": [
+              "It removes all doubt",
+              "It shows the scientist’s favorite number",
+              "It shows how precise the result is",
+              "It makes the result bigger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Uncertainty tells others how much confidence to place in the measurement.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u3-c2-p3",
+            "prompt": "Two results are 5.2 g ± 0.1 g and 5.6 g ± 0.1 g. Could they be the same mass within their uncertainty?",
+            "choices": [
+              "Yes, their ranges overlap",
+              "They are identical",
+              "It cannot be determined",
+              "No, their ranges do not overlap"
+            ],
+            "correctIndex": 3,
+            "explanation": "The ranges are 5.1 to 5.3 g and 5.5 to 5.7 g. They do not overlap, so the masses differ beyond the uncertainty.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u3-c3",
+        "front": "What belongs in a results table?",
+        "back": "Clear headings, units, each trial’s data, and notes about the conditions.",
+        "problems": [
+          {
+            "id": "forensics-u3-c3-p1",
+            "prompt": "Which element should every results table include?",
+            "choices": [
+              "Headings with units",
+              "Only a picture",
+              "Only the conclusion",
+              "No numbers"
+            ],
+            "correctIndex": 0,
+            "explanation": "Headings and units make the table clear and usable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u3-c3-p2",
+            "prompt": "Why include conditions like temperature in the table or notes?",
+            "choices": [
+              "They are not useful",
+              "They help others interpret and repeat the work",
+              "They make the table longer only",
+              "They replace the data"
+            ],
+            "correctIndex": 1,
+            "explanation": "Conditions can change results, so they must be recorded alongside data.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u3-c3-p3",
+            "prompt": "Three trials record 14.0 mg, 13.6 mg and 14.4 mg. What is the average?",
+            "choices": [
+              "14.4 mg",
+              "42.0 mg",
+              "14.0 mg",
+              "13.6 mg"
+            ],
+            "correctIndex": 2,
+            "explanation": "(14.0 + 13.6 + 14.4) ÷ 3 = 42.0 ÷ 3 = 14.0 mg.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forensics-u4",
+    "title": "Presenting forensic findings",
+    "lesson": "Scientists present findings clearly, stating what they tested, how they tested it and what the results show. They explain the limits of their evidence and avoid claiming more than the data support. Clear reports help others judge the work fairly.",
+    "cards": [
+      {
+        "id": "forensics-u4-c1",
+        "front": "What should a forensic report state?",
+        "back": "The question, the methods, the results, and the limits of the conclusion.",
+        "problems": [
+          {
+            "id": "forensics-u4-c1-p1",
+            "prompt": "Which part of a report explains what was tested and how?",
+            "choices": [
+              "Conclusion only",
+              "Title only",
+              "Appendix only",
+              "Methods"
+            ],
+            "correctIndex": 3,
+            "explanation": "The methods section describes the samples, equipment and steps used.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u4-c1-p2",
+            "prompt": "Why should a report state its limits?",
+            "choices": [
+              "To show what the evidence can and cannot support",
+              "To make the report look weak",
+              "To hide the results",
+              "To avoid answering questions"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stating limits helps readers judge how strong the conclusion is.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u4-c1-p3",
+            "prompt": "Which statement is the most careful conclusion?",
+            "choices": [
+              "The results are impossible to interpret",
+              "The results are consistent with a common source, but other sources are possible",
+              "The results prove a common source",
+              "The results mean nothing"
+            ],
+            "correctIndex": 1,
+            "explanation": "A careful statement matches the strength of the evidence and admits other possibilities.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u4-c2",
+        "front": "Why should a scientist avoid bias?",
+        "back": "Bias can make results seem to support a belief. Blind testing and fair methods reduce bias.",
+        "problems": [
+          {
+            "id": "forensics-u4-c2-p1",
+            "prompt": "What is bias in a scientific test?",
+            "choices": [
+              "A type of microscope",
+              "A kind of sample",
+              "A tendency to favor a particular result",
+              "A type of measurement unit"
+            ],
+            "correctIndex": 2,
+            "explanation": "Bias pushes results toward a preferred answer, making them less accurate.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u4-c2-p2",
+            "prompt": "How can blind testing reduce bias?",
+            "choices": [
+              "The analyst chooses the answer first",
+              "The analyst removes all data",
+              "The analyst repeats only the good trials",
+              "The analyst does not know which sample is which"
+            ],
+            "correctIndex": 3,
+            "explanation": "Not knowing the sample identity prevents expectations from affecting the result.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u4-c2-p3",
+            "prompt": "Why is it biased to repeat only the trials that match your expectation?",
+            "choices": [
+              "It leaves out data that do not fit",
+              "It makes the trials faster",
+              "It improves the measuring tool",
+              "It has no effect"
+            ],
+            "correctIndex": 0,
+            "explanation": "Keeping only supporting results distorts the overall picture.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u4-c3",
+        "front": "How do you present an uncertain finding?",
+        "back": "Say what was observed, how sure you are, and what additional testing could settle the question.",
+        "problems": [
+          {
+            "id": "forensics-u4-c3-p1",
+            "prompt": "A test is positive but the sample was small. What is the best way to report it?",
+            "choices": [
+              "Report only the color",
+              "Report the result and note the small sample and need for more testing",
+              "Claim it is certain",
+              "Leave it out entirely"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reporting the result with its limitations is the honest approach.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u4-c3-p2",
+            "prompt": "Which is a useful next step after an uncertain result?",
+            "choices": [
+              "Change the conclusion to the opposite",
+              "Destroy the sample",
+              "Repeat the test with more samples",
+              "Ignore the result"
+            ],
+            "correctIndex": 2,
+            "explanation": "More samples or repeats can clarify an uncertain result.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u4-c3-p3",
+            "prompt": "If 9 out of 10 repeated tests agree, what percent agree?",
+            "choices": [
+              "9%",
+              "10%",
+              "1%",
+              "90%"
+            ],
+            "correctIndex": 3,
+            "explanation": "9 ÷ 10 = 0.90, which is 90%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

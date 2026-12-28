@@ -1,0 +1,618 @@
+[
+  {
+    "id": "water-quality-u1",
+    "title": "Dissolved oxygen",
+    "lesson": "Fish and other aquatic animals breathe oxygen dissolved in water. Cold water holds more dissolved oxygen than warm water. Water with too little oxygen can harm or kill aquatic life. Decaying material and microbes use up dissolved oxygen, so pollution that adds organic matter can lower oxygen levels.",
+    "cards": [
+      {
+        "id": "water-quality-u1-c1",
+        "front": "Why do fish need dissolved oxygen?",
+        "back": "Fish take in oxygen from water through their gills, so the oxygen must be dissolved in the water.",
+        "problems": [
+          {
+            "id": "water-quality-u1-c1-p1",
+            "prompt": "How do fish get oxygen from water?",
+            "choices": [
+              "Through their gills",
+              "Through their scales",
+              "Through their tails",
+              "Through their fins only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gills pull dissolved oxygen out of the water and into the blood.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u1-c1-p2",
+            "prompt": "Which water generally holds more dissolved oxygen?",
+            "choices": [
+              "Water with no air",
+              "Cold water",
+              "Warm water",
+              "Salty water only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gases dissolve more easily in cold water, so cold water holds more dissolved oxygen.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u1-c1-p3",
+            "prompt": "Why might fish gather near the surface in a warm, still pond?",
+            "choices": [
+              "The surface has more salt",
+              "Fish like to fly",
+              "The surface often has more oxygen from air",
+              "The bottom is warmer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Oxygen enters water at the surface from the air and from plants, so the surface can be richer in oxygen.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u1-c2",
+        "front": "What uses up dissolved oxygen?",
+        "back": "Microbes breaking down dead plants and waste, and the respiration of aquatic organisms.",
+        "problems": [
+          {
+            "id": "water-quality-u1-c2-p1",
+            "prompt": "Which process uses up dissolved oxygen?",
+            "choices": [
+              "Photosynthesis in daylight only",
+              "Evaporation from a lake",
+              "Rain falling on water",
+              "Decomposition by microbes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Microbes use oxygen as they break down dead material.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u1-c2-p2",
+            "prompt": "After algae die in large numbers, what often happens to dissolved oxygen?",
+            "choices": [
+              "It drops as microbes decompose the algae",
+              "It rises sharply",
+              "It stays exactly the same",
+              "It turns into salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Microbes break down the dead algae and use oxygen, which can lower oxygen levels.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u1-c2-p3",
+            "prompt": "Why do fish sometimes die in the early morning in a pond full of algae?",
+            "choices": [
+              "Water is always coldest at dawn",
+              "Oxygen can be low at night when plants stop making it",
+              "Fish sleep in mud",
+              "Algae produce poison only in the morning"
+            ],
+            "correctIndex": 1,
+            "explanation": "Plants and algae make oxygen only in light. At night they still use it, so levels can fall by morning.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u1-c3",
+        "front": "What is a healthy range for dissolved oxygen?",
+        "back": "Many fish need several milligrams of oxygen per liter. Levels near or below about 3 mg/L stress many fish.",
+        "problems": [
+          {
+            "id": "water-quality-u1-c3-p1",
+            "prompt": "A pond has 8 mg/L dissolved oxygen. Another has 2 mg/L. Which is more likely to support fish?",
+            "choices": [
+              "Neither supports life",
+              "The pond with 2 mg/L",
+              "The pond with 8 mg/L",
+              "Both are equal"
+            ],
+            "correctIndex": 2,
+            "explanation": "Higher dissolved oxygen supports more fish. 2 mg/L is low and stressful.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u1-c3-p2",
+            "prompt": "Which change would most likely lower dissolved oxygen in a stream?",
+            "choices": [
+              "Cooler water in winter",
+              "Fresh rain entering the stream",
+              "More plants shading the water",
+              "Warmer water after a heat wave"
+            ],
+            "correctIndex": 3,
+            "explanation": "Warm water holds less oxygen, so heating lowers dissolved oxygen.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u1-c3-p3",
+            "prompt": "A tank holds 50 L of water with 6 mg of dissolved oxygen per liter. How many milligrams of oxygen are in the tank?",
+            "choices": [
+              "300 mg",
+              "8 mg",
+              "30 mg",
+              "56 mg"
+            ],
+            "correctIndex": 0,
+            "explanation": "6 mg/L × 50 L = 300 mg.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "water-quality-u2",
+    "title": "Nutrients and algae",
+    "lesson": "Plants and algae need nutrients such as nitrogen and phosphorus. Extra nutrients from fertilizer or sewage can cause algae blooms, which block light and later die. Their decay can deplete oxygen. Careful management of nutrients protects water quality.",
+    "cards": [
+      {
+        "id": "water-quality-u2-c1",
+        "front": "What is an algae bloom?",
+        "back": "A rapid increase in algae population, often caused by extra nutrients, that can turn water green or scummy.",
+        "problems": [
+          {
+            "id": "water-quality-u2-c1-p1",
+            "prompt": "What is an algae bloom?",
+            "choices": [
+              "A dry lake",
+              "A rapid increase in algae",
+              "A type of fish",
+              "A cold front"
+            ],
+            "correctIndex": 1,
+            "explanation": "A bloom is a fast growth of algae, often making water look green or cloudy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u2-c1-p2",
+            "prompt": "Which nutrient is a common cause of algae blooms?",
+            "choices": [
+              "Sand",
+              "Helium",
+              "Phosphorus",
+              "Gold"
+            ],
+            "correctIndex": 2,
+            "explanation": "Phosphorus and nitrogen from fertilizer or sewage often feed algae blooms.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u2-c1-p3",
+            "prompt": "Why can a dense algae bloom harm underwater plants?",
+            "choices": [
+              "It adds too much sunlight",
+              "It makes the water colder",
+              "It removes all nutrients",
+              "It blocks sunlight from reaching them"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dense algae shade the water, so submerged plants cannot photosynthesize well.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u2-c2",
+        "front": "Where do extra nutrients come from?",
+        "back": "Fertilizer runoff, animal waste and treated or untreated sewage can add nutrients to water.",
+        "problems": [
+          {
+            "id": "water-quality-u2-c2-p1",
+            "prompt": "Which source can add extra nutrients to a lake?",
+            "choices": [
+              "Fertilizer runoff from fields",
+              "Clean rain falling on rocks",
+              "Air alone",
+              "A sealed glass bottle"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fertilizer that washes off fields carries nutrients into streams and lakes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u2-c2-p2",
+            "prompt": "Why are storm drains a concern for water quality?",
+            "choices": [
+              "They make water saltier",
+              "They carry runoff directly to water without treatment",
+              "They filter the water perfectly",
+              "They store clean water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Storm drains often carry runoff straight into streams without treatment.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u2-c2-p3",
+            "prompt": "Which action reduces nutrient runoff?",
+            "choices": [
+              "Letting pet waste wash away",
+              "Mowing into the creek",
+              "Using fertilizer only as needed",
+              "Spreading extra fertilizer before rain"
+            ],
+            "correctIndex": 2,
+            "explanation": "Applying only what is needed keeps extra nutrients from washing into water.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u2-c3",
+        "front": "Why do nutrients matter in small amounts?",
+        "back": "Nutrients are needed by living things, but too much leads to overgrowth and oxygen problems.",
+        "problems": [
+          {
+            "id": "water-quality-u2-c3-p1",
+            "prompt": "What is a nutrient?",
+            "choices": [
+              "A kind of rock",
+              "A type of pollution only",
+              "A water temperature",
+              "A substance that living things need to grow"
+            ],
+            "correctIndex": 3,
+            "explanation": "Nutrients such as nitrogen and phosphorus support growth, but too much causes problems.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u2-c3-p2",
+            "prompt": "A lake that gets 4 times more phosphorus than normal most likely experiences what?",
+            "choices": [
+              "More algae growth",
+              "Less algae growth",
+              "No change at all",
+              "Only fish growth"
+            ],
+            "correctIndex": 0,
+            "explanation": "Extra phosphorus usually increases algae growth in water.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u2-c3-p3",
+            "prompt": "Why is it important to test water before deciding on a fix?",
+            "choices": [
+              "Fixes work the same everywhere",
+              "The cause may differ from one place to another",
+              "Every lake has identical water",
+              "Tests are never needed"
+            ],
+            "correctIndex": 1,
+            "explanation": "The source of nutrients and oxygen loss can vary, so testing guides the right response.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "water-quality-u3",
+    "title": "Testing water",
+    "lesson": "Scientists measure water quality with tests for pH, temperature, turbidity (cloudiness) and bacteria. pH shows how acidic or basic water is, on a scale from 0 to 14, with 7 neutral. Turbidity rises when soil or algae make water cloudy. Good tests use the same method each time so results can be compared.",
+    "cards": [
+      {
+        "id": "water-quality-u3-c1",
+        "front": "What does pH measure?",
+        "back": "How acidic or basic water is, on a scale from 0 to 14. Seven is neutral.",
+        "problems": [
+          {
+            "id": "water-quality-u3-c1-p1",
+            "prompt": "On the pH scale, what value is neutral?",
+            "choices": [
+              "14",
+              "0",
+              "7",
+              "10"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pure water is neutral at pH 7.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u3-c1-p2",
+            "prompt": "A water sample has a pH of 4. How would you describe it?",
+            "choices": [
+              "Neutral",
+              "Basic",
+              "Salty only",
+              "Acidic"
+            ],
+            "correctIndex": 3,
+            "explanation": "Values below 7 are acidic.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u3-c1-p3",
+            "prompt": "Which pH is most basic?",
+            "choices": [
+              "12",
+              "2",
+              "6",
+              "9"
+            ],
+            "correctIndex": 0,
+            "explanation": "Higher pH values are more basic, so 12 is the most basic here.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u3-c2",
+        "front": "What is turbidity?",
+        "back": "A measure of how cloudy water is. Particles such as soil, algae and silt scatter light.",
+        "problems": [
+          {
+            "id": "water-quality-u3-c2-p1",
+            "prompt": "What causes high turbidity?",
+            "choices": [
+              "Dry air",
+              "Suspended soil and algae",
+              "Clear water with no particles",
+              "Cold ice only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Particles suspended in water make it cloudy and increase turbidity.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u3-c2-p2",
+            "prompt": "Why can high turbidity harm underwater plants?",
+            "choices": [
+              "It makes the water sweet",
+              "It removes fish",
+              "Less light reaches them",
+              "It adds too much light"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cloudy water blocks light, which limits photosynthesis in underwater plants.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u3-c2-p3",
+            "prompt": "Why should a turbidity test use the same method each time?",
+            "choices": [
+              "So the water tastes better",
+              "So fish cannot see the test",
+              "So the sample gets warmer",
+              "So results from different days can be compared fairly"
+            ],
+            "correctIndex": 3,
+            "explanation": "Consistent methods make it possible to compare results over time.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u3-c3",
+        "front": "How is bacteria in water tested?",
+        "back": "Samples are grown on special media, and the number of colonies is counted to estimate bacteria levels.",
+        "problems": [
+          {
+            "id": "water-quality-u3-c3-p1",
+            "prompt": "Why are water samples for bacteria tested in a lab or with a kit?",
+            "choices": [
+              "Bacteria are too small to see by eye",
+              "Bacteria are visible from far away",
+              "Bacteria only live on rocks",
+              "Bacteria have no effect"
+            ],
+            "correctIndex": 0,
+            "explanation": "Most bacteria are too small to see, so they must be grown and counted with a method.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u3-c3-p2",
+            "prompt": "A test shows 30 colonies from 10 mL of sample. About how many colonies per mL?",
+            "choices": [
+              "0.3",
+              "3",
+              "30",
+              "300"
+            ],
+            "correctIndex": 1,
+            "explanation": "30 ÷ 10 mL = 3 colonies per mL.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u3-c3-p3",
+            "prompt": "Which practice gives the most reliable bacteria test?",
+            "choices": [
+              "Skipping the control sample",
+              "Testing only once at night",
+              "Using clean containers and sterile technique",
+              "Using dirty containers"
+            ],
+            "correctIndex": 2,
+            "explanation": "Clean technique prevents outside germs from contaminating the sample.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "water-quality-u4",
+    "title": "Cleaning water",
+    "lesson": "Water treatment removes solids, germs and chemicals. Filtration passes water through sand, gravel or membranes to trap particles. Disinfection, such as chlorine or UV light, kills microbes. Clean water supports drinking, farming and healthy ecosystems.",
+    "cards": [
+      {
+        "id": "water-quality-u4-c1",
+        "front": "What does filtration remove?",
+        "back": "Particles and some microbes. Layers of sand, gravel or membranes trap solids as water passes through.",
+        "problems": [
+          {
+            "id": "water-quality-u4-c1-p1",
+            "prompt": "What does a sand filter mainly remove?",
+            "choices": [
+              "Dissolved oxygen",
+              "Heat",
+              "Light",
+              "Suspended particles"
+            ],
+            "correctIndex": 3,
+            "explanation": "A sand filter traps particles as water flows through its layers.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u4-c1-p2",
+            "prompt": "Why might a filter clog over time?",
+            "choices": [
+              "Particles build up and block the layers",
+              "Water gets too warm",
+              "Sand becomes salty",
+              "Light makes it heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Trapped particles accumulate and slow the flow, so filters need cleaning.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u4-c1-p3",
+            "prompt": "Which step is usually done after filtration to kill microbes?",
+            "choices": [
+              "Shaking hard",
+              "Disinfection",
+              "Freezing into rock",
+              "Adding more soil"
+            ],
+            "correctIndex": 1,
+            "explanation": "Disinfection, such as chlorine or UV, is used to kill remaining microbes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u4-c2",
+        "front": "What does chlorine do in water treatment?",
+        "back": "Chlorine is a disinfectant that kills many harmful microbes in drinking water.",
+        "problems": [
+          {
+            "id": "water-quality-u4-c2-p1",
+            "prompt": "What is the main purpose of chlorine in drinking water?",
+            "choices": [
+              "To add oxygen to the air",
+              "To remove all salt",
+              "To kill harmful microbes",
+              "To make water sweet"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chlorine kills many bacteria and viruses that can make people sick.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u4-c2-p2",
+            "prompt": "Why is a small amount of disinfectant kept in water after treatment?",
+            "choices": [
+              "To make pipes melt",
+              "To remove oxygen",
+              "To cool the water",
+              "To protect water as it travels through pipes"
+            ],
+            "correctIndex": 3,
+            "explanation": "A residual amount keeps water safe while it travels to homes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u4-c2-p3",
+            "prompt": "Which is a physical method, not a chemical one, for treating water?",
+            "choices": [
+              "Sedimentation",
+              "Chlorination",
+              "UV disinfection",
+              "Ozonation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sedimentation lets particles settle out by gravity. The others use chemicals or light to kill microbes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u4-c3",
+        "front": "Why is clean water important for ecosystems?",
+        "back": "Fish, plants and other organisms need clean water with enough oxygen and light to survive.",
+        "problems": [
+          {
+            "id": "water-quality-u4-c3-p1",
+            "prompt": "Which change would most help a stream ecosystem?",
+            "choices": [
+              "Making the water hotter",
+              "Reducing sewage that enters the stream",
+              "Adding more fertilizer",
+              "Removing all plants"
+            ],
+            "correctIndex": 1,
+            "explanation": "Less sewage means fewer nutrients and germs, which protects oxygen and organisms.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u4-c3-p2",
+            "prompt": "A lake is cleaned so it has 60% less phosphorus. What would you expect over time?",
+            "choices": [
+              "The lake disappears",
+              "No change at all",
+              "Fewer algae blooms",
+              "More algae blooms"
+            ],
+            "correctIndex": 2,
+            "explanation": "Lower phosphorus limits the nutrients that feed algae.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u4-c3-p3",
+            "prompt": "Why do communities test and treat water before people drink it?",
+            "choices": [
+              "To make the water freeze",
+              "To remove all oxygen",
+              "To add more particles",
+              "To protect health from germs and chemicals"
+            ],
+            "correctIndex": 3,
+            "explanation": "Testing and treatment reduce the risk of disease and harmful chemicals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "boomilever-u1",
+    "title": "Torque and levers",
+    "lesson": "A boomilever is a cantilever, a beam supported at one end, that holds a load at the other. The load creates a turning effect called torque about the support. Torque equals force times the perpendicular distance from the pivot. Doubling the distance doubles the torque, so loads far from the support are harder to hold.",
+    "cards": [
+      {
+        "id": "boomilever-u1-c1",
+        "front": "What is torque?",
+        "back": "A turning effect equal to force times the perpendicular distance from a pivot.",
+        "problems": [
+          {
+            "id": "boomilever-u1-c1-p1",
+            "prompt": "A 10 N load hangs 0.5 m from a pivot. What is the torque?",
+            "choices": [
+              "5 N·m",
+              "20 N·m",
+              "0.05 N·m",
+              "10.5 N·m"
+            ],
+            "correctIndex": 0,
+            "explanation": "Torque = force × distance = 10 N × 0.5 m = 5 N·m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u1-c1-p2",
+            "prompt": "If the same load moves twice as far from the pivot, what happens to the torque?",
+            "choices": [
+              "It becomes zero",
+              "It doubles",
+              "It halves",
+              "It stays the same"
+            ],
+            "correctIndex": 1,
+            "explanation": "Torque is proportional to distance, so doubling distance doubles torque.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u1-c1-p3",
+            "prompt": "Which unit is used for torque?",
+            "choices": [
+              "Ohm",
+              "Coulomb only",
+              "Newton-meter",
+              "Kelvin"
+            ],
+            "correctIndex": 2,
+            "explanation": "Torque is measured in newton-meters, N·m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u1-c2",
+        "front": "What is a cantilever?",
+        "back": "A beam fixed at one end and free at the other. It carries loads by bending and creating torque at its support.",
+        "problems": [
+          {
+            "id": "boomilever-u1-c2-p1",
+            "prompt": "What is a cantilever?",
+            "choices": [
+              "A beam supported at both ends",
+              "A rope with no support",
+              "A flat sheet on the ground",
+              "A beam supported at one end"
+            ],
+            "correctIndex": 3,
+            "explanation": "A cantilever is anchored at one end and extends outward.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u1-c2-p2",
+            "prompt": "Why does a cantilever bend when a load is added?",
+            "choices": [
+              "The load creates torque that the support must resist",
+              "The load removes the beam’s weight",
+              "The beam becomes lighter",
+              "The support disappears"
+            ],
+            "correctIndex": 0,
+            "explanation": "The turning effect of the load pulls the free end down, causing bending.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u1-c2-p3",
+            "prompt": "Where is bending stress greatest on a simple cantilever?",
+            "choices": [
+              "In the middle of the air",
+              "At the support",
+              "At the free tip",
+              "Nowhere"
+            ],
+            "correctIndex": 1,
+            "explanation": "The largest torque acts at the support, where the beam must resist the most bending.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u1-c3",
+        "front": "Why is the load harder to hold far from the wall?",
+        "back": "The turning effect grows with distance from the support. Far loads need stronger members to resist bending.",
+        "problems": [
+          {
+            "id": "boomilever-u1-c3-p1",
+            "prompt": "Why is a load harder to support farther from the wall?",
+            "choices": [
+              "It moves into the wall",
+              "It stops creating force",
+              "Its torque grows with distance",
+              "It gets lighter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Torque increases with distance from the support, which makes the beam bend more.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u1-c3-p2",
+            "prompt": "A load of 8 N is at 0.2 m, then moved to 0.4 m. How many times larger is the torque?",
+            "choices": [
+              "4 times",
+              "8 times",
+              "The same",
+              "2 times"
+            ],
+            "correctIndex": 3,
+            "explanation": "Torque doubles from 1.6 N·m to 3.2 N·m, so it is 2 times larger.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u1-c3-p3",
+            "prompt": "Which change would best reduce the bending at the support?",
+            "choices": [
+              "Keep the load closer to the support",
+              "Move the load farther out",
+              "Make the support weaker",
+              "Remove the support"
+            ],
+            "correctIndex": 0,
+            "explanation": "A smaller distance gives smaller torque at the support.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boomilever-u2",
+    "title": "Trusses and triangles",
+    "lesson": "Trusses are frameworks of straight members joined at points called joints. Triangles are rigid, because a triangle cannot change shape without changing the lengths of its sides. Members in a truss are either in tension, pulled apart, or in compression, pushed together. Good designs place members where the forces flow.",
+    "cards": [
+      {
+        "id": "boomilever-u2-c1",
+        "front": "Why are triangles strong?",
+        "back": "A triangle keeps its shape because its sides fix the angles. A square can collapse into a parallelogram.",
+        "problems": [
+          {
+            "id": "boomilever-u2-c1-p1",
+            "prompt": "Why are triangles used in truss designs?",
+            "choices": [
+              "They are always curved",
+              "They keep their shape without changing side lengths",
+              "They are the lightest shape",
+              "They are the only shape that can carry loads"
+            ],
+            "correctIndex": 1,
+            "explanation": "A triangle is rigid, so forces spread through its members without the shape changing.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u2-c1-p2",
+            "prompt": "A square frame can sway easily. What can make it rigid?",
+            "choices": [
+              "Making it bigger",
+              "Making it smaller",
+              "Adding a diagonal to form triangles",
+              "Painting it"
+            ],
+            "correctIndex": 2,
+            "explanation": "A diagonal divides the square into two triangles, which resist sideways change.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u2-c1-p3",
+            "prompt": "How many triangles are made by adding one diagonal to a rectangle?",
+            "choices": [
+              "1",
+              "4",
+              "0",
+              "2"
+            ],
+            "correctIndex": 3,
+            "explanation": "A diagonal cuts a rectangle into two triangles.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u2-c2",
+        "front": "What is tension?",
+        "back": "A pulling force that stretches a member. Tension members carry loads by being pulled.",
+        "problems": [
+          {
+            "id": "boomilever-u2-c2-p1",
+            "prompt": "What is a tension member?",
+            "choices": [
+              "A member that is pulled",
+              "A member that is pushed",
+              "A member with no load",
+              "A member that melts"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tension members are stretched by pulling forces.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u2-c2-p2",
+            "prompt": "Which member is in tension when a load hangs from a bridge?",
+            "choices": [
+              "A shelf sitting on the floor",
+              "A cable or rod pulling on the deck",
+              "A column pushing up on the deck",
+              "A wall pressing down"
+            ],
+            "correctIndex": 1,
+            "explanation": "The hanging cable is pulled, so it is in tension.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u2-c2-p3",
+            "prompt": "Which material is good for tension members?",
+            "choices": [
+              "Loose sand",
+              "Wet paper",
+              "Strong string or thin strips that resist stretching",
+              "Soft sponge"
+            ],
+            "correctIndex": 2,
+            "explanation": "Materials that resist stretching carry tension well.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u2-c3",
+        "front": "What is compression?",
+        "back": "A pushing force that squeezes a member. Compression members carry loads by being pushed together.",
+        "problems": [
+          {
+            "id": "boomilever-u2-c3-p1",
+            "prompt": "What is a compression member?",
+            "choices": [
+              "A member that is stretched",
+              "A member with no force",
+              "A member that is glued",
+              "A member that is pushed together"
+            ],
+            "correctIndex": 3,
+            "explanation": "Compression members are squeezed by pushing forces.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u2-c3-p2",
+            "prompt": "Which member is in compression in a simple truss?",
+            "choices": [
+              "A vertical post holding up the top beam",
+              "A cable hanging from the top",
+              "The wire of a pulley",
+              "A rope tied to a tree"
+            ],
+            "correctIndex": 0,
+            "explanation": "A post supporting a beam is squeezed, so it is in compression.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u2-c3-p3",
+            "prompt": "Why should compression members be thick or braced?",
+            "choices": [
+              "To remove the load",
+              "To resist buckling when pushed",
+              "To make them stretch",
+              "To make them lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Long, thin members can buckle under compression, so they need thickness or bracing.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boomilever-u3",
+    "title": "Materials and mass",
+    "lesson": "A boomilever design balances strength and mass. Strong materials carry more load, but a heavier design may bend more. Engineers compare the load held with the mass of the structure. This ratio shows how efficient a design is.",
+    "cards": [
+      {
+        "id": "boomilever-u3-c1",
+        "front": "What is a strength-to-mass ratio?",
+        "back": "The load a structure holds divided by its own mass. A higher ratio means a more efficient design.",
+        "problems": [
+          {
+            "id": "boomilever-u3-c1-p1",
+            "prompt": "A boomilever holds 500 g and has a mass of 20 g. What is the ratio?",
+            "choices": [
+              "520",
+              "480",
+              "25",
+              "0.04"
+            ],
+            "correctIndex": 2,
+            "explanation": "500 ÷ 20 = 25.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u3-c1-p2",
+            "prompt": "Design A holds 400 g with 16 g of mass. Design B holds 450 g with 20 g. Which has the higher ratio?",
+            "choices": [
+              "Design B (22.5 vs 25)",
+              "They are equal",
+              "Neither",
+              "Design A (25 vs 22.5)"
+            ],
+            "correctIndex": 3,
+            "explanation": "A: 400 ÷ 16 = 25. B: 450 ÷ 20 = 22.5. Design A is more efficient.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u3-c1-p3",
+            "prompt": "Why is a high ratio useful?",
+            "choices": [
+              "It means more load is held per gram of structure",
+              "It means the structure is heavier",
+              "It means the load is smaller",
+              "It means the design is useless"
+            ],
+            "correctIndex": 0,
+            "explanation": "A high ratio shows the structure carries a lot of load compared with its mass.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u3-c2",
+        "front": "Why does adding mass sometimes hurt?",
+        "back": "Extra mass adds to the load, and it can increase torque at the support.",
+        "problems": [
+          {
+            "id": "boomilever-u3-c2-p1",
+            "prompt": "Why can extra mass in the far end of a boomilever be a problem?",
+            "choices": [
+              "It changes the color",
+              "It increases the torque at the support",
+              "It reduces torque to zero",
+              "It makes the wall stronger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mass far from the support creates a large turning effect, which increases bending.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u3-c2-p2",
+            "prompt": "Weight is mass times gravity, about 9.8 m/s². What is the weight of 0.5 kg?",
+            "choices": [
+              "9.8 N",
+              "49 N",
+              "4.9 N",
+              "0.5 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Weight = 0.5 kg × 9.8 m/s² ≈ 4.9 N.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u3-c2-p3",
+            "prompt": "Which design change reduces mass without losing needed strength?",
+            "choices": [
+              "Adding extra glue everywhere",
+              "Making every piece thicker",
+              "Adding more load",
+              "Removing unneeded members from low-stress areas"
+            ],
+            "correctIndex": 3,
+            "explanation": "Removing members that carry little force saves mass without weakening the design.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u3-c3",
+        "front": "How do you test a boomilever fairly?",
+        "back": "Use the same load, the same placement and the same support, and measure the failure load in several trials.",
+        "problems": [
+          {
+            "id": "boomilever-u3-c3-p1",
+            "prompt": "What should stay the same across boomilever tests?",
+            "choices": [
+              "The support, load placement and testing method",
+              "The name of the designer",
+              "The weather",
+              "The color of the table"
+            ],
+            "correctIndex": 0,
+            "explanation": "Keeping the setup the same makes the results fair to compare.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u3-c3-p2",
+            "prompt": "Three trials fail at 320 g, 340 g and 330 g. What is the average failure load?",
+            "choices": [
+              "990 g",
+              "330 g",
+              "320 g",
+              "340 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "(320 + 340 + 330) ÷ 3 = 330 g.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u3-c3-p3",
+            "prompt": "Why repeat the test several times?",
+            "choices": [
+              "To remove the need for measurements",
+              "To change the materials each time",
+              "To check whether results vary from trial to trial",
+              "To make the boomilever heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeated trials show the variation and give a more reliable average.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boomilever-u4",
+    "title": "Designing and reporting",
+    "lesson": "A strong design report explains the goal, the design choices, the test results and the reasons for changes. Engineers describe which parts carried the most force and why. Good reports include data, units and a clear conclusion.",
+    "cards": [
+      {
+        "id": "boomilever-u4-c1",
+        "front": "What should a design report include?",
+        "back": "The goal, the design, the test results with units, and what the results show.",
+        "problems": [
+          {
+            "id": "boomilever-u4-c1-p1",
+            "prompt": "Which element belongs in a boomilever design report?",
+            "choices": [
+              "Only a drawing with no data",
+              "Only the designer’s name",
+              "Only the weather",
+              "Test results with units"
+            ],
+            "correctIndex": 3,
+            "explanation": "Results with units show how well the design performed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u4-c1-p2",
+            "prompt": "Why explain why a design change was made?",
+            "choices": [
+              "So others understand the reasoning and can repeat or improve it",
+              "So the report is longer",
+              "So the design looks complicated",
+              "So no one can check it"
+            ],
+            "correctIndex": 0,
+            "explanation": "Explaining reasons helps others learn from the design process.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u4-c1-p3",
+            "prompt": "Which result is most useful to report?",
+            "choices": [
+              "Only the mass of the table",
+              "Average failure load with the range of trials",
+              "Only the single best trial",
+              "Only the color of the structure"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reporting the average and range shows typical performance and variation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u4-c2",
+        "front": "How do you find the most stressed member?",
+        "back": "Look for the member closest to the support that carries the largest torque, or follow the load path to find the largest force.",
+        "problems": [
+          {
+            "id": "boomilever-u4-c2-p1",
+            "prompt": "Where does a cantilever usually experience the greatest bending?",
+            "choices": [
+              "At the middle of the air",
+              "Nowhere",
+              "Near the support",
+              "At the tip"
+            ],
+            "correctIndex": 2,
+            "explanation": "Bending is largest where the torque from the load is largest, near the support.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u4-c2-p2",
+            "prompt": "A member carries 30 N and another carries 10 N. Which carries more force?",
+            "choices": [
+              "The 10 N member",
+              "They are equal",
+              "Neither carries force",
+              "The 30 N member"
+            ],
+            "correctIndex": 3,
+            "explanation": "The member with 30 N carries three times the force of the 10 N member.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u4-c2-p3",
+            "prompt": "A joint connects three members. Why must the forces at the joint balance?",
+            "choices": [
+              "Otherwise the joint would move",
+              "Otherwise the joint would turn green",
+              "Otherwise the members would be heavier",
+              "Otherwise the load disappears"
+            ],
+            "correctIndex": 0,
+            "explanation": "For a structure to stay still, the forces at each joint must balance.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u4-c3",
+        "front": "How should a design improve after testing?",
+        "back": "Identify the failure, change one main feature, and test again to see if the change helped.",
+        "problems": [
+          {
+            "id": "boomilever-u4-c3-p1",
+            "prompt": "After a boomilever breaks at the joint, what is the best next step?",
+            "choices": [
+              "Remove all members",
+              "Strengthen that joint and test again",
+              "Ignore the break",
+              "Add more load immediately"
+            ],
+            "correctIndex": 1,
+            "explanation": "Targeting the failure point and retesting is a sound improvement process.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u4-c3-p2",
+            "prompt": "Why should you change only one main feature at a time?",
+            "choices": [
+              "So the test is shorter",
+              "So the data disappear",
+              "So you know which change caused the improvement",
+              "So the design gets heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Changing one feature lets you tell which change made the difference.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u4-c3-p3",
+            "prompt": "A design improved from 300 g to 375 g. By what percent did its failure load increase?",
+            "choices": [
+              "75%",
+              "20%",
+              "125%",
+              "25%"
+            ],
+            "correctIndex": 3,
+            "explanation": "The increase is 75 g. 75 ÷ 300 = 0.25, which is 25%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "chemistry-lab-u1",
+    "title": "Mass, volume and density",
+    "lesson": "Mass measures how much matter an object contains. Volume measures how much space it takes up. Density is mass divided by volume. Solutions are mixtures in which one substance, the solute, dissolves in another, the solvent. The amount of solute compared with the whole solution is its concentration.",
+    "cards": [
+      {
+        "id": "chemistry-lab-u1-c1",
+        "front": "What is density?",
+        "back": "Mass divided by volume, often written as g/cm³ or g/mL.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u1-c1-p1",
+            "prompt": "A block has a mass of 60 g and a volume of 20 cm³. What is its density?",
+            "choices": [
+              "3 g/cm³",
+              "0.33 g/cm³",
+              "80 g/cm³",
+              "40 g/cm³"
+            ],
+            "correctIndex": 0,
+            "explanation": "Density = mass ÷ volume = 60 g ÷ 20 cm³ = 3 g/cm³.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u1-c1-p2",
+            "prompt": "Oil floats on water. What does this tell you about the oil’s density?",
+            "choices": [
+              "It has no density",
+              "It is less dense than water",
+              "It is more dense than water",
+              "It is the same as water"
+            ],
+            "correctIndex": 1,
+            "explanation": "An object floats when it is less dense than the liquid it sits in.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u1-c1-p3",
+            "prompt": "A liquid has a density of 1.2 g/mL. What is the mass of 50 mL?",
+            "choices": [
+              "50 g",
+              "600 g",
+              "60 g",
+              "41.7 g"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mass = density × volume = 1.2 g/mL × 50 mL = 60 g.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u1-c2",
+        "front": "What is a solution?",
+        "back": "A uniform mixture in which a solute dissolves evenly in a solvent, such as salt in water.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u1-c2-p1",
+            "prompt": "In salt water, which substance is the solvent?",
+            "choices": [
+              "Salt",
+              "Both are solvents",
+              "Neither",
+              "Water"
+            ],
+            "correctIndex": 3,
+            "explanation": "Water dissolves the salt, so water is the solvent and salt is the solute.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u1-c2-p2",
+            "prompt": "Which statement describes a solution?",
+            "choices": [
+              "Its parts are evenly mixed",
+              "Its parts separate quickly",
+              "It always contains air bubbles",
+              "It cannot be clear"
+            ],
+            "correctIndex": 0,
+            "explanation": "A solution is uniform, so its parts remain mixed evenly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u1-c2-p3",
+            "prompt": "Sugar dissolves in tea. What is the sugar?",
+            "choices": [
+              "The mixture’s temperature",
+              "The solute",
+              "The solvent",
+              "The container"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sugar is dissolved, so it is the solute.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u1-c3",
+        "front": "What does a balance measure?",
+        "back": "Mass. You should zero it, use a clean container, and record the mass with the correct units.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u1-c3-p1",
+            "prompt": "What is the best way to measure the mass of a powder?",
+            "choices": [
+              "Measure the volume only",
+              "Taste it",
+              "Use a balance and a clean container, then zero it",
+              "Guess by looking"
+            ],
+            "correctIndex": 2,
+            "explanation": "A zeroed balance with a clean container gives an accurate mass.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u1-c3-p2",
+            "prompt": "A container weighs 25 g. With powder it weighs 40 g. What is the mass of the powder?",
+            "choices": [
+              "65 g",
+              "25 g",
+              "40 g",
+              "15 g"
+            ],
+            "correctIndex": 3,
+            "explanation": "40 g − 25 g = 15 g.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u1-c3-p3",
+            "prompt": "Why should you record units with each measurement?",
+            "choices": [
+              "Numbers without units are ambiguous",
+              "Units make numbers larger",
+              "Units change the mass",
+              "Units are only for decoration"
+            ],
+            "correctIndex": 0,
+            "explanation": "A number without a unit can be misread, such as 5 g versus 5 mL.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemistry-lab-u2",
+    "title": "Concentration",
+    "lesson": "Concentration tells how much solute is in a solution. Percent by mass is the mass of solute divided by the total mass of the solution, multiplied by 100. Molarity is the number of moles of solute per liter of solution. Dilution adds solvent to lower the concentration while the amount of solute stays the same.",
+    "cards": [
+      {
+        "id": "chemistry-lab-u2-c1",
+        "front": "What is percent by mass?",
+        "back": "(Mass of solute ÷ mass of solution) × 100.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u2-c1-p1",
+            "prompt": "How many grams of salt are in 100 g of a 5% salt solution by mass?",
+            "choices": [
+              "95 g",
+              "5 g",
+              "0.5 g",
+              "50 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "5% of 100 g is 0.05 × 100 g = 5 g.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u2-c1-p2",
+            "prompt": "A solution has 8 g of sugar dissolved in 200 g of total solution. What is its percent by mass?",
+            "choices": [
+              "25%",
+              "40%",
+              "4%",
+              "8%"
+            ],
+            "correctIndex": 2,
+            "explanation": "(8 ÷ 200) × 100 = 4%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u2-c1-p3",
+            "prompt": "How much solution is needed to hold 3 g of solute at 6% by mass?",
+            "choices": [
+              "0.18 g",
+              "6 g",
+              "18 g",
+              "50 g"
+            ],
+            "correctIndex": 3,
+            "explanation": "3 g ÷ 0.06 = 50 g of solution.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u2-c2",
+        "front": "What is molarity?",
+        "back": "Moles of solute per liter of solution. Molarity is written as M, or mol/L.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u2-c2-p1",
+            "prompt": "What does molarity measure?",
+            "choices": [
+              "Moles of solute per liter of solution",
+              "Grams per second",
+              "Temperature per liter",
+              "Volume per mole"
+            ],
+            "correctIndex": 0,
+            "explanation": "Molarity is moles of solute divided by liters of solution.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u2-c2-p2",
+            "prompt": "A solution has 2 moles of solute in 4 liters. What is its molarity?",
+            "choices": [
+              "6 M",
+              "0.5 M",
+              "2 M",
+              "8 M"
+            ],
+            "correctIndex": 1,
+            "explanation": "2 mol ÷ 4 L = 0.5 M.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u2-c2-p3",
+            "prompt": "How many moles are in 0.25 L of a 2 M solution?",
+            "choices": [
+              "0.125 mol",
+              "2.25 mol",
+              "0.5 mol",
+              "8 mol"
+            ],
+            "correctIndex": 2,
+            "explanation": "Moles = molarity × liters = 2 × 0.25 = 0.5 mol.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u2-c3",
+        "front": "What happens when a solution is diluted?",
+        "back": "Adding solvent spreads the same amount of solute into a larger volume, so the concentration falls.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u2-c3-p1",
+            "prompt": "If you add water to a salt solution, what happens to its concentration?",
+            "choices": [
+              "It goes up",
+              "It stays the same",
+              "It becomes zero",
+              "It goes down"
+            ],
+            "correctIndex": 3,
+            "explanation": "The same salt is spread through more solution, so the concentration decreases.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u2-c3-p2",
+            "prompt": "You dilute 10 mL of a 6 M solution to a total volume of 30 mL. What is the new molarity?",
+            "choices": [
+              "2 M",
+              "18 M",
+              "6 M",
+              "0.2 M"
+            ],
+            "correctIndex": 0,
+            "explanation": "M1V1 = M2V2: 6 × 10 = M2 × 30, so M2 = 2 M.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u2-c3-p3",
+            "prompt": "Which quantity stays the same during dilution?",
+            "choices": [
+              "Percent of solvent",
+              "Amount of solute",
+              "Concentration",
+              "Total volume"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dilution adds solvent, but the amount of solute does not change.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemistry-lab-u3",
+    "title": "Measuring with care",
+    "lesson": "Accurate lab work depends on careful measurement and clear records. Significant figures show the precision of a measurement. Repeating a measurement and averaging the results reduces random error. Calibrated tools, such as graduated cylinders and pipettes, give more reliable volumes.",
+    "cards": [
+      {
+        "id": "chemistry-lab-u3-c1",
+        "front": "What are significant figures?",
+        "back": "The digits in a measurement that are known with confidence, including the last estimated digit.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u3-c1-p1",
+            "prompt": "How many significant figures are in 0.0250?",
+            "choices": [
+              "5",
+              "6",
+              "3",
+              "4"
+            ],
+            "correctIndex": 2,
+            "explanation": "The leading zeros are not significant. The digits 2, 5 and the trailing 0 make three significant figures.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u3-c1-p2",
+            "prompt": "A calculator gives 12.3456. Reported to 3 significant figures, what is the answer?",
+            "choices": [
+              "12.4",
+              "12.35",
+              "12",
+              "12.3"
+            ],
+            "correctIndex": 3,
+            "explanation": "Three significant figures gives 12.3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u3-c1-p3",
+            "prompt": "Why should a measurement include a reasonable number of digits?",
+            "choices": [
+              "It shows how precise the tool was",
+              "It makes the number bigger",
+              "It removes all error",
+              "It is required for colors only"
+            ],
+            "correctIndex": 0,
+            "explanation": "The digits show the precision of the measuring tool.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u3-c2",
+        "front": "Why repeat a measurement?",
+        "back": "Random errors vary between trials. Averaging several trials gives a better estimate of the true value.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u3-c2-p1",
+            "prompt": "Three trials give masses of 10.2 g, 10.4 g and 10.3 g. What is the average?",
+            "choices": [
+              "31.0 g",
+              "10.3 g",
+              "10.2 g",
+              "10.4 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "(10.2 + 10.4 + 10.3) ÷ 3 = 30.9 ÷ 3 = 10.3 g.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u3-c2-p2",
+            "prompt": "What is the main benefit of repeated trials?",
+            "choices": [
+              "They remove the need for units",
+              "They always give the same result",
+              "They reduce the effect of random error",
+              "They make all errors larger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeats show how much results vary and help average out random errors.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u3-c2-p3",
+            "prompt": "Trial results are 5.0, 5.2 and 8.9 mL. The 8.9 mL result is far from the others. What is the best first step?",
+            "choices": [
+              "Average it in without checking",
+              "Discard the other two",
+              "Change the units",
+              "Check for a mistake in that trial"
+            ],
+            "correctIndex": 3,
+            "explanation": "A result far from the others may signal a mistake, so check the procedure before deciding.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u3-c3",
+        "front": "Why use a pipette instead of a beaker?",
+        "back": "A calibrated pipette delivers a more precise and accurate volume than a beaker.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u3-c3-p1",
+            "prompt": "Which tool gives the most precise measurement of a small volume?",
+            "choices": [
+              "Calibrated pipette",
+              "Large beaker",
+              "Plastic cup",
+              "Funnel"
+            ],
+            "correctIndex": 0,
+            "explanation": "Calibrated pipettes deliver small volumes with high precision.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u3-c3-p2",
+            "prompt": "What does calibrated mean?",
+            "choices": [
+              "Filled to the top",
+              "Checked against a known standard",
+              "Painted with numbers",
+              "Heated to a set temperature"
+            ],
+            "correctIndex": 1,
+            "explanation": "A calibrated tool has been checked against a standard so its readings are trustworthy.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u3-c3-p3",
+            "prompt": "When reading a liquid level in a graduated cylinder, where should your eye be?",
+            "choices": [
+              "Looking down from the side only",
+              "At the top rim",
+              "At the bottom of the curve (meniscus), level with the line",
+              "Above the liquid"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reading at eye level with the bottom of the meniscus gives the most accurate volume.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemistry-lab-u4",
+    "title": "Safety and records",
+    "lesson": "Safe labs protect people and results. Wear goggles, label containers, and never taste chemicals. Record data as you go, in clear tables with units, and keep notes that allow someone else to repeat the work. Good records show what was done, what was measured and what was concluded.",
+    "cards": [
+      {
+        "id": "chemistry-lab-u4-c1",
+        "front": "What is the first safety rule in a lab?",
+        "back": "Wear eye protection and follow the teacher’s instructions. Never taste or smell chemicals unless told to.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u4-c1-p1",
+            "prompt": "What is the most important protection in a chemistry lab?",
+            "choices": [
+              "A hat only",
+              "Headphones",
+              "Gloves on the feet",
+              "Eye protection"
+            ],
+            "correctIndex": 3,
+            "explanation": "Eye protection guards against splashes and fumes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u4-c1-p2",
+            "prompt": "An unlabeled bottle appears in the lab. What should you do?",
+            "choices": [
+              "Ask the teacher before touching it",
+              "Taste it to identify it",
+              "Mix it with another bottle",
+              "Pour it into a sink quickly"
+            ],
+            "correctIndex": 0,
+            "explanation": "Unknown chemicals must be identified by a trained person before handling.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u4-c1-p3",
+            "prompt": "Why should you label every container you use?",
+            "choices": [
+              "To hide the results",
+              "To prevent mix-ups and accidents",
+              "To make the container lighter",
+              "To change the chemistry"
+            ],
+            "correctIndex": 1,
+            "explanation": "Clear labels prevent confusion about contents, which could lead to accidents.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u4-c2",
+        "front": "What belongs in a lab table?",
+        "back": "Clear headings, units, and each trial’s results, arranged so they are easy to compare.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u4-c2-p1",
+            "prompt": "What should every data column include?",
+            "choices": [
+              "Only a color",
+              "Nothing else",
+              "A heading and units",
+              "Only a number"
+            ],
+            "correctIndex": 2,
+            "explanation": "Headings and units make data understandable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u4-c2-p2",
+            "prompt": "Why record data immediately, not later from memory?",
+            "choices": [
+              "Memory is always perfect",
+              "Data disappear overnight",
+              "Teachers ask for the data in writing only",
+              "Memory is unreliable, and immediate records are more accurate"
+            ],
+            "correctIndex": 3,
+            "explanation": "Recording as you go avoids errors from forgotten or mixed-up numbers.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u4-c2-p3",
+            "prompt": "A lab table lists trial 1 as 12 mL, trial 2 as 15 mL and trial 3 as 13 mL. What is the range?",
+            "choices": [
+              "3 mL",
+              "1 mL",
+              "27 mL",
+              "12 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "The range is the largest minus the smallest: 15 − 12 = 3 mL.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u4-c3",
+        "front": "What makes a conclusion strong?",
+        "back": "It answers the question using the data, states limits, and does not claim more than the evidence supports.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u4-c3-p1",
+            "prompt": "Which conclusion best fits data showing a higher salt concentration makes a solution denser?",
+            "choices": [
+              "Salt is a gas",
+              "Higher salt concentration increased density in these trials",
+              "Salt always destroys water",
+              "Density cannot be measured"
+            ],
+            "correctIndex": 1,
+            "explanation": "The conclusion matches the data and does not claim more than the trials show.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u4-c3-p2",
+            "prompt": "Why should a conclusion mention limits?",
+            "choices": [
+              "It hides mistakes",
+              "It is never necessary",
+              "It shows what the data can and cannot prove",
+              "It makes the report longer only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stating limits shows what the evidence supports and suggests next steps.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u4-c3-p3",
+            "prompt": "Which statement is the strongest evidence-based claim?",
+            "choices": [
+              "The idea is proven forever",
+              "The result does not matter",
+              "The data are impossible to check",
+              "The data support the idea, but more trials would strengthen it"
+            ],
+            "correctIndex": 3,
+            "explanation": "A careful claim notes the support and the need for more evidence.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

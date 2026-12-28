@@ -1,0 +1,618 @@
+[
+  {
+    "id": "hovercraft-u1",
+    "title": "Air cushions and lift",
+    "lesson": "A hovercraft floats on a cushion of air. A fan pushes air downward under the craft, and the pressure under it rises above the outside air pressure. That higher pressure pushes up and supports the craft’s weight. Less of the craft touches the floor, so friction is much smaller.",
+    "cards": [
+      {
+        "id": "hovercraft-u1-c1",
+        "front": "How does a hovercraft lift off?",
+        "back": "A fan blows air under the craft, and the higher pressure beneath it pushes the craft upward.",
+        "problems": [
+          {
+            "id": "hovercraft-u1-c1-p1",
+            "prompt": "What does the fan on a hovercraft do?",
+            "choices": [
+              "Pushes air downward under the craft",
+              "Pulls water up",
+              "Heats the floor",
+              "Turns the craft into a boat"
+            ],
+            "correctIndex": 0,
+            "explanation": "The downward air flow builds a high-pressure cushion that lifts the craft.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u1-c1-p2",
+            "prompt": "Why does a higher pressure under the craft help it float?",
+            "choices": [
+              "It cools the craft",
+              "It pushes up with a force that can balance the weight",
+              "It makes the craft lighter in mass",
+              "It removes gravity"
+            ],
+            "correctIndex": 1,
+            "explanation": "The upward force from the air cushion balances the craft’s weight when the pressure is high enough.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u1-c1-p3",
+            "prompt": "Where is air pressure higher: under the craft or in the open air around it?",
+            "choices": [
+              "They are equal",
+              "Neither has pressure",
+              "Under the craft",
+              "In the open air"
+            ],
+            "correctIndex": 2,
+            "explanation": "The fan traps air under the craft, so the pressure there is higher.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u1-c2",
+        "front": "How does a hovercraft reduce friction?",
+        "back": "A thin layer of air separates the craft from the surface, so less of the hull rubs against it.",
+        "problems": [
+          {
+            "id": "hovercraft-u1-c2-p1",
+            "prompt": "How does a hovercraft reduce friction with the floor?",
+            "choices": [
+              "It rubs harder on the floor",
+              "It sticks to the floor with glue",
+              "It turns into water",
+              "A cushion of air separates it from the surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "With a cushion of air between the hull and the floor, friction is much smaller.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u1-c2-p2",
+            "prompt": "Why is less friction useful for moving the craft?",
+            "choices": [
+              "Less energy is wasted rubbing against the surface",
+              "It makes the craft heavier",
+              "It increases the friction",
+              "It stops the fan"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower friction means less of the engine’s energy is lost, so the craft moves more easily.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u1-c2-p3",
+            "prompt": "A sliding block has a friction force of 40 N on a smooth floor. If a hovercraft cushion cuts friction by 90%, what is the new friction force?",
+            "choices": [
+              "40 N",
+              "4 N",
+              "36 N",
+              "0.4 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "10% of 40 N = 4 N.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u1-c3",
+        "front": "What is pressure?",
+        "back": "Force divided by the area over which it acts. Pressure = force ÷ area.",
+        "problems": [
+          {
+            "id": "hovercraft-u1-c3-p1",
+            "prompt": "A force of 60 N acts on an area of 0.5 m². What is the pressure?",
+            "choices": [
+              "0.008 Pa",
+              "60.5 Pa",
+              "120 Pa",
+              "30 Pa"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pressure = force ÷ area = 60 N ÷ 0.5 m² = 120 Pa.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u1-c3-p2",
+            "prompt": "If the same force acts on a smaller area, what happens to the pressure?",
+            "choices": [
+              "It decreases",
+              "It stays the same",
+              "It becomes zero",
+              "It increases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Pressure is force divided by area, so a smaller area gives a larger pressure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u1-c3-p3",
+            "prompt": "A hovercraft has a cushion area of 4 m² and needs 800 Pa of gauge pressure to lift. What force must the cushion provide?",
+            "choices": [
+              "3,200 N",
+              "200 N",
+              "804 N",
+              "32 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force = pressure × area = 800 Pa × 4 m² = 3,200 N.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hovercraft-u2",
+    "title": "Balance and stability",
+    "lesson": "A hovercraft must be balanced to float evenly. The cushion should spread the craft’s weight over its base. If the cushion leaks or the weight shifts, the craft can tilt. Designers place the fan and the skirt carefully to keep the craft stable.",
+    "cards": [
+      {
+        "id": "hovercraft-u2-c1",
+        "front": "What is a skirt on a hovercraft?",
+        "back": "A flexible rim around the base that traps the air cushion and lets the craft float over small bumps.",
+        "problems": [
+          {
+            "id": "hovercraft-u2-c1-p1",
+            "prompt": "What does a hovercraft skirt do?",
+            "choices": [
+              "Pulls water in",
+              "Traps the air cushion",
+              "Heats the air",
+              "Makes the craft heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "The skirt keeps the cushion from escaping too quickly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u2-c1-p2",
+            "prompt": "What happens if air leaks quickly from under the skirt?",
+            "choices": [
+              "Friction increases a lot",
+              "The craft gets heavier",
+              "The cushion pressure drops and the craft may sink",
+              "The craft rises higher"
+            ],
+            "correctIndex": 2,
+            "explanation": "Less cushion pressure means less lift, so the craft can sink toward the surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u2-c1-p3",
+            "prompt": "A skirt lets the craft float over bumps. Why is this helpful?",
+            "choices": [
+              "The craft becomes solid",
+              "The craft can fly",
+              "The craft loses all weight",
+              "The craft can keep its cushion over uneven ground"
+            ],
+            "correctIndex": 3,
+            "explanation": "A flexible skirt conforms to uneven surfaces, so the cushion stays in place.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u2-c2",
+        "front": "Why is the weight spread out?",
+        "back": "Spreading weight over a large base lowers the pressure needed and makes the craft stable.",
+        "problems": [
+          {
+            "id": "hovercraft-u2-c2-p1",
+            "prompt": "Why does a wider base make a craft more stable?",
+            "choices": [
+              "It spreads the weight and lowers the pressure needed",
+              "It becomes heavier",
+              "It stops the fan",
+              "It removes friction"
+            ],
+            "correctIndex": 0,
+            "explanation": "A larger area supports the same weight with less pressure, which helps balance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u2-c2-p2",
+            "prompt": "A craft of 1,200 N weight sits on a 6 m² cushion. About how much pressure is needed to support it?",
+            "choices": [
+              "1,194 Pa",
+              "200 Pa",
+              "7,200 Pa",
+              "20 Pa"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pressure = force ÷ area = 1,200 N ÷ 6 m² = 200 Pa.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u2-c2-p3",
+            "prompt": "If the craft’s area doubles and its weight stays the same, what happens to the needed pressure?",
+            "choices": [
+              "It stays the same",
+              "It becomes zero",
+              "It halves",
+              "It doubles"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pressure = force ÷ area. Doubling area halves the pressure needed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u2-c3",
+        "front": "What happens if the load shifts?",
+        "back": "An off-center load can tilt the craft, so weight must be placed evenly.",
+        "problems": [
+          {
+            "id": "hovercraft-u2-c3-p1",
+            "prompt": "What can happen if most of the load is on one side of a hovercraft?",
+            "choices": [
+              "The craft rises straight up with no tilt",
+              "The craft becomes weightless",
+              "The craft turns into a boat",
+              "The craft tilts toward that side"
+            ],
+            "correctIndex": 3,
+            "explanation": "Uneven weight creates a turning effect, so the craft tilts toward the heavier side.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u2-c3-p2",
+            "prompt": "Why should the load be centered over the cushion?",
+            "choices": [
+              "So the lift is spread evenly",
+              "So the craft is faster",
+              "So the craft is louder",
+              "So the fan turns off"
+            ],
+            "correctIndex": 0,
+            "explanation": "A centered load keeps the cushion pressure even across the craft.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u2-c3-p3",
+            "prompt": "A load of 10 N is placed 0.3 m from the center of a craft. What is the turning effect (torque) from it?",
+            "choices": [
+              "10.3 N·m",
+              "3 N·m",
+              "30 N·m",
+              "0.03 N·m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Torque = force × distance = 10 N × 0.3 m = 3 N·m.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hovercraft-u3",
+    "title": "Motion and forces",
+    "lesson": "A hovercraft moves when its propeller or fan pushes air backward, which pushes the craft forward. Newton’s third law says every action has an equal and opposite reaction. Forces that are balanced keep motion steady, while unbalanced forces change speed or direction.",
+    "cards": [
+      {
+        "id": "hovercraft-u3-c1",
+        "front": "What pushes a hovercraft forward?",
+        "back": "A propeller or thrust fan pushes air backward, and the reaction pushes the craft forward.",
+        "problems": [
+          {
+            "id": "hovercraft-u3-c1-p1",
+            "prompt": "What pushes a hovercraft forward?",
+            "choices": [
+              "Friction with the floor",
+              "Gravity alone",
+              "Air pushed backward by a propeller",
+              "Water pushed under the craft"
+            ],
+            "correctIndex": 2,
+            "explanation": "The forward thrust comes from air pushed backward, which pushes the craft forward in reaction.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u3-c1-p2",
+            "prompt": "Which law explains why pushing air backward moves the craft forward?",
+            "choices": [
+              "Ohm’s law",
+              "Kepler’s law",
+              "Boyle’s law only",
+              "Newton’s third law"
+            ],
+            "correctIndex": 3,
+            "explanation": "Newton’s third law says each push has an equal and opposite push back.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u3-c1-p3",
+            "prompt": "What is the reaction force when the propeller pushes air backward with 50 N?",
+            "choices": [
+              "50 N forward on the craft",
+              "50 N backward on the craft",
+              "0 N",
+              "100 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "The air pushes back on the propeller and craft with an equal 50 N forward force.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u3-c2",
+        "front": "What makes a craft speed up?",
+        "back": "Unbalanced forces: when the thrust is greater than the drag, the craft accelerates.",
+        "problems": [
+          {
+            "id": "hovercraft-u3-c2-p1",
+            "prompt": "A craft has 80 N of thrust and 50 N of drag. What is the net force?",
+            "choices": [
+              "0 N",
+              "30 N forward",
+              "130 N forward",
+              "50 N backward"
+            ],
+            "correctIndex": 1,
+            "explanation": "Net force = 80 N − 50 N = 30 N forward.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u3-c2-p2",
+            "prompt": "Balanced forces do what to an object moving at constant speed?",
+            "choices": [
+              "Make it accelerate",
+              "Make it heavier",
+              "Keep its speed constant",
+              "Make it stop instantly"
+            ],
+            "correctIndex": 2,
+            "explanation": "When forces balance, the net force is zero, so the speed does not change.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u3-c2-p3",
+            "prompt": "A craft with a net force of 30 N has a mass of 15 kg. What is its acceleration? (a = F ÷ m)",
+            "choices": [
+              "0.5 m/s²",
+              "450 m/s²",
+              "45 m/s²",
+              "2 m/s²"
+            ],
+            "correctIndex": 3,
+            "explanation": "a = 30 N ÷ 15 kg = 2 m/s².",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u3-c3",
+        "front": "How does drag affect a hovercraft?",
+        "back": "Air resistance and other drag forces push against motion. Smooth shapes reduce drag.",
+        "problems": [
+          {
+            "id": "hovercraft-u3-c3-p1",
+            "prompt": "What is drag?",
+            "choices": [
+              "A force that resists motion through a fluid",
+              "A force that speeds up motion",
+              "A type of cushion",
+              "A kind of fan"
+            ],
+            "correctIndex": 0,
+            "explanation": "Drag opposes an object moving through air or water.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u3-c3-p2",
+            "prompt": "Which shape change would most reduce drag on a craft?",
+            "choices": [
+              "Extra loose parts",
+              "A smoother, streamlined front",
+              "A flat, wide front",
+              "Sharp edges everywhere"
+            ],
+            "correctIndex": 1,
+            "explanation": "A streamlined shape lets air flow around the craft more easily, reducing drag.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u3-c3-p3",
+            "prompt": "Drag increases with speed. If drag is 20 N at 2 m/s, what will drag roughly be at 4 m/s, if it grows with speed squared?",
+            "choices": [
+              "20 N",
+              "10 N",
+              "80 N",
+              "40 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Drag scales with speed squared, so doubling speed makes drag 2² = 4 times larger: 4 × 20 N = 80 N.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hovercraft-u4",
+    "title": "Testing a hovercraft design",
+    "lesson": "Engineers test designs with fair comparisons. They change one variable at a time, such as fan speed or skirt size, and measure how far or how fast the craft goes. Repeated trials show whether a change truly helps.",
+    "cards": [
+      {
+        "id": "hovercraft-u4-c1",
+        "front": "What should you change in a fair hovercraft test?",
+        "back": "Change one thing, such as skirt size, and keep the rest the same, including the surface and the load.",
+        "problems": [
+          {
+            "id": "hovercraft-u4-c1-p1",
+            "prompt": "In a fair test of skirt size, what should stay the same?",
+            "choices": [
+              "The skirt size only",
+              "The color of the craft",
+              "Nothing",
+              "The surface, load and fan setting"
+            ],
+            "correctIndex": 3,
+            "explanation": "Only the skirt should change, so any difference comes from the skirt.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u4-c1-p2",
+            "prompt": "Why change only one variable at a time?",
+            "choices": [
+              "So you can tell which change caused the result",
+              "So the test is longer",
+              "So the craft gets heavier",
+              "So the surface gets wetter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing one variable lets you attribute any difference to that variable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u4-c1-p3",
+            "prompt": "Which is an example of a controlled variable?",
+            "choices": [
+              "The number of trials chosen after the data",
+              "The same floor for every trial",
+              "The fan speed being tested",
+              "The skirt size being tested"
+            ],
+            "correctIndex": 1,
+            "explanation": "A controlled variable is kept the same across trials.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u4-c2",
+        "front": "Why repeat hovercraft trials?",
+        "back": "Repeated trials show how much results vary, so you can tell a real improvement from chance.",
+        "problems": [
+          {
+            "id": "hovercraft-u4-c2-p1",
+            "prompt": "Three trials travel 4.2 m, 4.8 m and 4.5 m. What is the average distance?",
+            "choices": [
+              "4.8 m",
+              "13.5 m",
+              "4.5 m",
+              "4.2 m"
+            ],
+            "correctIndex": 2,
+            "explanation": "(4.2 + 4.8 + 4.5) ÷ 3 = 13.5 ÷ 3 = 4.5 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u4-c2-p2",
+            "prompt": "Which result suggests a real improvement from a design change?",
+            "choices": [
+              "One trial improves while others get worse",
+              "All results are random",
+              "The first trial was the best",
+              "Every trial improves compared with the old design"
+            ],
+            "correctIndex": 3,
+            "explanation": "Consistent improvement across trials is more convincing than a single good result.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u4-c2-p3",
+            "prompt": "Two designs average 4.5 m and 4.6 m, with variation of about ±0.3 m. What can you conclude?",
+            "choices": [
+              "The difference is smaller than the variation, so it is not clear",
+              "Design two is clearly better",
+              "Design one is clearly better",
+              "The trials are invalid"
+            ],
+            "correctIndex": 0,
+            "explanation": "The 0.1 m difference is smaller than the ±0.3 m variation, so more trials are needed.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u4-c3",
+        "front": "How do you record a hovercraft test?",
+        "back": "Record the setup, the measured distance or time, units, and any problems that happened.",
+        "problems": [
+          {
+            "id": "hovercraft-u4-c3-p1",
+            "prompt": "Which detail is most important to record for a test?",
+            "choices": [
+              "The name of your favorite game",
+              "The setup and measured distance with units",
+              "The color of your shoes",
+              "The weather on another planet"
+            ],
+            "correctIndex": 1,
+            "explanation": "Setup and measurements with units allow others to repeat the test.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u4-c3-p2",
+            "prompt": "Why note problems like a loose skirt during a trial?",
+            "choices": [
+              "They are never important",
+              "They change the surface",
+              "They may affect the result",
+              "They make the result better"
+            ],
+            "correctIndex": 2,
+            "explanation": "Noting problems helps explain unusual results and decide whether to repeat a trial.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u4-c3-p3",
+            "prompt": "A craft travels 12 m in 8 seconds. What is its average speed?",
+            "choices": [
+              "96 m/s",
+              "0.67 m/s",
+              "20 m/s",
+              "1.5 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Speed = distance ÷ time = 12 m ÷ 8 s = 1.5 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

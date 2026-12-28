@@ -1,0 +1,618 @@
+[
+  {
+    "id": "astronomy-u1",
+    "title": "Light and distance",
+    "lesson": "Light travels at about 300,000 kilometers per second, but space is so large that light takes time to cross it. A light-year is the distance light travels in one year, about 9.46 trillion kilometers. When you see a distant star, you see light that left it long ago. Telescopes let astronomers collect more light and see fainter objects.",
+    "cards": [
+      {
+        "id": "astronomy-u1-c1",
+        "front": "What is a light-year?",
+        "back": "The distance light travels in one year, about 9.46 trillion kilometers. It measures distance, not time.",
+        "problems": [
+          {
+            "id": "astronomy-u1-c1-p1",
+            "prompt": "What does a light-year measure?",
+            "choices": [
+              "Distance",
+              "Time to brew tea",
+              "Brightness only",
+              "Speed of sound"
+            ],
+            "correctIndex": 0,
+            "explanation": "A light-year is a distance: how far light travels in one year.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p2",
+            "prompt": "A star is 12 light-years away. How long ago did its light leave it?",
+            "choices": [
+              "1 year",
+              "12 years",
+              "12 days",
+              "12 hours"
+            ],
+            "correctIndex": 1,
+            "explanation": "Light takes 12 years to travel 12 light-years, so the light left the star about 12 years ago.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p3",
+            "prompt": "Light from the Sun takes about 8 minutes to reach Earth. What does that mean?",
+            "choices": [
+              "The Sun is dark",
+              "Light is slower than sound",
+              "We see the Sun as it was about 8 minutes ago",
+              "The Sun is 8 kilometers away"
+            ],
+            "correctIndex": 2,
+            "explanation": "The sunlight you see left the Sun about 8 minutes earlier.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u1-c2",
+        "front": "Why do telescopes help?",
+        "back": "Telescopes collect more light than the eye can, so faint objects become visible and details can be seen.",
+        "problems": [
+          {
+            "id": "astronomy-u1-c2-p1",
+            "prompt": "What is the main job of a telescope?",
+            "choices": [
+              "To make stars cooler",
+              "To remove clouds",
+              "To make the Moon bigger",
+              "To collect more light"
+            ],
+            "correctIndex": 3,
+            "explanation": "A telescope gathers more light than the eye, which lets us see faint objects.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p2",
+            "prompt": "A telescope’s main lens (or mirror) is 10 times wider than your pupil. Roughly how much more light area does it collect?",
+            "choices": [
+              "100 times",
+              "1,000 times",
+              "No more",
+              "10 times"
+            ],
+            "correctIndex": 0,
+            "explanation": "Light collection depends on area. Area scales with the square of diameter, so 10 × 10 = 100 times.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p3",
+            "prompt": "Why do astronomers often observe from high, dark places?",
+            "choices": [
+              "Gravity is weaker there",
+              "Less air and city light blur the view",
+              "Stars are only visible from mountains",
+              "Telescopes need thin air to work at all"
+            ],
+            "correctIndex": 1,
+            "explanation": "Air turbulence and light pollution reduce image quality, so dark high sites give clearer views.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u1-c3",
+        "front": "What does a spectrum tell us?",
+        "back": "Splitting starlight into colors shows which elements are present and can reveal a star’s temperature.",
+        "problems": [
+          {
+            "id": "astronomy-u1-c3-p1",
+            "prompt": "What does splitting starlight into colors reveal?",
+            "choices": [
+              "The weather on Earth",
+              "The color of the sky only",
+              "Which elements a star contains",
+              "How far the Moon is"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each element leaves a pattern of lines in a spectrum, so the spectrum shows which elements are present.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p2",
+            "prompt": "Hotter stars often appear what color?",
+            "choices": [
+              "Dark red",
+              "Green",
+              "Black",
+              "Blue-white"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hotter stars emit more blue light, so they appear blue-white.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p3",
+            "prompt": "A prism splits white light into a rainbow. What is this effect called?",
+            "choices": [
+              "Dispersion",
+              "Erosion",
+              "Combustion",
+              "Condensation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different colors bend by different amounts, so white light spreads into a rainbow. This is dispersion.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astronomy-u2",
+    "title": "Stars",
+    "lesson": "Stars are huge balls of hot gas that make energy by nuclear fusion in their cores. Their brightness depends on their size, temperature and distance. A star’s color reveals its temperature: red stars are cooler than blue ones. Stars form from clouds of gas and dust and eventually run out of fuel.",
+    "cards": [
+      {
+        "id": "astronomy-u2-c1",
+        "front": "How do stars make energy?",
+        "back": "Nuclear fusion in the core combines light atoms, such as hydrogen, into heavier ones and releases energy.",
+        "problems": [
+          {
+            "id": "astronomy-u2-c1-p1",
+            "prompt": "What process powers a star’s core?",
+            "choices": [
+              "Magnetic rocks",
+              "Nuclear fusion",
+              "Burning wood",
+              "Ocean tides"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stars fuse light atoms into heavier ones and release large amounts of energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p2",
+            "prompt": "What is the most common element in most stars?",
+            "choices": [
+              "Iron only",
+              "Oxygen gas",
+              "Hydrogen",
+              "Gold"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hydrogen is the most abundant element in most stars and is the main fuel for fusion.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p3",
+            "prompt": "Where do stars form?",
+            "choices": [
+              "In empty space with no matter",
+              "Inside planets only",
+              "On the Moon",
+              "In clouds of gas and dust"
+            ],
+            "correctIndex": 3,
+            "explanation": "Stars form when gravity pulls together clouds of gas and dust, which heat up and ignite.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u2-c2",
+        "front": "Why do stars have different colors?",
+        "back": "A star’s color reveals its surface temperature. Blue stars are hotter, and red stars are cooler.",
+        "problems": [
+          {
+            "id": "astronomy-u2-c2-p1",
+            "prompt": "Which star is likely hotter?",
+            "choices": [
+              "A blue star",
+              "A red star",
+              "Both are equal",
+              "Neither gives light"
+            ],
+            "correctIndex": 0,
+            "explanation": "Blue stars are hotter than red stars.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p2",
+            "prompt": "Our Sun appears yellow-white. What does that suggest?",
+            "choices": [
+              "It has no temperature",
+              "Its surface is medium-hot",
+              "It is cold",
+              "It is a red giant"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Sun’s color suggests a surface temperature of about 5,800 kelvins, which is medium-hot.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p3",
+            "prompt": "A star’s surface is 6,000 K and another is 3,000 K. How many times hotter is the first, measured in kelvins?",
+            "choices": [
+              "Half as hot",
+              "The same",
+              "Twice as hot",
+              "Three times as hot"
+            ],
+            "correctIndex": 2,
+            "explanation": "6,000 ÷ 3,000 = 2, so the first is twice as hot in kelvins.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u2-c3",
+        "front": "What makes a star look bright from Earth?",
+        "back": "Both how much light it emits and how far away it is. A nearby dim star can look brighter than a distant bright one.",
+        "problems": [
+          {
+            "id": "astronomy-u2-c3-p1",
+            "prompt": "Why does a nearby dim star sometimes look brighter than a far bright one?",
+            "choices": [
+              "It is hotter",
+              "It has more gas",
+              "It is younger",
+              "It is closer"
+            ],
+            "correctIndex": 3,
+            "explanation": "Apparent brightness depends on both the star’s output and its distance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p2",
+            "prompt": "Light from a star weakens as distance grows. If you move twice as far away, how does the light change?",
+            "choices": [
+              "It is about one-fourth as bright",
+              "It is twice as bright",
+              "It is the same",
+              "It is one-half as bright"
+            ],
+            "correctIndex": 0,
+            "explanation": "Light spreads over an area that grows with the square of distance. Twice as far means about one-fourth the brightness.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p3",
+            "prompt": "What is an apparent brightness?",
+            "choices": [
+              "How much mass a star has",
+              "How bright a star looks from Earth",
+              "How hot a star is inside",
+              "How old a star is"
+            ],
+            "correctIndex": 1,
+            "explanation": "Apparent brightness is how bright the star appears from our location.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astronomy-u3",
+    "title": "Galaxies",
+    "lesson": "A galaxy is a huge group of stars, gas, dust and dark matter held together by gravity. The Milky Way is our galaxy, and our Sun is one of its many stars. Galaxies come in shapes such as spirals, ellipticals and irregular forms. Distant galaxies appear to move away from us, and this observation supports the expansion of the universe.",
+    "cards": [
+      {
+        "id": "astronomy-u3-c1",
+        "front": "What is a galaxy?",
+        "back": "A huge system of stars, gas, dust and dark matter bound together by gravity.",
+        "problems": [
+          {
+            "id": "astronomy-u3-c1-p1",
+            "prompt": "What holds a galaxy together?",
+            "choices": [
+              "Friction",
+              "Heat",
+              "Gravity",
+              "Magnetism only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gravity pulls the stars, gas and dust of a galaxy together.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p2",
+            "prompt": "What is the name of our galaxy?",
+            "choices": [
+              "The Solar Way",
+              "The Red Cloud",
+              "The Dark Ring",
+              "The Milky Way"
+            ],
+            "correctIndex": 3,
+            "explanation": "Our solar system is inside the Milky Way galaxy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p3",
+            "prompt": "Where is our Sun located in the Milky Way?",
+            "choices": [
+              "In one of the spiral arms",
+              "At the exact center",
+              "Outside the galaxy",
+              "Inside a planet"
+            ],
+            "correctIndex": 0,
+            "explanation": "Our Sun is located in one of the spiral arms, far from the galactic center.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u3-c2",
+        "front": "What are the main galaxy shapes?",
+        "back": "Spiral galaxies have arms and ongoing star formation. Elliptical galaxies are oval and have older stars. Irregular galaxies have no clear shape.",
+        "problems": [
+          {
+            "id": "astronomy-u3-c2-p1",
+            "prompt": "Which galaxy shape has spiral arms?",
+            "choices": [
+              "Cubic",
+              "Spiral",
+              "Elliptical",
+              "Irregular"
+            ],
+            "correctIndex": 1,
+            "explanation": "Spiral galaxies have arms wound around a central bulge.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p2",
+            "prompt": "Which type usually contains mostly older stars and little gas?",
+            "choices": [
+              "Only gas clouds",
+              "Only planets",
+              "Elliptical",
+              "Spiral"
+            ],
+            "correctIndex": 2,
+            "explanation": "Elliptical galaxies have little gas for new stars, so they contain mostly older stars.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p3",
+            "prompt": "A galaxy has no clear shape because gravity pulled it into a messy form. What type is it?",
+            "choices": [
+              "Spiral",
+              "Elliptical",
+              "Planetary",
+              "Irregular"
+            ],
+            "correctIndex": 3,
+            "explanation": "Irregular galaxies have no regular shape, often due to interactions with other galaxies.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u3-c3",
+        "front": "What does redshift show?",
+        "back": "Light from distant galaxies is stretched toward red wavelengths, which shows they are moving away from us.",
+        "problems": [
+          {
+            "id": "astronomy-u3-c3-p1",
+            "prompt": "Light from a galaxy shows redshift. What does that mean?",
+            "choices": [
+              "The galaxy is moving away from us",
+              "The galaxy is cooling only",
+              "The galaxy is closer than before",
+              "The galaxy has no stars"
+            ],
+            "correctIndex": 0,
+            "explanation": "Redshift means the light’s wavelength is stretched, which happens when the source moves away.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p2",
+            "prompt": "Which observation supports an expanding universe?",
+            "choices": [
+              "Galaxies are all the same size",
+              "Distant galaxies are moving away from us",
+              "Nearby galaxies never move",
+              "Stars never shine"
+            ],
+            "correctIndex": 1,
+            "explanation": "The farther a galaxy is, the faster it appears to recede, which supports an expanding universe.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p3",
+            "prompt": "Which kind of light is stretched in redshift?",
+            "choices": [
+              "Its speed doubles",
+              "Its source is hidden",
+              "Its wavelength",
+              "Its color is removed"
+            ],
+            "correctIndex": 2,
+            "explanation": "Redshift stretches the wavelength of light toward longer, redder values.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astronomy-u4",
+    "title": "Planets and moons",
+    "lesson": "Planets orbit the Sun because of gravity. Inner planets are rocky and small, while outer planets are larger and made mostly of gas and ice. Moons orbit planets, and many were formed with their planets or were captured. Kepler’s third law relates a planet’s orbital period to its distance from the Sun.",
+    "cards": [
+      {
+        "id": "astronomy-u4-c1",
+        "front": "What keeps planets in orbit?",
+        "back": "Gravity from the Sun pulls planets toward it, while their sideways motion keeps them moving around it.",
+        "problems": [
+          {
+            "id": "astronomy-u4-c1-p1",
+            "prompt": "What keeps Earth in orbit around the Sun?",
+            "choices": [
+              "Wind",
+              "Ocean tides",
+              "Light pressure only",
+              "Gravity"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Sun’s gravity pulls Earth continuously, and Earth’s sideways motion keeps it orbiting.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p2",
+            "prompt": "What happens to a planet’s orbit if its sideways speed becomes much smaller?",
+            "choices": [
+              "It falls toward the Sun",
+              "It leaves the solar system at once",
+              "It becomes a star",
+              "Nothing changes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Without enough sideways speed, gravity pulls the planet inward.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p3",
+            "prompt": "Which force keeps the Moon orbiting Earth?",
+            "choices": [
+              "Friction",
+              "Earth’s gravity",
+              "The Sun’s wind",
+              "Magnetism only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Earth’s gravity pulls the Moon, which keeps it in orbit.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u4-c2",
+        "front": "What are inner and outer planets?",
+        "back": "Inner planets are small and rocky. Outer planets are larger and made mostly of gas and ice.",
+        "problems": [
+          {
+            "id": "astronomy-u4-c2-p1",
+            "prompt": "Which statement describes the inner planets?",
+            "choices": [
+              "Made of ice only",
+              "Located beyond Neptune",
+              "Small and rocky",
+              "Huge gas giants"
+            ],
+            "correctIndex": 2,
+            "explanation": "Inner planets are rocky and closer to the Sun.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p2",
+            "prompt": "Which statement describes the outer gas giants?",
+            "choices": [
+              "They are small and dry",
+              "They have no moons",
+              "They are closer than Mars",
+              "They are large and mostly gas"
+            ],
+            "correctIndex": 3,
+            "explanation": "Jupiter and Saturn are large and mostly gas. Uranus and Neptune are mostly ice and gas.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p3",
+            "prompt": "Why are the inner planets generally warmer than the outer planets?",
+            "choices": [
+              "They are closer to the Sun",
+              "They have more gas",
+              "They have thicker rings",
+              "They have more moons"
+            ],
+            "correctIndex": 0,
+            "explanation": "Closer planets receive more sunlight, so they are generally warmer.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u4-c3",
+        "front": "What does Kepler’s third law say?",
+        "back": "The square of a planet’s orbital period is proportional to the cube of its average distance from the Sun.",
+        "problems": [
+          {
+            "id": "astronomy-u4-c3-p1",
+            "prompt": "Earth orbits at 1 AU and takes 1 year. A planet orbits at 4 AU. Using Kepler’s third law, about how many years does it take?",
+            "choices": [
+              "4 years",
+              "8 years",
+              "16 years",
+              "2 years"
+            ],
+            "correctIndex": 1,
+            "explanation": "Period squared equals distance cubed: T² = 4³ = 64, so T = 8 years.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p2",
+            "prompt": "Which planet takes longer to orbit the Sun?",
+            "choices": [
+              "They take the same time",
+              "The smaller planet always",
+              "The one farther from the Sun",
+              "The one closer to the Sun"
+            ],
+            "correctIndex": 2,
+            "explanation": "Planets farther away travel a longer path and move more slowly, so they take longer.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p3",
+            "prompt": "Mars orbits at about 1.5 AU. Roughly how many years does Mars take to orbit the Sun?",
+            "choices": [
+              "About 4 years",
+              "About 1.5 years",
+              "About 0.7 years",
+              "About 1.8 years"
+            ],
+            "correctIndex": 3,
+            "explanation": "T² = 1.5³ = 3.375, so T ≈ 1.84, close to 1.8 years.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

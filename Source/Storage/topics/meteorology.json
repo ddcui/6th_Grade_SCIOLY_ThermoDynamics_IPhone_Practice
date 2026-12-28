@@ -1,0 +1,618 @@
+[
+  {
+    "id": "meteorology-u1",
+    "title": "Air, pressure and temperature",
+    "lesson": "Weather happens in the atmosphere, a layer of gases held by gravity. Warm air is less dense and rises, while cool air sinks. Differences in air pressure move air from high to low pressure, which creates wind. Temperature, pressure and humidity together describe the weather.",
+    "cards": [
+      {
+        "id": "meteorology-u1-c1",
+        "front": "Why does warm air rise?",
+        "back": "Warm air is less dense than the cooler air around it, so buoyancy pushes it upward.",
+        "problems": [
+          {
+            "id": "meteorology-u1-c1-p1",
+            "prompt": "Why does warm air rise?",
+            "choices": [
+              "It is less dense than the air around it",
+              "It is heavier",
+              "It is made of salt",
+              "It is pulled by the Moon only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warm air expands and becomes less dense, so cooler, denser air pushes it up.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p2",
+            "prompt": "What happens to cool air near the ground?",
+            "choices": [
+              "It turns into water",
+              "It sinks",
+              "It rises quickly",
+              "It disappears"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cool air is denser, so it sinks.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p3",
+            "prompt": "What is the main reason warm air rises over a sunny parking lot?",
+            "choices": [
+              "It is attracted to the sun only",
+              "It is heavier than the surrounding air",
+              "It is heated and becomes less dense",
+              "It has more salt"
+            ],
+            "correctIndex": 2,
+            "explanation": "The pavement heats the air, making it less dense so it rises.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u1-c2",
+        "front": "What causes wind?",
+        "back": "Differences in air pressure. Air moves from areas of higher pressure toward areas of lower pressure.",
+        "problems": [
+          {
+            "id": "meteorology-u1-c2-p1",
+            "prompt": "What causes wind?",
+            "choices": [
+              "Clouds moving on their own",
+              "Rain falling",
+              "Snow melting",
+              "Differences in air pressure"
+            ],
+            "correctIndex": 3,
+            "explanation": "Pressure differences push air from high to low pressure, creating wind.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p2",
+            "prompt": "In which direction does air flow between two pressure zones?",
+            "choices": [
+              "From high pressure to low pressure",
+              "From low pressure to high pressure only",
+              "Air never moves",
+              "It moves straight up only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Air flows from higher pressure toward lower pressure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p3",
+            "prompt": "A weather map shows a low-pressure system in the middle of a region. What is the likely weather there?",
+            "choices": [
+              "Extreme cold always",
+              "Clouds and possibly storms",
+              "Clear skies all day",
+              "No wind at all"
+            ],
+            "correctIndex": 1,
+            "explanation": "Air converges and rises in low pressure, which often brings clouds and precipitation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u1-c3",
+        "front": "What does a barometer measure?",
+        "back": "Air pressure. Rising pressure often means fair weather, and falling pressure often means changing weather.",
+        "problems": [
+          {
+            "id": "meteorology-u1-c3-p1",
+            "prompt": "What does a barometer measure?",
+            "choices": [
+              "Wind speed",
+              "Humidity only",
+              "Air pressure",
+              "Rainfall"
+            ],
+            "correctIndex": 2,
+            "explanation": "A barometer measures atmospheric pressure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p2",
+            "prompt": "The barometer falls quickly. What weather change is likely?",
+            "choices": [
+              "Clear and calm weather",
+              "Snow is melting",
+              "The sun is getting hotter",
+              "Storms or rain may be coming"
+            ],
+            "correctIndex": 3,
+            "explanation": "Falling pressure often signals an approaching storm system.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p3",
+            "prompt": "Standard sea-level pressure is about 1013 millibars. Is 1000 millibars higher or lower?",
+            "choices": [
+              "Lower",
+              "Higher",
+              "The same",
+              "Impossible to say"
+            ],
+            "correctIndex": 0,
+            "explanation": "1000 is less than 1013, so it is lower than standard sea-level pressure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meteorology-u2",
+    "title": "Water in the air",
+    "lesson": "Water moves through the air as vapor. Relative humidity compares the water vapor in the air with the maximum it could hold at that temperature. When air cools to its dew point, it becomes saturated, and water vapor condenses into droplets on tiny particles, forming clouds, fog or dew.",
+    "cards": [
+      {
+        "id": "meteorology-u2-c1",
+        "front": "What is relative humidity?",
+        "back": "The percentage of the water vapor the air could hold at its current temperature. Warmer air can hold more.",
+        "problems": [
+          {
+            "id": "meteorology-u2-c1-p1",
+            "prompt": "What does relative humidity compare?",
+            "choices": [
+              "Clouds to the Sun",
+              "Water vapor present to the most the air could hold",
+              "Air pressure to wind speed",
+              "Rain to snow"
+            ],
+            "correctIndex": 1,
+            "explanation": "Relative humidity is the amount of water vapor present divided by the maximum possible at that temperature, shown as a percentage.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p2",
+            "prompt": "Warm air can hold more water vapor than cold air. What happens to relative humidity if the air cools and the vapor stays the same?",
+            "choices": [
+              "It stays the same",
+              "It becomes zero",
+              "It rises",
+              "It falls"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cooling lowers the maximum capacity, so the same vapor is a larger share, and relative humidity rises.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p3",
+            "prompt": "Air at 100% relative humidity is best described as what?",
+            "choices": [
+              "Dry",
+              "Frozen",
+              "Empty of gases",
+              "Saturated"
+            ],
+            "correctIndex": 3,
+            "explanation": "At 100 percent relative humidity, the air holds all the water vapor it can at that temperature.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u2-c2",
+        "front": "What is the dew point?",
+        "back": "The temperature at which air becomes saturated when cooled, so water vapor condenses.",
+        "problems": [
+          {
+            "id": "meteorology-u2-c2-p1",
+            "prompt": "What happens at the dew point?",
+            "choices": [
+              "Water vapor condenses",
+              "Water freezes into ice",
+              "Air becomes dry",
+              "Wind stops"
+            ],
+            "correctIndex": 0,
+            "explanation": "At the dew point, the air is saturated and water vapor begins to condense into droplets.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p2",
+            "prompt": "Morning dew forms on grass. What does that tell you about the grass surface?",
+            "choices": [
+              "It was frozen all night",
+              "Its temperature fell to the dew point",
+              "It is hotter than the air",
+              "It has no water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dew forms when surfaces cool to the dew point, causing vapor in the air to condense on them.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p3",
+            "prompt": "Why do droplets need particles to form on?",
+            "choices": [
+              "Particles remove the water",
+              "Particles make the air warmer",
+              "Tiny particles give vapor a surface to condense on",
+              "Particles make the vapor freeze"
+            ],
+            "correctIndex": 2,
+            "explanation": "Condensation nuclei, such as dust or salt, give water vapor a surface to form droplets.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u2-c3",
+        "front": "How do clouds form?",
+        "back": "Rising air cools to its dew point, and water vapor condenses on particles to form tiny droplets or ice crystals.",
+        "problems": [
+          {
+            "id": "meteorology-u2-c3-p1",
+            "prompt": "What usually causes air to rise and form clouds?",
+            "choices": [
+              "Air sinking",
+              "Air freezing on the ground",
+              "Air leaving the atmosphere",
+              "Air cooling as it rises"
+            ],
+            "correctIndex": 3,
+            "explanation": "As air rises it expands and cools, which can lead to condensation and cloud formation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p2",
+            "prompt": "A cloud is made of what?",
+            "choices": [
+              "Tiny water droplets or ice crystals",
+              "Solid rock",
+              "Only gas",
+              "Dust only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Clouds are made of tiny water droplets or ice crystals suspended in air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p3",
+            "prompt": "What type of cloud is low, flat and layered and often brings drizzle?",
+            "choices": [
+              "Altostratus only",
+              "Stratus",
+              "Cirrus",
+              "Cumulonimbus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stratus clouds are low, layered and can bring light drizzle.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meteorology-u3",
+    "title": "Fronts and storms",
+    "lesson": "Air masses are large bodies of air with similar temperature and humidity. Where two air masses meet, a front forms. A cold front pushes under warm air and often brings sharp showers. A warm front slides over cold air and brings long, steady rain. Storms form when warm, moist air rises rapidly.",
+    "cards": [
+      {
+        "id": "meteorology-u3-c1",
+        "front": "What is an air mass?",
+        "back": "A large body of air with fairly uniform temperature and humidity.",
+        "problems": [
+          {
+            "id": "meteorology-u3-c1-p1",
+            "prompt": "What is an air mass?",
+            "choices": [
+              "A type of wind only",
+              "A layer of rock",
+              "A large body of air with similar temperature and humidity",
+              "A single cloud"
+            ],
+            "correctIndex": 2,
+            "explanation": "Air masses take on the temperature and moisture of the region where they form.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p2",
+            "prompt": "An air mass that forms over the ocean in the tropics is likely to be what?",
+            "choices": [
+              "Cold and dry",
+              "Cold and salty",
+              "Dry and frozen",
+              "Warm and moist"
+            ],
+            "correctIndex": 3,
+            "explanation": "Air over warm ocean water picks up heat and moisture.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p3",
+            "prompt": "Where two air masses meet, what boundary forms?",
+            "choices": [
+              "A front",
+              "A glacier",
+              "A trench",
+              "A mid-ocean ridge"
+            ],
+            "correctIndex": 0,
+            "explanation": "The boundary between two air masses is called a front.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u3-c2",
+        "front": "What is a cold front?",
+        "back": "A boundary where cold, dense air pushes under warm air, lifting it quickly. It often brings brief, heavy showers and a drop in temperature.",
+        "problems": [
+          {
+            "id": "meteorology-u3-c2-p1",
+            "prompt": "What usually happens after a cold front passes?",
+            "choices": [
+              "The air becomes warmer and wetter",
+              "Temperatures drop",
+              "Temperatures rise sharply",
+              "Clouds disappear for weeks"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cold air moves in behind the front, so temperatures fall.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p2",
+            "prompt": "Why does a cold front often bring quick, intense showers?",
+            "choices": [
+              "The sun is blocked for days",
+              "Snow falls from the ground",
+              "Warm air is lifted quickly",
+              "Cold air melts the clouds"
+            ],
+            "correctIndex": 2,
+            "explanation": "The cold air forces warm, moist air up fast, producing short, strong storms.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p3",
+            "prompt": "Which weather is typical after a cold front?",
+            "choices": [
+              "Hot, humid air",
+              "Thick fog for days",
+              "No change in air",
+              "Cooler, drier air"
+            ],
+            "correctIndex": 3,
+            "explanation": "Behind a cold front, cooler and drier air typically arrives.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u3-c3",
+        "front": "What is a warm front?",
+        "back": "A boundary where warm air slides up over cold air. It often brings long, steady rain or drizzle.",
+        "problems": [
+          {
+            "id": "meteorology-u3-c3-p1",
+            "prompt": "How does warm air move at a warm front?",
+            "choices": [
+              "It slides up over cold air",
+              "It sinks under cold air",
+              "It does not move",
+              "It moves straight down"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warm air gradually rises over the cold air mass at a warm front.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p2",
+            "prompt": "Why are warm-front rains often long and steady?",
+            "choices": [
+              "The front never moves",
+              "The warm air rises gradually over the cold air",
+              "Warm air falls quickly",
+              "There are no clouds"
+            ],
+            "correctIndex": 1,
+            "explanation": "The gradual slope lifts moist air slowly, creating widespread clouds and steady rain.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p3",
+            "prompt": "Which front is more likely to bring steady, long rain?",
+            "choices": [
+              "Both are the same",
+              "Neither brings rain",
+              "Warm front",
+              "Cold front"
+            ],
+            "correctIndex": 2,
+            "explanation": "Warm fronts generally produce longer periods of steady precipitation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meteorology-u4",
+    "title": "Forecasts and measurement",
+    "lesson": "Meteorologists use thermometers, barometers, rain gauges and weather satellites to measure conditions. They combine the data in computer models and compare patterns over time. Accurate forecasts depend on good measurements and an understanding of how the atmosphere moves.",
+    "cards": [
+      {
+        "id": "meteorology-u4-c1",
+        "front": "What does a rain gauge measure?",
+        "back": "The depth of rainfall collected in a container, usually in millimeters or inches.",
+        "problems": [
+          {
+            "id": "meteorology-u4-c1-p1",
+            "prompt": "What does a rain gauge measure?",
+            "choices": [
+              "Wind speed",
+              "Air pressure",
+              "Cloud color",
+              "Depth of rainfall"
+            ],
+            "correctIndex": 3,
+            "explanation": "A rain gauge collects rain, and its depth shows how much fell.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p2",
+            "prompt": "A rain gauge collects 12 mm of rain on a day. Another day it collects 4 mm. How much more rain fell on the first day?",
+            "choices": [
+              "8 mm",
+              "3 mm",
+              "16 mm",
+              "48 mm"
+            ],
+            "correctIndex": 0,
+            "explanation": "12 mm − 4 mm = 8 mm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p3",
+            "prompt": "Why should rain gauges be placed in open areas away from buildings?",
+            "choices": [
+              "Buildings make rain colder",
+              "Buildings can block or deflect rain",
+              "Rain falls only in open areas",
+              "Gauges need sunlight to work"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nearby walls and trees can block or divert rain, making the gauge read too low or too high.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u4-c2",
+        "front": "What do weather satellites observe?",
+        "back": "Clouds, temperatures, water vapor and storms from space.",
+        "problems": [
+          {
+            "id": "meteorology-u4-c2-p1",
+            "prompt": "What can weather satellites observe?",
+            "choices": [
+              "Insect populations only",
+              "Ocean salt levels only",
+              "Cloud patterns and storm systems",
+              "Bedrock under lakes only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Satellites track clouds and storms over large areas.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p2",
+            "prompt": "Why are satellites useful for forecasting?",
+            "choices": [
+              "They control the weather",
+              "They replace all ground stations",
+              "They only observe the Moon",
+              "They observe large areas, including oceans"
+            ],
+            "correctIndex": 3,
+            "explanation": "Satellites cover places where ground stations are scarce, such as oceans.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p3",
+            "prompt": "What does a satellite image of a cloud swirl suggest?",
+            "choices": [
+              "A storm system may be present",
+              "The area is frozen solid",
+              "No air is moving",
+              "The area is underwater"
+            ],
+            "correctIndex": 0,
+            "explanation": "Swirling clouds often indicate low-pressure systems and storms.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u4-c3",
+        "front": "Why are forecasts less certain far in the future?",
+        "back": "Small errors in the starting measurements grow over time, so accuracy drops the farther ahead a forecast looks.",
+        "problems": [
+          {
+            "id": "meteorology-u4-c3-p1",
+            "prompt": "Why is a 10-day forecast less reliable than a 1-day forecast?",
+            "choices": [
+              "Weather is always the same after one day",
+              "Small errors grow over time",
+              "Forecasts are never made for 10 days",
+              "Days change length"
+            ],
+            "correctIndex": 1,
+            "explanation": "Atmospheric systems are sensitive to small changes, so errors grow the farther ahead you look.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p2",
+            "prompt": "A forecast says 60% chance of rain. What does that most likely mean?",
+            "choices": [
+              "It will rain 60 mm",
+              "It will be 60 degrees",
+              "Rain is likely in about 6 out of 10 similar situations",
+              "It will rain for 60% of the day"
+            ],
+            "correctIndex": 2,
+            "explanation": "Probability forecasts describe how often rain occurs in similar conditions.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p3",
+            "prompt": "Which measurement combination helps forecasters the most?",
+            "choices": [
+              "Shoe size and color",
+              "Only the color of the sky",
+              "Only the wind direction for one hour",
+              "Temperature, pressure and humidity"
+            ],
+            "correctIndex": 3,
+            "explanation": "Temperature, pressure and humidity together describe how air is behaving.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

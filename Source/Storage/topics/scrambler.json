@@ -1,0 +1,618 @@
+[
+  {
+    "id": "scrambler-u1",
+    "title": "Inertia and motion",
+    "lesson": "Inertia is an object’s tendency to keep its motion. A moving passenger keeps moving when a cart stops suddenly, until a force such as a seat belt or a wall acts on them. Newton’s first law describes this: an object keeps its velocity unless a net force changes it.",
+    "cards": [
+      {
+        "id": "scrambler-u1-c1",
+        "front": "Why does a passenger keep moving when a cart stops?",
+        "back": "Inertia. The passenger keeps moving until a force, such as a seat or restraint, changes their motion.",
+        "problems": [
+          {
+            "id": "scrambler-u1-c1-p1",
+            "prompt": "Why does a passenger keep moving when a cart stops suddenly?",
+            "choices": [
+              "Inertia",
+              "Gravity turns off",
+              "Friction increases",
+              "The cart adds energy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Inertia keeps the passenger moving until a force changes that motion.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u1-c1-p2",
+            "prompt": "Newton’s first law says an object keeps moving unless what happens?",
+            "choices": [
+              "It is in a dark room",
+              "A net force acts on it",
+              "It is painted",
+              "It is very light"
+            ],
+            "correctIndex": 1,
+            "explanation": "A net force is needed to change an object’s velocity.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u1-c1-p3",
+            "prompt": "Which property of an object determines how much inertia it has?",
+            "choices": [
+              "Shape only",
+              "Temperature",
+              "Mass",
+              "Color"
+            ],
+            "correctIndex": 2,
+            "explanation": "More mass means more inertia, so the object is harder to start or stop.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u1-c2",
+        "front": "What is a net force?",
+        "back": "The total of all forces on an object. Net force determines how the object accelerates.",
+        "problems": [
+          {
+            "id": "scrambler-u1-c2-p1",
+            "prompt": "A cart is pushed with 12 N forward and 4 N friction backward. What is the net force?",
+            "choices": [
+              "16 N forward",
+              "4 N backward",
+              "0 N",
+              "8 N forward"
+            ],
+            "correctIndex": 3,
+            "explanation": "12 N − 4 N = 8 N forward.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u1-c2-p2",
+            "prompt": "Forces of 10 N to the right and 10 N to the left act on an object. What is the net force?",
+            "choices": [
+              "0 N",
+              "20 N",
+              "10 N",
+              "-20 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "The forces balance, so the net force is zero.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u1-c2-p3",
+            "prompt": "Why does an object not accelerate when net force is zero?",
+            "choices": [
+              "Friction is infinite",
+              "Balanced forces produce no change in velocity",
+              "Forces disappear",
+              "Mass becomes zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "With zero net force, velocity stays the same.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u1-c3",
+        "front": "Why do seat belts matter?",
+        "back": "A seat belt provides the force needed to stop a passenger along with the vehicle, over a longer time.",
+        "problems": [
+          {
+            "id": "scrambler-u1-c3-p1",
+            "prompt": "What does a seat belt do during a sudden stop?",
+            "choices": [
+              "Removes inertia",
+              "Heats the seat",
+              "Supplies a force to stop the passenger",
+              "Makes the passenger lighter"
+            ],
+            "correctIndex": 2,
+            "explanation": "The belt pulls on the passenger, stopping them with the vehicle.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u1-c3-p2",
+            "prompt": "Which action would reduce the force on a passenger in a stop?",
+            "choices": [
+              "Making the stop faster",
+              "Removing the seat",
+              "Adding more speed",
+              "Making the stop take longer"
+            ],
+            "correctIndex": 3,
+            "explanation": "A longer stopping time reduces the average force, which is safer.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u1-c3-p3",
+            "prompt": "A passenger weighs 500 N. What is the mass of the passenger? (g = 10 m/s²)",
+            "choices": [
+              "50 kg",
+              "5,000 kg",
+              "500 kg",
+              "0.5 kg"
+            ],
+            "correctIndex": 0,
+            "explanation": "m = weight ÷ g = 500 N ÷ 10 m/s² = 50 kg.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrambler-u2",
+    "title": "Momentum and impulse",
+    "lesson": "Momentum is mass times velocity. Impulse is the force times the time it acts, and it equals the change in momentum. When a cart stops over a longer time, the average force is smaller for the same change in momentum. This is why cushions and seat belts help.",
+    "cards": [
+      {
+        "id": "scrambler-u2-c1",
+        "front": "What is momentum?",
+        "back": "Momentum = mass × velocity, measured in kg·m/s.",
+        "problems": [
+          {
+            "id": "scrambler-u2-c1-p1",
+            "prompt": "A 4 kg cart moves at 3 m/s. What is its momentum?",
+            "choices": [
+              "3 kg·m/s",
+              "12 kg·m/s",
+              "7 kg·m/s",
+              "1.3 kg·m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Momentum = mass × velocity = 4 × 3 = 12 kg·m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u2-c1-p2",
+            "prompt": "Two carts have the same speed, but one has twice the mass. Which has more momentum?",
+            "choices": [
+              "They are equal",
+              "Neither has momentum",
+              "The heavier cart",
+              "The lighter cart"
+            ],
+            "correctIndex": 2,
+            "explanation": "Momentum is proportional to mass, so the heavier cart has more momentum.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u2-c1-p3",
+            "prompt": "Momentum is a quantity with which property?",
+            "choices": [
+              "Color",
+              "Temperature",
+              "Volume only",
+              "Direction"
+            ],
+            "correctIndex": 3,
+            "explanation": "Momentum has both size and direction, so it is a vector.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u2-c2",
+        "front": "What is impulse?",
+        "back": "Impulse = force × time, and it equals the change in momentum.",
+        "problems": [
+          {
+            "id": "scrambler-u2-c2-p1",
+            "prompt": "A 10 N force acts for 3 seconds. What is the impulse?",
+            "choices": [
+              "30 N·s",
+              "3.3 N·s",
+              "7 N·s",
+              "13 N·s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Impulse = force × time = 10 N × 3 s = 30 N·s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u2-c2-p2",
+            "prompt": "A cart’s momentum changes by 12 kg·m/s. What is the impulse on it?",
+            "choices": [
+              "0 N·s",
+              "12 N·s",
+              "1.2 N·s",
+              "24 N·s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Impulse equals the change in momentum, so it is 12 N·s.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u2-c2-p3",
+            "prompt": "Which quantity does impulse equal?",
+            "choices": [
+              "Speed only",
+              "Distance only",
+              "Change in momentum",
+              "Mass only"
+            ],
+            "correctIndex": 2,
+            "explanation": "The impulse-momentum theorem says impulse equals change in momentum.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u2-c3",
+        "front": "Why does a longer stop reduce the force?",
+        "back": "The same change in momentum over a longer time means a smaller average force.",
+        "problems": [
+          {
+            "id": "scrambler-u2-c3-p1",
+            "prompt": "A cart’s momentum changes by 60 kg·m/s in 2 seconds. What is the average force?",
+            "choices": [
+              "120 N",
+              "60 N",
+              "2 N",
+              "30 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "Force = change in momentum ÷ time = 60 ÷ 2 = 30 N.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u2-c3-p2",
+            "prompt": "If the same momentum change takes 4 seconds instead of 2, what happens to the average force?",
+            "choices": [
+              "It halves",
+              "It doubles",
+              "It stays the same",
+              "It becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "A longer time spreads the change, so the average force is half as large.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u2-c3-p3",
+            "prompt": "Why do airbags help in a crash?",
+            "choices": [
+              "They remove momentum",
+              "They lengthen the stopping time",
+              "They make the passenger heavier",
+              "They increase the crash speed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Airbags increase the stopping time, reducing the average force on the passenger.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrambler-u3",
+    "title": "Acceleration and forces",
+    "lesson": "Newton’s second law says acceleration equals net force divided by mass. A larger net force makes a bigger acceleration, and a larger mass makes a smaller acceleration for the same force. Each cart on the track responds to the net forces acting on it.",
+    "cards": [
+      {
+        "id": "scrambler-u3-c1",
+        "front": "What is Newton’s second law?",
+        "back": "F = ma. The net force equals mass times acceleration.",
+        "problems": [
+          {
+            "id": "scrambler-u3-c1-p1",
+            "prompt": "A 5 kg cart has a net force of 20 N. What is its acceleration?",
+            "choices": [
+              "0.25 m/s²",
+              "15 m/s²",
+              "4 m/s²",
+              "100 m/s²"
+            ],
+            "correctIndex": 2,
+            "explanation": "a = F ÷ m = 20 N ÷ 5 kg = 4 m/s².",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u3-c1-p2",
+            "prompt": "What is the net force on a 3 kg object accelerating at 2 m/s²?",
+            "choices": [
+              "1.5 N",
+              "5 N",
+              "0.67 N",
+              "6 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "F = ma = 3 kg × 2 m/s² = 6 N.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u3-c1-p3",
+            "prompt": "If the mass doubles and the force stays the same, what happens to acceleration?",
+            "choices": [
+              "It halves",
+              "It doubles",
+              "It stays the same",
+              "It becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = F ÷ m. Doubling mass halves acceleration.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u3-c2",
+        "front": "What is the unit of force?",
+        "back": "The newton (N), which equals one kilogram times meter per second squared.",
+        "problems": [
+          {
+            "id": "scrambler-u3-c2-p1",
+            "prompt": "What is one newton equal to in base units?",
+            "choices": [
+              "1 kg·s",
+              "1 kg·m/s²",
+              "1 kg/m",
+              "1 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "One newton is one kilogram times one meter per second squared.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u3-c2-p2",
+            "prompt": "A 2 kg cart accelerates at 3 m/s². What is the net force in newtons?",
+            "choices": [
+              "5 N",
+              "2 N",
+              "6 N",
+              "1.5 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "F = 2 × 3 = 6 N.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u3-c2-p3",
+            "prompt": "Weight is measured in what unit?",
+            "choices": [
+              "Kelvin",
+              "Volts",
+              "Amperes",
+              "Newtons"
+            ],
+            "correctIndex": 3,
+            "explanation": "Weight is a force, so it is measured in newtons.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u3-c3",
+        "front": "How does friction change acceleration?",
+        "back": "Friction reduces the net force, so the acceleration is smaller.",
+        "problems": [
+          {
+            "id": "scrambler-u3-c3-p1",
+            "prompt": "A 15 N push is opposed by 5 N of friction on a 2 kg cart. What is the acceleration?",
+            "choices": [
+              "5 m/s²",
+              "10 m/s²",
+              "7.5 m/s²",
+              "2.5 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "Net force = 15 − 5 = 10 N. a = 10 ÷ 2 = 5 m/s².",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u3-c3-p2",
+            "prompt": "Why does friction make a cart stop sooner?",
+            "choices": [
+              "It removes the cart",
+              "It opposes motion and reduces net force",
+              "It adds mass",
+              "It adds force in the direction of motion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Friction acts against motion, which slows the cart.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u3-c3-p3",
+            "prompt": "Which change would reduce friction on a track?",
+            "choices": [
+              "Adding sand to the track",
+              "Wetting the track with oil only",
+              "Smoother wheels and track",
+              "Rougher wheels"
+            ],
+            "correctIndex": 2,
+            "explanation": "Smoother surfaces produce less friction, so the cart keeps more of its motion.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrambler-u4",
+    "title": "Safe and fair testing",
+    "lesson": "Testing a cart or ride model should be safe and fair. Keep the cart speed low, use protective equipment, and change only one variable at a time. Measure the stopping time and distance, repeat each trial, and record the results with units.",
+    "cards": [
+      {
+        "id": "scrambler-u4-c1",
+        "front": "What is a safe test setup?",
+        "back": "Low speeds, protective equipment, a clear area, and a planned stop.",
+        "problems": [
+          {
+            "id": "scrambler-u4-c1-p1",
+            "prompt": "Which is a safe step in testing a moving cart?",
+            "choices": [
+              "Test at maximum speed with no barrier",
+              "Test with a passenger who is not wearing a seat belt",
+              "Test on a slippery floor with no plan",
+              "Test at low speed in a clear area"
+            ],
+            "correctIndex": 3,
+            "explanation": "Low speeds and a clear area reduce risk.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u4-c1-p2",
+            "prompt": "Why use a restraint or seat belt in a test?",
+            "choices": [
+              "It keeps a passenger or dummy safe during stops",
+              "It makes the cart faster",
+              "It removes inertia",
+              "It reduces the mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Restraints hold passengers in place during sudden stops.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u4-c1-p3",
+            "prompt": "Why stop a test if something looks unsafe?",
+            "choices": [
+              "Unsafe tests are always faster",
+              "Safety comes before collecting data",
+              "Data is never important",
+              "Tests should never stop"
+            ],
+            "correctIndex": 1,
+            "explanation": "Safety comes first, and the test can be repeated after fixing the problem.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u4-c2",
+        "front": "What should stay the same in a fair test?",
+        "back": "Mass, starting speed and surface, except for the variable under study.",
+        "problems": [
+          {
+            "id": "scrambler-u4-c2-p1",
+            "prompt": "In a test of stopping time, what should stay the same?",
+            "choices": [
+              "Nothing",
+              "The number of trials",
+              "The cart’s mass and starting speed",
+              "Only the cart’s color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Keeping mass and speed the same ensures the stop time is compared fairly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u4-c2-p2",
+            "prompt": "Which variable would you change in a fair test of cushion effect?",
+            "choices": [
+              "The starting speed",
+              "The mass",
+              "The surface",
+              "The cushion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Only the cushion changes, so any difference comes from it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u4-c2-p3",
+            "prompt": "Why use the same starting point and release each time?",
+            "choices": [
+              "To keep the starting speed the same",
+              "To make the cart heavier",
+              "To change the surface",
+              "To remove the stop"
+            ],
+            "correctIndex": 0,
+            "explanation": "A consistent release keeps the starting speed constant between trials.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u4-c3",
+        "front": "How do you report a stopping test?",
+        "back": "Report the stopping time, the force estimate, the average of repeated trials, and the uncertainty.",
+        "problems": [
+          {
+            "id": "scrambler-u4-c3-p1",
+            "prompt": "Three stopping times are 0.8 s, 1.0 s and 0.9 s. What is the average?",
+            "choices": [
+              "2.7 s",
+              "0.9 s",
+              "0.8 s",
+              "1.0 s"
+            ],
+            "correctIndex": 1,
+            "explanation": "(0.8 + 1.0 + 0.9) ÷ 3 = 0.9 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u4-c3-p2",
+            "prompt": "A cart with 4 kg mass changes momentum by 8 kg·m/s during a 0.5 s stop. What is the average force?",
+            "choices": [
+              "2 N",
+              "32 N",
+              "16 N",
+              "4 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Force = change in momentum ÷ time = 8 ÷ 0.5 = 16 N.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u4-c3-p3",
+            "prompt": "Why report uncertainty with timing results?",
+            "choices": [
+              "It makes the time longer",
+              "It changes the force",
+              "It is never needed",
+              "It shows how precise the timing is"
+            ],
+            "correctIndex": 3,
+            "explanation": "Uncertainty shows how much the measured times can vary.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "remote-sensing-u1",
+    "title": "Light and the electromagnetic spectrum",
+    "lesson": "Remote sensing collects information about objects without touching them. Sensors on satellites and aircraft measure light that is reflected or emitted by Earth’s surface. Visible light is only a small part of the electromagnetic spectrum. Infrared and other wavelengths reveal things our eyes cannot see.",
+    "cards": [
+      {
+        "id": "remote-sensing-u1-c1",
+        "front": "What is remote sensing?",
+        "back": "Collecting information about an object or area from a distance, usually with sensors on satellites or aircraft.",
+        "problems": [
+          {
+            "id": "remote-sensing-u1-c1-p1",
+            "prompt": "What is remote sensing?",
+            "choices": [
+              "Collecting information from a distance",
+              "Digging up rocks",
+              "Measuring only temperature in a lab",
+              "Flying kites"
+            ],
+            "correctIndex": 0,
+            "explanation": "Remote sensing gathers data without direct contact, often from satellites or aircraft.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u1-c1-p2",
+            "prompt": "Which tool collects remote sensing data from space?",
+            "choices": [
+              "A test tube",
+              "A satellite sensor",
+              "A hand lens",
+              "A shovel"
+            ],
+            "correctIndex": 1,
+            "explanation": "Satellite sensors record reflected and emitted energy from Earth’s surface.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u1-c1-p3",
+            "prompt": "Why is remote sensing useful for studying a large forest?",
+            "choices": [
+              "It needs people to walk every inch",
+              "It cannot measure light",
+              "It covers large areas quickly",
+              "It only works on one tree"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sensors can view many square kilometers at once, which is hard to do on foot.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u1-c2",
+        "front": "What is the electromagnetic spectrum?",
+        "back": "The full range of light and energy waves, from radio waves to gamma rays. Visible light is a small part of it.",
+        "problems": [
+          {
+            "id": "remote-sensing-u1-c2-p1",
+            "prompt": "Which part of the spectrum can our eyes see?",
+            "choices": [
+              "Radio waves",
+              "X-rays",
+              "Gamma rays",
+              "Visible light"
+            ],
+            "correctIndex": 3,
+            "explanation": "Visible light is the only part of the spectrum the human eye detects.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u1-c2-p2",
+            "prompt": "Which kind of light has longer wavelengths than red light?",
+            "choices": [
+              "Infrared",
+              "Violet",
+              "Blue",
+              "Ultraviolet"
+            ],
+            "correctIndex": 0,
+            "explanation": "Infrared has longer wavelengths than visible red light, so eyes cannot see it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u1-c2-p3",
+            "prompt": "Which kind of light has shorter wavelengths than violet light?",
+            "choices": [
+              "Microwave",
+              "Ultraviolet",
+              "Infrared",
+              "Radio"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ultraviolet light has shorter wavelengths than violet light.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u1-c3",
+        "front": "Why are some wavelengths more useful for sensing?",
+        "back": "Different materials reflect, absorb and emit different wavelengths, so each surface leaves a distinct pattern.",
+        "problems": [
+          {
+            "id": "remote-sensing-u1-c3-p1",
+            "prompt": "Why do different materials look different to a sensor?",
+            "choices": [
+              "They have no reflection",
+              "Sensors only see shapes",
+              "They reflect different wavelengths",
+              "They are all the same color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each material reflects a unique pattern of wavelengths, which sensors can measure.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u1-c3-p2",
+            "prompt": "A dark asphalt road absorbs more sunlight than a white painted roof. Which one reflects more visible light?",
+            "choices": [
+              "The asphalt road",
+              "They reflect the same",
+              "Neither reflects any light",
+              "The white roof"
+            ],
+            "correctIndex": 3,
+            "explanation": "Light-colored surfaces reflect more light, while dark surfaces absorb more.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u1-c3-p3",
+            "prompt": "What is a sensor measuring when it records reflected light?",
+            "choices": [
+              "The amount of energy reflected at each wavelength",
+              "Only the weight of a surface",
+              "Only the sound of wind",
+              "The number of trees in a forest"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sensors record how much energy comes back from a surface at each wavelength.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remote-sensing-u2",
+    "title": "Healthy plants and vegetation",
+    "lesson": "Healthy green plants absorb much of the red light they receive for photosynthesis. They strongly reflect near-infrared light. Sensors compare these signals to make a vegetation index, which shows how healthy or dense plants are. Stressed or dead plants reflect less near-infrared light.",
+    "cards": [
+      {
+        "id": "remote-sensing-u2-c1",
+        "front": "Why do healthy leaves reflect near-infrared light?",
+        "back": "Leaf structure scatters near-infrared light strongly. Healthy plant tissue reflects a lot of it, unlike bare soil or water.",
+        "problems": [
+          {
+            "id": "remote-sensing-u2-c1-p1",
+            "prompt": "What do healthy leaves do with red light?",
+            "choices": [
+              "Store it in soil",
+              "Absorb much of it",
+              "Reflect all of it",
+              "Make it infrared"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chlorophyll absorbs much red light for photosynthesis.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u2-c1-p2",
+            "prompt": "What do healthy leaves do with near-infrared light?",
+            "choices": [
+              "Turn it into sound",
+              "Block it completely",
+              "Reflect much of it",
+              "Absorb all of it"
+            ],
+            "correctIndex": 2,
+            "explanation": "Healthy leaves reflect a large share of near-infrared light, which is one reason they stand out in satellite images.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u2-c1-p3",
+            "prompt": "Which surface would likely reflect the least near-infrared light?",
+            "choices": [
+              "A dense green forest",
+              "A healthy lawn",
+              "A thick crop field",
+              "Calm, deep water"
+            ],
+            "correctIndex": 3,
+            "explanation": "Water absorbs near-infrared light strongly, so calm water reflects very little.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u2-c2",
+        "front": "What is a vegetation index?",
+        "back": "A number calculated from two wavelengths, such as red and near-infrared, that shows how much healthy plant material is present.",
+        "problems": [
+          {
+            "id": "remote-sensing-u2-c2-p1",
+            "prompt": "What is the purpose of a vegetation index?",
+            "choices": [
+              "To estimate plant health or density",
+              "To measure rainfall directly",
+              "To count birds",
+              "To measure soil hardness"
+            ],
+            "correctIndex": 0,
+            "explanation": "Vegetation indexes summarize reflected light to show plant health and density.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u2-c2-p2",
+            "prompt": "Healthy plants have high near-infrared and low red reflection. What does a high vegetation index suggest?",
+            "choices": [
+              "Snow-covered ground",
+              "Dense, healthy vegetation",
+              "Bare rock",
+              "Open water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Healthy vegetation shows high near-infrared and low red reflectance, which gives a high index.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u2-c2-p3",
+            "prompt": "A field was dry for weeks. What would you expect for its vegetation index compared with a wet field?",
+            "choices": [
+              "The same",
+              "It cannot be measured",
+              "Lower",
+              "Higher"
+            ],
+            "correctIndex": 2,
+            "explanation": "Drought stress reduces healthy leaf tissue and near-infrared reflection, lowering the index.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u2-c3",
+        "front": "How can scientists track forests over time?",
+        "back": "By comparing images from different dates. Changes in vegetation signals can show growth, disease or cutting.",
+        "problems": [
+          {
+            "id": "remote-sensing-u2-c3-p1",
+            "prompt": "Why compare satellite images from several years?",
+            "choices": [
+              "To make the images colorful",
+              "To remove clouds from the future",
+              "To find lost keys",
+              "To see how vegetation changes over time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Comparing images from different dates reveals growth, loss or damage.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u2-c3-p2",
+            "prompt": "A forest image shows a large area that has become much less reflective in near-infrared. What might have happened?",
+            "choices": [
+              "Trees were cut or damaged",
+              "The forest grew denser",
+              "Water covered the area",
+              "The area became a city"
+            ],
+            "correctIndex": 0,
+            "explanation": "Less healthy plant material means less near-infrared reflection, which can reflect cutting or damage.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u2-c3-p3",
+            "prompt": "Why might clouds make a satellite image harder to read?",
+            "choices": [
+              "Clouds remove the satellite",
+              "Clouds block or reflect the light the sensor needs",
+              "Clouds make the ground warmer",
+              "Clouds add color to the ground"
+            ],
+            "correctIndex": 1,
+            "explanation": "Clouds block the ground from view and add their own reflection, which can hide details.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remote-sensing-u3",
+    "title": "Thermal and infrared imaging",
+    "lesson": "Warm objects emit infrared radiation. Thermal sensors record this heat and create images that show temperature differences. Thermal images can reveal leaks, buildings losing heat, or areas of heat stress. Thermal images show surface temperature, not the temperature inside an object.",
+    "cards": [
+      {
+        "id": "remote-sensing-u3-c1",
+        "front": "What does a thermal sensor detect?",
+        "back": "Infrared radiation emitted by objects, which depends on their temperature.",
+        "problems": [
+          {
+            "id": "remote-sensing-u3-c1-p1",
+            "prompt": "What does a thermal sensor detect?",
+            "choices": [
+              "Magnetic fields only",
+              "Rain drops",
+              "Infrared radiation given off by objects",
+              "Sound waves"
+            ],
+            "correctIndex": 2,
+            "explanation": "Thermal sensors detect infrared energy that warm objects give off.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u3-c1-p2",
+            "prompt": "Which object would appear brightest in a thermal image?",
+            "choices": [
+              "A cold stone",
+              "An ice cube",
+              "A dry leaf at night in winter",
+              "A warm animal"
+            ],
+            "correctIndex": 3,
+            "explanation": "A warm body emits more infrared radiation, so it looks brighter to a thermal sensor.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u3-c1-p3",
+            "prompt": "What does a thermal image show?",
+            "choices": [
+              "Differences in surface temperature",
+              "The exact color of objects",
+              "Only wind speed",
+              "Only the size of trees"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thermal images map surface temperature, which appears as different brightness or color.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u3-c2",
+        "front": "Why does a thermal image show heat loss?",
+        "back": "Heat escapes through weak insulation, gaps or leaks, leaving warmer areas visible on the surface.",
+        "problems": [
+          {
+            "id": "remote-sensing-u3-c2-p1",
+            "prompt": "A house’s roof shows warm patches in a winter thermal image. What might cause this?",
+            "choices": [
+              "Snow is melting into air",
+              "Heat escaping through weak insulation",
+              "The roof is made of ice",
+              "The sun is shining on the roof only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Warm spots often reveal heat escaping through poor insulation or gaps.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u3-c2-p2",
+            "prompt": "Heat flows from warmer to cooler regions. In winter, which direction does heat flow out of a house?",
+            "choices": [
+              "It does not flow",
+              "It flows only upward into the attic",
+              "From inside to outside",
+              "From outside to inside"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heat flows from the warm inside of the house to the colder outside air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u3-c2-p3",
+            "prompt": "Why does insulation reduce heat loss?",
+            "choices": [
+              "It creates heat",
+              "It stops all sunlight",
+              "It makes the wall colder",
+              "It slows the flow of heat"
+            ],
+            "correctIndex": 3,
+            "explanation": "Insulation resists heat flow, so less thermal energy escapes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u3-c3",
+        "front": "What is a limit of thermal images?",
+        "back": "They show the temperature of the surface, not necessarily the temperature inside an object or the air around it.",
+        "problems": [
+          {
+            "id": "remote-sensing-u3-c3-p1",
+            "prompt": "A thermal image shows a warm wall. What does it show for certain?",
+            "choices": [
+              "The surface temperature of the wall",
+              "The temperature of the air inside the room",
+              "The wall’s age",
+              "The wall’s thickness"
+            ],
+            "correctIndex": 0,
+            "explanation": "A thermal image gives the surface temperature, not the temperature deeper in the wall or in the air.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u3-c3-p2",
+            "prompt": "Why might a shiny metal surface give a misleading thermal reading?",
+            "choices": [
+              "Metal makes the sensor stop",
+              "Shiny surfaces reflect infrared differently",
+              "Metal does not give off heat",
+              "Metal cannot be warm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reflective surfaces can reflect infrared from other objects, which can confuse the reading.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u3-c3-p3",
+            "prompt": "If a surface reads 20 °C in a thermal image and it is 5 °C warmer on the next image, what is the new reading?",
+            "choices": [
+              "100 °C",
+              "15 °C",
+              "25 °C",
+              "20 °C"
+            ],
+            "correctIndex": 2,
+            "explanation": "20 °C + 5 °C = 25 °C.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remote-sensing-u4",
+    "title": "Using satellite data",
+    "lesson": "Satellite data helps people make decisions about farming, water, forests and cities. Scientists check the data against ground measurements and consider clouds, shadows and sensor limits. Good use of remote sensing combines several kinds of data and states what the images can and cannot show.",
+    "cards": [
+      {
+        "id": "remote-sensing-u4-c1",
+        "front": "What is ground truth?",
+        "back": "Measurements taken on the ground to check and calibrate what satellites measure.",
+        "problems": [
+          {
+            "id": "remote-sensing-u4-c1-p1",
+            "prompt": "What is ground truth?",
+            "choices": [
+              "The top layer of soil only",
+              "A kind of satellite",
+              "A map of the ocean floor",
+              "On-site measurements used to check satellite data"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ground truth measurements confirm whether satellite data matches what is really happening.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u4-c1-p2",
+            "prompt": "Why do scientists visit a field to check satellite results?",
+            "choices": [
+              "To confirm the satellite’s readings are accurate",
+              "To change the satellite’s orbit",
+              "To make the image bigger",
+              "To remove clouds"
+            ],
+            "correctIndex": 0,
+            "explanation": "Field checks help determine how accurate the satellite interpretation is.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u4-c1-p3",
+            "prompt": "Which factor can make a satellite reading inaccurate?",
+            "choices": [
+              "Comparing with a second source",
+              "Clouds or shadows",
+              "Using a map",
+              "Measuring the same spot twice"
+            ],
+            "correctIndex": 1,
+            "explanation": "Clouds and shadows change the light reaching the sensor, which can distort the reading.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u4-c2",
+        "front": "How is remote sensing used in farming?",
+        "back": "To spot dry areas, pests and weak crops early, so farmers can water or treat just the places that need it.",
+        "problems": [
+          {
+            "id": "remote-sensing-u4-c2-p1",
+            "prompt": "How can satellite images help farmers?",
+            "choices": [
+              "They replace the need for soil",
+              "They remove all weeds",
+              "They show which fields need water or care",
+              "They make crops grow taller"
+            ],
+            "correctIndex": 2,
+            "explanation": "Vegetation maps help target water and treatment where it is needed most.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u4-c2-p2",
+            "prompt": "Why is targeted watering helpful?",
+            "choices": [
+              "It makes soil heavier",
+              "It stops photosynthesis",
+              "It blocks sunlight",
+              "It saves water and money"
+            ],
+            "correctIndex": 3,
+            "explanation": "Watering only dry areas uses less water and less energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u4-c2-p3",
+            "prompt": "A field has 4 zones. Two zones show stressed plants. What share of the field needs attention?",
+            "choices": [
+              "1/2",
+              "3/4",
+              "All of it",
+              "1/4"
+            ],
+            "correctIndex": 0,
+            "explanation": "Two of four zones is 2/4, or 1/2.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u4-c3",
+        "front": "Why combine several data sources?",
+        "back": "Each source has limits. Combining images, maps and ground data gives a more reliable picture.",
+        "problems": [
+          {
+            "id": "remote-sensing-u4-c3-p1",
+            "prompt": "Why is it helpful to combine satellite images with weather records?",
+            "choices": [
+              "Weather removes all data",
+              "Weather can explain changes in vegetation or heat",
+              "Weather makes images unnecessary",
+              "Weather changes the sensor"
+            ],
+            "correctIndex": 1,
+            "explanation": "Weather patterns like drought or rain often explain changes seen in the images.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u4-c3-p2",
+            "prompt": "What is the best way to describe a remote sensing result?",
+            "choices": [
+              "Hide the uncertainty",
+              "Use only one color",
+              "State what the data shows and its limits",
+              "Claim it is perfect"
+            ],
+            "correctIndex": 2,
+            "explanation": "Honest reporting includes what the data can and cannot show.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u4-c3-p3",
+            "prompt": "Which is an example of a remote sensing application?",
+            "choices": [
+              "Counting coins in a jar",
+              "Measuring a desk",
+              "Weighing a ball",
+              "Tracking a wildfire’s spread from space"
+            ],
+            "correctIndex": 3,
+            "explanation": "Satellites can track fire spread over large areas.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

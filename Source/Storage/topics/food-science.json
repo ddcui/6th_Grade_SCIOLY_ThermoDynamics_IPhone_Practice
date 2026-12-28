@@ -1,0 +1,618 @@
+[
+  {
+    "id": "food-science-u1",
+    "title": "Yeast and fermentation",
+    "lesson": "Yeast is a living fungus. When it has sugar, water and warmth, it ferments the sugar and releases carbon dioxide gas and alcohol. In bread, the gas bubbles are trapped in the stretchy dough, which makes it rise. Yeast works best at warm temperatures, and very hot temperatures can kill it.",
+    "cards": [
+      {
+        "id": "food-science-u1-c1",
+        "front": "Why does bread dough rise?",
+        "back": "Yeast releases carbon dioxide gas, and the gas bubbles expand in the stretchy dough.",
+        "problems": [
+          {
+            "id": "food-science-u1-c1-p1",
+            "prompt": "Why does bread dough rise when yeast is active?",
+            "choices": [
+              "Yeast releases carbon dioxide bubbles",
+              "Yeast makes the dough colder",
+              "Yeast removes the flour",
+              "Yeast turns the dough into ice"
+            ],
+            "correctIndex": 0,
+            "explanation": "Yeast ferments sugars and releases carbon dioxide, which creates bubbles that expand the dough.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u1-c1-p2",
+            "prompt": "What does gluten do in bread dough?",
+            "choices": [
+              "It makes the dough freeze",
+              "It traps gas bubbles in a stretchy network",
+              "It kills the yeast",
+              "It removes water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gluten forms a stretchy network that holds the gas bubbles so the dough rises.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u1-c1-p3",
+            "prompt": "What is yeast?",
+            "choices": [
+              "A kind of metal",
+              "A plastic",
+              "A living fungus",
+              "A type of salt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Yeast is a single-celled living fungus.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u1-c2",
+        "front": "What is fermentation?",
+        "back": "A process in which microbes such as yeast break down sugars without oxygen, producing gas and other products.",
+        "problems": [
+          {
+            "id": "food-science-u1-c2-p1",
+            "prompt": "What does yeast break down during fermentation?",
+            "choices": [
+              "Metal",
+              "Glass",
+              "Plastic",
+              "Sugars"
+            ],
+            "correctIndex": 3,
+            "explanation": "Yeast ferments sugars into carbon dioxide and alcohol.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u1-c2-p2",
+            "prompt": "Which two products does yeast fermentation make?",
+            "choices": [
+              "Carbon dioxide and alcohol",
+              "Oxygen and salt",
+              "Nitrogen and gold",
+              "Water and iron"
+            ],
+            "correctIndex": 0,
+            "explanation": "Yeast fermentation makes carbon dioxide and ethanol.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u1-c2-p3",
+            "prompt": "Why can a dough rise faster in a warm kitchen?",
+            "choices": [
+              "Warm dough has no sugar",
+              "Yeast works faster at warm temperatures",
+              "Warm kitchens have more gravity",
+              "Warm air stops yeast"
+            ],
+            "correctIndex": 1,
+            "explanation": "Yeast activity increases with warmth up to a point, so gas forms faster.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u1-c3",
+        "front": "Why can very hot water stop yeast?",
+        "back": "Very high temperatures can damage or kill yeast cells, so the dough will not rise.",
+        "problems": [
+          {
+            "id": "food-science-u1-c3-p1",
+            "prompt": "What happens to yeast in very hot water?",
+            "choices": [
+              "It turns into sugar",
+              "It makes ice",
+              "It can be killed",
+              "It grows bigger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Very high heat can kill yeast cells, which stops fermentation.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u1-c3-p2",
+            "prompt": "Yeast works best around warm room temperature. Which is the best choice for an active dough?",
+            "choices": [
+              "Frozen",
+              "Boiling",
+              "Dry ice",
+              "Warm, not scalding"
+            ],
+            "correctIndex": 3,
+            "explanation": "Warm temperatures help yeast work without damaging it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u1-c3-p3",
+            "prompt": "A dough doubles in size in 60 minutes at a warm temperature and in 120 minutes when cold. How many times faster is the warm dough?",
+            "choices": [
+              "Twice as fast",
+              "Half as fast",
+              "The same",
+              "Four times as fast"
+            ],
+            "correctIndex": 0,
+            "explanation": "120 minutes ÷ 60 minutes = 2, so the warm dough rises twice as fast.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food-science-u2",
+    "title": "Sugars, starch and energy",
+    "lesson": "Starch is a long chain of sugar units. Enzymes break starch into simpler sugars such as glucose. Yeast and other microbes use simple sugars for energy. Food scientists study how sugars and starches change during cooking, baking and storage.",
+    "cards": [
+      {
+        "id": "food-science-u2-c1",
+        "front": "What is starch?",
+        "back": "A long chain of glucose units that stores energy in plants.",
+        "problems": [
+          {
+            "id": "food-science-u2-c1-p1",
+            "prompt": "What is starch made of?",
+            "choices": [
+              "Only fat",
+              "Chains of glucose units",
+              "Only water",
+              "Only protein"
+            ],
+            "correctIndex": 1,
+            "explanation": "Starch is a polymer of many glucose units joined together.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u2-c1-p2",
+            "prompt": "Where do plants store starch?",
+            "choices": [
+              "Only in flowers",
+              "Only in water",
+              "In seeds, roots and tubers",
+              "Only in leaves"
+            ],
+            "correctIndex": 2,
+            "explanation": "Plants store starch in seeds, roots and tubers such as potatoes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u2-c1-p3",
+            "prompt": "Which food is rich in starch?",
+            "choices": [
+              "Butter",
+              "Oil",
+              "Egg white only",
+              "Potato"
+            ],
+            "correctIndex": 3,
+            "explanation": "Potatoes are rich in starch.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u2-c2",
+        "front": "What is glucose?",
+        "back": "A simple sugar used by cells for energy. Glucose is a monomer that forms starch.",
+        "problems": [
+          {
+            "id": "food-science-u2-c2-p1",
+            "prompt": "Glucose is what kind of molecule?",
+            "choices": [
+              "A simple sugar",
+              "A metal",
+              "A gas",
+              "A mineral"
+            ],
+            "correctIndex": 0,
+            "explanation": "Glucose is a simple sugar and a key energy source for cells.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u2-c2-p2",
+            "prompt": "Cells use glucose mainly for what?",
+            "choices": [
+              "Storing light",
+              "Energy",
+              "Building metal",
+              "Making salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cells break down glucose to release energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u2-c2-p3",
+            "prompt": "If a starch chain has 300 glucose units, how many glucose units would be in 4 identical chains?",
+            "choices": [
+              "75",
+              "300",
+              "1,200",
+              "304"
+            ],
+            "correctIndex": 2,
+            "explanation": "4 × 300 = 1,200 glucose units.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u2-c3",
+        "front": "Why does cooking change starch?",
+        "back": "Heat and water make starch swell and thicken, which is why sauces and bread become firmer.",
+        "problems": [
+          {
+            "id": "food-science-u2-c3-p1",
+            "prompt": "What happens to starch when it is heated in water?",
+            "choices": [
+              "It turns into metal",
+              "It freezes solid",
+              "It disappears",
+              "It swells and thickens"
+            ],
+            "correctIndex": 3,
+            "explanation": "Heating starch in water causes it to swell, which thickens sauces.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u2-c3-p2",
+            "prompt": "Why does a sauce get thicker when you add cornstarch and heat it?",
+            "choices": [
+              "Starch swells and traps water",
+              "Starch removes water",
+              "Starch makes the sauce colder",
+              "Starch makes the sauce lighter"
+            ],
+            "correctIndex": 0,
+            "explanation": "The starch swells and holds water, which increases thickness.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u2-c3-p3",
+            "prompt": "Which ingredient is most likely to thicken a soup?",
+            "choices": [
+              "Glass",
+              "Starch",
+              "Pure water",
+              "Air"
+            ],
+            "correctIndex": 1,
+            "explanation": "Starch is a common thickening ingredient.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food-science-u3",
+    "title": "Preservation and microbes",
+    "lesson": "Microbes can spoil food, but preservation methods slow them down. Cooling slows microbe growth, drying removes water they need, and sugar or salt draw out water. Heating kills many microbes. Food scientists test preservation methods to choose the safest and most effective one.",
+    "cards": [
+      {
+        "id": "food-science-u3-c1",
+        "front": "Why does refrigeration keep food fresh?",
+        "back": "Cold temperatures slow the growth of microbes, but do not always kill them.",
+        "problems": [
+          {
+            "id": "food-science-u3-c1-p1",
+            "prompt": "What does refrigeration mainly do to microbes?",
+            "choices": [
+              "Makes them grow faster",
+              "Removes all oxygen",
+              "Slows their growth",
+              "Turns them into food"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cold slows microbial growth, which extends the time food stays safe.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u3-c1-p2",
+            "prompt": "Why do freezing and refrigeration not always make food safe forever?",
+            "choices": [
+              "Cold makes food grow more microbes",
+              "Cold removes the food",
+              "Cold makes microbes stronger",
+              "Some microbes survive and can grow again when warm"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cold stops growth but does not always kill microbes, so food can spoil once warmed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u3-c1-p3",
+            "prompt": "Milk spoils faster on a warm counter than in a cold fridge. What is the main reason?",
+            "choices": [
+              "Microbes grow faster when warm",
+              "Milk dissolves more easily when warm",
+              "Milk turns into air",
+              "Milk freezes on the counter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warm temperatures speed up microbial growth.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u3-c2",
+        "front": "How does drying preserve food?",
+        "back": "Removing water prevents microbes from growing, because they need water to survive.",
+        "problems": [
+          {
+            "id": "food-science-u3-c2-p1",
+            "prompt": "Why does drying help keep food from spoiling?",
+            "choices": [
+              "Dry food is always colder",
+              "Microbes need water to grow",
+              "Microbes need light to die",
+              "Dry food has more sugar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Removing water deprives microbes of what they need to grow.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u3-c2-p2",
+            "prompt": "A 200 g fruit loses 150 g of water when dried. What is the mass of the dried fruit?",
+            "choices": [
+              "150 g",
+              "200 g",
+              "50 g",
+              "350 g"
+            ],
+            "correctIndex": 2,
+            "explanation": "200 g − 150 g = 50 g.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u3-c2-p3",
+            "prompt": "Salt and sugar preserve food partly by what process?",
+            "choices": [
+              "Adding oxygen",
+              "Heating the food",
+              "Freezing the food",
+              "Drawing water out of microbes and food"
+            ],
+            "correctIndex": 3,
+            "explanation": "High salt or sugar concentrations pull water out of microbes, which slows their growth.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u3-c3",
+        "front": "How does heating preserve food?",
+        "back": "Heat kills many microbes. Canning uses heat to destroy harmful microbes and seal food from new ones.",
+        "problems": [
+          {
+            "id": "food-science-u3-c3-p1",
+            "prompt": "What does heating food during canning do?",
+            "choices": [
+              "Kills many harmful microbes",
+              "Adds more microbes",
+              "Removes all nutrients",
+              "Makes food freeze"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat destroys many microbes that could spoil or endanger food.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u3-c3-p2",
+            "prompt": "Why are sealed cans useful after heating?",
+            "choices": [
+              "They remove water",
+              "They keep new microbes from entering",
+              "They add sugar",
+              "They keep food warm forever"
+            ],
+            "correctIndex": 1,
+            "explanation": "An airtight seal blocks microbes from getting back in.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u3-c3-p3",
+            "prompt": "A food is heated to kill 99% of microbes. If 10,000 microbes were present, how many remain?",
+            "choices": [
+              "1,000",
+              "10",
+              "100",
+              "9,900"
+            ],
+            "correctIndex": 2,
+            "explanation": "1% of 10,000 = 100 microbes remain.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food-science-u4",
+    "title": "Testing food with care",
+    "lesson": "Food scientists test flavor, texture, safety and shelf life. A good test uses a fair comparison, a large enough group of samples and clear rules for scoring. Taste tests should keep conditions equal, and participants should not see which sample is which. Clear records help scientists trust the results.",
+    "cards": [
+      {
+        "id": "food-science-u4-c1",
+        "front": "What is a blind taste test?",
+        "back": "A test where tasters do not know which sample they are tasting, which reduces bias.",
+        "problems": [
+          {
+            "id": "food-science-u4-c1-p1",
+            "prompt": "Why use a blind taste test?",
+            "choices": [
+              "To make tasters guess randomly",
+              "To hide the ingredients from scientists",
+              "To remove all flavors",
+              "To reduce bias from knowing the brand"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hiding labels keeps expectations from changing how people rate taste.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u4-c1-p2",
+            "prompt": "What should stay the same for each sample in a taste test?",
+            "choices": [
+              "Temperature and serving size",
+              "Color only",
+              "Price",
+              "The name on the box"
+            ],
+            "correctIndex": 0,
+            "explanation": "Equal temperature and serving size make the samples fair to compare.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u4-c1-p3",
+            "prompt": "Why is a larger number of tasters helpful?",
+            "choices": [
+              "It removes the need for scoring",
+              "Results are less affected by one person’s preference",
+              "It makes the food taste better",
+              "It makes the test shorter"
+            ],
+            "correctIndex": 1,
+            "explanation": "A larger group gives a more reliable average.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u4-c2",
+        "front": "How do you score a taste test?",
+        "back": "Use a consistent scale, such as 1 to 5, and record the scores for each taster and sample.",
+        "problems": [
+          {
+            "id": "food-science-u4-c2-p1",
+            "prompt": "Five tasters rate a sample with scores 4, 5, 3, 4 and 4. What is the average score?",
+            "choices": [
+              "5",
+              "4.5",
+              "4",
+              "3"
+            ],
+            "correctIndex": 2,
+            "explanation": "The total is 20, and 20 ÷ 5 = 4.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u4-c2-p2",
+            "prompt": "Why use the same scale for every sample?",
+            "choices": [
+              "So the samples look the same",
+              "So the scores are larger",
+              "So tasters don’t need to think",
+              "So the scores can be compared fairly"
+            ],
+            "correctIndex": 3,
+            "explanation": "A consistent scale lets you compare samples directly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u4-c2-p3",
+            "prompt": "Sample A averages 4.2 and sample B averages 4.0. Is that difference large enough to be sure?",
+            "choices": [
+              "Not without more testing",
+              "Yes, always",
+              "Yes, because A is bigger",
+              "Only if they are both 5"
+            ],
+            "correctIndex": 0,
+            "explanation": "A small difference may come from chance, so more trials are needed before claiming a real difference.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u4-c3",
+        "front": "What makes a food safety test trustworthy?",
+        "back": "Clean technique, controls, repeated trials and records of temperature and time.",
+        "problems": [
+          {
+            "id": "food-science-u4-c3-p1",
+            "prompt": "Why include a control sample in a food safety test?",
+            "choices": [
+              "To remove the need for records",
+              "To show what normal results look like",
+              "To make the test faster",
+              "To change the flavor"
+            ],
+            "correctIndex": 1,
+            "explanation": "A control gives a baseline for comparison.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u4-c3-p2",
+            "prompt": "Why record the temperature during a food test?",
+            "choices": [
+              "It makes the sample heavier",
+              "It changes the flavor name",
+              "Temperature changes microbial growth and food quality",
+              "Temperature has no effect"
+            ],
+            "correctIndex": 2,
+            "explanation": "Temperature strongly affects growth and quality, so it must be recorded.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u4-c3-p3",
+            "prompt": "A test is run in triplicate and the results are 80, 82 and 81 colonies. What is the average?",
+            "choices": [
+              "80",
+              "82",
+              "243",
+              "81"
+            ],
+            "correctIndex": 3,
+            "explanation": "(80 + 82 + 81) ÷ 3 = 81.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

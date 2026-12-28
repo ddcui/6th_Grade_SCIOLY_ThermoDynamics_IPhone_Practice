@@ -1,0 +1,618 @@
+[
+  {
+    "id": "dynamic-planet-u1",
+    "title": "Inside Earth",
+    "lesson": "Earth has layers: a thin crust, a thick mantle, and a core of metal. The crust and the top of the mantle form rigid tectonic plates that float on the softer, hot mantle below. Heat from Earth’s interior drives slow movement of the mantle, which moves the plates.",
+    "cards": [
+      {
+        "id": "dynamic-planet-u1-c1",
+        "front": "What are Earth’s main layers?",
+        "back": "Crust, mantle and core. The core has a solid inner part and a liquid outer part.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u1-c1-p1",
+            "prompt": "Which layer is Earth’s thinnest outer layer?",
+            "choices": [
+              "Crust",
+              "Mantle",
+              "Outer core",
+              "Inner core"
+            ],
+            "correctIndex": 0,
+            "explanation": "The crust is the thin, rocky outer layer on which we live.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p2",
+            "prompt": "What is the core mostly made of?",
+            "choices": [
+              "Carbon dioxide",
+              "Iron and nickel",
+              "Water",
+              "Sand"
+            ],
+            "correctIndex": 1,
+            "explanation": "Earth’s core is mostly iron and nickel.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p3",
+            "prompt": "Which layer lies between the crust and the core?",
+            "choices": [
+              "Hydrosphere",
+              "Biosphere",
+              "Mantle",
+              "Atmosphere"
+            ],
+            "correctIndex": 2,
+            "explanation": "The mantle is the thick layer between the crust and the core.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u1-c2",
+        "front": "What are tectonic plates?",
+        "back": "Large, rigid pieces of Earth’s crust and upper mantle that move slowly over the softer mantle below.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u1-c2-p1",
+            "prompt": "What are tectonic plates made of?",
+            "choices": [
+              "Only ocean water",
+              "Only air",
+              "The core",
+              "Crust and upper mantle"
+            ],
+            "correctIndex": 3,
+            "explanation": "Plates include the crust and the rigid upper part of the mantle.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p2",
+            "prompt": "How fast do tectonic plates typically move?",
+            "choices": [
+              "A few centimeters per year",
+              "Several kilometers per second",
+              "Not at all",
+              "Several meters per hour"
+            ],
+            "correctIndex": 0,
+            "explanation": "Plates move about as fast as fingernails grow, a few centimeters per year.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p3",
+            "prompt": "What drives the slow movement of tectonic plates?",
+            "choices": [
+              "Moonlight",
+              "Heat moving through the mantle",
+              "Strong winds only",
+              "Ocean waves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heat from Earth’s interior causes slow convection in the mantle, which moves the plates.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u1-c3",
+        "front": "What is the difference between crust and mantle?",
+        "back": "The crust is cooler, thinner and less dense. The mantle is hotter, thicker and denser.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u1-c3-p1",
+            "prompt": "Which layer is usually denser?",
+            "choices": [
+              "Air",
+              "Ocean water",
+              "Mantle",
+              "Crust"
+            ],
+            "correctIndex": 2,
+            "explanation": "The mantle is generally denser than the crust, though both are rock.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p2",
+            "prompt": "A model shows the crust as 10 km thick and the mantle as 290 km thick. How many times thicker is the mantle?",
+            "choices": [
+              "2.9 times",
+              "290 times",
+              "10 times",
+              "29 times"
+            ],
+            "correctIndex": 3,
+            "explanation": "290 ÷ 10 = 29, so the mantle is 29 times thicker in this model.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p3",
+            "prompt": "Which statement best compares oceanic and continental crust?",
+            "choices": [
+              "Oceanic crust is denser and thinner",
+              "Oceanic crust is thicker and lighter",
+              "They are exactly the same",
+              "Continental crust is only water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Oceanic crust is thinner and denser than continental crust.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dynamic-planet-u2",
+    "title": "Plate boundaries",
+    "lesson": "Plates meet at three main types of boundaries. At divergent boundaries, plates move apart and new crust forms. At convergent boundaries, plates collide, and one may sink beneath the other. At transform boundaries, plates slide past each other, often causing earthquakes.",
+    "cards": [
+      {
+        "id": "dynamic-planet-u2-c1",
+        "front": "What happens at a divergent boundary?",
+        "back": "Plates move apart. Magma rises and cools to form new crust, such as at mid-ocean ridges.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u2-c1-p1",
+            "prompt": "Where does new ocean crust form?",
+            "choices": [
+              "In the atmosphere",
+              "At mid-ocean ridges",
+              "In deep trenches",
+              "On continental shelves only"
+            ],
+            "correctIndex": 1,
+            "explanation": "At mid-ocean ridges, plates separate and magma cools to form new crust.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p2",
+            "prompt": "What happens to magma at a divergent boundary?",
+            "choices": [
+              "It turns into water",
+              "It stays hot forever",
+              "It rises and cools into new rock",
+              "It disappears in the air"
+            ],
+            "correctIndex": 2,
+            "explanation": "Magma rises into the gap, cools and becomes new crust.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p3",
+            "prompt": "Which feature is most typical of a divergent boundary on the ocean floor?",
+            "choices": [
+              "A deep trench",
+              "A flat sandy beach",
+              "A glacier",
+              "A rift valley with volcanic ridges"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rift valleys and ridges form where plates pull apart.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u2-c2",
+        "front": "What happens at a convergent boundary?",
+        "back": "Plates collide. Where an oceanic plate meets another plate, it may sink into the mantle in a subduction zone.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u2-c2-p1",
+            "prompt": "What is a subduction zone?",
+            "choices": [
+              "Where one plate sinks beneath another",
+              "Where plates slide past",
+              "Where plates pull apart",
+              "Where the mantle is cold"
+            ],
+            "correctIndex": 0,
+            "explanation": "At subduction zones, one plate is forced down into the mantle beneath another.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p2",
+            "prompt": "Which feature forms at many subduction zones?",
+            "choices": [
+              "Flat deserts",
+              "Deep ocean trenches",
+              "Mid-ocean ridges",
+              "Rift valleys only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Deep trenches form where the descending plate bends downward.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p3",
+            "prompt": "Two continental plates collide and push up rock. What type of landform is most likely?",
+            "choices": [
+              "Ocean trench",
+              "Lava lake",
+              "Mountain range",
+              "Mid-ocean ridge"
+            ],
+            "correctIndex": 2,
+            "explanation": "Collisions between continental plates crumple and lift the crust into mountains.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u2-c3",
+        "front": "What happens at a transform boundary?",
+        "back": "Plates slide horizontally past each other. Friction can lock them until stress is released in an earthquake.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u2-c3-p1",
+            "prompt": "What happens at a transform boundary?",
+            "choices": [
+              "Plates pull apart",
+              "Plates collide and fold",
+              "Plates stop moving forever",
+              "Plates slide past each other"
+            ],
+            "correctIndex": 3,
+            "explanation": "Transform boundaries are where plates grind horizontally past each other.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p2",
+            "prompt": "Which well-known fault is a transform boundary?",
+            "choices": [
+              "San Andreas Fault",
+              "Mid-Atlantic Ridge",
+              "Mariana Trench",
+              "Himalayas"
+            ],
+            "correctIndex": 0,
+            "explanation": "The San Andreas Fault in California is a transform boundary.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p3",
+            "prompt": "Why do earthquakes often happen along transform boundaries?",
+            "choices": [
+              "Air pressure keeps them still",
+              "Friction locks the plates, then they suddenly slip",
+              "The plates are always melting",
+              "Water pushes them apart"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stress builds while the plates are stuck and releases suddenly as an earthquake when they slip.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dynamic-planet-u3",
+    "title": "Earthquakes and volcanoes",
+    "lesson": "Earthquakes happen when rock breaks and releases energy as seismic waves. Most earthquakes occur at plate boundaries. Volcanoes form where magma reaches the surface, often at plate boundaries and above hot spots in the mantle. Scientists use seismometers to record earthquakes and track changes.",
+    "cards": [
+      {
+        "id": "dynamic-planet-u3-c1",
+        "front": "What causes most earthquakes?",
+        "back": "Sudden movement along faults where rock breaks and releases stored stress, mostly at plate boundaries.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u3-c1-p1",
+            "prompt": "What causes most earthquakes?",
+            "choices": [
+              "Wind speed",
+              "Ocean tides only",
+              "Sudden movement along faults",
+              "Cloud movement"
+            ],
+            "correctIndex": 2,
+            "explanation": "Earthquakes happen when rocks suddenly slip along faults.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p2",
+            "prompt": "Where do most earthquakes happen?",
+            "choices": [
+              "In the middle of large deserts only",
+              "Only on the Moon",
+              "Only in the ocean’s center",
+              "At plate boundaries"
+            ],
+            "correctIndex": 3,
+            "explanation": "Most of Earth’s earthquakes occur along plate boundaries.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p3",
+            "prompt": "What instrument records earthquake waves?",
+            "choices": [
+              "Seismometer",
+              "Barometer",
+              "Thermometer",
+              "Hygrometer"
+            ],
+            "correctIndex": 0,
+            "explanation": "A seismometer detects and records the ground motion from seismic waves.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u3-c2",
+        "front": "Where do volcanoes form?",
+        "back": "Where magma reaches the surface, often at plate boundaries and over hot spots.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u3-c2-p1",
+            "prompt": "What is magma?",
+            "choices": [
+              "Dry sand",
+              "Molten rock below the surface",
+              "Cold water",
+              "Air trapped in rock"
+            ],
+            "correctIndex": 1,
+            "explanation": "Magma is molten rock. When it erupts onto the surface it is called lava.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p2",
+            "prompt": "What is a hot spot?",
+            "choices": [
+              "A type of earthquake",
+              "A kind of glacier",
+              "A region of hot mantle that feeds volcanoes",
+              "A cold lake"
+            ],
+            "correctIndex": 2,
+            "explanation": "A hot spot is a plume of hot mantle that can form volcanoes even far from plate edges.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p3",
+            "prompt": "Which location is a common place for volcanoes?",
+            "choices": [
+              "The middle of a flat, stable continent far from boundaries",
+              "The surface of a frozen lake",
+              "Inside the atmosphere",
+              "Subduction zones"
+            ],
+            "correctIndex": 3,
+            "explanation": "Subduction zones release water and melt rock, which often forms chains of volcanoes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u3-c3",
+        "front": "How do seismic waves differ?",
+        "back": "P-waves are fast compression waves that travel through solids and liquids. S-waves are slower shear waves that travel only through solids.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u3-c3-p1",
+            "prompt": "Which seismic wave is faster?",
+            "choices": [
+              "P-wave",
+              "S-wave",
+              "They are equal",
+              "Neither moves"
+            ],
+            "correctIndex": 0,
+            "explanation": "P-waves are the fastest seismic waves.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p2",
+            "prompt": "Which seismic waves cannot travel through liquid?",
+            "choices": [
+              "Light waves",
+              "S-waves",
+              "P-waves",
+              "Sound waves only"
+            ],
+            "correctIndex": 1,
+            "explanation": "S-waves cannot pass through liquids, which helped scientists find Earth’s liquid outer core.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p3",
+            "prompt": "Seismic waves travel 60 km in 10 seconds. What is their speed?",
+            "choices": [
+              "0.6 km/s",
+              "60 km/s",
+              "6 km/s",
+              "600 km/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Speed = distance ÷ time = 60 km ÷ 10 s = 6 km/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dynamic-planet-u4",
+    "title": "Rock cycle",
+    "lesson": "Rocks change over time in the rock cycle. Magma cools to form igneous rock. Weathering and erosion break rocks into sediment, which is pressed and cemented into sedimentary rock. Heat and pressure change rocks into metamorphic rock. Melting can start the cycle again.",
+    "cards": [
+      {
+        "id": "dynamic-planet-u4-c1",
+        "front": "How does igneous rock form?",
+        "back": "When magma or lava cools and hardens into solid rock.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u4-c1-p1",
+            "prompt": "How does igneous rock form?",
+            "choices": [
+              "Sediment is pressed together",
+              "Heat and pressure change rock",
+              "Water evaporates from sand",
+              "Magma or lava cools and hardens"
+            ],
+            "correctIndex": 3,
+            "explanation": "Igneous rock forms from cooled magma or lava.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p2",
+            "prompt": "Which rock forms if lava cools quickly at the surface?",
+            "choices": [
+              "Fine-grained igneous rock",
+              "Large crystals only",
+              "Sedimentary sand",
+              "Metamorphic marble"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fast cooling leaves small crystals, while slow cooling underground makes larger crystals.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p3",
+            "prompt": "Why do rocks cooled deep underground often have large crystals?",
+            "choices": [
+              "They are made of ice",
+              "They cool slowly, so crystals grow large",
+              "They cool instantly",
+              "They have no minerals"
+            ],
+            "correctIndex": 1,
+            "explanation": "Slow cooling gives crystals time to grow larger.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u4-c2",
+        "front": "How does sedimentary rock form?",
+        "back": "Weathered sediment is carried, deposited in layers, and compacted and cemented into rock.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u4-c2-p1",
+            "prompt": "What process turns loose sediment into sedimentary rock?",
+            "choices": [
+              "Freezing into ice",
+              "Evaporation only",
+              "Compaction and cementation",
+              "Melting"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pressure compacts sediment, and minerals cement the grains together.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p2",
+            "prompt": "Which type of rock often contains fossils?",
+            "choices": [
+              "Igneous",
+              "Metamorphic only",
+              "None of them",
+              "Sedimentary"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fossils are commonly preserved in sedimentary layers.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p3",
+            "prompt": "Which is most likely the oldest layer in a stack of undisturbed sedimentary rock?",
+            "choices": [
+              "The bottom layer",
+              "The top layer",
+              "The middle layer",
+              "The layer with the most water"
+            ],
+            "correctIndex": 0,
+            "explanation": "In undisturbed layers, the bottom layer is deposited first and is oldest.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u4-c3",
+        "front": "How does metamorphic rock form?",
+        "back": "Existing rock changes into a new rock through heat and pressure without melting completely.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u4-c3-p1",
+            "prompt": "What is metamorphic rock?",
+            "choices": [
+              "Rock that never existed",
+              "Rock changed by heat and pressure",
+              "Rock that is still molten",
+              "Rock made of ice"
+            ],
+            "correctIndex": 1,
+            "explanation": "Metamorphic rock forms when existing rock is transformed by heat and pressure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p2",
+            "prompt": "Limestone changes into marble under heat and pressure. What type of rock is marble?",
+            "choices": [
+              "Sedimentary",
+              "Magma",
+              "Metamorphic",
+              "Igneous"
+            ],
+            "correctIndex": 2,
+            "explanation": "Marble is the metamorphic form of limestone.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p3",
+            "prompt": "Which step in the rock cycle can restart the cycle by melting rock?",
+            "choices": [
+              "Weathering into sand",
+              "Cementation",
+              "Compaction",
+              "Melting into magma"
+            ],
+            "correctIndex": 3,
+            "explanation": "When rock melts into magma, it can cool again to form new igneous rock.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]

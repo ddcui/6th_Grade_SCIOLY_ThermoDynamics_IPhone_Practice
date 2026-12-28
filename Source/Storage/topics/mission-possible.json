@@ -1,0 +1,618 @@
+[
+  {
+    "id": "mission-possible-u1",
+    "title": "Simple machines",
+    "lesson": "Simple machines make work easier by changing the size or direction of a force. Levers, pulleys, wheels and axles, and inclined planes are common examples. Mechanical advantage tells how many times a machine multiplies the input force. Machines do not reduce the total work, but they can make a task easier.",
+    "cards": [
+      {
+        "id": "mission-possible-u1-c1",
+        "front": "What is a lever?",
+        "back": "A rigid bar that turns about a fulcrum, or pivot. Levers change the size or direction of a force.",
+        "problems": [
+          {
+            "id": "mission-possible-u1-c1-p1",
+            "prompt": "What is the fixed point a lever turns around called?",
+            "choices": [
+              "Fulcrum",
+              "Axle",
+              "Pulley",
+              "Load"
+            ],
+            "correctIndex": 0,
+            "explanation": "The fulcrum is the pivot point of a lever.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u1-c1-p2",
+            "prompt": "A lever’s effort arm is 2 m and its load arm is 0.5 m. What is the ideal mechanical advantage?",
+            "choices": [
+              "1.5",
+              "4",
+              "0.25",
+              "2.5"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mechanical advantage = effort arm ÷ load arm = 2 ÷ 0.5 = 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u1-c1-p3",
+            "prompt": "Moving the fulcrum closer to the load does what for the effort needed?",
+            "choices": [
+              "It removes the effort",
+              "It has no effect",
+              "It makes the effort needed larger",
+              "It makes the effort needed smaller"
+            ],
+            "correctIndex": 2,
+            "explanation": "A shorter load arm reduces mechanical advantage, so more effort is needed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u1-c2",
+        "front": "What is a pulley?",
+        "back": "A wheel with a rope or cable that changes the direction of a force, and sometimes reduces the effort.",
+        "problems": [
+          {
+            "id": "mission-possible-u1-c2-p1",
+            "prompt": "What does a single fixed pulley do?",
+            "choices": [
+              "Doubles the force",
+              "Removes friction",
+              "Makes the load lighter",
+              "Changes the direction of the force"
+            ],
+            "correctIndex": 3,
+            "explanation": "A fixed pulley changes the direction of a pulling force but does not multiply it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u1-c2-p2",
+            "prompt": "Two movable pulley sections support a load. Roughly what effort fraction of the load is needed?",
+            "choices": [
+              "1/2",
+              "1",
+              "2",
+              "1/4"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each rope section shares the load, so with two supporting sections the effort is about half the load.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u1-c2-p3",
+            "prompt": "Pulling a rope a longer distance is the trade-off for what?",
+            "choices": [
+              "Less mass",
+              "Less effort",
+              "More work",
+              "More power"
+            ],
+            "correctIndex": 1,
+            "explanation": "A pulley that reduces effort requires pulling more rope, so the work stays about the same.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u1-c3",
+        "front": "What is an inclined plane?",
+        "back": "A sloped surface that lets you raise a load with less force over a longer distance.",
+        "problems": [
+          {
+            "id": "mission-possible-u1-c3-p1",
+            "prompt": "Why use a ramp instead of lifting straight up?",
+            "choices": [
+              "It removes the load’s weight",
+              "It makes the load lighter",
+              "It needs less force over a longer distance",
+              "It needs more force"
+            ],
+            "correctIndex": 2,
+            "explanation": "A ramp spreads the lift over a longer distance, so less force is needed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u1-c3-p2",
+            "prompt": "A ramp is 4 m long and rises 1 m. A 200 N load is pulled up the ramp. Ignoring friction, what force is needed?",
+            "choices": [
+              "200 N",
+              "800 N",
+              "4 N",
+              "50 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "Work conservation: F × 4 m = 200 N × 1 m, so F = 50 N.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u1-c3-p3",
+            "prompt": "Does a ramp reduce the total work needed?",
+            "choices": [
+              "No, it spreads the work over a longer distance",
+              "Yes, it removes all work",
+              "Yes, it doubles the work",
+              "Only on Sundays"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ignoring friction, the work is the same. The machine only changes how it is spread out.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mission-possible-u2",
+    "title": "Energy transfer and motion",
+    "lesson": "Energy can move from one object to another. A rolling ball can transfer energy to a lever, a ramp or a chain of parts. Each transfer loses some energy to friction, sound and thermal energy. A well-designed machine keeps the useful transfers as efficient as possible.",
+    "cards": [
+      {
+        "id": "mission-possible-u2-c1",
+        "front": "How does a rolling ball transfer energy?",
+        "back": "Kinetic energy from the ball moves to another part, such as a lever or a flag.",
+        "problems": [
+          {
+            "id": "mission-possible-u2-c1-p1",
+            "prompt": "What energy does a rolling ball have?",
+            "choices": [
+              "No energy",
+              "Kinetic energy",
+              "Nuclear energy",
+              "Chemical energy only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A moving ball has kinetic energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u2-c1-p2",
+            "prompt": "If a ball falls onto one end of a lever, what happens to the other end?",
+            "choices": [
+              "It disappears",
+              "It stays exactly the same forever",
+              "It lifts",
+              "It sinks into the floor"
+            ],
+            "correctIndex": 2,
+            "explanation": "When one end of a lever goes down, the other end rises around the fulcrum.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u2-c1-p3",
+            "prompt": "Which energy transfers are lost as heat or sound?",
+            "choices": [
+              "None at all",
+              "All of it, every time",
+              "Only the kinetic energy",
+              "Some of the energy in each step"
+            ],
+            "correctIndex": 3,
+            "explanation": "Real transfers lose some energy as thermal energy and sound.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u2-c2",
+        "front": "What is a chain reaction in a machine?",
+        "back": "A series of steps where each part triggers the next, such as a ball hitting a lever that releases a weight.",
+        "problems": [
+          {
+            "id": "mission-possible-u2-c2-p1",
+            "prompt": "In a chain of machines, what should happen to each step?",
+            "choices": [
+              "It should reliably trigger the next step",
+              "It should stop the whole chain",
+              "It should move randomly",
+              "It should be painted"
+            ],
+            "correctIndex": 0,
+            "explanation": "Reliable triggers keep the chain working in the same way each time.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u2-c2-p2",
+            "prompt": "Why test each step of a chain before putting it all together?",
+            "choices": [
+              "To remove all energy",
+              "To find which step fails",
+              "To make the chain heavier",
+              "To hide errors"
+            ],
+            "correctIndex": 1,
+            "explanation": "Testing each step isolates problems and makes repairs easier.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u2-c2-p3",
+            "prompt": "A chain has 5 steps and each keeps 80% of its energy. What fraction of the original energy reaches the last step? (0.8⁵)",
+            "choices": [
+              "About 40%",
+              "100%",
+              "About 33%",
+              "80%"
+            ],
+            "correctIndex": 2,
+            "explanation": "0.8⁵ = 0.328, so about 33% of the energy remains.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u2-c3",
+        "front": "What affects how far a ball rolls?",
+        "back": "Its starting energy, friction, the surface and the slope.",
+        "problems": [
+          {
+            "id": "mission-possible-u2-c3-p1",
+            "prompt": "Which change would make a ball roll farther on a flat surface?",
+            "choices": [
+              "More friction",
+              "A rougher surface",
+              "A sticky surface",
+              "Less friction"
+            ],
+            "correctIndex": 3,
+            "explanation": "Less friction means less energy is lost, so the ball keeps moving farther.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u2-c3-p2",
+            "prompt": "A ball rolls 3 m on one surface and 6 m on a smoother one. How many times farther does it roll on the smoother surface?",
+            "choices": [
+              "2 times",
+              "3 times",
+              "0.5 times",
+              "The same"
+            ],
+            "correctIndex": 0,
+            "explanation": "6 m ÷ 3 m = 2 times.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u2-c3-p3",
+            "prompt": "Why might a ball stop even on a flat track?",
+            "choices": [
+              "Flat tracks have no friction",
+              "Friction removes kinetic energy",
+              "Gravity turns off",
+              "Balls stop on their own"
+            ],
+            "correctIndex": 1,
+            "explanation": "Friction converts kinetic energy into thermal energy, which slows the ball.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mission-possible-u3",
+    "title": "Forces and balance",
+    "lesson": "Forces can balance or unbalance. When forces on an object are balanced, it stays still or moves at a steady speed. When unbalanced, the object speeds up, slows down or changes direction. Levers balance forces around a fulcrum, using torque.",
+    "cards": [
+      {
+        "id": "mission-possible-u3-c1",
+        "front": "What is a balanced force?",
+        "back": "Forces that cancel each other, so the net force is zero.",
+        "problems": [
+          {
+            "id": "mission-possible-u3-c1-p1",
+            "prompt": "Two forces of 5 N act in opposite directions on an object. What is the net force?",
+            "choices": [
+              "5 N",
+              "25 N",
+              "0 N",
+              "10 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "The forces cancel: 5 N − 5 N = 0 N.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u3-c1-p2",
+            "prompt": "An object with balanced forces is moving at 2 m/s. What happens next?",
+            "choices": [
+              "It speeds up",
+              "It stops instantly",
+              "It turns upward",
+              "It keeps moving at 2 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Balanced forces produce no change in motion.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u3-c1-p3",
+            "prompt": "Which force opposes a sliding object?",
+            "choices": [
+              "Friction",
+              "Gravity only",
+              "Magnetism only",
+              "Lift only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Friction acts opposite to the motion between surfaces.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u3-c2",
+        "front": "What is torque balance on a lever?",
+        "back": "A lever balances when the turning effect on one side equals the turning effect on the other.",
+        "problems": [
+          {
+            "id": "mission-possible-u3-c2-p1",
+            "prompt": "A 6 N force acts 0.5 m from a fulcrum. What torque does it produce?",
+            "choices": [
+              "6.5 N·m",
+              "3 N·m",
+              "12 N·m",
+              "0.08 N·m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Torque = 6 N × 0.5 m = 3 N·m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u3-c2-p2",
+            "prompt": "A lever balances when a 4 N load is 0.5 m from the fulcrum. How far from the fulcrum should a 2 N force act to balance it?",
+            "choices": [
+              "2 m",
+              "0.5 m",
+              "1 m",
+              "0.25 m"
+            ],
+            "correctIndex": 2,
+            "explanation": "4 N × 0.5 m = 2 N × d, so d = 1 m.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u3-c2-p3",
+            "prompt": "Which change would make a lever tip toward the load side?",
+            "choices": [
+              "Adding weight closer to the fulcrum on the other side",
+              "Removing all weight",
+              "Making the lever shorter only",
+              "Adding weight farther from the fulcrum on the load side"
+            ],
+            "correctIndex": 3,
+            "explanation": "Extra turning effect on the load side tips the lever that way.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u3-c3",
+        "front": "What happens when forces are unbalanced?",
+        "back": "The object accelerates in the direction of the larger net force.",
+        "problems": [
+          {
+            "id": "mission-possible-u3-c3-p1",
+            "prompt": "A 9 N push meets a 3 N friction force in the opposite direction. What is the net force?",
+            "choices": [
+              "6 N in the push direction",
+              "12 N",
+              "3 N opposite",
+              "0 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "9 N − 3 N = 6 N in the direction of the push.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u3-c3-p2",
+            "prompt": "A 6 N net force acts on a 3 kg object. What is its acceleration?",
+            "choices": [
+              "9 m/s²",
+              "2 m/s²",
+              "18 m/s²",
+              "0.5 m/s²"
+            ],
+            "correctIndex": 1,
+            "explanation": "a = F ÷ m = 6 N ÷ 3 kg = 2 m/s².",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u3-c3-p3",
+            "prompt": "Why does a larger mass accelerate more slowly for the same force?",
+            "choices": [
+              "Mass makes friction zero",
+              "Mass changes gravity",
+              "Acceleration is force divided by mass",
+              "Mass cancels force"
+            ],
+            "correctIndex": 2,
+            "explanation": "For the same net force, acceleration decreases as mass increases.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mission-possible-u4",
+    "title": "Planning a multi-step machine",
+    "lesson": "A multi-step machine needs a plan. Designers list each step, estimate energy and forces, test each part, and then connect them. Each step should have a clear start, a reliable trigger and a clear end. Recording results helps you troubleshoot.",
+    "cards": [
+      {
+        "id": "mission-possible-u4-c1",
+        "front": "Why plan each step first?",
+        "back": "A plan shows which steps depend on each other and where problems may occur.",
+        "problems": [
+          {
+            "id": "mission-possible-u4-c1-p1",
+            "prompt": "What is the first thing to do when planning a machine?",
+            "choices": [
+              "Build the whole thing at once",
+              "Paint it",
+              "Test the last step only",
+              "List each step and what triggers it"
+            ],
+            "correctIndex": 3,
+            "explanation": "Listing each step clarifies the design and the dependencies.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u4-c1-p2",
+            "prompt": "Why estimate forces before building?",
+            "choices": [
+              "To choose parts that can do the job",
+              "To make the machine heavier",
+              "To avoid testing",
+              "To change the rules"
+            ],
+            "correctIndex": 0,
+            "explanation": "Estimates help select parts strong and reliable enough for each step.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u4-c1-p3",
+            "prompt": "Which information should a plan include for each step?",
+            "choices": [
+              "Nothing",
+              "Input, output and trigger",
+              "Only the color",
+              "Only the team name"
+            ],
+            "correctIndex": 1,
+            "explanation": "Knowing input, output and trigger makes each step testable.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u4-c2",
+        "front": "How do you troubleshoot a chain?",
+        "back": "Test each step separately, find the one that fails, fix it and retest the whole chain.",
+        "problems": [
+          {
+            "id": "mission-possible-u4-c2-p1",
+            "prompt": "A chain fails at step 3 of 5. What should you test first?",
+            "choices": [
+              "The room lights",
+              "The team name",
+              "Step 3",
+              "Step 5 only"
+            ],
+            "correctIndex": 2,
+            "explanation": "The failure point is the first place to look.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u4-c2-p2",
+            "prompt": "After fixing step 3, what is the best next action?",
+            "choices": [
+              "Stop testing",
+              "Remove step 2",
+              "Add more weight",
+              "Retest the whole chain"
+            ],
+            "correctIndex": 3,
+            "explanation": "Retesting the whole chain confirms that the fix works within the system.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u4-c2-p3",
+            "prompt": "A chain succeeds 7 out of 10 times. What is the success rate?",
+            "choices": [
+              "70%",
+              "7%",
+              "30%",
+              "10%"
+            ],
+            "correctIndex": 0,
+            "explanation": "7 ÷ 10 = 0.70, which is 70%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u4-c3",
+        "front": "What makes a good final report?",
+        "back": "A clear description of the steps, the tests with units, the reliability, and the improvements made.",
+        "problems": [
+          {
+            "id": "mission-possible-u4-c3-p1",
+            "prompt": "What should the final report include about reliability?",
+            "choices": [
+              "Only the team photo",
+              "Success rate across repeated trials",
+              "Only one lucky success",
+              "Nothing about tests"
+            ],
+            "correctIndex": 1,
+            "explanation": "Repeated trials show how dependable the machine is.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u4-c3-p2",
+            "prompt": "Why describe improvements made after testing?",
+            "choices": [
+              "They hide the failures",
+              "They are unnecessary",
+              "They show how the design evolved based on evidence",
+              "They make the report longer only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Describing improvements shows how testing informed the design.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u4-c3-p3",
+            "prompt": "A machine finishes in 45 s in one trial and 39 s in another. What is the average time?",
+            "choices": [
+              "84 s",
+              "6 s",
+              "39 s",
+              "42 s"
+            ],
+            "correctIndex": 3,
+            "explanation": "(45 + 39) ÷ 2 = 42 s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  }
+]
