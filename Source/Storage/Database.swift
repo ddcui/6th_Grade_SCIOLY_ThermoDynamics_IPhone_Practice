@@ -277,7 +277,7 @@ extension Database {
             LEFT JOIN problem_metadata m ON m.problem_id=p.id
             LEFT JOIN daily_item d ON d.problem_id=p.id AND d.day<?
             WHERE p.active=1 AND c.active=1 AND t.active=1 AND p.choices_json IS NOT NULL AND p.id NOT LIKE 'ai-%'
-            GROUP BY p.id ORDER BY MAX(d.day),p.id
+            GROUP BY p.id ORDER BY MAX(d.day), p.id LIKE 'wb-%' DESC, p.id
             """, [today]).filter { eligible.contains($0[1]) }
         var selected: [[String]] = []
         // New lesson, weak area, then an older topic. Prefer unused questions within each area.
