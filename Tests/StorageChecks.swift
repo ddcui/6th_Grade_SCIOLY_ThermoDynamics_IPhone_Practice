@@ -41,6 +41,7 @@ struct StorageChecks {
             fatalError("Newer schema accepted")
         } catch StorageError.incompatibleVersion(4) {}
         try await checkRotation(path: path + ".rotation")
+        try await checkDailyTestQuestions(path: path + ".daily-tests")
         for version in [1, 2] {
             try await checkMigrationAndPlanner(path: path + ".legacy-\(version)", version: version)
         }
@@ -57,6 +58,29 @@ struct StorageChecks {
         print("Passed migration, persistence, foreign keys and newer schema rejection.")
     }
 
+
+    /// Imported test-bank questions (IDs prefixed "wb-") must be assigned, and the three
+    /// daily questions must change from one day to the next.
+    static func checkDailyTestQuestions(path: String) async throws {
+        defer { try? FileManager.default.removeItem(atPath: path) }
+        let db = try Database.testing(path)
+        let start = Date()
+        var previous = Set<String>()
+        var assigned = Set<String>()
+        for offset in 0..<30 {
+            let day = Calendar.current.date(byAdding: .day, value: offset, to: start)!
+            let study = try await db.study(.load, on: day)
+            precondition(study.problems.count == 3)
+            let current = Set(study.problems)
+            precondition(current != previous, "Daily questions did not change on day \(offset)")
+            previous = current
+            assigned.formUnion(current)
+        }
+        let testBank = assigned.filter { $0.hasPrefix("wb-") }
+        // Unused test-bank questions take priority, so most of the first 30 days of daily picks come from the bank.
+        precondition(testBank.count >= 60, "Only \(testBank.count) of \(assigned.count) daily questions came from the test bank")
+        print("Passed daily question rotation: \(assigned.count) questions over 30 days, \(testBank.count) from the test bank.")
+    }
 
     static func checkRotation(path: String) async throws {
         defer { try? FileManager.default.removeItem(atPath: path) }
@@ -134,7 +158,7 @@ struct StorageChecks {
         let restored = try await upgraded.study(.load, on: date)
         precondition(restored.problems == first.problems && restored.completed && restored.finishedSteps == 2)
         precondition(restored.responses["heat-0"] == [0] && restored.mistakes == ["heat-0"])
-        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 201)
+        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 372)
         let tomorrow = calendar.date(byAdding: .day, value: 1, to: date)!
         let second = try await upgraded.study(.load, on: tomorrow)
         precondition(second.lessonID == "scales")

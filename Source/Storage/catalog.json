@@ -329,6 +329,95 @@
             "explanation": "−5 °F = (−5−32)/1.8 = −20.56 °C, colder than −19 °C.",
             "difficulty": 2,
             "source": "Thermodynamics Test"
+          },
+          {
+            "id": "wb-T004-Q007",
+            "prompt": "The Celsius equivalent to 90 degrees Fahrenheit is",
+            "choices": [
+              "90",
+              "32",
+              "194",
+              "45",
+              "none of these"
+            ],
+            "correctIndex": 1,
+            "explanation": "°C = (°F − 32) × 5/9 = (90 − 32) × 5/9 ≈ 32 °C.",
+            "difficulty": 1,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T017-Q003",
+            "prompt": "At what temperature would Fahrenheit and Celsius thermometers have the same reading?",
+            "choices": [
+              "273",
+              "Absolute Zero",
+              "-273",
+              "459",
+              "-40"
+            ],
+            "correctIndex": 4,
+            "explanation": "−40 is the only temperature where the Fahrenheit and Celsius scales give the same reading.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T018-Q006",
+            "prompt": "Express 14°F in °C.",
+            "choices": [
+              "57°C",
+              "-10°C",
+              "14°C",
+              "46°C",
+              "-18°C"
+            ],
+            "correctIndex": 1,
+            "explanation": "°C = (°F − 32) × 5/9 = (14 − 32) × 5/9 = −10 °C.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T058-Q014",
+            "prompt": "The temperature in January in Winnipeg, Manitoba, has been known to go down to – 40ºC. What is this temperature on the Fahrenheit scale?",
+            "choices": [
+              "– 40ºF",
+              "–104ºF",
+              "+9.8ºF",
+              "–72ºF",
+              "–32ºF"
+            ],
+            "correctIndex": 0,
+            "explanation": "°F = 1.8 × (−40) + 32 = −40 °F. The two scales cross at −40.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T070-Q017",
+            "prompt": "In the Fahrenheit scale of temperature, 0 degrees is defined as which of the following?",
+            "choices": [
+              "The point at which pure water freezes.",
+              "The point at which ethyl alcohol freezes.",
+              "Approximately the point at which brine water freezes.",
+              "Approximately the point at which it is too cold to go skiing.",
+              "None of the above."
+            ],
+            "correctIndex": 2,
+            "explanation": "Fahrenheit set 0 at roughly the freezing point of a brine (salt water) mixture.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T077-Q010",
+            "prompt": "Express -40°C in °F.",
+            "choices": [
+              "-40°F",
+              "4.4°F",
+              "-72°F",
+              "-54°F"
+            ],
+            "correctIndex": 0,
+            "explanation": "°F = 1.8 × (−40) + 32 = −40 °F.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       },
@@ -376,6 +465,78 @@
             "explanation": "Add 273.15 to the Celsius reading: 22 + 273.15 = 295.15 K.",
             "difficulty": 1,
             "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "wb-T004-Q006",
+            "prompt": "Consider a temperature change of 24 Celsius degrees. What change in kelvins is that equivalent to?",
+            "choices": [
+              "297",
+              "249",
+              "112",
+              "24"
+            ],
+            "correctIndex": 3,
+            "explanation": "A change of 1 Celsius degree equals a change of 1 kelvin. So a 24 Celsius-degree change equals a 24 kelvin change.",
+            "difficulty": 1,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T018-Q007",
+            "prompt": "Carbon dioxide solidifies at 195 K. Express this temperature in degrees Fahrenheit.",
+            "choices": [
+              "-78°F",
+              "-163°F",
+              "-109°F",
+              "-40°F",
+              "-351°F"
+            ],
+            "correctIndex": 2,
+            "explanation": "195 K − 273.15 ≈ −78 °C, and °F = °C × 9/5 + 32 ≈ −109 °F.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T058-Q017",
+            "prompt": "The highest and lowest temperatures ever recorded in the United States are 134ºF (California, 1913) and –80ºF (Alaska, 1971). What are these temperatures in kelvins?",
+            "choices": [
+              "407 K and 193 K",
+              "330 K and 211 K",
+              "347 K and 228 K",
+              "340 K and 300 K",
+              "365 K and 246 K"
+            ],
+            "correctIndex": 1,
+            "explanation": "134 °F = 329.8 K ≈ 330 K and −80 °F = 210.9 K ≈ 211 K.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T060-Q001",
+            "prompt": "The lowest possible temperature is ____.",
+            "choices": [
+              "0 °C",
+              "0 ºK",
+              "–273 °F",
+              "–273 °K"
+            ],
+            "correctIndex": 1,
+            "explanation": "Absolute zero, the lowest possible temperature, is 0 K.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T077-Q007",
+            "prompt": "The temperature in your classroom is closest to",
+            "choices": [
+              "295 K.",
+              "68 K.",
+              "68°C.",
+              "50°C."
+            ],
+            "correctIndex": 0,
+            "explanation": "A typical classroom is about 22 °C, which is about 295 K.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       },
@@ -437,6 +598,123 @@
             "explanation": "For differences, ΔF = 1.8ΔK = 18 Fahrenheit degrees.",
             "difficulty": 2,
             "source": "Belleville 2019 B"
+          },
+          {
+            "id": "wb-T017-Q009",
+            "prompt": "Convert the temperature 100 ⁰F to the Rankine scale.",
+            "choices": [
+              "360 ⁰R",
+              "440 ⁰R",
+              "560 ⁰R",
+              "640 ⁰R",
+              "740 ⁰R"
+            ],
+            "correctIndex": 2,
+            "explanation": "T(°R) = T(°F) + 459.67 = 100 + 459.67 ≈ 560 °R.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T037-Q005",
+            "prompt": "Convert 43.7°C to °R.",
+            "choices": [
+              "316.85°R",
+              "570.33°R",
+              "-248.87°R",
+              "110.66°R"
+            ],
+            "correctIndex": 1,
+            "explanation": "T(K) = 43.7 + 273.15 = 316.85 K. T(°R) = 1.8 × 316.85 = 570.33 °R.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T043-Q027",
+            "prompt": "300 °C is equal to which of the following?",
+            "choices": [
+              "557.14 Romer",
+              "26.85 Kelvin",
+              "148.89 Fahrenheit",
+              "1031.67 Rankine"
+            ],
+            "correctIndex": 3,
+            "explanation": "300 °C = 573.15 K. In Rankine: 300 × 9/5 + 491.67 = 1031.67 °R.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T058-Q013",
+            "prompt": "Calculate the point on the Fahrenheit scale when numerically it is 100 degrees larger than that of the Celsius scale for the same temperature.",
+            "choices": [
+              "85",
+              "265",
+              "185",
+              "165",
+              "no such point exists"
+            ],
+            "correctIndex": 2,
+            "explanation": "Solve F = C + 100 with F = 9C/5 + 32: 0.8C = 68, so C = 85 and F = 185.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q015",
+            "prompt": "A temperature difference of 9ºF is the same as a difference of",
+            "choices": [
+              "5ºC",
+              "9ºC",
+              "20ºC",
+              "68ºC",
+              "100ºC"
+            ],
+            "correctIndex": 0,
+            "explanation": "A Fahrenheit degree is 5/9 of a Celsius degree, so 9 °F = 5 °C.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q016",
+            "prompt": "An interval of 30 kelvins is equivalent to an interval of",
+            "choices": [
+              "30 Fahrenheit degrees.",
+              "76 Fahrenheit degrees.",
+              "577 Fahrenheit degrees.",
+              "303 Fahrenheit degrees.",
+              "None of these is correct."
+            ],
+            "correctIndex": 4,
+            "explanation": "30 K = 30 × 9/5 = 54 Fahrenheit degrees, which is not in the list, so 'None of these is correct' is the answer.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T070-Q015",
+            "prompt": "This temperature scale is defined with \"absolute zero\" at 0 and with the triple point of water at approximately 492.",
+            "choices": [
+              "Celsius",
+              "Rømer",
+              "Rankine",
+              "Kelvin",
+              "None of the above."
+            ],
+            "correctIndex": 2,
+            "explanation": "On the Rankine scale, absolute zero is 0 and water's triple point is about 491.7 °R.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T077-Q039",
+            "prompt": "A temperature change of 20 C° corresponds to a Fahrenheit temperature change of",
+            "choices": [
+              "18 F°.",
+              "36 F°.",
+              "11 F°.",
+              "68 F°."
+            ],
+            "correctIndex": 1,
+            "explanation": "A temperature change of 20 C° equals 20 × 9/5 = 36 F°.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       }
@@ -575,6 +853,108 @@
             "explanation": "From Fourier’s law, conductivity has units W/(m·K).",
             "difficulty": 2,
             "source": "Cobra 2019 B"
+          },
+          {
+            "id": "wb-T001-Q007",
+            "prompt": "Which of the following is expected to have highest thermal conductivity",
+            "choices": [
+              "steam",
+              "solid ice",
+              "melting ice",
+              "water",
+              "boiling water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Solids conduct heat far better than liquids or gases. Of these choices, solid ice is the only solid, so it conducts heat best.",
+            "difficulty": 1,
+            "source": "Practice test bank: Thermodynamics_B_2019_Belleville"
+          },
+          {
+            "id": "wb-T004-Q015",
+            "prompt": "Which of the following materials has the highest thermal conductivity",
+            "choices": [
+              "Wood",
+              "Water",
+              "Air",
+              "Gold",
+              "None of these"
+            ],
+            "correctIndex": 3,
+            "explanation": "Metals are the best conductors of heat among common materials. Of these choices, gold is the only metal, so it has the highest thermal conductivity.",
+            "difficulty": 1,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T008-Q008",
+            "prompt": "The rate of heat transfer through an object is proportional to ____ and inversely proportional to ____.",
+            "choices": [
+              "difference in temperature and thickness, surface area",
+              "surface area, difference in temperature and thickness",
+              "surface area and difference in temperature, thickness",
+              "difference and temperature, surface area and thickness"
+            ],
+            "correctIndex": 2,
+            "explanation": "Conduction: the rate of heat transfer is proportional to surface area and temperature difference and inversely proportional to thickness.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T018-Q028",
+            "prompt": "The process whereby heat flows by means of molecular collisions is referred to as",
+            "choices": [
+              "evaporation.",
+              "radiation.",
+              "convection.",
+              "inversion.",
+              "conduction."
+            ],
+            "correctIndex": 4,
+            "explanation": "Conduction transfers heat through direct molecular collisions.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T043-Q014",
+            "prompt": "Which of the following kinds of heat transfer occurs when there is direct contact involved?",
+            "choices": [
+              "Conduction",
+              "Convection",
+              "Radiation",
+              "More than one of the above"
+            ],
+            "correctIndex": 0,
+            "explanation": "Conduction transfers heat through direct contact between objects.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T060-Q007",
+            "prompt": "If, under steady state heat flow, you double the thickness of a wall built from solid uniform material, the rate of heat loss for a given temperature difference across the thickness will?",
+            "choices": [
+              "become ½ its original value.",
+              "also double.",
+              "become ¼ its original value.",
+              "become 3/2 of its original value."
+            ],
+            "correctIndex": 0,
+            "explanation": "For steady conduction, the heat flow is inversely proportional to thickness, so doubling the thickness halves the rate.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T077-Q014",
+            "prompt": "On a cold day, a piece of metal feels much colder to the touch than a piece of wood. This is due to the difference in which one of the following physical properties of these materials?",
+            "choices": [
+              "emissivity",
+              "density",
+              "thermal conductivity",
+              "mass",
+              "specific heat"
+            ],
+            "correctIndex": 2,
+            "explanation": "A metal conducts heat away from your skin faster than wood does, so it feels colder. The difference is thermal conductivity.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       },
@@ -622,6 +1002,49 @@
             "explanation": "Convection transports thermal energy as the fluid itself moves.",
             "difficulty": 1,
             "source": "Scio.ly tiger2018 (original practice inspired by archived test)"
+          },
+          {
+            "id": "wb-T018-Q014",
+            "prompt": "Convection can occur",
+            "choices": [
+              "only in gases.",
+              "only in liquids and gases.",
+              "in solids, liquids, and gases.",
+              "only in solids.",
+              "only in liquids."
+            ],
+            "correctIndex": 1,
+            "explanation": "Convection needs a fluid to carry heat, so it occurs only in liquids and gases.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T043-Q015",
+            "prompt": "Which of the following kinds of heat transfer relies on heat rising?",
+            "choices": [
+              "Radiation",
+              "Conduction",
+              "Convection",
+              "More than one of the above"
+            ],
+            "correctIndex": 2,
+            "explanation": "Convection relies on warmer, less dense fluid rising.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T060-Q004",
+            "prompt": "When a pot of water is put on a stove, the water at the top gets hot primarily by ____.",
+            "choices": [
+              "radiation",
+              "conduction",
+              "convection",
+              "condensation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heated water at the bottom becomes less dense and rises, so heat is carried to the top by convection.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
           }
         ]
       },
@@ -683,6 +1106,120 @@
             "explanation": "E = εσA(Tskin⁴ − Troom⁴)t = 0.900 × 5.67×10⁻⁸ × 1.50 × (310.15⁴ − 293.15⁴) × 600 ≈ 8.58×10⁴ J.",
             "difficulty": 3,
             "source": "Belleville 2019 C (advanced)"
+          },
+          {
+            "id": "wb-T002-Q024",
+            "prompt": "A student’s skin is at 37°C, room air at 20°C. How much energy is lost by net radiation in 10 min? Emissivity 0.900, area 1.50 m².",
+            "choices": [
+              "10.2 J",
+              "8.58 × 10⁴ J",
+              "1.33 × 10⁻⁴ J",
+              "1.30 × 10⁻⁶ J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Net radiated power = εσA(T_body⁴ − T_air⁴), with temperatures in kelvin: 0.900 × 5.67×10⁻⁸ × 1.50 × (310⁴ − 293⁴) ≈ 143 W. Over 600 s this is about 8.6 × 10⁴ J.",
+            "difficulty": 3,
+            "source": "Practice test bank: Thermodynamics_C_2019_Belleville"
+          },
+          {
+            "id": "wb-T017-Q007",
+            "prompt": "A metal plate at 125 ⁰C is emitting approximately 1500 Watts/meter². To about what temperature would this plate need to be heated so that it would be radiating double the amount of energy or 3000 Watts/meter²?",
+            "choices": [
+              "150 ⁰C",
+              "200 ⁰C",
+              "250 ⁰C",
+              "500 ⁰C",
+              "592 ⁰C"
+            ],
+            "correctIndex": 1,
+            "explanation": "Radiated power scales with T⁴. Doubling it needs T × 2^(1/4) ≈ 1.19 times the absolute temperature: 398 K × 1.19 ≈ 473 K ≈ 200 °C.",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T018-Q013",
+            "prompt": "The process whereby heat flows in the absence of any medium is referred to as",
+            "choices": [
+              "inversion.",
+              "conduction.",
+              "convection.",
+              "evaporation.",
+              "radiation."
+            ],
+            "correctIndex": 4,
+            "explanation": "Radiation is the only mode of heat transfer that needs no medium.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T043-Q016",
+            "prompt": "What is the heat flux for a 6 m x 12 m sheet of glass that is 2 cm thick and is 20 °C on one side and 60 °C on the other side? Use 0.96 W/ (m K) for the thermal conductivity constant for glass.",
+            "choices": [
+              "1920 W/ m²",
+              "55.296 W",
+              "0.533 W/ m³",
+              "0.768 W/ m²"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat flux q/A = kΔT/L = 0.96 W/(m·K) × (60 − 20) K / 0.02 m = 1920 W/m².",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q028",
+            "prompt": "What is the radiant exitance of a real surface with a temperature of 1367 K and an emissivity of 0.88?",
+            "choices": [
+              "1.74 * 10⁵ W/ m²",
+              "1.98 * 10⁵ W/ m²",
+              "6.82 * 10⁻⁵ W/ m²",
+              "7.75 * 10⁻⁵ W/ m²"
+            ],
+            "correctIndex": 0,
+            "explanation": "Radiant exitance = εσT⁴ = 0.88 × 5.67 × 10⁻⁸ W/(m²·K⁴) × (1367 K)⁴ ≈ 1.74 × 10⁵ W/m².",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T060-Q003",
+            "prompt": "Fast food restaurants keep food hot with infrared lamps. The heat is transferred by ____.",
+            "choices": [
+              "condensation",
+              "conduction",
+              "convection",
+              "Radiation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Infrared lamps transfer heat by radiation, which needs no medium.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T070-Q028",
+            "prompt": "Alice, Lawrence, and Derek spent too much time outside and are cold. To heat up, Alice shines a really bright light on Lawrence and Derek until their palms are sweaty. How is heat transferred to Lawrence and Derek?",
+            "choices": [
+              "Conduction.",
+              "Convection.",
+              "Radiation.",
+              "Both choices a and b.",
+              "None of the above."
+            ],
+            "correctIndex": 2,
+            "explanation": "Light carries energy through space by radiation, which needs no medium.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T081-Q023",
+            "prompt": "Although the average temperature of outer space is quite cold (about 3 K), astronauts face a challenge in cooling their equipment, since space is a vacuum. Which method of heat transfer might astronauts take advantage of to cool their equipment?",
+            "choices": [
+              "convection",
+              "conduction",
+              "radiation"
+            ],
+            "correctIndex": 2,
+            "explanation": "In a vacuum, the only way to shed heat is radiation, since conduction and convection need matter.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
           }
         ]
       }
@@ -872,6 +1409,136 @@
             "explanation": "ΔT = 1287/(2.76 × 0.897) ≈ 520 °C. Final temperature ≈ 543 °C. The source has an inconsistent room-temperature unit; this version specifies Celsius and fixed specific heat.",
             "difficulty": 2,
             "source": "Boyceville Invite Word test"
+          },
+          {
+            "id": "wb-T001-Q005",
+            "prompt": "A piece of metal at 10 ℃ has a mass of 50 g. When it is immersed in a current of steam at 100 ℃, 0.7g of steam is condensed on it. Calculate the specific heat of metal. Given latent heat of steam = 540cal/g.",
+            "choices": [
+              "2.7 X 105 cal/g℃",
+              "0.084 cal/g℃",
+              "1.4 X 10-4 cal/g℃",
+              "8.33 cal/g℃"
+            ],
+            "correctIndex": 1,
+            "explanation": "The steam gives up 0.7 g × 540 cal/g = 378 cal as it condenses. The metal gains that heat as it warms from 10 °C to 100 °C: 378 = 50 g × c × 90 °C, so c = 0.084 cal/g·°C.",
+            "difficulty": 2,
+            "source": "Practice test bank: Thermodynamics_B_2019_Belleville"
+          },
+          {
+            "id": "wb-T007-Q018",
+            "prompt": "A 12.5 gram piece of iron (c = 0.45 J / g °C) has an initial temperature of 100° C. When the iron loses exactly 25 J of energy, its final temperature is ____, and this is an ____ process.",
+            "choices": [
+              "-4.4 °C, exothermic",
+              "-4.4 °C, endothermic",
+              "95.6 °C , exothermic",
+              "95.6 °C , endothermic"
+            ],
+            "correctIndex": 2,
+            "explanation": "ΔT = q/(mc) = −25 J / (12.5 g × 0.45 J/g°C) ≈ −4.4 °C, so the iron cools from 100 °C to 95.6 °C. Losing energy makes the process exothermic.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Camas Div C"
+          },
+          {
+            "id": "wb-T014-Q006",
+            "prompt": "1.4 kJ of energy is applied to an aluminum rod of unknown mass. Its temperature rises from 20 to 45 degrees. What is the mass of the rod? (c_{aluminum} = 0.900 J/ g C)",
+            "choices": [
+              "Not enough information.",
+              "50.40 g",
+              "34.57 g",
+              "77.78 g",
+              "62.22 g"
+            ],
+            "correctIndex": 4,
+            "explanation": "m = Q/(cΔT) = 1400 J / (0.900 J/g°C × 25 °C) ≈ 62.22 g.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q008",
+            "prompt": "What is the heat released by cooling 3 grams of iron by 20 degrees Celsius? (Specific heat of iron is 0.449 J/gC)",
+            "choices": [
+              "3.00 Joules",
+              "26.94 Joules",
+              "4.08 Kilojoules",
+              "133.6 Joules"
+            ],
+            "correctIndex": 1,
+            "explanation": "Q = mcΔT = 3 g × 0.449 J/g°C × 20 °C ≈ 26.94 J. Cooling releases this heat.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T018-Q017",
+            "prompt": "A sample of copper absorbs 43.6 kJ of heat, resulting in a temperature rise of 75.0°C, determine the mass (in kg) of the copper sample if the specific heat capacity of copper is 0.385 J/g°C.",
+            "choices": [
+              "6.62 kg",
+              "1.51 kg",
+              "1.26 kg",
+              "3.64 kg",
+              "7.94 kg"
+            ],
+            "correctIndex": 1,
+            "explanation": "m = q/(cΔT) = 43,600 J / (0.385 J/g°C × 75.0 °C) ≈ 1510 g = 1.51 kg.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T058-Q018",
+            "prompt": "A small lake has a surface area of 10,000 m². Assuming that the average depth of the lake is 2 m, how much heat is released when the average temperature of the water in the lake drops by 1C°?",
+            "choices": [
+              "8.36 × 10¹⁰ J",
+              "8.36 × 10⁷ J",
+              "2.0 × 10⁸ J",
+              "2.0 × 10¹¹ J",
+              "8.36 × 10³ J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mass = 10,000 m² × 2 m × 1000 kg/m³ = 2 × 10⁷ kg. Q = mcΔT = 2 × 10⁷ kg × 4180 J/(kg·K) × 1 K ≈ 8.36 × 10¹⁰ J.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T060-Q005",
+            "prompt": "A small candy bar has 52 calories. If all of its energy were converted to heat, by how much would it raise the temperature of 1 L of water?",
+            "choices": [
+              "1° C",
+              "104° C",
+              "52° C",
+              "0° C"
+            ],
+            "correctIndex": 2,
+            "explanation": "52 Calories = 52,000 cal. For 1000 g of water, ΔT = 52,000 cal / 1000 g = 52 °C.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T077-Q020",
+            "prompt": "How much heat is required to raise the temperature of a 225-g lead ball from 15.0°C to 25.0°C? The specific heat of lead is 128 J/kg ∙ K.",
+            "choices": [
+              "145 J",
+              "288 J",
+              "576 J",
+              "217 J",
+              "725 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Q = mcΔT = 0.225 kg × 128 J/kg·K × 10.0 K = 288 J.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q022",
+            "prompt": "It is necessary to determine the specific heat of an unknown object. The mass of the object is 201.0 g. It is determined experimentally that it takes 15.0 J to raise the temperature 10.0°C. What is the specific heat of the object?",
+            "choices": [
+              "3,020,000 J/kg ∙ K",
+              "7.46 J/kg ∙ K",
+              "0.00130 J/kg ∙ K",
+              "1500 J/kg ∙ K"
+            ],
+            "correctIndex": 1,
+            "explanation": "c = Q/(mΔT) = 15.0 J / (0.2010 kg × 10.0 K) ≈ 7.46 J/kg·K.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       },
@@ -933,6 +1600,123 @@
             "explanation": "Q = mcΔT. Equal masses and temperature changes mean the material with highest specific heat, hydrogen, takes most energy.",
             "difficulty": 2,
             "source": "Boyceville Invite Word test"
+          },
+          {
+            "id": "wb-T007-Q016",
+            "prompt": "What are the units for specific heat capacity?",
+            "choices": [
+              "J g K⁻¹",
+              "J⁻¹ g⁻¹ K⁻¹",
+              "J g⁻¹ K⁻¹",
+              "J g K"
+            ],
+            "correctIndex": 2,
+            "explanation": "Specific heat is heat per unit mass per degree, so its unit is J g⁻¹ K⁻¹ (the same as J/(g·°C)).",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Camas Div C"
+          },
+          {
+            "id": "wb-T014-Q005",
+            "prompt": "The specific heat capacity of a substance is the heat required to warm",
+            "choices": [
+              "It by 1 degree Celsius",
+              "1 kilogram of water by one degree Celsius",
+              "1 kilogram of it by one degree Celsius",
+              "An equal weight of water by one degree Celsius"
+            ],
+            "correctIndex": 2,
+            "explanation": "Specific heat capacity is the heat needed to warm a given mass of a substance (here, 1 kg of it) by 1 °C.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q007",
+            "prompt": "Equal amounts of heat are absorbed by 100g samples of various solid metals with differing specific heat values. Which of the following statements is true regarding metals and their specific heat values?",
+            "choices": [
+              "The metal with the smallest specific heat will undergo the smallest temperature change.",
+              "The metal with the smallest specific heat will resist melting most at its melting point.",
+              "The metal with the greatest specific heat will undergo the smallest change in temperature.",
+              "The metal with the greatest specific heat will resist melting to a greater degree at its melting point."
+            ],
+            "correctIndex": 2,
+            "explanation": "For the same heat, ΔT = q/(mc), so a larger specific heat gives a smaller temperature change.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T018-Q010",
+            "prompt": "Give the units of specific heat capacity.",
+            "choices": [
+              "Jmole °C",
+              "J/°C",
+              "J/g °C",
+              "gmole °C",
+              "g/°C"
+            ],
+            "correctIndex": 2,
+            "explanation": "Specific heat is heat per unit mass per degree, so its units are J/g°C.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q011",
+            "prompt": "It is a well-known fact that water has a higher specific heat capacity than iron. Now, consider equal masses of water and iron that are initially in thermal equilibrium. The same amount of heat, 30 calories, is added to each. Which statement is true?",
+            "choices": [
+              "They are no longer in thermal equilibrium; the water is warmer.",
+              "They remain in thermal equilibrium.",
+              "They are no longer in thermal equilibrium; the iron is warmer.",
+              "It is impossible to say without knowing the exact mass involved.",
+              "It is impossible to say without knowing the exact specific heat capacities."
+            ],
+            "correctIndex": 2,
+            "explanation": "Iron has a lower specific heat than water, so the same heat raises its temperature more. Iron ends up warmer and they are no longer in equilibrium.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q012",
+            "prompt": "Which of the following substances (with specific heat capacity provided) would show the greatest temperature change upon absorbing 100.0 J of heat?",
+            "choices": [
+              "10.0 g ethanol, Cethanol = 2.42 J/g°C",
+              "10.0 g Pb, CPb = 0.128 J/g°C",
+              "10.0 g Cu, CCu = 0.385 J/g°C",
+              "10.0 g Al, CAl = 0.903 J/g°C",
+              "10.0 g H₂O, C = 4.18 J/g°C"
+            ],
+            "correctIndex": 1,
+            "explanation": "ΔT = q/(mc). Lead has the smallest specific heat (0.128 J/g°C), so 100 J raises its temperature the most, by about 78 °C.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T058-Q009",
+            "prompt": "The specific heat of a substance is a measure of",
+            "choices": [
+              "energy needed to change the kinetic energies of atoms and/or molecules and/or electrons by a temperature increment.",
+              "total energy in the substance for a given temperature change.",
+              "energy needed to vaporize/liquefy the substance.",
+              "energy needed to liquefy/solidify the substance.",
+              "none of the above"
+            ],
+            "correctIndex": 0,
+            "explanation": "Specific heat measures the energy needed to raise a substance's temperature by a given amount.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q037",
+            "prompt": "If you wanted to know how much the temperature of a particular piece of material would rise when a known amount of heat was added to it, which of the following quantities would be most helpful to know?",
+            "choices": [
+              "density",
+              "thermal conductivity",
+              "specific heat",
+              "coefficient of linear expansion",
+              "initial temperature"
+            ],
+            "correctIndex": 2,
+            "explanation": "Specific heat tells you how much a material's temperature rises for a given heat input.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       },
@@ -1022,6 +1806,50 @@
             "explanation": "Assuming the metal reaches 100 °C and no heat is lost, 0.7 × 540 = 50c(100−10), so c = 0.084 cal/(g·°C).",
             "difficulty": 3,
             "source": "Belleville 2019 B"
+          },
+          {
+            "id": "wb-T037-Q011",
+            "prompt": "A copper cylinder has a mass of 76.8 g and a specific heat of 0.092 cal/g·C. It is heated to 86.5°C and then put in 68.7 g of turpentine whose temperature is 19.5°C. The final temperature of the mixture is 31.9°C. What is the specific heat of the turpentine?",
+            "choices": [
+              "0.45 cal/g·C",
+              "0.56 cal/g·C",
+              "1.21 cal/g·C",
+              "0.22 cal/g·C"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat lost by copper = heat gained by turpentine: 76.8 g × 0.092 × (86.5 − 31.9) ≈ 68.7 g × c × (31.9 − 19.5), so c ≈ 0.45 cal/g·°C.",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T058-Q008",
+            "prompt": "Aluminum has a specific heat more than twice that of copper. Identical masses of aluminum and copper, both at 0ºC, are dropped together into a can of hot water. When the system has come to equilibrium,",
+            "choices": [
+              "the aluminum is at a higher temperature than the copper.",
+              "the copper is at a higher temperature than the aluminum.",
+              "the aluminum and copper are at the same temperature.",
+              "the difference in temperature between the aluminum and the copper depends on the amount of water in the can.",
+              "the difference in temperature between the aluminum and the copper depends on the initial temperature of the water in the can."
+            ],
+            "correctIndex": 2,
+            "explanation": "Both metals end up in thermal equilibrium with the water, so they reach the same final temperature.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q021",
+            "prompt": "An aluminum electric tea kettle with a mass of 500 g is heated with a 500-W heating coil. How long will it take to heat up 1.0 kg of water from 18°C to 98°C in the tea kettle? The specific heat of aluminum is 900 J/kg ∙ K and that of water is 4186 J/kg ∙ K.",
+            "choices": [
+              "12 minutes",
+              "7.0 minutes",
+              "5.0 minutes",
+              "18 minutes",
+              "15 minutes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Water: 1.0 kg × 4186 J/kg·K × 80 K = 334,880 J. Kettle: 0.5 kg × 900 J/kg·K × 80 K = 36,000 J. Total ≈ 370,880 J ÷ 500 W ≈ 742 s ≈ 12 minutes.",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       }
@@ -1300,6 +2128,92 @@
             "explanation": "515 K = 241.85 °C, well below the melting temperature.",
             "difficulty": 2,
             "source": "Boyceville Invite Word test"
+          },
+          {
+            "id": "wb-T004-Q009",
+            "prompt": "At what phase is water at 0.0001 atm and 0.01 degrees Celsius.",
+            "choices": [
+              "solid",
+              "liquid",
+              "vapor"
+            ],
+            "correctIndex": 2,
+            "explanation": "Water's triple point is about 0.01 °C at about 0.006 atm. At 0.0001 atm, the pressure is below the triple point, so water exists only as vapor at that temperature.",
+            "difficulty": 2,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T018-Q008",
+            "prompt": "The heat required to change a substance from the solid to the liquid state is referred to as the",
+            "choices": [
+              "heat of condensation.",
+              "heat of melting.",
+              "heat of freezing.",
+              "heat of vaporization.",
+              "heat of fusion."
+            ],
+            "correctIndex": 4,
+            "explanation": "The heat needed to melt a solid at its melting point is called the heat of fusion.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q009",
+            "prompt": "A chunk of ice (T = -20°C) is added to a thermally insulated container of cold water (T = 0°C). What happens in the container?",
+            "choices": [
+              "The ice melts until thermal equilibrium is established.",
+              "Some of the water freezes and the chunk of ice gets larger.",
+              "The water cools down until thermal equilibrium is established.",
+              "none of the above"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heat flows from the 0 °C water into the −20 °C ice. The ice warms to 0 °C, and then some water freezes onto it, so the ice grows.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T037-Q007",
+            "prompt": "The point at which two liquidus lines intersect on phase diagram is known as which of the following?",
+            "choices": [
+              "Isothermal point",
+              "Peritectic point",
+              "Eutectic point",
+              "Solvus point"
+            ],
+            "correctIndex": 2,
+            "explanation": "The point where two liquidus lines meet on a phase diagram is the eutectic point, where a liquid freezes into two solids at once.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T058-Q012",
+            "prompt": "When a substance changes phase, from solid to liquid or liquid to vapor and vice versa, there is no change in temperature, even though heat is being added or removed. Why is there no change in temperature?",
+            "choices": [
+              "During a phase change, energy is used to break/establish the intermolecular bonds rather than stored as kinetic energy of the molecules.",
+              "During a phase change, temperature is not well defined since there are two phases involved.",
+              "During a phase change, energy is needed to overcome the gravitational pull.",
+              "During a phase change, the temperature measured is the last temperature of the measuring device.",
+              "none of the above"
+            ],
+            "correctIndex": 0,
+            "explanation": "During a phase change, the added energy breaks or forms intermolecular bonds instead of increasing molecular kinetic energy, so temperature stays constant.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T070-Q033",
+            "prompt": "A system consists of a single substance, present in 3 phases. How many degrees of freedom are there in the system?",
+            "choices": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "None of the above."
+            ],
+            "correctIndex": 4,
+            "explanation": "Gibbs phase rule: F = C − P + 2 = 1 − 3 + 2 = 0 degrees of freedom.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
           }
         ]
       },
@@ -1414,6 +2328,50 @@
             "explanation": "With equal mass and power, Q = Pt = mL. A’s longer plateau means greater latent heat of fusion.",
             "difficulty": 3,
             "source": "Boyceville 2018"
+          },
+          {
+            "id": "wb-T058-Q019",
+            "prompt": "You add 50 g of ice cubes to 125 g of water that is initially at 20ºC in a calorimeter of negligible heat capacity. When the system has reached equilibrium, how much of the ice remains?",
+            "choices": [
+              "31 g",
+              "48 g",
+              "19 g",
+              "47 g",
+              "all of the ice melts"
+            ],
+            "correctIndex": 2,
+            "explanation": "Water cools from 20 °C to 0 °C, releasing 125 g × 4.18 × 20 ≈ 10,450 J. That melts about 31 g of ice (334 J/g), leaving about 19 g.",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q025",
+            "prompt": "How much heat must be removed from 456 g of water at 25.0°C to change it into ice at -10.0°C? The specific heat of ice is 2090 J/kg ∙ K, the latent heat of fusion of water is 33.5 × 10⁴ J/kg, and the specific heat of water is 4186 J/kg ∙ K.",
+            "choices": [
+              "105 kJ",
+              "210 kJ",
+              "153 kJ",
+              "57.3 kJ",
+              "47.7 kJ"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooling water 25 → 0 °C: 0.456 kg × 4186 × 25 ≈ 47.7 kJ. Freezing: 0.456 kg × 335,000 J/kg ≈ 152.8 kJ. Cooling ice 0 → −10 °C: 0.456 × 2090 × 10 ≈ 9.5 kJ. Total ≈ 210 kJ.",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q026",
+            "prompt": "Heat is added to a 3.0 kg piece of ice at a rate of 636.0 kW. How long will it take for the ice at 0.0°C to melt? For water L_F = 334,000 J/kg and L_V = 2.246 × 10⁶ J/kg.",
+            "choices": [
+              "1.6 s",
+              "0.0 s",
+              "640,000 s",
+              "1000 s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat to melt the ice: 3.0 kg × 334,000 J/kg = 1.002 × 10⁶ J. Time = 1.002 × 10⁶ J / 636,000 W ≈ 1.6 s.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       },
@@ -1707,6 +2665,36 @@
             "explanation": "The zeroth law states that systems in equilibrium with the same third system are in thermal equilibrium with each other.",
             "difficulty": 1,
             "source": "Scio.ly uga2019 (original practice inspired by archived test)"
+          },
+          {
+            "id": "wb-T004-Q016",
+            "prompt": "Two aluminum blocks, one having a mass of 1.0 kg and the other having a a mass of 2.0 kg are in thermal equilibrium with a third block of brass at 100 Celsius. The two aluminum blocks are at temperature respectively of",
+            "choices": [
+              "100 °C and 50 ° C",
+              "50 °C and 100° C",
+              "100 °C and 100° C",
+              "200 °C and 100° C",
+              "none of these"
+            ],
+            "correctIndex": 2,
+            "explanation": "Objects in thermal equilibrium share one temperature. Both aluminum blocks reach the brass temperature of 100 °C, so both are at 100 °C.",
+            "difficulty": 1,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T058-Q004",
+            "prompt": "If it is known that two bodies are in thermal equilibrium, one can conclude that",
+            "choices": [
+              "there must be a net heat flow between them.",
+              "they must be at the same temperature.",
+              "the bodies must be at different temperatures.",
+              "some shared physical property must be changing.",
+              "none of the above."
+            ],
+            "correctIndex": 1,
+            "explanation": "Bodies in thermal equilibrium have the same temperature, so there is no net heat flow between them.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
           }
         ]
       }
@@ -1953,6 +2941,222 @@
             "explanation": "At fixed amount and temperature PV is constant. Doubling pressure to its pre-vent value halves volume to 0.005 m³.",
             "difficulty": 3,
             "source": "Cobra 2019 B"
+          },
+          {
+            "id": "wb-T001-Q009",
+            "prompt": "What mass of helium, in grams, is required to fill a 5.0 L balloon to a pressure of 1.1 atm at 28 ℃? R = 0.0821 atm·L/(mol·K).",
+            "choices": [
+              "0.0821 g",
+              "8.1 X 104 g",
+              "0.22 g",
+              "0.89 g",
+              "17.9 g"
+            ],
+            "correctIndex": 3,
+            "explanation": "Use n = PV/RT with T = 28 + 273 = 301 K. n = (1.1 × 5.0)/(0.0821 × 301) ≈ 0.223 mol. Mass = 0.223 mol × 4.00 g/mol ≈ 0.89 g.",
+            "difficulty": 2,
+            "source": "Practice test bank: Thermodynamics_B_2019_Belleville"
+          },
+          {
+            "id": "wb-T001-Q014",
+            "prompt": "A 0.010 g sample of gas at 0.967 atm pressure and 300.K is found to have a volume of 1.94 ml. What is the gas? Gas Average Atomic Mass (g/mol) Helium 4.00 Neon 20.2 Argon 39.9 Krypton 83.7 Xenon 131.3",
+            "choices": [
+              "Helium",
+              "Neon",
+              "Argon",
+              "Krypton",
+              "Xenon"
+            ],
+            "correctIndex": 4,
+            "explanation": "Molar mass M = mRT/PV = (0.010 g)(0.0821)(300 K) / [(0.967 atm)(0.00194 L)] ≈ 131 g/mol. That matches xenon (131.3 g/mol).",
+            "difficulty": 2,
+            "source": "Practice test bank: Thermodynamics_B_2019_Belleville"
+          },
+          {
+            "id": "wb-T004-Q013",
+            "prompt": "A bubble of air rises from the bottom of a lake where the pressure is 3 atm, to the surface, where the pressure is 1 atm. The temperature at the bottom of the lake is 7 °C and the temperature at the surface is 27 °C. What is the ratio of the volume of the bubble as it reaches the surface to its volume at the bottom?",
+            "choices": [
+              "11.6",
+              "3.21",
+              "9.69",
+              "6.87"
+            ],
+            "correctIndex": 1,
+            "explanation": "For a fixed amount of gas, P1V1/T1 = P2V2/T2 with temperatures in kelvin: 280 K at the bottom and 300 K at the surface. V2/V1 = (P1/P2)(T2/T1) = 3 × 300/280 ≈ 3.21.",
+            "difficulty": 3,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T014-Q001",
+            "prompt": "A container is filled with a mixture of helium (light molecules) and oxygen (heavy molecules) gases. A thermometer reads 42° C. Which gas molecules have the greater average speed?",
+            "choices": [
+              "Oxygen because they are more massive.",
+              "Helium because they are less massive.",
+              "Helium because they are monatomic.",
+              "Both are the same because the temperatures are the same.",
+              "Oxygen because they are diatomic."
+            ],
+            "correctIndex": 1,
+            "explanation": "At the same temperature, all gas molecules have the same average kinetic energy (½mv²). The less massive helium atoms therefore move faster.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T017-Q010",
+            "prompt": "Which property is the same for 10 gram samples of two different gases at STP?",
+            "choices": [
+              "Number of molecules",
+              "Average molecular velocity",
+              "Conditions of the triple point",
+              "Average kinetic energy",
+              "Critical pressure"
+            ],
+            "correctIndex": 3,
+            "explanation": "At the same temperature, gases have the same average kinetic energy.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T037-Q008",
+            "prompt": "Which of the following is true for ideal gases?",
+            "choices": [
+              "Gas molecules move independently of each other",
+              "There are no interactions or forces exerted on or between the gas molecules",
+              "Energy is of the kinetic form only",
+              "All of the above"
+            ],
+            "correctIndex": 3,
+            "explanation": "The ideal gas model assumes no interactions between molecules, which move independently, and all their energy is kinetic.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T037-Q009",
+            "prompt": "A sample of gas is confined to a 5.00 L container at 300.0 K and 100.0 kPa. What volume will the gas occupy when the pressure is reduced to 300.0 Torr and temperature is increased to 100.0°C?",
+            "choices": [
+              "17.2 L",
+              "22.5 L",
+              "10.1 L",
+              "15.5 L"
+            ],
+            "correctIndex": 3,
+            "explanation": "Combined gas law: V2 = P1V1T2 / (P2T1) = (100 kPa × 5.00 L × 373 K) / (40.0 kPa × 300 K) ≈ 15.5 L. (300 Torr = 40.0 kPa.)",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T037-Q010",
+            "prompt": "What mass of oxygen gas (at 300.0 K & 100.0 kPa) is required to completely burn 1.00 gram of butane (C₄H₁₀)? (Hint: write out the equation for combustion of butane)",
+            "choices": [
+              "3.58 g",
+              "0.62 g",
+              "1.15 g",
+              "4.67 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "Butane burns as 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O. 1.00 g butane = 0.0172 mol, so O₂ = 6.5 × 0.0172 mol ≈ 0.112 mol ≈ 3.58 g.",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T043-Q012",
+            "prompt": "Which of the following phases are easily compressible?",
+            "choices": [
+              "Gases",
+              "Liquids",
+              "Solids",
+              "A and B"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gases are easily compressed because their molecules are far apart. Liquids and solids are nearly incompressible.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T058-Q005",
+            "prompt": "The relationship between the pressure and the volume of a gas expressed by Boyle's law holds true",
+            "choices": [
+              "for some gases under any conditions.",
+              "if the density is constant.",
+              "if the container of the gas can expand with increasing pressure.",
+              "if the temperature is constant.",
+              "for all gases under any conditions."
+            ],
+            "correctIndex": 3,
+            "explanation": "Boyle's law (PV = constant) holds for an ideal gas at constant temperature.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T060-Q006",
+            "prompt": "An ideal gas is compressed isobarically to one-third of its initial volume. The resulting pressure will be",
+            "choices": [
+              "3 times as large as the initial value.",
+              "equal to the initial value.",
+              "more than 3 times as large as the initial value.",
+              "9 times the initial value."
+            ],
+            "correctIndex": 1,
+            "explanation": "Isobaric means constant pressure, so the pressure stays equal to its initial value.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T077-Q009",
+            "prompt": "The absolute temperature of an ideal gas is directly proportional to which of the following quantities?",
+            "choices": [
+              "the mass of its molecules",
+              "the average speed of its molecules",
+              "the average kinetic energy of its molecules",
+              "the average momentum of its molecules",
+              "It is proportional to all of the above quantities."
+            ],
+            "correctIndex": 2,
+            "explanation": "The absolute temperature of an ideal gas is proportional to the average kinetic energy of its molecules.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q011",
+            "prompt": "A car starts out when the air temperature is 288 K and the absolute (total) air pressure in the tires is 500 kPa. After driving a while, the temperature of the air in the tires increases to 298 K. What is the pressure in the tires at that point, assuming their volume does not change?",
+            "choices": [
+              "532 kPa",
+              "129 kPa",
+              "507 kPa",
+              "517 kPa",
+              "483 kPa"
+            ],
+            "correctIndex": 3,
+            "explanation": "Constant volume: P2 = P1 × T2/T1 = 500 kPa × 298 K / 288 K ≈ 517 kPa.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q016",
+            "prompt": "Which probability distribution describes the distribution of velocities in an ideal gas of a particular temperature? This distribution was derived in the 19ᵗʰ century and marked a major success of the kinetic theory of gases.",
+            "choices": [
+              "Maxwell-Boltzmann distribution",
+              "Fermi-Dirac distribution",
+              "Bose-Einstein distribution",
+              "Poisson distribution"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Maxwell-Boltzmann distribution describes how molecular speeds are spread in an ideal gas at a given temperature.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q025",
+            "prompt": "Two identical containers at the same temperature are filled with two different ideal gases, and a small hole is drilled in the side of each. If the two gases are CO₂ and O₂, which gas will diffuse out of its container first?",
+            "choices": [
+              "CO₂",
+              "O₂",
+              "Both will diffuse at the same rate."
+            ],
+            "correctIndex": 1,
+            "explanation": "Lighter molecules effuse faster (Graham's law). O₂ (32 g/mol) is lighter than CO₂ (44 g/mol), so it escapes faster.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
           }
         ]
       }
@@ -2412,6 +3616,635 @@
             "explanation": "No heat is exchanged, and compression adds internal energy to the gas, raising its temperature.",
             "difficulty": 2,
             "source": "Boyceville Invite Word test"
+          },
+          {
+            "id": "wb-T004-Q020",
+            "prompt": "A cylinder and piston contains an ideal gas whose volume is to be halved. The work done on the gas will be",
+            "choices": [
+              "Greater if the compression is isothermal rather than adiabatic",
+              "Greater if the compression is adiabatic rather than isothermal",
+              "The same if it's either adiabatic or isothermal",
+              "Equal to the change in internal energy",
+              "None of these"
+            ],
+            "correctIndex": 1,
+            "explanation": "Work done on a gas is the area under its P–V curve. Adiabatic compression also heats the gas, which raises the pressure, so it needs more work than isothermal compression to halve the volume.",
+            "difficulty": 3,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T004-Q021",
+            "prompt": "A gas is compressed adiabatically by a force of 500 N acting through a distance of 5.0 cm. The net change in its internal energy is;",
+            "choices": [
+              "+500 J",
+              "+25 J",
+              "-500 J",
+              "- 25 J",
+              "None of these"
+            ],
+            "correctIndex": 1,
+            "explanation": "Work done on the gas = F × d = 500 N × 0.050 m = 25 J. An adiabatic process has no heat exchange (Q = 0), so ΔU = W = +25 J.",
+            "difficulty": 2,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T004-Q024",
+            "prompt": "The area under a press curve on a TS diagram is the",
+            "choices": [
+              "Heat flowing into or out of the system",
+              "The work done on or by the system",
+              "The change in pressure of the system",
+              "The change in entropy of the system",
+              "None of these"
+            ],
+            "correctIndex": 0,
+            "explanation": "On a T–S diagram, the area under the curve equals ∫T dS, which is the heat transferred into or out of the system.",
+            "difficulty": 2,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T004-Q025",
+            "prompt": "The statement that processes take place in such a way that the entropy of the universe tends toward a maximum she be interpreted as saying",
+            "choices": [
+              "That the Universe is moving inextricably toward equilibrium",
+              "That nothing much is happening in the Universe",
+              "That energy is approaching a minimum",
+              "That order is rising out of chaos",
+              "None of these"
+            ],
+            "correctIndex": 0,
+            "explanation": "Entropy tends toward a maximum as the universe moves toward equilibrium, a state in which energy is spread out and no further useful work is available.",
+            "difficulty": 2,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T008-Q006",
+            "prompt": "Which of the following processes results in an increase in entropy?",
+            "choices": [
+              "ice melting into liquid water",
+              "water vapor formed from hydrogen and oxygen gas",
+              "water vapor condensing into liquid water",
+              "w precipitate forming from two aqueous solutions"
+            ],
+            "correctIndex": 0,
+            "explanation": "Melting turns an ordered solid into a more disordered liquid, so entropy increases.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T008-Q009",
+            "prompt": "Entropy can be defined as:",
+            "choices": [
+              "q+w",
+              "P∆V",
+              "mC_p∆T",
+              "klnω"
+            ],
+            "correctIndex": 3,
+            "explanation": "Boltzmann defined entropy as S = k ln ω, where k is Boltzmann's constant and ω is the number of microstates.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T008-Q010",
+            "prompt": "Which of the following must occur in an exothermic reaction?\ni. enthalpy decreases\nii. entropy decreases\niii. ∆G is negative\niv. heat is released",
+            "choices": [
+              "i only",
+              "iv only",
+              "i and iv",
+              "ii, iii, and iv"
+            ],
+            "correctIndex": 2,
+            "explanation": "An exothermic reaction releases heat, so its enthalpy change is negative (enthalpy decreases). Entropy and ΔG depend on other factors.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T014-Q002",
+            "prompt": "A gas inside a container undergoes isothermal expansion, absorbing 10.5 kJ of heat energy. How much work was done by the gas?",
+            "choices": [
+              "+10.5 J",
+              "-10.5 J",
+              "10.5*10³ J",
+              "Impossible to tell without more information",
+              "0 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "For an ideal gas at constant temperature, ΔU = 0, so by the first law the work done by the gas equals the heat absorbed: 10.5 kJ = 10.5 × 10³ J.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q013",
+            "prompt": "Gas has leaked from a rigid container that stores compressed gas. Which of the following is a true statement about this system?",
+            "choices": [
+              "Pressure is constant throughout the compression.",
+              "The molar concentration of gas is increasing.",
+              "No work is done on the container.",
+              "The volume of the container is decreasing."
+            ],
+            "correctIndex": 2,
+            "explanation": "A rigid container cannot change volume, so no work is done on or by the gas.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q014",
+            "prompt": "A student writes the following information for a process that involves a fixed quantity of ideal gas:\nW = -PV\ndU = Q + W\nP = 2*10⁵ Pa\ndV = -2*10⁻³ m³\ndU = -600 J\nWhich of the following descriptions best represents the process?",
+            "choices": [
+              "The gas expands at a constant pressure of 200 kPa.",
+              "The gas is cooled at constant volume until its pressure falls to 200 kPa.",
+              "The gas is compressed at a constant pressure of 200 kPa.",
+              "The gas is heated and its pressure increases at constant volume."
+            ],
+            "correctIndex": 2,
+            "explanation": "The volume decreases by 2 × 10⁻³ m³ at 2 × 10⁵ Pa, so W = −PΔV = +400 J of work is done on the gas, which is compressed at constant pressure (200 kPa).",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q017",
+            "prompt": "A heat transfer process approaches reversibility as the temperature difference between two bodies approaches",
+            "choices": [
+              "Infinity",
+              "Zero",
+              "-1",
+              "1"
+            ],
+            "correctIndex": 1,
+            "explanation": "A heat transfer becomes reversible only as the temperature difference between the two bodies approaches zero.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T017-Q004",
+            "prompt": "Which of the following reactions if any would have a negative entropy?",
+            "choices": [
+              "PCl₅(s) → PCl₃(s) + Cl₂(g)",
+              "C₅H₈(g) + 8O₂(g) → 5CO₂(g) + 6H₂O",
+              "CaCO₃(s) → CaO(s) + CO₂(g)",
+              "N₂(g) + 3H₂(g) → 2NH₃(g)",
+              "CaCO₃(s) + 2HCl(g) → CaCl₂(aq) + H₂O(l) + CO₂(g)"
+            ],
+            "correctIndex": 3,
+            "explanation": "N₂ + 3H₂ → 2NH₃ reduces the number of gas moles from 4 to 2, so disorder decreases and the entropy change is negative.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T017-Q008",
+            "prompt": "When heat is added to a certain system no work is done. Which of the following may happen to the system?",
+            "choices": [
+              "The pressure decreases",
+              "The system expands",
+              "The volume decreases",
+              "The internal energy of the system increases",
+              "Both A and B"
+            ],
+            "correctIndex": 3,
+            "explanation": "No work is done, so the volume stays fixed and the process is isochoric. All added heat raises the internal energy.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T017-Q011",
+            "prompt": "A process in which there is no transfer of heat is known as what type of process?",
+            "choices": [
+              "Endothermic process",
+              "Isochoric process",
+              "Exothermic process",
+              "Isobaric process",
+              "Adiabatic process"
+            ],
+            "correctIndex": 4,
+            "explanation": "An adiabatic process has no heat transfer.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T018-Q015",
+            "prompt": "A system that does no work but which transfers heat to the surroundings has",
+            "choices": [
+              "*q* < 0, Δ*E* < 0.",
+              "*q* < 0, Δ*E* > 0.",
+              "*q* < 0, Δ*E* = 0.",
+              "*q* > 0, Δ*E* > 0.",
+              "*q* > 0, Δ*E* < 0."
+            ],
+            "correctIndex": 0,
+            "explanation": "No work is done, so ΔE = q. Heat leaving the system makes q < 0 and ΔE < 0.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q016",
+            "prompt": "Which one of the following relationships is always correct?",
+            "choices": [
+              "*E* = *q* + *w*",
+              "Δ*H* = *q*v",
+              "potential energy + kinetic energy = constant",
+              "Δ*E* = Δ*H* – *P*Δ*V*",
+              "*H* = *E* + *PV*"
+            ],
+            "correctIndex": 4,
+            "explanation": "The first law of thermodynamics states that ΔE = q + w in all cases.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q018",
+            "prompt": "A system receives 575 J of heat and delivers 425 J of work. Calculate the change in the internal energy, Δ*E*, of the system.",
+            "choices": [
+              "–150 J",
+              "1000 J",
+              "575 J",
+              "–l000 J",
+              "150 J"
+            ],
+            "correctIndex": 4,
+            "explanation": "ΔE = q + w = 575 J − 425 J = 150 J (the system does 425 J of work).",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q019",
+            "prompt": "Consider the following quantities used in thermodynamics: *E*, *H*, *q*, *w*, *S*, *G*. How many of them are state functions?",
+            "choices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "correctIndex": 4,
+            "explanation": "E, H, S and G depend only on the state of the system (state functions). q and w depend on the path.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q020",
+            "prompt": "Which one of the following changes of state increases the entropy of the system?",
+            "choices": [
+              "Sublimation",
+              "Crystallization",
+              "Freezing",
+              "Cooling a gas",
+              "Condensation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sublimation turns a solid directly into a gas, which greatly increases the disorder and therefore the entropy.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q021",
+            "prompt": "Which of the following is true for a system at equilibrium?",
+            "choices": [
+              "Δ*S*°sys = Δ*S*°surr",
+              "Δ*S*°sys = –Δ*S*°surr",
+              "Δ*S*°univ > 0",
+              "Δ*S*°sys = Δ*S*°surr = 0",
+              "None of the above is a sufficient condition."
+            ],
+            "correctIndex": 1,
+            "explanation": "At equilibrium the total entropy change is zero, so ΔS_sys = −ΔS_surr.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q022",
+            "prompt": "A certain process has Δ*S*univ > 0 at 25°C. What does one know about the process?",
+            "choices": [
+              "It is endothermic.",
+              "It is exothermic.",
+              "It will move rapidly toward equilibrium.",
+              "It is spontaneous at 25°C.",
+              "none of the above"
+            ],
+            "correctIndex": 3,
+            "explanation": "ΔS_univ > 0 means the process is spontaneous, so it proceeds in that direction at 25 °C.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q027",
+            "prompt": "Which of the following is *not* a state function?",
+            "choices": [
+              "internal energy",
+              "enthalpy",
+              "volume",
+              "pressure",
+              "work"
+            ],
+            "correctIndex": 4,
+            "explanation": "Work depends on the path taken, so it is not a state function. Internal energy, enthalpy, volume and pressure depend only on the state.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T037-Q002",
+            "prompt": "Which law of thermodynamics defines temperature?",
+            "choices": [
+              "0ᵗʰ law of thermodynamics",
+              "1ˢᵗ law of thermodynamics",
+              "2ⁿᵈ law of thermodynamics",
+              "3ʳᵈ law of thermodynamics"
+            ],
+            "correctIndex": 0,
+            "explanation": "The zeroth law of thermodynamics defines temperature: bodies in thermal equilibrium with a third body are in equilibrium with each other.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T037-Q015",
+            "prompt": "For the Joule-Thomson experiment, which of the following variables remains constant?",
+            "choices": [
+              "Internal energy",
+              "Enthalpy",
+              "Entropy",
+              "Work"
+            ],
+            "correctIndex": 1,
+            "explanation": "In a Joule-Thomson (throttling) process the enthalpy stays constant.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T043-Q018",
+            "prompt": "Which one of the following is described by a constant volume?",
+            "choices": [
+              "Isovolumetric",
+              "Isobaric",
+              "Isochoric",
+              "More than one of the above"
+            ],
+            "correctIndex": 3,
+            "explanation": "A constant-volume process is called isochoric (or isovolumetric), so both names apply.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q020",
+            "prompt": "Which of the following reactions would be predicted to be spontaneous at relatively high temperatures but nonspontaneous at relatively low temperatures?",
+            "choices": [
+              "An endothermic reaction with ΔS° reaction < 0",
+              "An exothermic reaction with ΔS° reaction > 0",
+              "An endothermic reaction with ΔS° reaction > 0",
+              "An exothermic reaction with ΔS° reaction < 0"
+            ],
+            "correctIndex": 2,
+            "explanation": "ΔG = ΔH − TΔS. An endothermic reaction with ΔS > 0 becomes spontaneous at high temperature, when the TΔS term dominates.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q023",
+            "prompt": "Consider the following system which has been shown to be spontaneous at 298 K and select the true statement below: N₂ + 3H₂ → 2NH₃",
+            "choices": [
+              "ΔSsys <0, so ΔSsurr >0 to a greater extent and ΔSuniv >0.",
+              "ΔSsys >0, so ΔSsurr >0 and ΔSuniv >0.",
+              "ΔSsys >0, so ΔSsurr <0 to a lesser extent and ΔSuniv >0.",
+              "ΔSsys <0, so ΔSsurr >0 to a lesser extent and ΔSuniv <0."
+            ],
+            "correctIndex": 0,
+            "explanation": "N₂ + 3H₂ → 2NH₃ lowers the gas moles, so ΔS_sys < 0. Since the reaction is spontaneous at 298 K, the surroundings' gain outweighs it, so ΔS_univ > 0.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q024",
+            "prompt": "A spontaneous process must lead to:",
+            "choices": [
+              "A net decrease in the entropy of the universe",
+              "A net increase in the entropy of the universe",
+              "A decrease in the entropy of the surroundings",
+              "An increase in the entropy of the system"
+            ],
+            "correctIndex": 1,
+            "explanation": "A spontaneous process always increases the total entropy of the universe.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q025",
+            "prompt": "If a reaction is non-spontaneous and ΔS°sys >0 at 25 °C, select the true statement about the reaction.",
+            "choices": [
+              "ΔSsurr < 0",
+              "ΔSuniv > 0",
+              "(ΔSsys + ΔSsurr) > 0",
+              "None of the above"
+            ],
+            "correctIndex": 0,
+            "explanation": "A non-spontaneous process has ΔS_univ < 0. With ΔS_sys > 0, the surroundings term must be negative.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T058-Q006",
+            "prompt": "Which of the following statements about heat and work is the proper usage of the terms?",
+            "choices": [
+              "a system has 50 J of heat",
+              "50 J of heat is transferred from the environment to the system",
+              "a system has 50 J of work",
+              "a system does 50 J of work on the environment",
+              "B and D"
+            ],
+            "correctIndex": 4,
+            "explanation": "Heat is energy transferred, so a system does not 'have' heat. Heat transferred to the system and work done by the system are the correct uses.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q007",
+            "prompt": "If you run a refrigerator in a closed room with the door to the refrigerator open, the temperature of the room",
+            "choices": [
+              "increases.",
+              "remains the same.",
+              "decreases.",
+              "Any of these can happen depending on how efficient the refrigerator is.",
+              "Any of these can happen depending on the relative sizes of the room and the refrigerator."
+            ],
+            "correctIndex": 0,
+            "explanation": "A running refrigerator pumps heat out of the box but releases more heat (including the work input) into the room, so the room warms up.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q010",
+            "prompt": "What is sometimes called the \"Zeroth Law of Thermodynamics\"?",
+            "choices": [
+              "No temperatures below Absolute Zero are possible.",
+              "Energy can transfer as heat or work.",
+              "For an isolated system, the total entropy can never decrease, only increase.",
+              "If two systems are in thermal equilibrium with a third system, then they are in thermal equilibrium with each other.",
+              "The entropy of a perfect solid at Absolute Zero is exactly zero."
+            ],
+            "correctIndex": 3,
+            "explanation": "The zeroth law states that if two systems are each in equilibrium with a third, they are in equilibrium with each other.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q011",
+            "prompt": "When you make ice cubes, the entropy of the water",
+            "choices": [
+              "decreases.",
+              "remains unchanged.",
+              "increases.",
+              "is unchanged as the water cools but decreases as the water freezes.",
+              "decreases while the water is cooling but does not change as it turns to ice."
+            ],
+            "correctIndex": 0,
+            "explanation": "Water loses entropy when it freezes into ice's more ordered structure.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T070-Q025",
+            "prompt": "In the Debye model:",
+            "choices": [
+              "The heat capacity of many solids is accurately predicted to be constant at high temperatures, and proportional to T³ at low temperatures, where T represents temperature.",
+              "The heat capacity of many solids is accurately predicted to be constant at high temperatures, but inaccurately predicts the heat capacity to be proportional to T³ at low temperatures due to Quantum considerations.",
+              "The heat capacity of many solids is inaccurately predicted to be proportional to T³ at all temperatures.",
+              "The heat capacity of many solids is inaccurately predicted to be constant at all temperatures.",
+              "None of the above."
+            ],
+            "correctIndex": 0,
+            "explanation": "In the Debye model, solids' heat capacity approaches a constant (about 3R) at high temperatures and is proportional to T³ at low temperatures.",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T077-Q015",
+            "prompt": "When a gas expands adiabatically,",
+            "choices": [
+              "the internal (thermal) energy of the gas increases.",
+              "the temperature of the gas remains constant.",
+              "the internal (thermal) energy of the gas decreases.",
+              "work is done on the gas.",
+              "it does no work."
+            ],
+            "correctIndex": 2,
+            "explanation": "When a gas expands adiabatically, it does work on its surroundings, so its internal energy and temperature fall.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q016",
+            "prompt": "In a given reversible process, the temperature of an ideal gas is kept constant as the gas is compressed to a smaller volume. Which one of the following statements about the gas is correct?",
+            "choices": [
+              "The process is adiabatic.",
+              "The gas must absorb heat from its surroundings.",
+              "The pressure of the gas also stays constant.",
+              "The gas must release heat to its surroundings.",
+              "It is impossible to predict on the basis of this data."
+            ],
+            "correctIndex": 3,
+            "explanation": "Isothermal compression means ΔU = 0, so the work done on the gas must leave as heat released to the surroundings.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q028",
+            "prompt": "An ideal gas undergoes an adiabatic process while doing 25 J of work. What is the change in the internal (thermal) energy of the gas?",
+            "choices": [
+              "-25 J",
+              "25 J",
+              "-50 J",
+              "0 J",
+              "50 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Adiabatic means Q = 0, so ΔU = −W = −25 J when the gas does 25 J of work.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q029",
+            "prompt": "An athlete doing push-ups performs 650 kJ of work and loses 425 kJ of heat. What is the change in the internal (thermal) energy of the athlete?",
+            "choices": [
+              "1075 kJ",
+              "276 kJ",
+              "-1075 kJ",
+              "-225 kJ",
+              "225 kJ"
+            ],
+            "correctIndex": 2,
+            "explanation": "ΔU = Q − W = (−425 kJ) − (650 kJ) = −1075 kJ. Heat lost and work done both reduce internal energy.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q030",
+            "prompt": "The second law of thermodynamics leads us to conclude that",
+            "choices": [
+              "the entropy of the universe remains constant.",
+              "the total energy of the universe is constant.",
+              "disorder in the universe is increasing with the passage of time.",
+              "it is theoretically possible to convert heat into work with 100% efficiency.",
+              "the average temperature of the universe is increasing with the passage of time."
+            ],
+            "correctIndex": 2,
+            "explanation": "The second law means disorder in the universe increases over time.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q032",
+            "prompt": "An ideal gas undergoes an isothermal expansion. During this process, its entropy",
+            "choices": [
+              "remains unchanged.",
+              "increases.",
+              "decreases.",
+              "cannot be predicted from the data given."
+            ],
+            "correctIndex": 1,
+            "explanation": "In an isothermal expansion the gas absorbs heat and its volume increases, so its entropy increases.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q041",
+            "prompt": "The temperature of an ideal gas in a sealed rigid 0.20-m³ container is reduced from 360 K to 270 K, and the final pressure of the gas is 40 kPa. How much work is done by the gas during this process? (R = 8.31 J/mol·K)",
+            "choices": [
+              "12 kJ",
+              "9.0 kJ",
+              "-9.0 kJ",
+              "0 kJ",
+              "-12 kJ"
+            ],
+            "correctIndex": 3,
+            "explanation": "The container is rigid, so its volume is constant and the gas does no work.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q015",
+            "prompt": "Some people like to cite the second law of thermodynamics as a reason why species evolution cannot occur. These people suggest that as evolution occurs, atoms become less disordered and therefore decrease entropy. This argument misunderstands the second law of thermodynamics. For what reason is this logic incorrect?",
+            "choices": [
+              "Like all rules, the second law of thermodynamics was made to be broken.",
+              "The total entropy of an entire system must always increase, but the argument only accounts for part of the system and leaves out the environment.",
+              "It doesn’t matter how the atoms in a person are arranged and therefore the system has maximum entropy.",
+              "It’s okay for entropy to increase in small doses."
+            ],
+            "correctIndex": 1,
+            "explanation": "The second law applies to the whole system, including the environment. A person's local decrease in entropy is more than offset by the increase in the environment.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q021",
+            "prompt": "Which type of thermodynamic processes is described by the following scenario? A highly-compressed piston is suddenly released from its constraints and expands without enough time for any heat transfer.",
+            "choices": [
+              "isochoric process",
+              "adiabatic process",
+              "isobaric process",
+              "isothermal process"
+            ],
+            "correctIndex": 1,
+            "explanation": "A sudden expansion with no time for heat transfer is an adiabatic process.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
           }
         ]
       }
@@ -2566,6 +4399,181 @@
             "explanation": "A cyclic engine producing twice its sole heat input violates energy conservation and the second-law limit on conversion of heat to work.",
             "difficulty": 2,
             "source": "Boyceville 2018"
+          },
+          {
+            "id": "wb-T001-Q020",
+            "prompt": "The highest theoretical efficiency of a gasoline engine, based on the Carnot cycle, is 30%. If this engine expels its gases into the atmosphere, which has a temperature of 300 K, what is the temperature in the cylinder immediately after combustion?",
+            "choices": [
+              "220 K",
+              "273 K",
+              "430 K",
+              "500 K",
+              "653 K"
+            ],
+            "correctIndex": 2,
+            "explanation": "Carnot efficiency = 1 − T_cold/T_hot. With T_cold = 300 K and efficiency 0.30: 0.30 = 1 − 300/T_hot, so T_hot = 300/0.70 ≈ 430 K.",
+            "difficulty": 3,
+            "source": "Practice test bank: Thermodynamics_B_2019_Belleville"
+          },
+          {
+            "id": "wb-T001-Q021",
+            "prompt": "A steam engine has a boiler that operates at 500 K. The heat changes water to steam, which drives the piston. The temperature of the exhaust is that of the outside air, about 300 K. What is the maxiumum thermal efficiency of this steam engine?",
+            "choices": [
+              "40%",
+              "50%",
+              "60%",
+              "10%",
+              "20%"
+            ],
+            "correctIndex": 0,
+            "explanation": "Maximum (Carnot) efficiency = 1 − T_cold/T_hot = 1 − 300 K / 500 K = 0.40, or 40%.",
+            "difficulty": 2,
+            "source": "Practice test bank: Thermodynamics_B_2019_Belleville"
+          },
+          {
+            "id": "wb-T018-Q024",
+            "prompt": "A Carnot cycle consists of",
+            "choices": [
+              "two isotherms and two isomets.",
+              "two adiabats and two isotherms.",
+              "two adiabats and two isomets.",
+              "two isobars and two isotherms.",
+              "two adiabats and two isobars."
+            ],
+            "correctIndex": 1,
+            "explanation": "A Carnot cycle has two isothermal steps and two adiabatic steps.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q025",
+            "prompt": "The efficiency of a heat engine is defined as the ratio of",
+            "choices": [
+              "the work it does to the heat input at the high temperature.",
+              "the heat output at the low temperature to the heat input at the high temperature.",
+              "the work it does to the heat output at the low temperature.",
+              "the heat input at the high temperature to the heat output at the low temperature.",
+              "the work it does to the difference between the heat input from the heat output."
+            ],
+            "correctIndex": 0,
+            "explanation": "Efficiency is the work produced divided by the heat input at the high temperature.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T037-Q004",
+            "prompt": "Which scientist is responsible for the concept of the infamous “perfect” engine?",
+            "choices": [
+              "John Ericsson",
+              "William Rankine",
+              "George Brayton",
+              "Nicolas Carnot"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sadi Carnot's 1824 idealized engine is called the 'perfect' engine.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T037-Q014",
+            "prompt": "A Carnot engine operates with an efficiency of 40%. How much must the temperature of the hot reservoir increase, so the efficiency increases to 50%? The temperature of the cold reservoir stays at 9°C.",
+            "choices": [
+              "+282 K",
+              "+155 K",
+              "+82 K",
+              "+94 K"
+            ],
+            "correctIndex": 3,
+            "explanation": "T_cold = 282 K. At 40%, T_hot = 282/0.60 = 470 K. At 50%, T_hot = 282/0.50 = 564 K. The increase is 94 K.",
+            "difficulty": 3,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T077-Q031",
+            "prompt": "An important feature of the Carnot cycle is that",
+            "choices": [
+              "it is an example of an irreversible process that can be analyzed exactly without approximations.",
+              "no engine can be more efficient than a Carnot engine operating between the same two temperatures.",
+              "its efficiency can be 100%.",
+              "its efficiency is determined by the temperatures of the hot and cold reservoirs between which it works and by the properties of the working substance used, and on nothing else.",
+              "its efficiency depends only on the absolute temperature of the hot reservoir used."
+            ],
+            "correctIndex": 1,
+            "explanation": "No engine can be more efficient than a Carnot engine operating between the same two temperatures.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q034",
+            "prompt": "An ideal Carnot heat engine operates between 285 K and 460 K. What is its efficiency?",
+            "choices": [
+              "0.61",
+              "1.61",
+              "0.38",
+              "0.62"
+            ],
+            "correctIndex": 2,
+            "explanation": "Carnot efficiency = 1 − T_cold/T_hot = 1 − 285/460 ≈ 0.38.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q035",
+            "prompt": "A heat engine having the maximum possible efficiency has an efficiency of 25% when operating between two heat reservoirs. If the temperature of the cold reservoir is 300 K, what is the temperature of the hot reservoir?",
+            "choices": [
+              "450 K",
+              "375 K",
+              "500 K",
+              "350 K",
+              "400 K"
+            ],
+            "correctIndex": 4,
+            "explanation": "Carnot: 0.25 = 1 − 300/T_hot, so T_hot = 300/0.75 = 400 K.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q036",
+            "prompt": "An ideal Carnot engine has an efficiency of 83.0% and performs 4500 J of work every cycle. How much energy is discharged to the lower temperature reservoir every cycle?",
+            "choices": [
+              "920 J",
+              "830 J",
+              "3700 J",
+              "5400 J",
+              "740 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Q_cold = W(1 − η)/η = 4500 J × 0.17 / 0.83 ≈ 920 J.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q040",
+            "prompt": "If the efficiency of a Carnot engine were to be 100%, the heat sink would have to be",
+            "choices": [
+              "at 0°C.",
+              "infinitely hot.",
+              "at absolute zero.",
+              "at 100°C."
+            ],
+            "correctIndex": 2,
+            "explanation": "Carnot efficiency = 1 − T_cold/T_hot = 100% only when the cold sink is at absolute zero.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q014",
+            "prompt": "Which physicist invented an internal combustion engine that has the highest thermal efficiency of any practical internal or external combustion engine? This type of engine is still in common use today.",
+            "choices": [
+              "Nikolaus Otto",
+              "Nikola Tesla",
+              "Sadi Carnot",
+              "Rudolf Diesel"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rudolf Diesel invented the diesel engine, which has the highest thermal efficiency of practical engines and is still widely used.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
           }
         ]
       }
@@ -3009,6 +5017,476 @@
             "explanation": "3.67 × 10⁹ × 4.184 = 1.535528 × 10¹⁰ J, or 1.54 × 10¹⁰ J to three significant figures.",
             "difficulty": 2,
             "source": "Boyceville Invite Word test"
+          },
+          {
+            "id": "wb-T001-Q023",
+            "prompt": "What is the most common state of matter in the universe?",
+            "choices": [
+              "Solid",
+              "Liquid",
+              "Gas",
+              "Plasma"
+            ],
+            "correctIndex": 3,
+            "explanation": "Most ordinary matter in the universe, including stars, is plasma: a very hot gas whose atoms have lost electrons.",
+            "difficulty": 1,
+            "source": "Practice test bank: Thermodynamics_B_2019_Belleville"
+          },
+          {
+            "id": "wb-T004-Q001",
+            "prompt": "The SI standard unit for heat and energy is named after:",
+            "choices": [
+              "Walther Hermann Nernst",
+              "James Clark Maxwell",
+              "James Prescott Joule",
+              "Daniel Gabriel Fahrenheit",
+              "Nicolas LS Carnot"
+            ],
+            "correctIndex": 2,
+            "explanation": "The SI unit of energy and heat, the joule (J), is named after James Prescott Joule, who studied the relationship between heat and work.",
+            "difficulty": 1,
+            "source": "Practice test bank: Boyceville Thermo Test 2018"
+          },
+          {
+            "id": "wb-T008-Q011",
+            "prompt": "Who has an equation which defines entropy engraved on his tombstone?",
+            "choices": [
+              "James Joule",
+              "Rudolf Clausius",
+              "James Maxwell",
+              "Ludwig Boltzmann"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ludwig Boltzmann's entropy formula, S = k ln W, is engraved on his tombstone.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T008-Q012",
+            "prompt": "Who is known for performing experiments to find the mechanical equivalent of heat",
+            "choices": [
+              "James Joule",
+              "William Thompson",
+              "Josiah Gibbs",
+              "James Maxwell"
+            ],
+            "correctIndex": 0,
+            "explanation": "James Joule's paddle-wheel experiments measured the mechanical equivalent of heat.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T008-Q013",
+            "prompt": "Who earned a Nobel Prize in chemistry in 1977 for his theory of dissipative structures?",
+            "choices": [
+              "Enrico Fermi",
+              "Walther Nernst",
+              "Ilya Prigogine",
+              "James Watt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ilya Prigogine won the 1977 Nobel Prize in Chemistry for his theory of dissipative structures.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T008-Q014",
+            "prompt": "Who is known for improving upon and popularizing steam engines?",
+            "choices": [
+              "James Watt",
+              "James Joule",
+              "Sadi Carnot",
+              "Rudolf Clausius"
+            ],
+            "correctIndex": 0,
+            "explanation": "James Watt improved the steam engine by adding a separate condenser, which made it far more efficient.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T008-Q015",
+            "prompt": "When did Sir Isaac Newton publish his law of cooling?",
+            "choices": [
+              "1665",
+              "1701",
+              "1682",
+              "1725"
+            ],
+            "correctIndex": 1,
+            "explanation": "Isaac Newton published his law of cooling in 1701.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "wb-T014-Q011",
+            "prompt": "Who is the father of thermodynamics",
+            "choices": [
+              "William Thomas",
+              "Sadi Carnot",
+              "Rudolf Clausius",
+              "James Joule"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sadi Carnot is often called the father of thermodynamics for his 1824 study of heat engines.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q018",
+            "prompt": "Which of the following is a unit for internal energy?",
+            "choices": [
+              "Joule",
+              "Kelvin",
+              "Joule/molecule",
+              "J/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Internal energy is a form of energy, so its unit is the joule (J).",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q019",
+            "prompt": "The unit of emissivity is",
+            "choices": [
+              "J",
+              "J/s",
+              "J/m²",
+              "J/s²",
+              "None of the above"
+            ],
+            "correctIndex": 4,
+            "explanation": "Emissivity is a ratio of radiated energy to the energy of a perfect black body, so it has no units.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q020",
+            "prompt": "What was the name of the prevailing theory of heat prior to thermodynamics?",
+            "choices": [
+              "Heat Equals Work Theory",
+              "Kinetic Theory",
+              "Caloric Theory",
+              "Heat Power Theory"
+            ],
+            "correctIndex": 2,
+            "explanation": "Before thermodynamics, heat was thought to be an invisible fluid called caloric.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T017-Q001",
+            "prompt": "This device is used for measuring the amount of heat involved in a chemical reaction.",
+            "choices": [
+              "Kinetometer",
+              "Multimeter",
+              "Calorimeter",
+              "Mass spectrometer",
+              "Thermometer"
+            ],
+            "correctIndex": 2,
+            "explanation": "A calorimeter measures the heat involved in a chemical reaction or physical change.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T017-Q002",
+            "prompt": "Who is credited with the concept of “Mechanical Equivalent of Heat” based on a paper he published in 1845?",
+            "choices": [
+              "James Watt",
+              "Willard Gibbs",
+              "Robert Boyle",
+              "Sadi Carnot",
+              "James Joule"
+            ],
+            "correctIndex": 4,
+            "explanation": "James Joule's 1845 work established the mechanical equivalent of heat.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T017-Q005",
+            "prompt": "In approximately 1865 the term entropy was coined by which of the following scientists?",
+            "choices": [
+              "Clausius",
+              "Carnot",
+              "Gibbs",
+              "Newton",
+              "Boltzmann"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rudolf Clausius coined the term entropy in 1865.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T017-Q006",
+            "prompt": "The difference between the absolute pressure and the local atmospheric pressure is known as …..",
+            "choices": [
+              "Gauge pressure",
+              "Critical pressure",
+              "Standard pressure",
+              "Differential pressure",
+              "Static pressure"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gauge pressure is absolute pressure minus the local atmospheric pressure.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Crystal Lake Div C"
+          },
+          {
+            "id": "wb-T018-Q023",
+            "prompt": "Which of the following is not a law of thermodynamics?",
+            "choices": [
+              "If two systems are in thermal equilibrium with a third system, they are also in thermal equilibrium with each other.",
+              "Energy can be transformed, but not created nor destroyed.",
+              "Mass can be neither created nor destroyed.",
+              "Energy has a natural tendency to become more disordered."
+            ],
+            "correctIndex": 2,
+            "explanation": "Conservation of mass is a chemistry principle, not one of the laws of thermodynamics.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T037-Q001",
+            "prompt": "What was the name of the scientist who discovered a refrigeration cycle and invented the first industrial-scale air separation and gas liquefaction processes?",
+            "choices": [
+              "William Cullen",
+              "Carl von Linde",
+              "Rudolf Clausius",
+              "James Prescott Joule"
+            ],
+            "correctIndex": 1,
+            "explanation": "Carl von Linde developed the refrigeration cycle and the first industrial air separation and gas liquefaction processes.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T043-Q001",
+            "prompt": "Who is considered to be the father of thermodynamics?",
+            "choices": [
+              "Sadi Carnot",
+              "James Watt",
+              "J. Willard Gibbs",
+              "Isaac Newton",
+              "James Joule"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sadi Carnot is considered the father of thermodynamics.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q002",
+            "prompt": "Which one of these is no longer supported and has been replaced?",
+            "choices": [
+              "Kinetic Theory",
+              "Principle of Conservation of Mass",
+              "Caloric Theory",
+              "Principle of Conservation of Energy"
+            ],
+            "correctIndex": 2,
+            "explanation": "The caloric theory of heat was replaced by the kinetic (and thermodynamic) theory of heat.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q019",
+            "prompt": "Which of the following statements is not part of the laws of thermodynamics?",
+            "choices": [
+              "Two systems in thermal equilibrium with a third are in equilibrium with each other.",
+              "The entropy of a system approaches a constant as temperature approaches absolute zero.",
+              "Mass can neither be created nor destroyed.",
+              "The entropy of an isolated system always increases."
+            ],
+            "correctIndex": 2,
+            "explanation": "Conservation of mass is not one of the laws of thermodynamics.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q026",
+            "prompt": "Which of the following is equal to 1 kilocalorie?",
+            "choices": [
+              "4,184 kJ",
+              "4.184 J",
+              "4,184 J",
+              "1000 Calories"
+            ],
+            "correctIndex": 2,
+            "explanation": "1 kilocalorie = 1000 calories = 4184 J.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T060-Q008",
+            "prompt": "Around 1850 ____ was/were the first to state the First Law of Thermodynamics.",
+            "choices": [
+              "Rudolf Clausius / William Thomson (Kelvin)",
+              "William Gibbs & Enrico Fermi",
+              "Daniel Bernoulli & Ludwig Boltzmann",
+              "Martin Van Buren"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rudolf Clausius is credited with first stating the first law of thermodynamics around 1850.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T060-Q009",
+            "prompt": "Who discovered the mechanical equivalent of heat?",
+            "choices": [
+              "Robert Boyle",
+              "James Joule",
+              "Antoine Lavoisier",
+              "James Watt"
+            ],
+            "correctIndex": 1,
+            "explanation": "James Joule discovered the mechanical equivalent of heat.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T060-Q010",
+            "prompt": "In what year was the concept of Absolute Zero first postulated?",
+            "choices": [
+              "1949",
+              "1835",
+              "1492",
+              "1702"
+            ],
+            "correctIndex": 3,
+            "explanation": "Guillaume Amontons' 1702 work on gas pressure first suggested an absolute zero of temperature.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T060-Q011",
+            "prompt": "This was a hypothetical substance thought to exist in all combustible objects and released when burned -- this is now an obsolete idea.",
+            "choices": [
+              "Phlogiston",
+              "Newnonium",
+              "Splunkston",
+              "Obsoletonium"
+            ],
+            "correctIndex": 0,
+            "explanation": "Phlogiston was a hypothetical substance thought to be released when things burned. The idea is now obsolete.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T060-Q012",
+            "prompt": "Known as the father of thermodynamics, this person gave the first successful theory of the maximum efficiency of heat engines",
+            "choices": [
+              "Robert Boyle",
+              "Nicolas Léonard Sadi Carnot",
+              "William Thomson (1st Baron Kelvin)",
+              "Josiah Willard Gibbs"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nicolas Léonard Sadi Carnot gave the first theory of the maximum efficiency of heat engines.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T070-Q016",
+            "prompt": "Which of the following is a cgs unit of energy?",
+            "choices": [
+              "Joule",
+              "Erg",
+              "British Thermal Unit, BTU",
+              "Dyne",
+              "None of the above."
+            ],
+            "correctIndex": 1,
+            "explanation": "The erg is the cgs unit of energy.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T077-Q001",
+            "prompt": "First to relate physical work to heat production in the body",
+            "choices": [
+              "Clausius",
+              "Joule",
+              "Von Mayer",
+              "Helmholtz"
+            ],
+            "correctIndex": 2,
+            "explanation": "Julius Robert von Mayer was the first to relate mechanical work to heat.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q002",
+            "prompt": "The thermodynamic phase rule is credited to",
+            "choices": [
+              "Carnot",
+              "Von Mayer",
+              "Celsius",
+              "Gibbs"
+            ],
+            "correctIndex": 3,
+            "explanation": "The thermodynamic phase rule is credited to J. Willard Gibbs.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q003",
+            "prompt": "Related heat to electrical current Q = U I dt",
+            "choices": [
+              "Joule",
+              "Gibbs",
+              "Carnot",
+              "Maxwell"
+            ],
+            "correctIndex": 0,
+            "explanation": "Joule's law relates heat produced to electric current: Q = I²Rt (the electric form of Joule heating).",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q012",
+            "prompt": "Which one of the following quantities is the smallest unit of heat energy?",
+            "choices": [
+              "kilocalorie",
+              "calorie",
+              "Btu",
+              "joule"
+            ],
+            "correctIndex": 3,
+            "explanation": "A joule is the smallest of these units: 1 J is less than 1 calorie (4.18 J), 1 Btu, or 1 kilocalorie.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q012",
+            "prompt": "Which physicist invented the barometer, a device used to measure atmospheric pressure, in 1643 and later had a unit of pressure named after him?",
+            "choices": [
+              "James Prescott Joule",
+              "Michael Faraday",
+              "Evangelista Torricelli",
+              "Lord Kelvin"
+            ],
+            "correctIndex": 2,
+            "explanation": "Evangelista Torricelli invented the barometer in 1643. The torr unit of pressure is named after him.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q013",
+            "prompt": "Which physicist made a major improvement to the steam engine by separating its condenser from the rest of the engine? He also has a unit of power named after him.",
+            "choices": [
+              "Blaise Pascal",
+              "James Watt",
+              "John Napier",
+              "Wilbur Scoville"
+            ],
+            "correctIndex": 1,
+            "explanation": "James Watt added a separate condenser to the steam engine. The watt unit of power is named after him.",
+            "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
           }
         ]
       }

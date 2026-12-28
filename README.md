@@ -1,6 +1,6 @@
 # HeatLab
 
-Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 201 multiple-choice problems, including 165 adapted from or inspired by sample competition tests. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and three questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
+Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 372 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 171 reviewed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and three questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
 
 ## Choose a SciOly topic
 
@@ -67,7 +67,7 @@ Daily selection prioritizes the assigned lesson, the weakest attempted concept b
 
 ## Cloud AI setup
 
-The bundled curriculum works immediately. To enable personalized generation, deploy the [gateway](server/main.py) as a private HTTPS service (the [Dockerfile](server/Dockerfile) is in the `server` directory). Set these environment variables using the host's secret settings.
+The bundled curriculum works immediately. To enable personalized generation, deploy the [gateway](server/main.py) behind HTTPS with token authentication (the [Dockerfile](server/Dockerfile) is in the `server` directory). Set these environment variables using the host's secret settings.
 
 - `OPENAI_API_KEY` — your OpenAI API key, held by the gateway.
 - `HEATLAB_TOKEN` — a long random access token for your family’s gateway.
@@ -77,6 +77,15 @@ The bundled curriculum works immediately. To enable personalized generation, dep
 On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoint (the base URL or the URL ending in `/daily`) and gateway access token once, then tap **Save cloud connection**. After that, opening Thermodynamics loads personalized daily material automatically. **Check connection** verifies the gateway token and whether the configured model can be retrieved from OpenAI. A successful generation also verifies that the model can actually produce content. The keychain stores the access token on the device. API generation requires an OpenAI API account with billing enabled. The gateway uses the [Responses API](https://developers.openai.com/api/docs/guides/structured-outputs) with structured output and storage disabled. Requests contain the selected curriculum text, example prompts, and aggregate scores for relevant concepts. No student name or full answer history is required.
 
 Opening Thermodynamics for the first time each study day requests one age-appropriate lesson and one original practice question, adapted to the student's level. The finished lesson and practice progress are saved locally. While a request is running, Today and daily lesson/practice show progress, with an option to use the offline plan. If the cloud service is unavailable, HeatLab shows the connection error and uses the bundled curriculum. The student can retry a failed generation before starting the day’s study. The gateway checks response structure and the app verifies topic, difficulty, uniqueness of choices, and answer bounds. Generated explanations and scientific answers may still need review.
+
+### Deploy on Render
+
+1. Push the branch containing [render.yaml](render.yaml) to your Git provider. In the Render dashboard, choose **New → Blueprint**, connect the repository and select that branch.
+2. Review the free Docker web service and enter `OPENAI_API_KEY` and `HEATLAB_TOKEN` when prompted. Generate a separate token with `openssl rand -hex 32` and save it for the iPhone. Apply the Blueprint. Render supplies `PORT`.
+3. Open `https://<your-service>.onrender.com/healthz` using the assigned hostname. A running gateway returns `{"status": "ok"}` without contacting OpenAI. An unauthenticated request to `/health` should return HTTP 401.
+4. Save the base HTTPS URL and `HEATLAB_TOKEN` in **Progress → Cloud AI tutor** and tap **Check connection**. If needed, set `OPENAI_MODEL` in Render to a structured-output model available to your account. Open Thermodynamics on a fresh study day to verify generation.
+
+Free instances can take longer to wake than the app’s 20-second connection check allows. If it times out, wait for `/healthz` to respond and retry. Offline study remains available.
 
 ## Competition practice and weekly assessments
 
