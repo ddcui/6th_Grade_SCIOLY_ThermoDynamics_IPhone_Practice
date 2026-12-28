@@ -23,7 +23,22 @@ final class ReminderRouter: NSObject, UIApplicationDelegate, UNUserNotificationC
 struct HeatLabApp: App {
     @UIApplicationDelegateAdaptor(ReminderRouter.self) private var router
     var body: some Scene {
-        WindowGroup { StudyHome().environmentObject(router) }
+        WindowGroup { AppRoot().environmentObject(router) }
+    }
+}
+
+/// Shows the SciOly topic list, or the study program for the chosen event.
+/// Each topic has its own store, so the study view is rebuilt when the topic changes.
+@MainActor
+private struct AppRoot: View {
+    @State private var topic: Topic?
+
+    var body: some View {
+        if let topic {
+            StudyHome(topic: topic) { self.topic = nil }.id(topic.id)
+        } else {
+            Topics { self.topic = $0 }
+        }
     }
 }
 
@@ -62,9 +77,10 @@ private struct StudyHome: View {
     @Environment(\.scenePhase) private var phase
     @Environment(\.colorScheme) private var scheme
     @Environment(\.dynamicTypeSize) private var size
-    @State private var choosingTopic = true
+    let topic: Topic
+    let showTopics: () -> Void
     @State private var page = Page.today
-    @State private var api = StudyAPI()
+    @State private var api: StudyAPI
     @State private var ready = false
     @State private var protected = false
     @State private var confirmReset = false
@@ -91,6 +107,12 @@ private struct StudyHome: View {
     @State private var showWeekly = false
     @State private var weeklySlot = 0
 
+    init(topic: Topic, showTopics: @escaping () -> Void) {
+        self.topic = topic
+        self.showTopics = showTopics
+        _api = State(initialValue: StudyAPI(topic: topic))
+    }
+
     private var accent: Color { scheme == .dark ? heat : ocean }
     private var queue: [String] { data.cards }
 
@@ -113,15 +135,7 @@ private struct StudyHome: View {
                 } else { ProgressView("Opening HeatLab…") }
             } else {
                 Group {
-                    if choosingTopic {
-                        Topics(study: data) {
-                            page = .today
-                            choosingTopic = false
-                            prepareCloudIfNeeded()
-                        }
-                    } else {
-                        studyTabs
-                    }
+                    studyTabs
                 }
                 .disabled(busy)
                 .alert("HeatLab", isPresented: $failed) {
@@ -176,7 +190,7 @@ private struct StudyHome: View {
                     .navigationTitle(tab.rawValue)
                     .toolbar {
                         ToolbarItem(placement: .topBarLeading) {
-                            Button("Topics", systemImage: "square.grid.2x2") { choosingTopic = true }
+                            Button("Topics", systemImage: "square.grid.2x2", action: showTopics)
                                 .labelStyle(.titleAndIcon)
                         }
                     }
@@ -188,7 +202,6 @@ private struct StudyHome: View {
     }
 
     private func showPractice() {
-        choosingTopic = false
         page = .practice
         showWeekly = false
         retry = false
@@ -241,7 +254,7 @@ private struct StudyHome: View {
                     case .finish: page = .cards
                     case .rate: break
                     case .answer: retry = false
-                    case .load, .installDaily, .startWeekly, .answerWeekly, .submitWeekly: break
+                    case .load, .answerExtra, .installDaily, .startWeekly, .answerWeekly, .submitWeekly: break
                     }
                 }
                 if data.cards.first != updated.cards.first { revealed = false }
@@ -249,7 +262,7 @@ private struct StudyHome: View {
                 data = updated
                 ready = true
                 if router.openPractice { showPractice() }
-                if case .load = action, !choosingTopic { prepareCloudIfNeeded() }
+                if case .load = action { prepareCloudIfNeeded() }
                 if case .reset = action { prepareCloudIfNeeded() }
             } catch StudyError.locked {
                 ready = false
@@ -313,7 +326,7 @@ private struct StudyHome: View {
     private var cloudPreparation: some View {
         VStack(alignment: .leading, spacing: 16) {
             ProgressView("Preparing your personalized study plan…")
-            Text("HeatLab is creating today's lesson and practice question.").foregroundStyle(.secondary)
+            Text("HeatLab is creating today's lesson and practice questions.").foregroundStyle(.secondary)
             Button("Use today's offline plan") {
                 offlineDay = data.day
                 cancelCloudGeneration()
@@ -373,7 +386,7 @@ private struct StudyHome: View {
         Group {
             VStack(alignment: .leading, spacing: 16) {
                 HStack {
-                    Label("Thermodynamics", systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(heat)
+                    Label(topic.title, systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(heat)
                     Spacer()
                     Text("2027").font(.caption2.weight(.semibold)).tracking(1.5).foregroundStyle(.white.opacity(0.8))
                 }
@@ -399,6 +412,16 @@ private struct StudyHome: View {
             ProgressView(value: Double(data.finishedSteps), total: Double(data.dailySteps)).tint(accent)
                 .accessibilityLabel("Today’s progress")
             Text(data.finishedSteps == data.dailySteps ? "Daily study complete!" : "Finish the lesson and answer each of the three questions.").font(.subheadline).foregroundStyle(.secondary)
+            if !data.extraProblems.isEmpty {
+                Button {
+                    showWeekly = false
+                    retry = false
+                    slot = data.problems.count + (data.extraProblems.firstIndex { data.extraResponses[$0] == nil } ?? 0)
+                    page = .practice
+                } label: {
+                    Label("Extra practice • \(data.extraResponses.count) of \(data.extraProblems.count) answered", systemImage: "plus.circle")
+                }.buttonStyle(.bordered)
+            }
             if cloudWorking { cloudPreparation }
             else if data.generatedLesson != nil { Label("Personalized cloud lesson ready", systemImage: "sparkles").foregroundStyle(accent).font(.subheadline) }
             else if !cloudMessage.isEmpty { Text(cloudMessage).font(.footnote).foregroundStyle(.secondary) }
@@ -514,9 +537,11 @@ private struct StudyHome: View {
     }
 
     @ViewBuilder private var practice: some View {
-        if data.problems.indices.contains(slot), let item = data.problemCatalog[data.problems[slot]] {
+        let allProblems = data.problems + data.extraProblems
+        if allProblems.indices.contains(slot), let item = data.problemCatalog[allProblems[slot]] {
             let i = item.id
-            let history = data.responses[i] ?? []
+            let extra = slot >= data.problems.count
+            let history = extra ? (data.extraResponses[i].map { [$0] } ?? []) : (data.responses[i] ?? [])
             let answered = !history.isEmpty && !retry
             HStack {
                 Text("Daily lab • \(data.responses.count)/\(data.problems.count)").font(.headline)
@@ -525,8 +550,15 @@ private struct StudyHome: View {
             }
             ProgressView(value: Double(data.responses.count), total: Double(data.problems.count))
             Picker("Problem", selection: Binding(get: { slot }, set: { slot = $0; retry = false })) {
-                ForEach(data.problems.indices, id: \.self) { n in Text("\(n+1)").tag(n) }
+                ForEach(allProblems.indices, id: \.self) { n in
+                    Text(n < data.problems.count ? String(n + 1) : "+\(n - data.problems.count + 1)")
+                        .accessibilityLabel(n < data.problems.count ? "Daily question \(n+1)" : "Extra question \(n - data.problems.count + 1)")
+                        .tag(n)
+                }
             }.pickerStyle(.segmented)
+            if extra {
+                Text("Extra practice • Optional and unscored").font(.subheadline.bold()).foregroundStyle(accent)
+            }
             Text(data.lessons.first { $0.id == item.conceptID }?.title ?? "Practice").font(.subheadline).foregroundStyle(.secondary)
             HStack {
                 Label(item.source == "Cloud AI" ? "AI practice" : item.source == "HeatLab" ? "Practice" : "Competition sample", systemImage: item.source == "Cloud AI" ? "sparkles" : "atom")
@@ -535,7 +567,7 @@ private struct StudyHome: View {
             }.font(.caption.weight(.semibold)).foregroundStyle(accent)
             Text(item.question).font(.title2.bold())
             ForEach(item.choices.indices, id: \.self) { j in
-                Button { send(.answer(i, j, history.count + 1)) } label: {
+                Button { send(extra ? .answerExtra(i, j) : .answer(i, j, history.count + 1)) } label: {
                     HStack {
                         Text(item.choices[j]).font(.headline)
                         Spacer()
@@ -552,9 +584,12 @@ private struct StudyHome: View {
                 VStack(alignment: .leading, spacing: 10) {
                     Text(hit ? "Correct!" : "Let’s look closer").font(.headline)
                     Text(item.why)
-                    if !hit { Button("Try again") { retry = true }.buttonStyle(.bordered) }
+                    if !extra && !hit { Button("Try again") { retry = true }.buttonStyle(.bordered) }
                 }.panel()
-                if let next = data.problems.firstIndex(where: { data.responses[$0] == nil }) {
+                if let next = data.extraProblems.firstIndex(where: { data.extraResponses[$0] == nil }),
+                   extra || data.responses.count == data.problems.count {
+                    Button("Next extra question") { slot = data.problems.count + next }.primaryAction()
+                } else if let next = data.problems.firstIndex(where: { data.responses[$0] == nil }) {
                     Button("Next problem") { slot = next }.primaryAction()
                 } else {
                     Button("See progress") { page = .stats }.primaryAction()

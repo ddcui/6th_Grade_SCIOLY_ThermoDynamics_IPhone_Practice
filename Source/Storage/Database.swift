@@ -7,9 +7,10 @@ public enum StorageError: Error {
 
 public actor Database {
     private let handle: OpaquePointer
+    private let topic: Topic
     private var catalogImported = false
 
-    static func open() throws -> Database {
+    static func open(topic: Topic = .thermodynamics) throws -> Database {
         let base = try FileManager.default.url(for: .applicationSupportDirectory,
             in: .userDomainMask, appropriateFor: nil, create: true)
         let folder = base.appendingPathComponent("HeatLab", isDirectory: true)
@@ -18,14 +19,17 @@ public actor Database {
         try FileManager.default.setAttributes([.protectionKey: FileProtectionType.complete],
                                               ofItemAtPath: folder.path)
         #endif
-        return try Database(path: folder.appendingPathComponent("study.sqlite").path)
+        return try Database(path: folder.appendingPathComponent(topic.databaseName).path, topic: topic)
     }
 
     #if SWIFT_PACKAGE
-    package static func testing(_ path: String) throws -> Database { try Database(path: path) }
+    package static func testing(_ path: String, topic: Topic = .thermodynamics) throws -> Database {
+        try Database(path: path, topic: topic)
+    }
     package func execute(_ sql: String) throws { try Self.execute(handle, sql) }
     #endif
-    init(path: String) throws {
+    init(path: String, topic: Topic = .thermodynamics) throws {
+        self.topic = topic
         var db: OpaquePointer?
         guard sqlite3_open(path, &db) == SQLITE_OK, let db else {
             let reason = db.map { String(cString: sqlite3_errmsg($0)) } ?? "Cannot open database"
@@ -48,7 +52,7 @@ public actor Database {
                 guard let file = bundle.url(forResource: "schema", withExtension: "sql")
                 else { throw StorageError.missingSchema }
                 try Self.execute(db, String(contentsOf: file, encoding: .utf8))
-            case 1, 2, 3: break
+            case 1, 2, 3, 4: break
             case let version: throw StorageError.incompatibleVersion(version)
             }
             // Some version-two installations have daily items but lack the lesson table.
@@ -81,6 +85,20 @@ public actor Database {
                         response INTEGER, PRIMARY KEY(week,slot), UNIQUE(week,problem_id)
                     );
                     PRAGMA user_version=3;
+                    COMMIT;
+                    """)
+            }
+            if try Self.integer(db, "PRAGMA user_version") < 4 {
+                try Self.execute(db, """
+                    BEGIN IMMEDIATE;
+                    CREATE TABLE extra_practice (
+                        day TEXT NOT NULL REFERENCES daily_lesson,
+                        slot INTEGER NOT NULL CHECK(slot BETWEEN 1 AND 2),
+                        problem_id TEXT NOT NULL REFERENCES problem,
+                        response INTEGER CHECK(response BETWEEN 0 AND 3),
+                        PRIMARY KEY(day,slot), UNIQUE(day,problem_id)
+                    );
+                    PRAGMA user_version=4;
                     COMMIT;
                     """)
             }
@@ -156,7 +174,8 @@ extension Database {
         #else
         let bundle = Bundle.main
         #endif
-        guard let file = bundle.url(forResource: "catalog", withExtension: "json") else {
+        guard let file = bundle.url(forResource: topic.catalog, withExtension: "json",
+                                    subdirectory: topic.subdirectory) else {
             throw StorageError.invalidStore
         }
         let concepts = try JSONDecoder().decode([CatalogConcept].self, from: Data(contentsOf: file))
@@ -299,7 +318,7 @@ extension Database {
         do {
             if !catalogImported { try importCatalog() }
             if case .reset = action {
-                for table in ["weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "lesson_completion"] {
+                for table in ["extra_practice", "weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "lesson_completion"] {
                     try query("DELETE FROM " + table)
                 }
                 try query("DELETE FROM problem_metadata WHERE problem_id LIKE 'ai-%'")
@@ -307,6 +326,7 @@ extension Database {
             }
             var state = Study()
             state.day = today
+            state.subject = topic.title
             state.lessonID = try createPlan(today: today, lessons: lessons())
             if case let .installDaily(request, generated) = action {
                 try installDaily(request, generated, today: today, lessonID: state.lessonID)
@@ -358,6 +378,12 @@ extension Database {
                     try query("INSERT INTO review VALUES(?,?,0) ON CONFLICT(card_id) DO UPDATE SET due_day=min(due_day,excluded.due_day),step=0",
                               [problem.cardID, day(1)])
                 }
+            case let .answerExtra(id, choice):
+                guard let problem = state.problemCatalog[id], problem.choices.indices.contains(choice),
+                      let saved = try query("SELECT response FROM extra_practice WHERE day=? AND problem_id=?", [today,id]).first
+                else { throw StudyError.invalidRequest }
+                guard saved[0].isEmpty || saved[0] == String(choice) else { throw StudyError.conflict }
+                try query("UPDATE extra_practice SET response=? WHERE day=? AND problem_id=?", [String(choice),today,id])
             case let .answerWeekly(id, choice):
                 guard let item = state.problemCatalog[id], item.choices.indices.contains(choice),
                       try query("SELECT 1 FROM weekly_item JOIN weekly_test USING(week) WHERE week=? AND problem_id=? AND submitted=0", [week,id]).count == 1
@@ -373,6 +399,24 @@ extension Database {
             if let content = try query("SELECT lesson,finished FROM daily_content WHERE day=?", [today]).first {
                 state.generatedLesson = content[0].isEmpty ? nil : content[0]
                 state.dailyFinished = content[1] == "1"
+            }
+            // Older plans and offline lessons use bundled questions once the lesson is finished.
+            if state.dailyFinished, try query("SELECT 1 FROM extra_practice WHERE day=?", [today]).isEmpty {
+                let extras = try query("""
+                    SELECT p.id FROM problem p JOIN card c ON c.id=p.card_id
+                    LEFT JOIN problem_metadata m ON m.problem_id=p.id
+                    WHERE c.concept_id=? AND p.active=1 AND c.active=1 AND p.choices_json IS NOT NULL
+                      AND p.id NOT LIKE 'ai-%' AND p.id NOT IN (SELECT problem_id FROM daily_item WHERE day=?)
+                    ORDER BY ABS(COALESCE(m.difficulty,1)-?),
+                             (SELECT MAX(day) FROM extra_practice WHERE problem_id=p.id),p.id LIMIT 2
+                    """, [state.lessonID,today,String(state.currentLesson?.difficulty ?? 1)])
+                for (index,row) in extras.enumerated() {
+                    try query("INSERT INTO extra_practice(day,slot,problem_id) VALUES(?,?,?)", [today,String(index+1),row[0]])
+                }
+            }
+            for row in try query("SELECT problem_id,response FROM extra_practice WHERE day=? ORDER BY slot", [today]) {
+                state.extraProblems.append(row[0])
+                state.extraResponses[row[0]] = Int(row[1])
             }
             state.weekly = try weekly(week: week)
             state.weeklyHistory = try query("""
@@ -419,20 +463,30 @@ extension Database {
               try query("SELECT 1 FROM daily_content WHERE day=? AND (lesson IS NOT NULL OR finished=1)", [today]).isEmpty,
               try query("SELECT 1 FROM attempt WHERE day=?", [today]).isEmpty else { throw CloudStudyError.alreadyStarted }
         let slot = try query("SELECT d.slot,c.concept_id FROM daily_item d JOIN problem p ON p.id=d.problem_id JOIN card c ON c.id=p.card_id WHERE day=? ORDER BY slot DESC LIMIT 1", [today]).first
-        guard let slot, request.practiceTopics == [slot[1]], let question = generated.questions.first,
-              let card = try query("SELECT id FROM card WHERE concept_id=? AND active=1 ORDER BY id LIMIT 1", [question.conceptID]).first?.first
-        else { throw CloudStudyError.invalidContent }
-        let id = "ai-" + UUID().uuidString
-        let choices = String(decoding: try JSONEncoder().encode(question.choices), as: UTF8.self)
-        try query("INSERT INTO problem(id,card_id,prompt,explanation,choices_json,correct_index) VALUES(?,?,?,?,?,?)", [id,card,question.prompt,question.explanation,choices,String(question.correctIndex)])
-        try query("INSERT INTO problem_metadata VALUES(?,?,?)", [id,String(question.difficulty),"Cloud AI"])
-        try query("UPDATE daily_item SET problem_id=? WHERE day=? AND slot=?", [id,today,slot[0]])
+        guard let slot, request.practiceTopics == [slot[1], lessonID, lessonID] else {
+            throw CloudStudyError.invalidContent
+        }
+        for (index, question) in generated.questions.enumerated() {
+            guard let card = try query("SELECT id FROM card WHERE concept_id=? AND active=1 ORDER BY id LIMIT 1", [question.conceptID]).first?.first
+            else { throw CloudStudyError.invalidContent }
+            let id = "ai-" + UUID().uuidString
+            let choices = String(decoding: try JSONEncoder().encode(question.choices), as: UTF8.self)
+            try query("INSERT INTO problem(id,card_id,prompt,explanation,choices_json,correct_index) VALUES(?,?,?,?,?,?)",
+                      [id,card,question.prompt,question.explanation,choices,String(question.correctIndex)])
+            try query("INSERT INTO problem_metadata VALUES(?,?,?)", [id,String(question.difficulty),"Cloud AI"])
+            if index == 0 {
+                try query("UPDATE daily_item SET problem_id=? WHERE day=? AND slot=?", [id,today,slot[0]])
+            } else {
+                try query("INSERT INTO extra_practice(day,slot,problem_id) VALUES(?,?,?)", [today,String(index),id])
+            }
+        }
         try query("INSERT INTO daily_content(day,lesson) VALUES(?,?) ON CONFLICT(day) DO UPDATE SET lesson=excluded.lesson", [today,generated.lesson])
     }
 
     private func createWeekly(week: String, lessonID: String) throws {
         guard try query("SELECT 1 FROM weekly_test WHERE week=?", [week]).isEmpty else { return }
-        let topics = try lessons().filter { $0.completed || $0.id == lessonID || $0.total > 0 }
+        let allTopics = try lessons()
+        var topics = allTopics.filter { $0.completed || $0.id == lessonID || $0.total > 0 }
         let rows = try query("""
             SELECT p.id,c.concept_id,COALESCE(m.difficulty,1),COALESCE(m.source,'HeatLab') FROM problem p
             JOIN card c ON c.id=p.card_id LEFT JOIN problem_metadata m ON m.problem_id=p.id
@@ -440,6 +494,8 @@ extension Database {
             ORDER BY (SELECT MAX(i.week) FROM weekly_item i WHERE i.problem_id=p.id),
                      CASE WHEN p.id LIKE 'sample-%' THEN 0 ELSE 1 END,p.id
             """)
+        // A new event has one started unit (9 questions), so widen to every unit when short of ten.
+        if rows.filter({ row in topics.contains { $0.id == row[1] } }).count < 10 { topics = allTopics }
         var pools = topics.map { topic in
             rows.filter { $0[1] == topic.id }.sorted { a,b in
                 let distanceA = abs((Int(a[2]) ?? 1) - topic.difficulty)

@@ -46,6 +46,7 @@ public struct Problem: Sendable, Identifiable {
 
 public struct Study: Sendable {
     public var day = ""
+    public var subject = "Thermodynamics"
     public var lessonID = ""
     public var lessons: [Lesson] = []
     public var cardCatalog: [Card] = []
@@ -61,6 +62,8 @@ public struct Study: Sendable {
     public var cards: [String] = []
     public var problems: [String] = []
     public var responses: [String: [Int]] = [:]
+    public var extraProblems: [String] = []
+    public var extraResponses: [String: Int] = [:]
     public var dailySteps: Int { 1 + problems.count }
     public var finishedSteps: Int {
         problems.filter { responses[$0]?.isEmpty == false }.count + (dailyFinished ? 1 : 0)
@@ -82,13 +85,14 @@ public struct Study: Sendable {
                                 return a.source != "HeatLab" && b.source == "HeatLab"
                             }.prefix(5).map(\.question))
         }
-        return DailyRequest(day: day, lessonID: lessonID, topics: topics, practiceTopics: [last.conceptID])
+        return DailyRequest(day: day, subject: subject, lessonID: lessonID, topics: topics, practiceTopics: [last.conceptID, lessonID, lessonID])
     }
     public init() {}
 }
 
 public enum Action: Sendable {
     case load, finish, reset, rate(String, Int), answer(String, Int, Int)
+    case answerExtra(String, Int)
     case startWeekly, answerWeekly(String, Int), submitWeekly
     case installDaily(DailyRequest, GeneratedDaily)
 }

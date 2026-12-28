@@ -35,11 +35,11 @@ struct StorageChecks {
         precondition(next.problems.contains { next.problemCatalog[$0]?.conceptID == "scales" })
         let stable = try await reopened.study(.load, on: tomorrow)
         precondition(stable.problems == next.problems && stable.lessonID == next.lessonID)
-        try await reopened.execute("PRAGMA user_version = 4")
+        try await reopened.execute("PRAGMA user_version = 5")
         do {
             _ = try Database.testing(path)
             fatalError("Newer schema accepted")
-        } catch StorageError.incompatibleVersion(4) {}
+        } catch StorageError.incompatibleVersion(5) {}
         try await checkRotation(path: path + ".rotation")
         for version in [1, 2] {
             try await checkMigrationAndPlanner(path: path + ".legacy-\(version)", version: version)
@@ -120,6 +120,7 @@ struct StorageChecks {
         _ = try await original.study(.answer("heat-0", 0, 1), on: date)
         // Both the pilot and some version-two stores lack daily_lesson.
         try await original.execute("""
+            DROP TABLE extra_practice;
             DROP TABLE weekly_item;
             DROP TABLE weekly_test;
             DROP TABLE daily_content;
@@ -156,14 +157,38 @@ struct StorageChecks {
         let db = try Database.testing(":memory:")
         let initial = try await db.study(.load)
         let request = initial.generationRequest!
+        precondition(request.practiceTopics == ["pilot", "pilot", "pilot"])
         let response = """
-            {"lesson":"Temperature measures the average kinetic energy of particles. A warm cup has particles that move faster than a cold cup. Imagine a cup of tea cooling on a table.","questions":[{"conceptID":"pilot","prompt":"Which particles move faster on average?","choices":["Warm water particles","Cool water particles","Neither","Only solid particles"],"correctIndex":0,"explanation":"Higher temperature means higher average kinetic energy.","difficulty":1}]}
+            {"lesson":"A metal spoon and a wooden spoon sit in the same room overnight. Predict which feels cooler. Both reach room temperature, but metal transfers energy from your warmer fingers faster. Temperature describes how hot something is. Heat is energy moving because of a temperature difference. If your hand loses 12 J to a spoon and 3 J to the air, the total loss is 12 J + 3 J = 15 J. Check that both transfers add up. Feeling cooler can mean faster transfer at the same temperature.",
+             "questions":[
+               {"conceptID":"pilot","prompt":"Which unit measures energy transfer?","choices":["Joule","Kelvin","Meter","Second"],"correctIndex":0,"explanation":"The joule measures energy. Kelvin measures temperature.","difficulty":1},
+               {"conceptID":"pilot","prompt":"A hot bowl touches a cool tray. Which gains heat?","choices":["The bowl","The tray","Neither","Both equally"],"correctIndex":1,"explanation":"Energy flows from the warmer bowl into the cooler tray.","difficulty":1},
+               {"conceptID":"pilot","prompt":"How much energy is lost if 5 J goes to air and 4 J to the table?","choices":["1 J","4 J","5 J","9 J"],"correctIndex":3,"explanation":"Both transfers remove energy. Add 5 J and 4 J to get 9 J.","difficulty":1}
+             ]}
             """
         let generated = try JSONDecoder().decode(GeneratedDaily.self, from: Data(response.utf8))
+        for invalid in [response.replacingOccurrences(of: generated.lesson, with: "Too short"),
+                        response.replacingOccurrences(of: generated.questions[1].prompt, with: generated.questions[0].prompt)] {
+            do {
+                let bad = try JSONDecoder().decode(GeneratedDaily.self, from: Data(invalid.utf8))
+                _ = try await db.study(.installDaily(request,bad))
+                fatalError("Invalid generation accepted")
+            } catch CloudStudyError.invalidContent {}
+        }
         let installed = try await db.study(.installDaily(request,generated))
         precondition(installed.generatedLesson == generated.lesson && installed.problems.prefix(2) == initial.problems.prefix(2))
         precondition(installed.problemCatalog[installed.problems[2]]?.source == "Cloud AI")
+        precondition(installed.extraProblems.count == 2 && installed.dailySteps == 4)
+        let firstExtra = installed.extraProblems[0]
+        let answered = try await db.study(.answerExtra(firstExtra, 0))
+        precondition(answered.extraResponses[firstExtra] == 0 && answered.finishedSteps == 0)
+        precondition(answered.total == initial.total && answered.mistakes == initial.mistakes)
+        do {
+            _ = try await db.study(.answerExtra(firstExtra, 1))
+            fatalError("Changed an extra answer")
+        } catch StudyError.conflict {}
         let resumed = try await db.study(.load)
+        precondition(resumed.extraProblems == installed.extraProblems && resumed.extraResponses == answered.extraResponses)
         precondition(resumed.problems == installed.problems && resumed.generatedLesson == installed.generatedLesson)
         do {
             _ = try await db.study(.installDaily(request,generated))
@@ -182,6 +207,9 @@ struct StorageChecks {
         let savedTest = try await db.study(.startWeekly)
         precondition(savedTest.weekly?.submitted == true && savedTest.weekly?.problems == test.problems)
         let reset = try await db.study(.reset)
+        precondition(reset.extraProblems.isEmpty && reset.extraResponses.isEmpty)
+        let offline = try await db.study(.finish)
+        precondition(offline.extraProblems.count == 2 && Set(offline.extraProblems).isDisjoint(with: offline.problems))
         precondition(reset.generatedLesson == nil && reset.weekly == nil && reset.weeklyHistory.isEmpty)
         print("Passed cloud content persistence, curriculum completion, weekly tests and reset.")
     }
@@ -290,5 +318,8 @@ struct StorageChecks {
         precondition(result.responses.count == 3 && result.mistakes == [initial.problems[0]])
         precondition(result.cards.isEmpty && restarted.requiresUnlock)
         print("Passed lesson, review queue, daily practice, retry and locked relaunch flow.")
+        try await TopicChecks.run(folder: URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent().deletingLastPathComponent()
+            .appendingPathComponent("Source/Storage/topics"))
     }
 }

@@ -1,0 +1,41 @@
+import Foundation
+import HeatLabStorage
+
+/// Checks every event catalog: it imports, supplies a daily set and a weekly test,
+/// and keeps progress separate from other topics.
+enum TopicChecks {
+    static func run(folder: URL) async throws {
+        let files = try FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: nil)
+            .filter { $0.pathExtension == "json" }
+            .sorted { $0.lastPathComponent < $1.lastPathComponent }
+        precondition(files.count == 31, "Expected one catalog per event, found \(files.count)")
+        var firstTopic: Topic?
+        for file in files {
+            let slug = file.deletingPathExtension().lastPathComponent
+            let topic = Topic(id: slug, title: slug, catalog: slug, subdirectory: "topics", databaseName: "\(slug).sqlite")
+            let path = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).path
+            defer { try? FileManager.default.removeItem(atPath: path) }
+            let db = try Database.testing(path, topic: topic)
+            let study = try await db.study(.load)
+            precondition(study.lessons.count >= 4, "\(slug): needs at least four units")
+            precondition(study.problems.count == 3 && study.cards.count >= 3, "\(slug): needs a daily set")
+            precondition(study.problemCatalog.count >= 30, "\(slug): needs at least 30 problems")
+            let weekly = try await db.study(.startWeekly)
+            precondition(weekly.weekly?.problems.count == 10, "\(slug): needs ten weekly questions")
+            if firstTopic == nil { firstTopic = topic }
+        }
+        // Progress in one topic must not appear in another.
+        let pathA = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).path
+        let pathB = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).path
+        defer {
+            try? FileManager.default.removeItem(atPath: pathA)
+            try? FileManager.default.removeItem(atPath: pathB)
+        }
+        let a = try Database.testing(pathA, topic: firstTopic!)
+        let b = try Database.testing(pathB, topic: .thermodynamics)
+        _ = try await a.study(.finish)
+        let otherTopic = try await b.study(.load)
+        precondition(!otherTopic.dailyFinished && otherTopic.subject == "Thermodynamics")
+        print("Passed \(files.count) event catalogs: lessons, daily sets, weekly tests and separate progress.")
+    }
+}

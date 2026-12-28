@@ -21,11 +21,11 @@ public final class StudyAPI {
     public var requiresUnlock: Bool { preferences.bool(forKey: key) }
 
     #if canImport(LocalAuthentication)
-    public convenience init() {
+    public convenience init(topic: Topic = .thermodynamics) {
         self.init(preferences: .standard, authenticate: { reason in
             let context = LAContext()
             return try await context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: reason)
-        }, openStore: { try await Task.detached { try Database.open() }.value })
+        }, openStore: { try await Task.detached { try Database.open(topic: topic) }.value })
     }
     #endif
 

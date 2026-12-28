@@ -34,8 +34,9 @@ From the repository root with Swift 5.9 or newer and Python 3, run
 
     swift run StorageChecks
     python3 docs/test_schema.py
+    python3 -B -m unittest discover -s server
 
-Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then upgrades through versions 2 and 3 for saved daily lessons, personalized content and weekly tests. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
+Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then upgrades through versions 2, 3 and 4 for saved daily lessons, personalized content and weekly tests. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
 
 ## Local backend
 
@@ -65,18 +66,21 @@ Edit [catalog.json](Source/Storage/catalog.json) to add concepts in curriculum o
 Daily selection prioritizes the assigned lesson, the weakest attempted concept by first-attempt accuracy, and another studied concept. Within a concept, difficulty adjusts based on prior accuracy after at least three attempts. Unseen problems are preferred within the target difficulty. A generated lesson and question can be added before the student finishes the lesson or answers a question that day, then the assigned set stays fixed. Due flashcards are shown before unseen cards from the current or completed lessons.
 
 
+Extra practice adds two optional questions in Today and Practice. After finishing an offline lesson, the student receives two bundled questions when available. Cloud lessons include a prediction and an application question. HeatLab saves each extra answer and shows the explanation. These questions are excluded from required tasks, accuracy, the mistake notebook and review scheduling.
+
 ## Cloud AI setup
 
 The bundled curriculum works immediately. To enable personalized generation, deploy the [gateway](server/main.py) as a private HTTPS service (the [Dockerfile](server/Dockerfile) is in the `server` directory). Set these environment variables using the host's secret settings.
 
-- `OPENAI_API_KEY` — your OpenAI API key, held by the gateway.
+- `FREE_AI_API_KEY` — set this gateway secret to your [Free.ai API key](https://free.ai/account/?tab=api). HeatLab uses the [Chat Completions API](https://free.ai/api/) with the `auto` model. Free.ai takes priority when both provider keys are set. If the daily allowance runs out, HeatLab uses offline study.
+- `OPENAI_API_KEY` — optional alternative for OpenAI with API billing enabled. Set only when using OpenAI.
 - `HEATLAB_TOKEN` — a long random access token for your family’s gateway.
-- `OPENAI_MODEL` — optional model override, defaults to `gpt-6.3-astra`.
+- `OPENAI_MODEL` — optional OpenAI-only model override, defaults to `gpt-6.3-astra`.
 - `PORT` — optional HTTP port behind the host’s HTTPS proxy, defaults to 8080.
 
-On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoint (the base URL or the URL ending in `/daily`) and gateway access token once, then tap **Save cloud connection**. After that, opening Thermodynamics loads personalized daily material automatically. **Check connection** verifies the gateway token and whether the configured model can be retrieved from OpenAI. A successful generation also verifies that the model can actually produce content. The keychain stores the access token on the device. API generation requires an OpenAI API account with billing enabled. The gateway uses the [Responses API](https://developers.openai.com/api/docs/guides/structured-outputs) with structured output and storage disabled. Requests contain the selected curriculum text, example prompts, and aggregate scores for relevant concepts. No student name or full answer history is required.
+On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoint (the base URL or the URL ending in `/daily`) and gateway access token once, then tap **Save cloud connection**. After that, opening Thermodynamics loads personalized daily material automatically. **Check connection** checks the gateway token and requests the Free.ai model list or the configured OpenAI model. Generate a daily lesson to verify provider credentials and generation end to end. The iPhone Keychain stores the gateway token (`HEATLAB_TOKEN`). Keep the provider key exclusively on the server. Requests contain the selected curriculum text, example prompts, and aggregate scores for relevant concepts. No student name or full answer history is required.
 
-Opening Thermodynamics for the first time each study day requests one age-appropriate lesson and one original practice question, adapted to the student's level. The finished lesson and practice progress are saved locally. While a request is running, Today and daily lesson/practice show progress, with an option to use the offline plan. If the cloud service is unavailable, HeatLab shows the connection error and uses the bundled curriculum. The student can retry a failed generation before starting the day’s study. The gateway checks response structure and the app verifies topic, difficulty, uniqueness of choices, and answer bounds. Generated explanations and scientific answers may still need review.
+Opening Thermodynamics for the first time each study day requests one age-appropriate lesson and one daily practice question and two optional questions about the lesson, adapted to the student's level. The finished lesson and practice progress are saved locally. While a request is running, Today and daily lesson/practice show progress, with an option to use the offline plan. If the cloud service is unavailable, HeatLab shows the connection error and uses the bundled curriculum. The student can retry a failed generation before starting the day’s study. The gateway checks response structure and the app verifies topic, difficulty, uniqueness of choices, and answer bounds. Generated explanations and scientific answers may still need review.
 
 ## Competition practice and weekly assessments
 

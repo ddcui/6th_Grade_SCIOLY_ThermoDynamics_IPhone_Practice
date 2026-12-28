@@ -8,7 +8,7 @@ public struct AdaptiveTopic: Codable, Sendable {
 }
 
 public struct DailyRequest: Codable, Sendable {
-    public let day, lessonID: String
+    public let day, subject, lessonID: String
     public let topics: [AdaptiveTopic]
     public let practiceTopics: [String]
 }
@@ -26,12 +26,15 @@ public struct GeneratedDaily: Codable, Sendable {
     public let questions: [GeneratedQuestion]
 
     func validate(for request: DailyRequest) throws {
-        guard (80...5000).contains(lesson.count), questions.count == request.practiceTopics.count,
-              Set(questions.map { $0.prompt.lowercased() }).count == questions.count else { throw CloudStudyError.invalidContent }
+        let prompts = questions.map { $0.prompt.split(whereSeparator: \.isWhitespace).joined(separator: " ").lowercased() }
+        let examples = Set(request.topics.flatMap(\.examples).map { $0.split(whereSeparator: \.isWhitespace).joined(separator: " ").lowercased() })
+        guard (400...5000).contains(lesson.trimmingCharacters(in: .whitespacesAndNewlines).count),
+              examples.isDisjoint(with: prompts), questions.count == request.practiceTopics.count,
+              Set(prompts).count == questions.count else { throw CloudStudyError.invalidContent }
         for (question, topic) in zip(questions, request.practiceTopics) {
             guard question.conceptID == topic, (1...3).contains(question.difficulty),
                   question.difficulty == request.topics.first(where: { $0.id == topic })?.difficulty,
-                  (10...1000).contains(question.prompt.count), (10...2000).contains(question.explanation.count),
+                  (10...1000).contains(question.prompt.count), (30...2000).contains(question.explanation.trimmingCharacters(in: .whitespacesAndNewlines).count),
                   question.choices.count == 4, question.choices.indices.contains(question.correctIndex),
                   question.choices.allSatisfy({ !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && $0.count <= 300 }),
                   Set(question.choices.map { $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }).count == 4

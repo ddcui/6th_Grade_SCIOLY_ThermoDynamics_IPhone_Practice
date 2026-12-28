@@ -14,11 +14,49 @@ private struct Event: Identifiable {
         self.division = division
     }
 
+    var topic: Topic { Topic.event(name) }
+
     func resources(in division: String) -> URL {
         let slug = name.lowercased().replacingOccurrences(of: " ", with: "-")
         let suffix = ["Scrambler", "Chemistry Lab"].contains(name) ? "-0" : ""
         return URL(string: "https://www.soinc.org/\(slug)-\(division.lowercased())\(suffix)")!
     }
+
+    // Short lesson shown above each quick check, matching the structure of the Thermodynamics page.
+    static let lessons: [String: String] = [
+        "Anatomy and Physiology": "The heart pumps blood through vessels to every part of the body. During exercise, muscles need more oxygen and make more carbon dioxide, so the heart beats faster and breathing speeds up.",
+        "Botany": "Plants make food by photosynthesis, using light, water and carbon dioxide. Leaves have stomata, tiny openings that let carbon dioxide in and water vapor out.",
+        "Designer Genes": "A gene is a segment of DNA. Genes carry instructions that cells use to build RNA and proteins, and those products shape many traits.",
+        "Disease Detectives": "Epidemiologists count cases among people who were exposed to a source. The attack rate is the number who became ill divided by the number exposed, often written as a percentage.",
+        "Heredity": "Alleles are versions of a gene. Each parent passes one allele to a child. A Punnett square shows the possible genotypes and how likely each one is.",
+        "Water Quality": "Dissolved oxygen supports fish and other aquatic life. Warm water holds less oxygen, and microbes that break down dead organic matter use up dissolved oxygen as they respire.",
+        "Astronomy": "Stars are so far away that astronomers measure distance in light-years. Light from a distant object takes time to arrive, so telescopes show objects as they were in the past.",
+        "Dynamic Planet": "Earth’s outer layer is made of tectonic plates. At mid-ocean ridges, plates separate and new crust forms. At subduction zones, one plate sinks beneath another.",
+        "Meteorology": "Air holds water vapor. When air cools, its relative humidity rises. At the dew point, air is saturated and water vapor can condense into clouds, fog or dew.",
+        "Remote Sensing": "Satellites measure light reflected from Earth’s surface. Healthy plants reflect near-infrared light strongly, so sensors can tell vegetation, water and bare soil apart.",
+        "Rocks and Minerals": "Minerals are identified by properties such as hardness, luster, streak and cleavage. On the Mohs scale, a harder mineral can scratch a softer one.",
+        "Solar System": "Gravity keeps planets in orbit around the Sun. Planets farther from the Sun travel longer orbits and take longer to complete one revolution.",
+        "Chemistry Lab": "Percent by mass is the mass of solute divided by the mass of the whole solution, times 100. Multiply the total mass by the percent, written as a decimal, to find the mass of solute.",
+        "Circuit Lab": "Voltage pushes charge through a circuit, resistance opposes that flow, and current measures how much charge passes each second. Ohm’s law states that voltage equals current times resistance.",
+        "Crime Busters": "Chromatography separates a mixture as a liquid carries its parts up a material such as paper. Parts that stick less travel farther, which forms a pattern of colored bands.",
+        "Food Science": "Yeast is a living fungus that ferments sugars into carbon dioxide and alcohol. Gas bubbles trapped in the dough’s stretchy protein network make bread rise.",
+        "Forensics": "Forensic scientists compare unknown evidence with known samples. Testing both under the same conditions helps show whether any difference is real or caused by the test itself.",
+        "Hovercraft": "A hovercraft pushes air downward under its body. The high-pressure air cushion lifts the craft, so less of the hull touches the floor and friction is reduced.",
+        "Protein Modeling": "A protein folds into a specific shape determined by its amino acid sequence. Attractions between amino acids and their surroundings help hold the folded shape in place.",
+        "Thermodynamics": "Thermal energy moves from hotter objects to cooler ones by conduction, convection and radiation. Heat flow stops when both objects reach thermal equilibrium.",
+        "Boomilever": "A boomilever is a beam supported at one end. A hanging load creates torque about the support, so the structure must resist bending. Triangular trusses carry forces through members in tension and compression.",
+        "Elastic Launched Glider": "Stretched elastic stores elastic potential energy. When released, that energy becomes kinetic energy of the glider. Less friction and a smooth launch let more of the energy become motion.",
+        "Electric Vehicle": "A wheel travels one circumference with each full turn when it does not slip. Gears change the relationship between motor speed and wheel speed, which affects how fast and how far the vehicle moves.",
+        "Mission Possible": "Simple machines such as levers, pulleys and wheels and axles transfer force and motion. A lever’s mechanical advantage depends on where the fulcrum is placed.",
+        "Roller Coaster": "As a ball rolls downhill, gravitational potential energy becomes kinetic energy. Friction and air resistance turn some mechanical energy into thermal energy.",
+        "Scrambler": "Newton’s first law says an object keeps moving at the same velocity unless a net force acts on it. Impulse equals the change in momentum, so a longer stopping time reduces the average force.",
+        "Wright Stuff": "Engineers repeat tests because results vary. Several trials with the same settings show the typical performance and how much it changes, which helps judge whether a change really helped.",
+        "Codebusters": "Codes replace letters or symbols using a rule. Counting arrangements of distinct items uses multiplication: four items can be ordered in 4 × 3 × 2 × 1 = 24 ways.",
+        "Engineering CAD": "Engineering drawings give dimensions such as diameter and radius. The radius is half the diameter, and the area of a circle is π times the radius squared.",
+        "Experimental Design": "A fair experiment changes one independent variable, measures a dependent variable and keeps other conditions the same. Repeated trials reduce the effect of random error.",
+        "Ping-Pong Parachute": "Air resistance grows with an object’s area and speed. When drag balances weight, the parachute stops speeding up and falls at a steady terminal velocity.",
+        "Write It Do It": "Precise instructions name a reference point, a direction and a distance. Clear words let a partner carry out the task exactly as you intended."
+    ]
 
     // 2027 national event lists, grouped in the order used by Science Olympiad.
     static let groups: [(title: String, icon: String, events: [Event])] = [
@@ -68,8 +106,7 @@ private struct Event: Identifiable {
 }
 
 struct Topics: View {
-    let study: Study
-    let openThermodynamics: () -> Void
+    let open: (Topic) -> Void
     @State private var division = "B"
     @State private var search = ""
 
@@ -81,11 +118,10 @@ struct Topics: View {
                     Text("C · High school").tag("C")
                 }.pickerStyle(.segmented)
                 if search.isEmpty {
-                    Button(action: openThermodynamics) {
+                    Button { open(.thermodynamics) } label: {
                         VStack(alignment: .leading, spacing: 8) {
                             Label("Thermodynamics", systemImage: "thermometer.medium").font(.headline)
-                            Text(study.currentLesson?.title ?? "Today’s lesson").foregroundStyle(.primary)
-                            Text("\(study.finishedSteps) of \(study.dailySteps) tasks done today").font(.subheadline)
+                            Text("Full study program: lessons, flashcards, daily practice and weekly challenge").foregroundStyle(.secondary)
                         }.padding(.vertical, 6)
                     }
                 }
@@ -102,12 +138,16 @@ struct Topics: View {
                                         VStack(alignment: .leading, spacing: 18) {
                                             Text(event.name).font(.largeTitle.bold())
                                             Text(event.question).font(.title2)
+                                            if let lesson = Event.lessons[event.name] {
+                                                VStack(alignment: .leading, spacing: 10) {
+                                                    Text("Lesson").font(.title3.bold())
+                                                    Text(lesson).lineSpacing(5)
+                                                }.panel()
+                                            }
                                             DisclosureGroup("Check your answer") {
                                                 Text(event.explanation).padding(.top, 10)
                                             }.panel()
-                                            if event.name == "Thermodynamics" {
-                                                Button("Open daily study", action: openThermodynamics).primaryAction()
-                                            }
+                                            Button("Open study program") { open(event.topic) }.primaryAction()
                                             Link(destination: event.resources(in: division)) {
                                                 Label("Official Division \(division) resources", systemImage: "arrow.up.right.square")
                                             }
