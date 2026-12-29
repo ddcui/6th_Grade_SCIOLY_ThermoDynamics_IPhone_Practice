@@ -117,6 +117,18 @@ Weekly challenge is available from Today or Practice. It selects up to ten quest
 
 ## Work log
 
+### 2026-12-28 — Topic colors, Mistakes tab and weekly challenge
+
+**Topic colors.** Each event has one of eight colors, chosen from its quick-check page or from Progress in its study program. The choice is saved on the device in `HeatLab.topicColors`; events without a choice get a stable default, and Thermodynamics defaults to orange. [TopicStyle.swift](Source/App/TopicStyle.swift) holds the swatches, the tinted panel, the page wash and the picker. Commits `e69c539`, `3aea315` and `2f14234` apply the color to the study screens and topic list. Pages are no longer plain black or white: panels and page backgrounds carry the topic color, with separate dark-mode shades.
+
+**Mistakes tab.** The mistake notebook is a separate tab, and Progress no longer contains it. Commit `17673b8`.
+
+**Weekly challenge.** A new event has only one started unit, which supplies nine questions. The weekly test now widens to all units when the started units cannot supply ten questions. Commit `afb7689` includes this change.
+
+**Project file.** `Topic.swift` was registered with object IDs that collided with other entries, which broke the iOS build. The IDs are now unique. Commit `afb7689` includes this fix.
+
+**Verification.** The iOS build succeeds. `swift run StorageChecks` passes, including all 31 event catalogs. The topic list was checked in the simulator. The study screens were not checked there, because the simulator tool here cannot tap into them. Those screens need a manual check on a simulator or device.
+
 ### 2026-12-28 — Daily question rotation
 
 Each new local study date gets five distinct questions. Three focus on the assigned lesson and review. Two draw from the full event catalog, with priority for reviewed workbook questions in Thermodynamics. HeatLab saves the set and its order on first open. It uses unseen questions first, then the least recently assigned. Version 5 preserves existing three-question days, attempts and scores.
