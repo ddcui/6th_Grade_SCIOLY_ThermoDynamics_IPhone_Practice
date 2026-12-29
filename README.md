@@ -71,8 +71,9 @@ The bundled curriculum works immediately. To enable personalized generation, dep
 
 - `OPENAI_API_KEY` — your OpenAI API key, held by the gateway.
 - `HEATLAB_TOKEN` — a long random access token for your family’s gateway.
-- `OPENAI_MODEL` — optional model override, defaults to `gpt-6.3-astra`.
+- `OPENAI_MODEL` — optional model override, defaults to [gpt-4.1-mini](https://developers.openai.com/api/docs/models/gpt-4.1-mini).
 - `PORT` — optional HTTP port behind the host’s HTTPS proxy, defaults to 8080.
+- `GATEWAY_DAILY_LIMIT` — optional cap on AI generations per UTC day, defaults to 20. The count is kept in memory, so a restart resets it.
 
 On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoint (the base URL or the URL ending in `/daily`) and gateway access token once, then tap **Save cloud connection**. After that, opening Thermodynamics loads personalized daily material automatically. **Check connection** verifies the gateway token and whether the configured model can be retrieved from OpenAI. A successful generation also verifies that the model can actually produce content. The keychain stores the access token on the device. API generation requires an OpenAI API account with billing enabled. The gateway uses the [Responses API](https://developers.openai.com/api/docs/guides/structured-outputs) with structured output and storage disabled. Requests contain the selected curriculum text, example prompts, and aggregate scores for relevant concepts. No student name or full answer history is required.
 
@@ -85,7 +86,9 @@ Opening Thermodynamics for the first time each study day requests one age-approp
 3. Open `https://<your-service>.onrender.com/healthz` using the assigned hostname. A running gateway returns `{"status": "ok"}` without contacting OpenAI. An unauthenticated request to `/health` should return HTTP 401.
 4. Save the base HTTPS URL and `HEATLAB_TOKEN` in **Progress → Cloud AI tutor** and tap **Check connection**. If needed, set `OPENAI_MODEL` in Render to a structured-output model available to your account. Open Thermodynamics on a fresh study day to verify generation.
 
-Free instances can take longer to wake than the app’s 20-second connection check allows. If it times out, wait for `/healthz` to respond and retry. Offline study remains available.
+The first request after [Render spins down a free instance](https://render.com/docs/free#spinning-down-on-idle) can take about a minute. The app allows 90 seconds for a connection check and 135 seconds for generation. You can choose offline study while waiting.
+
+Run `python3 -B -m unittest discover -s server` to exercise the gateway over local HTTP with simulated OpenAI responses and disposable credentials.
 
 ## Competition practice and weekly assessments
 
