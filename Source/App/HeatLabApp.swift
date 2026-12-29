@@ -43,7 +43,7 @@ private struct AppRoot: View {
 }
 
 private enum Page: String, CaseIterable {
-    case today = "Today", learn = "Learn", cards = "Cards", practice = "Practice", stats = "Progress"
+    case today = "Today", learn = "Learn", cards = "Cards", practice = "Practice", stats = "Progress", mistakes = "Mistakes"
     var icon: String {
         switch self {
         case .today: "sun.max.fill"
@@ -51,6 +51,7 @@ private enum Page: String, CaseIterable {
         case .cards: "rectangle.stack.fill"
         case .practice: "pencil.line"
         case .stats: "chart.bar.fill"
+        case .mistakes: "exclamationmark.triangle.fill"
         }
     }
 }
@@ -181,6 +182,7 @@ private struct StudyHome: View {
                             case .cards: flashcards
                             case .practice: if showWeekly { weeklyPractice } else if cloudWorking { cloudPreparation } else { practice }
                             case .stats: progress
+                            case .mistakes: mistakeNotebook
                             }
                         }
                         .frame(maxWidth: 680).padding()
@@ -720,7 +722,11 @@ private struct StudyHome: View {
                 if cloudWorking || cloudChecking { ProgressView() }
             }.panel()
             ReminderSettings().panel()
-            Text("Mistake notebook").font(.title2.bold())
+        }
+    }
+
+    private var mistakeNotebook: some View {
+        VStack(alignment: .leading, spacing: 12) {
             if data.mistakes.isEmpty { Text("Questions you miss will appear here.").panel() }
             ForEach(data.mistakes, id: \.self) { id in
                 if let problem = data.problemCatalog[id] {
