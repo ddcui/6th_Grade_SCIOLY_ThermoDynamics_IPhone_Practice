@@ -469,13 +469,29 @@ private struct StudyHome: View {
         }.buttonStyle(.plain)
     }
 
+    private func lessonContent(_ content: LessonContent) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text(content.explanation)
+            if let example = content.example {
+                Text("Worked example").font(.headline).accessibilityAddTraits(.isHeader)
+                Text(example)
+            }
+            if !content.summary.isEmpty {
+                Divider()
+                Label("Summary", systemImage: "list.bullet")
+                    .font(.headline).foregroundStyle(accent).accessibilityAddTraits(.isHeader)
+                Text(content.summary)
+            }
+        }.lineSpacing(5)
+    }
+
     private var learning: some View {
         Group {
             if let lesson = data.currentLesson {
                 Text(lesson.title).font(.title.bold())
                 if lesson.id == "pilot" { ThermalDiagram() }
                 if data.generatedLesson != nil { Label("AI-personalized lesson", systemImage: "sparkles").font(.subheadline).foregroundStyle(accent) }
-                Text(data.dailyText ?? lesson.text).lineSpacing(5).panel()
+                lessonContent(LessonContent(lesson.text, personalized: data.generatedLesson)).panel()
                 if data.dailyFinished {
                     Button("Review flashcards") { page = .cards }.primaryAction()
                 } else {
@@ -492,7 +508,7 @@ private struct StudyHome: View {
                         Text("Unit \(index + 1) • \(lesson.completed ? "Completed" : lesson.id == data.lessonID ? "In progress" : "Upcoming")")
                             .font(.caption.weight(.semibold)).foregroundStyle(.secondary)
                         DisclosureGroup {
-                            Text(lesson.text).padding(.top, 8)
+                            lessonContent(LessonContent(lesson.text)).padding(.top, 8)
                         } label: { Text(lesson.title).font(.headline) }
                         if lesson.total > 0 { Text("\(lesson.level) · \(lesson.correct)/\(lesson.total) correct").font(.caption).foregroundStyle(.secondary) }
                     }
