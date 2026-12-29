@@ -8,10 +8,10 @@ A student should be able to open Today, finish one useful activity in a few minu
 
 | Area | First release acceptance criteria |
 |---|---|
-| Today | Show due count, next lesson and answered count out of three. On first launch offer the introductory lesson and beginner problems. A set is complete when all three have a first answer. |
+| Today | Show due count, next lesson and answered count out of five. On first launch offer the introductory lesson and beginner problems. A set is complete when all five have a first answer. |
 | Learn | Offer short illustrated explanations, a worked example and a completion action. Allow reopening completed lessons. Follow the ten topics in [the curriculum](../CONTEXT.md). |
 | Cards | Show overdue cards first, then unseen cards from completed lessons. Allow browsing by concept. Hide the answer until revealed. Browsing without rating leaves scheduling unchanged. |
-| Daily problems | Save three distinct questions per local date. Resume the same questions and submitted answers after relaunch. Skipping days creates no extra sets. |
+| Daily problems | Save five distinct questions per local date. Resume the same questions and submitted answers after relaunch. Skipping days creates no extra sets. |
 | Feedback | Accept a single choice or a number in the displayed unit. Reject empty, invalid or nonfinite input without using an attempt. Accept numeric answers within the stated absolute tolerance, inclusive. Show reasoning and units after submission. Allow retries. |
 | Mistakes | Keep first misses with the original answer, solution and retry history. Queue the linked card for tomorrow unless already due sooner. Prefer a different question testing the same concept in a later set. |
 | Progress | Show first-attempt correct count and total by concept, due cards and today's completion. Display “No attempts yet” for empty history. A retry never changes first-attempt accuracy. |
@@ -24,7 +24,7 @@ Use the device's local Gregorian calendar day at the time of the action. Add cal
 - **Again** resets the step to zero, schedules tomorrow and puts the card at the end of the current session for one extra review. The last rating wins.
 - **Hard** resets the step to zero and schedules tomorrow.
 - **Got it** increments the step up to five. Steps one through five schedule review in 1, 3, 7, 14 and 30 days. A missed problem resets the linked step to zero.
-- **Daily selection** targets the latest completed lesson, the lowest first-attempt accuracy among attempted concepts, then an older lesson. Break ties by curriculum order. Start with the first topic when no lessons are complete. Prefer unseen problems, then least recently assigned, avoiding yesterday's questions where possible. Fill gaps from other studied topics or the introductory pool. Never repeat an ID within a set. Require at least three introductory questions before shipping.
+- **Daily selection** draws three questions for the lesson and review plus two from the full event catalog. Favor reviewed workbook questions for the two bank slots. Prefer unseen questions, then the least recently assigned. Save five distinct IDs in order for the local date.
 
 ### Scope and decisions
 
@@ -57,7 +57,7 @@ Use one app target with feature folders. Keep learning rules independent of Swif
                                  validated content import
 
 1. At startup, migrate the store and validate bundled content before importing it transactionally. Keep the previous valid catalog if an update fails. On a failed first import, show a recovery screen and allow retry.
-2. On opening Today, read or create all three slots in one serialized write. Pass date and history into the selector. Render committed rows only.
+2. On opening Today, read or create all five slots in one serialized write. Pass date and history into the selector. Render committed rows only.
 3. On submission, lock the submit action until the write returns. Grade against the assigned problem. Insert the expected attempt number and update the review queue for a first miss in one transaction. A repeated request for the same attempt reloads the saved result. On failure preserve input and allow retry.
 4. On rating a card, persist the next step and due date before advancing. The extra Again queue lives only in memory. Refresh progress from committed data after each action.
 
@@ -77,7 +77,7 @@ Store dates as YYYY-MM-DD text and instants as UTC Unix seconds. Store responses
 
 Enable foreign keys per connection. Apply numbered migrations once and verify upgrades against populated fixtures. A confirmed reset deletes attempts, daily items, reviews and completions in that order in one transaction. Retain the bundled catalog.
 
-Run the reference tests from the project root with `python3 docs/test_schema.py`. They exercise SQLite constraints and score history. The app must enforce complete three-slot creation, scheduling and grading.
+Run the reference tests from the project root with `python3 docs/test_schema.py`. They exercise SQLite constraints and score history. The app must enforce complete five-slot creation, scheduling and grading.
 
 ## 5. Delivery sequence
 

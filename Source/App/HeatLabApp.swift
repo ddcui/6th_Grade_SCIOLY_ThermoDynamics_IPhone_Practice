@@ -411,7 +411,7 @@ private struct StudyHome: View {
             }
             ProgressView(value: Double(data.finishedSteps), total: Double(data.dailySteps)).tint(accent)
                 .accessibilityLabel("Today’s progress")
-            Text(data.finishedSteps == data.dailySteps ? "Daily study complete!" : "Finish the lesson and answer each of the three questions.").font(.subheadline).foregroundStyle(.secondary)
+            Text(data.finishedSteps == data.dailySteps ? "Daily study complete!" : "Finish the lesson and answer all \(data.problems.count) daily questions.").font(.subheadline).foregroundStyle(.secondary)
             if !data.extraProblems.isEmpty {
                 Button {
                     showWeekly = false

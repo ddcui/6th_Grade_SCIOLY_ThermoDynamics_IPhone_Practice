@@ -18,7 +18,7 @@ enum TopicChecks {
             let db = try Database.testing(path, topic: topic)
             let study = try await db.study(.load)
             precondition(study.lessons.count >= 4, "\(slug): needs at least four units")
-            precondition(study.problems.count == 3 && study.cards.count >= 3, "\(slug): needs a daily set")
+            precondition(Set(study.problems).count == 5 && study.cards.count >= 3, "\(slug): needs a daily set")
             precondition(study.problemCatalog.count >= 30, "\(slug): needs at least 30 problems")
             let weekly = try await db.study(.startWeekly)
             precondition(weekly.weekly?.problems.count == 10, "\(slug): needs ten weekly questions")

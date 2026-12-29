@@ -21,28 +21,33 @@ struct StorageChecks {
             precondition(reason.contains("FOREIGN KEY"))
         }
         let study = try await reopened.study(.load)
-        precondition(study.problems == ["heat-0","heat-1","heat-2"] && study.cards.count == 6)
+        precondition(study.problems.count == 5 && study.cards.count == 6)
+        let id = study.problems[0]
+        let problem = study.problemCatalog[id]!
+        let miss = (problem.answer + 1) % problem.choices.count
+        let otherCard = study.cards.first { $0 != problem.cardID }!
         _ = try await reopened.study(.finish)
-        _ = try await reopened.study(.answer("heat-0",0,1))
-        _ = try await reopened.study(.answer("heat-0",2,2))
-        let saved = try await Database.testing(path).study(.rate("heat-1",2))
-        precondition(saved.completed && saved.correct == 0 && saved.total == 1 && saved.mistakes == ["heat-0"] && saved.responses["heat-0"] == [0,2] && saved.cards.count == 4)
+        _ = try await reopened.study(.answer(id,miss,1))
+        _ = try await reopened.study(.answer(id,problem.answer,2))
+        let saved = try await Database.testing(path).study(.rate(otherCard,2))
+        precondition(saved.problems == study.problems && saved.completed && saved.correct == 0 && saved.total == 1)
+        precondition(saved.mistakes == [id] && saved.responses[id] == [miss,problem.answer] && saved.cards.count == 4)
         let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: Date())!
         let next = try await reopened.study(.load, on: tomorrow)
         precondition(next.lessonID == "scales" && next.responses.isEmpty && next.cards.count == 9)
-        precondition(next.problems.count == 3 && Set(next.problems).isDisjoint(with: study.problems))
+        precondition(next.problems.count == 5 && Set(next.problems).isDisjoint(with: study.problems))
         precondition(next.problems.contains { next.problemCatalog[$0]?.conceptID == "pilot" })
         precondition(next.problems.contains { next.problemCatalog[$0]?.conceptID == "scales" })
         let stable = try await reopened.study(.load, on: tomorrow)
         precondition(stable.problems == next.problems && stable.lessonID == next.lessonID)
-        try await reopened.execute("PRAGMA user_version = 5")
+        try await reopened.execute("PRAGMA user_version = 6")
         do {
             _ = try Database.testing(path)
             fatalError("Newer schema accepted")
-        } catch StorageError.incompatibleVersion(5) {}
+        } catch StorageError.incompatibleVersion(6) {}
         try await checkRotation(path: path + ".rotation")
         try await checkDailyTestQuestions(path: path + ".daily-tests")
-        for version in [1, 2] {
+        for version in [1, 2, 4] {
             try await checkMigrationAndPlanner(path: path + ".legacy-\(version)", version: version)
         }
         try await checkAPI()
@@ -58,27 +63,21 @@ struct StorageChecks {
         print("Passed migration, persistence, foreign keys and newer schema rejection.")
     }
 
-
-    /// Imported test-bank questions (IDs prefixed "wb-") must be assigned, and the three
-    /// daily questions must change from one day to the next.
     static func checkDailyTestQuestions(path: String) async throws {
         defer { try? FileManager.default.removeItem(atPath: path) }
         let db = try Database.testing(path)
         let start = Date()
-        var previous = Set<String>()
         var assigned = Set<String>()
         for offset in 0..<30 {
             let day = Calendar.current.date(byAdding: .day, value: offset, to: start)!
             let study = try await db.study(.load, on: day)
-            precondition(study.problems.count == 3)
+            precondition(study.problems.count == 5)
             let current = Set(study.problems)
-            precondition(current != previous, "Daily questions did not change on day \(offset)")
-            previous = current
+            precondition(current.count == 5 && current.isDisjoint(with: assigned), "Repeated problem on day \(offset)")
+            precondition(current.filter { $0.hasPrefix("wb-") }.count >= 2)
             assigned.formUnion(current)
         }
         let testBank = assigned.filter { $0.hasPrefix("wb-") }
-        // Unused test-bank questions take priority, so most of the first 30 days of daily picks come from the bank.
-        precondition(testBank.count >= 60, "Only \(testBank.count) of \(assigned.count) daily questions came from the test bank")
         print("Passed daily question rotation: \(assigned.count) questions over 30 days, \(testBank.count) from the test bank.")
     }
 
@@ -90,7 +89,7 @@ struct StorageChecks {
             Calendar.current.date(byAdding: .day, value: offset, to: start)!
         }
         let initial = try await db.study(.load, on: start)
-        precondition(initial.finishedSteps == 0 && initial.dailySteps == 4)
+        precondition(initial.finishedSteps == 0 && initial.dailySteps == 6)
         var seen = Set<String>()
         for offset in initial.lessons.indices {
             let plan = try await db.study(.load, on: date(offset))
@@ -110,9 +109,9 @@ struct StorageChecks {
             _ = try await db.study(.answer(problem, resumed.problemCatalog[problem]!.answer, 1), on: repeatDay)
         }
         let done = try await db.study(.finish, on: repeatDay)
-        precondition(done.finishedSteps == 4 && done.completedLessons == 1)
+        precondition(done.finishedSteps == 6 && done.completedLessons == 1)
         let saved = try await Database.testing(path).study(.load, on: repeatDay)
-        precondition(saved.finishedSteps == 4 && saved.problems == resumed.problems)
+        precondition(saved.finishedSteps == 6 && saved.problems == resumed.problems)
         let tomorrow = date(initial.lessons.count + 4)
         let fresh = try await db.study(.load, on: tomorrow)
         precondition(fresh.finishedSteps == 0 && fresh.completedLessons == 1)
@@ -140,24 +139,33 @@ struct StorageChecks {
         let calendar = Calendar.current
         let original = try Database.testing(path)
         let first = try await original.study(.load, on: date)
+        let legacy = ["heat-0", "heat-1", "heat-2"]
+        try await original.execute("""
+            DELETE FROM daily_item;
+            INSERT INTO daily_item VALUES ('\(first.day)',1,'heat-0'),('\(first.day)',2,'heat-1'),('\(first.day)',3,'heat-2');
+            """)
         _ = try await original.study(.finish, on: date)
         _ = try await original.study(.answer("heat-0", 0, 1), on: date)
-        // Both the pilot and some version-two stores lack daily_lesson.
-        try await original.execute("""
-            DROP TABLE extra_practice;
-            DROP TABLE weekly_item;
-            DROP TABLE weekly_test;
-            DROP TABLE daily_content;
-            DROP TABLE problem_metadata;
-            DROP TABLE daily_lesson;
-            DELETE FROM problem WHERE id NOT LIKE 'heat-%';
-            DELETE FROM card WHERE id NOT LIKE 'heat-%';
-            DELETE FROM concept WHERE id != 'pilot';
-            PRAGMA user_version=\(version);
-            """)
+        if version == 4 {
+            try await original.execute("PRAGMA user_version=4")
+        } else {
+            // Both the pilot and some version-two stores lack daily_lesson.
+            try await original.execute("""
+                DROP TABLE extra_practice;
+                DROP TABLE weekly_item;
+                DROP TABLE weekly_test;
+                DROP TABLE daily_content;
+                DROP TABLE problem_metadata;
+                DROP TABLE daily_lesson;
+                DELETE FROM problem WHERE id NOT LIKE 'heat-%';
+                DELETE FROM card WHERE id NOT LIKE 'heat-%';
+                DELETE FROM concept WHERE id != 'pilot';
+                PRAGMA user_version=\(version);
+                """)
+        }
         let upgraded = try Database.testing(path)
         let restored = try await upgraded.study(.load, on: date)
-        precondition(restored.problems == first.problems && restored.completed && restored.finishedSteps == 2)
+        precondition(restored.problems == legacy && restored.dailySteps == 4 && restored.completed && restored.finishedSteps == 2)
         precondition(restored.responses["heat-0"] == [0] && restored.mistakes == ["heat-0"])
         precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 372)
         let tomorrow = calendar.date(byAdding: .day, value: 1, to: date)!
@@ -170,8 +178,8 @@ struct StorageChecks {
         let third = try await upgraded.study(.load, on: dayThree)
         precondition(third.lessonID == "transfer")
         let topics = third.problems.map { third.problemCatalog[$0]!.conceptID }
-        precondition(topics == ["transfer", "pilot", "scales"])
-        precondition(Set(third.problems).isDisjoint(with: Set(first.problems + second.problems)))
+        precondition([topics[0], topics[3], topics[4]] == ["transfer", "pilot", "scales"])
+        precondition(Set(third.problems).isDisjoint(with: Set(legacy + second.problems)))
         let resumed = try await Database.testing(path).study(.load, on: dayThree)
         precondition(resumed.problems == third.problems && resumed.lessonID == third.lessonID)
         print("Passed version \(version) upgrade, new content import, adaptive topic selection and stable daily plans.")
@@ -200,9 +208,9 @@ struct StorageChecks {
             } catch CloudStudyError.invalidContent {}
         }
         let installed = try await db.study(.installDaily(request,generated))
-        precondition(installed.generatedLesson == generated.lesson && installed.problems.prefix(2) == initial.problems.prefix(2))
-        precondition(installed.problemCatalog[installed.problems[2]]?.source == "Cloud AI")
-        precondition(installed.extraProblems.count == 2 && installed.dailySteps == 4)
+        precondition(installed.generatedLesson == generated.lesson && installed.problems.dropLast() == initial.problems.dropLast())
+        precondition(installed.problemCatalog[installed.problems.last!]?.source == "Cloud AI")
+        precondition(installed.extraProblems.count == 2 && installed.dailySteps == 6)
         let firstExtra = installed.extraProblems[0]
         let answered = try await db.study(.answerExtra(firstExtra, 0))
         precondition(answered.extraResponses[firstExtra] == 0 && answered.finishedSteps == 0)
@@ -254,15 +262,16 @@ struct StorageChecks {
             _ = try await api.perform(.rate("heat-2", 2), day: day)
             fatalError("Repeated rating accepted")
         } catch StudyError.invalidRequest {}
-        let answer = Action.answer("heat-0", 0, 1)
+        let id = first.problems[0]
+        let answer = Action.answer(id, 0, 1)
         _ = try await api.perform(answer, day: day)
         let replay = try await api.perform(answer, day: day)
-        precondition(replay.responses["heat-0"] == [0] && replay.total == 1)
+        precondition(replay.responses[id] == [0] && replay.total == 1)
         do {
-            _ = try await api.perform(.answer("heat-0", 1, 1), day: day)
+            _ = try await api.perform(.answer(id, 1, 1), day: day)
             fatalError("Conflicting replay accepted")
         } catch StudyError.conflict {}
-        for invalid in [Action.answer("heat-1",0,2), .answer("heat-0",-1,2), .answer("heat-5",0,1), .rate("heat--1",1)] {
+        for invalid in [Action.answer(first.problems[1],0,2), .answer(id,-1,2), .answer("unassigned",0,1), .rate("heat--1",1)] {
             do {
                 _ = try await api.perform(invalid, day: day)
                 fatalError("Invalid input accepted")
@@ -301,7 +310,7 @@ struct StorageChecks {
         try await db.execute("DROP TRIGGER reject_reset")
         let cleared = try await api.perform(.reset, day: day)
         precondition(!cleared.completed && cleared.total == 0 && cleared.cards.count == 6)
-        precondition(cleared.mistakes.isEmpty && cleared.problems.count == 3 && api.requiresUnlock)
+        precondition(cleared.mistakes.isEmpty && cleared.problems.count == 5 && api.requiresUnlock)
         try await api.setAppLock(false)
         precondition(!api.requiresUnlock)
         print("Passed API validation, replay, session, authentication and transactional reset checks.")
@@ -338,8 +347,8 @@ struct StorageChecks {
         api.lock()
         let restarted = StudyAPI.testing(preferences, store: try Database.testing(path)) { _ in true }
         let result = try await restarted.start()
-        precondition(result.completed && result.correct == 2 && result.total == 3)
-        precondition(result.responses.count == 3 && result.mistakes == [initial.problems[0]])
+        precondition(result.completed && result.correct == 4 && result.total == 5)
+        precondition(result.responses.count == 5 && result.mistakes == [initial.problems[0]])
         precondition(result.cards.isEmpty && restarted.requiresUnlock)
         print("Passed lesson, review queue, daily practice, retry and locked relaunch flow.")
         try await TopicChecks.run(folder: URL(fileURLWithPath: #filePath)

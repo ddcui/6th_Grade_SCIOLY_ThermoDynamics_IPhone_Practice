@@ -1,6 +1,6 @@
 # HeatLab
 
-Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 372 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 171 reviewed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and three questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
+Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 372 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 171 reviewed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and five questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
 
 ## Choose a SciOly topic
 
@@ -8,7 +8,7 @@ The main screen lists all 23 national events in each 2027 division. Choose [Divi
 
 Each new local study date gets a different lesson from the previous assignment. Unfinished units come first, starting with the least recently assigned. The last unfinished unit alternates with review. After all units are complete, reviews rotate through the curriculum. Skipped dates create no assignments.
 
-Today counts four tasks. Finish the lesson and submit an answer to each of the three daily questions. A first submission counts even when incorrect. Retries, browsing, flashcards and quick checks add no extra credit. The Progress tab tracks first-attempt accuracy and unique units finished across days.
+Today counts six tasks. Finish the lesson and submit an answer to each of the five daily questions. A first submission counts even when incorrect. Retries, browsing, flashcards and quick checks add no extra credit. The Progress tab tracks first-attempt accuracy and unique units finished across days.
 
 ## Check the interface
 
@@ -36,7 +36,7 @@ From the repository root with Swift 5.9 or newer and Python 3, run
     python3 docs/test_schema.py
     python3 -B -m unittest discover -s server
 
-Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then upgrades through versions 2, 3 and 4 for saved daily lessons, personalized content and weekly tests. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
+Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then applies migrations through version 5 for saved daily lessons, personalized content, weekly tests and five-question assignments. A saved three-question day keeps its original questions and scores. The next new study date gets five. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
 
 ## Local backend
 
@@ -63,7 +63,7 @@ StorageChecks uses isolated databases and simulated authentication outcomes. On 
 
 Edit [catalog.json](Source/Storage/catalog.json) to add concepts in curriculum order, each with a stable ID, title, lesson, cards, and problems linked to those cards. Each multiple-choice problem includes its own ID, prompt, choices, zero-based correctIndex and explanation. The app validates and imports content transactionally into SQLite. Keep existing IDs and their content immutable because saved answers refer to those IDs. Use new IDs for new material.
 
-Daily selection prioritizes the assigned lesson, the weakest attempted concept by first-attempt accuracy, and another studied concept. Within a concept, difficulty adjusts based on prior accuracy after at least three attempts. Unseen problems are preferred within the target difficulty. A generated lesson and question can be added before the student finishes the lesson or answers a question that day, then the assigned set stays fixed. Due flashcards are shown before unseen cards from the current or completed lessons.
+Daily practice draws five distinct questions from the event’s bundled catalog. Three slots target the lesson, a weak concept and a recent concept when available. Two draw from the entire event, prioritizing reviewed workbook questions in Thermodynamics. Selection uses unseen questions first, then the least recently assigned. Ties rotate randomly and SQLite saves the order for the local date. Difficulty adapts after three attempts per concept. A generated lesson and question can be added before the student finishes the lesson or answers a question that day, then the assigned set stays fixed. Due flashcards are shown before unseen cards from the current or completed lessons.
 
 
 Extra practice adds two optional questions in Today and Practice. After finishing an offline lesson, the student receives two bundled questions when available. Cloud lessons include a prediction and an application question. HeatLab saves each extra answer and shows the explanation. These questions are excluded from required tasks, accuracy, the mistake notebook and review scheduling.
@@ -99,6 +99,12 @@ Weekly challenge is available from Today or Practice. It selects up to ten quest
 
 ## Work log
 
+### 2026-12-28 — Daily question rotation
+
+Each new local study date gets five distinct questions. Three focus on the assigned lesson and review. Two draw from the full event catalog, with priority for reviewed workbook questions in Thermodynamics. HeatLab saves the set and its order on first open. It uses unseen questions first, then the least recently assigned. Version 5 preserves existing three-question days, attempts and scores.
+
+The bundled Thermodynamics catalog now includes 171 reviewed workbook questions, bringing it to 372 questions and the offline total to 1,488 across 32 topics. A 30-day check assigned 150 unique questions, including 126 workbook questions. Storage checks passed for upgrades from versions 1, 2 and 4 and all 31 additional event catalogs. The schema and catalog checks passed. The iOS simulator build succeeded. The simulator service was unavailable for a live walkthrough.
+
 ### 2026-12-28 — Question bank and practice system
 
 **Source workbook.** On December 24, we copied [the expanded Excel question bank](question_bank_with_diagram_descriptions.xlsx) unchanged into the repository in commit `450cf25`. It contains 2,245 question rows across 84 tests and 12 diagram descriptions. The workbook marks 123 rows as reviewed, 12 for review, 225 with parsed keys to check and 1,885 still needing keys. The app reads bundled JSON catalogs. Editing the spreadsheet alone does not change the questions students see.
@@ -107,6 +113,6 @@ Weekly challenge is available from Today or Practice. It selects up to ten quest
 
 **Other events.** Commit `9d37722` added [31 event catalogs](Source/Storage/topics), each with four lessons, 12 flashcards and 36 HeatLab questions. These add 1,116 questions, bringing the offline total to **1,317 across 32 topics**. Commit `afb7689` connected those catalogs to the full study program. Divisions B and C share a catalog for the same event. Each event stores its own assignments, answers, review schedule and progress in a separate SQLite file.
 
-**Practice and scoring.** Each day the app saves three questions, prioritizing the assigned lesson, a weak concept and another studied concept. It favors unseen questions at the target difficulty and adjusts difficulty after three attempts per concept. Finishing the lesson and submitting each first answer count toward four daily tasks. Retries leave first-attempt accuracy intact. Misses appear in the mistake notebook and schedule a related card for tomorrow. Students can also try two optional lesson questions when available. The weekly challenge draws from studied units first and expands to other units when needed to reach ten questions.
+**Practice and scoring.** Each new study day has five questions. Finishing the lesson and submitting each first answer count toward six daily tasks. Retries leave first-attempt accuracy intact. Misses appear in the mistake notebook and schedule a related card for tomorrow. Students can also try two optional lesson questions when available. The weekly challenge draws from studied units first and expands to other units when needed to reach ten questions.
 
 **Verification.** Storage checks passed for all 31 new catalogs, including daily sets, ten-question weekly challenges and separate progress. Catalog validation, two schema tests and ten gateway tests passed. The catalog checks verify structure and answer indices. Scientific accuracy and alignment with event rules still need human review.

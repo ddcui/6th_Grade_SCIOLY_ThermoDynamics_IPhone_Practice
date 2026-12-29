@@ -52,7 +52,7 @@ public actor Database {
                 guard let file = bundle.url(forResource: "schema", withExtension: "sql")
                 else { throw StorageError.missingSchema }
                 try Self.execute(db, String(contentsOf: file, encoding: .utf8))
-            case 1, 2, 3, 4: break
+            case 1, 2, 3, 4, 5: break
             case let version: throw StorageError.incompatibleVersion(version)
             }
             // Some version-two installations have daily items but lack the lesson table.
@@ -99,6 +99,44 @@ public actor Database {
                         PRIMARY KEY(day,slot), UNIQUE(day,problem_id)
                     );
                     PRAGMA user_version=4;
+                    COMMIT;
+                    """)
+            }
+            if try Self.integer(db, "PRAGMA user_version") < 5 {
+                // Rebuild both sides of the slot foreign key while keeping historical answers.
+                try Self.execute(db, """
+                    BEGIN IMMEDIATE;
+                    DROP VIEW notebook;
+                    DROP VIEW first_result;
+                    ALTER TABLE daily_item RENAME TO old_daily_item;
+                    ALTER TABLE attempt RENAME TO old_attempt;
+                    CREATE TABLE daily_item (
+                        day TEXT NOT NULL,
+                        slot INTEGER NOT NULL CHECK(slot BETWEEN 1 AND 5),
+                        problem_id TEXT NOT NULL REFERENCES problem,
+                        PRIMARY KEY(day,slot), UNIQUE(day,problem_id)
+                    );
+                    CREATE TABLE attempt (
+                        day TEXT NOT NULL,
+                        slot INTEGER NOT NULL,
+                        try_no INTEGER NOT NULL CHECK(try_no >= 1),
+                        response TEXT NOT NULL,
+                        correct INTEGER NOT NULL CHECK(correct IN (0,1)),
+                        submitted_at INTEGER NOT NULL,
+                        PRIMARY KEY(day,slot,try_no),
+                        FOREIGN KEY(day,slot) REFERENCES daily_item
+                    );
+                    INSERT INTO daily_item SELECT * FROM old_daily_item;
+                    INSERT INTO attempt SELECT * FROM old_attempt;
+                    DROP TABLE old_attempt;
+                    DROP TABLE old_daily_item;
+                    CREATE VIEW first_result AS
+                        SELECT a.day,a.slot,d.problem_id,c.concept_id,a.correct
+                        FROM attempt a JOIN daily_item d USING(day,slot)
+                        JOIN problem p ON p.id=d.problem_id JOIN card c ON c.id=p.card_id
+                        WHERE a.try_no=1;
+                    CREATE VIEW notebook AS SELECT * FROM first_result WHERE correct=0;
+                    PRAGMA user_version=5;
                     COMMIT;
                     """)
             }
@@ -271,31 +309,39 @@ extension Database {
             WHERE c.active=1 ORDER BY l.completed_at DESC,c.position DESC LIMIT 1
             """).first?.first
         let eligible = Set(lessons.filter { $0.completed || $0.id == target || $0.total > 0 }.map(\.id))
+        // Keep the whole event bank available even when only one lesson has been opened.
         let candidates = try query("""
-            SELECT p.id,c.concept_id,COALESCE(m.difficulty,1),COALESCE(m.source,'HeatLab')
+            SELECT p.id,c.concept_id,COALESCE(m.difficulty,1),MAX(d.day)
             FROM problem p JOIN card c ON c.id=p.card_id JOIN concept t ON t.id=c.concept_id
             LEFT JOIN problem_metadata m ON m.problem_id=p.id
             LEFT JOIN daily_item d ON d.problem_id=p.id AND d.day<?
             WHERE p.active=1 AND c.active=1 AND t.active=1 AND p.choices_json IS NOT NULL AND p.id NOT LIKE 'ai-%'
-            GROUP BY p.id ORDER BY MAX(d.day), p.id LIKE 'wb-%' DESC, p.id
-            """, [today]).filter { eligible.contains($0[1]) }
+            GROUP BY p.id ORDER BY MAX(d.day), p.id LIKE 'wb-%' DESC, random()
+            """, [today])
         var selected: [[String]] = []
-        // New lesson, weak area, then an older topic. Prefer unused questions within each area.
         for preferred in [target, weak?.id ?? recent ?? target, recent ?? target] {
             let remaining = candidates.filter { candidate in !selected.contains { $0[0] == candidate[0] } }
+            guard let oldest = remaining.first else { throw StorageError.invalidStore }
+            // Exhaust unseen questions before recycling the least recently assigned ones.
+            let pool = remaining.prefix { $0[3] == oldest[3] }
             let covered = Set(selected.map { $0[1] })
-            let older = remaining.first { !covered.contains($0[1]) }
-            let level = lessons.first { $0.id == preferred }?.difficulty ?? 1
-            let practiced = lessons.first { $0.id == preferred }?.total ?? 0
-            let matched = remaining.filter { $0[1] == preferred && !covered.contains(preferred) }
-            let adapted = practiced >= 3 ? matched.min { a, b in
+            let matched = pool.filter { $0[1] == preferred && !covered.contains(preferred) }
+            let lesson = lessons.first { $0.id == preferred }
+            let level = lesson?.difficulty ?? 1
+            let adapted = (lesson?.total ?? 0) >= 3 ? matched.min { a, b in
                 abs((Int(a[2]) ?? 1) - level) < abs((Int(b[2]) ?? 1) - level)
             } : matched.first
             let choice = adapted
-                ?? older ?? remaining.first { $0[1] == preferred } ?? remaining.first
-            guard let choice else { throw StorageError.invalidStore }
+                ?? pool.first { eligible.contains($0[1]) && !covered.contains($0[1]) }
+                ?? pool.first { $0[1] == preferred }
+                ?? pool.first { eligible.contains($0[1]) }
+                ?? oldest
             selected.append(choice)
         }
+        // Mix in two bank questions. Keep the final review slot available for cloud personalization.
+        let bank = candidates.filter { candidate in !selected.contains { $0[0] == candidate[0] } }
+        guard bank.count >= 2 else { throw StorageError.invalidStore }
+        selected.insert(contentsOf: bank.prefix(2), at: 1)
         for (index, row) in selected.enumerated() {
             try query("INSERT INTO daily_item VALUES(?,?,?)", [today, String(index + 1), row[0]])
         }
@@ -335,7 +381,8 @@ extension Database {
             let week = Self.dayKey(weekStart)
             if case .startWeekly = action { try createWeekly(week: week, lessonID: state.lessonID) }
             state.problems = try query("SELECT problem_id FROM daily_item WHERE day=? ORDER BY slot", [today]).map { $0[0] }
-            guard state.problems.count == 3 else { throw StorageError.invalidStore }
+            // Saved three-question assignments stay intact on upgrade.
+            guard [3, 5].contains(state.problems.count) else { throw StorageError.invalidStore }
             state.cardCatalog = try query("""
                 SELECT c.id,c.concept_id,c.front,c.back FROM card c JOIN concept t ON t.id=c.concept_id
                 WHERE c.active=1 AND t.active=1 ORDER BY t.position,c.id
