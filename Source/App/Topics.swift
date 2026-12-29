@@ -107,17 +107,85 @@ private struct Event: Identifiable {
 
 struct Topics: View {
     let open: (Topic) -> Void
-    @State private var division = "B"
+    @AppStorage("HeatLab.division") private var division = "B"
+    @AppStorage("HeatLab.myTopics") private var savedIDs = ""
+    @State private var choosingTopics = false
     @State private var search = ""
+
+    private var selectedIDs: Set<String> {
+        Set(savedIDs.split(separator: ",").map(String.init))
+    }
+
+    private func selection(for topic: Topic) -> Binding<Bool> {
+        Binding {
+            selectedIDs.contains(topic.id)
+        } set: { selected in
+            var ids = selectedIDs
+            if selected {
+                ids.insert(topic.id)
+            } else {
+                ids.remove(topic.id)
+            }
+            savedIDs = ids.sorted().joined(separator: ",")
+        }
+    }
+
+    private var topicPicker: some View {
+        NavigationStack {
+            List {
+                ForEach(Event.groups, id: \.title) { group in
+                    Section(group.title) {
+                        ForEach(group.events) { event in
+                            Toggle(isOn: selection(for: event.topic)) {
+                                Text(event.name)
+                                Text(event.division.map { "Division \($0)" } ?? "Divisions B and C")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+                }
+            }
+            .navigationTitle("Choose topics")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { choosingTopics = false }
+                }
+            }
+        }
+    }
+
+    private var myTopics: some View {
+        let ids = selectedIDs
+        return Section {
+            ForEach(Event.groups, id: \.title) { group in
+                ForEach(group.events.filter { ids.contains($0.topic.id) }) { event in
+                    Button { open(event.topic) } label: {
+                        Label(event.name, systemImage: group.icon)
+                            .font(.headline)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(.vertical, 4)
+                            .contentShape(Rectangle())
+                    }
+                }
+            }
+            Button { choosingTopics = true } label: {
+                Label(ids.isEmpty ? "Choose topics" : "Edit topics", systemImage: "checklist")
+            }
+        } header: {
+            Text("My topics")
+        }
+    }
 
     var body: some View {
         NavigationStack {
             List {
+                if search.isEmpty { myTopics }
                 Picker("2027 division", selection: $division) {
                     Text("B · Middle school").tag("B")
                     Text("C · High school").tag("C")
                 }.pickerStyle(.segmented)
-                if search.isEmpty {
+                if search.isEmpty && selectedIDs.isEmpty {
                     Button { open(.thermodynamics) } label: {
                         VStack(alignment: .leading, spacing: 8) {
                             Label("Thermodynamics", systemImage: "thermometer.medium").font(.headline)
@@ -166,6 +234,7 @@ struct Topics: View {
                 }
             }
             .navigationTitle("SciOly topics")
+            .sheet(isPresented: $choosingTopics) { topicPicker }
             .searchable(text: $search, prompt: "Find a 2027 event")
         }
     }

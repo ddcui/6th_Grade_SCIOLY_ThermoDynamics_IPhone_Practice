@@ -4,7 +4,13 @@ Science Olympiad study for iPhone with an offline catalog and optional cloud AI 
 
 ## Choose a SciOly topic
 
-The main screen lists all 23 national events in each 2027 division. Choose [Division B](https://www.soinc.org/events/2027-division-b-events) or [Division C](https://www.soinc.org/events/2027-division-c-events), then search or browse by category. Each event opens its own study program. Use Topics from any study tab to return to the event list.
+1. On the main screen, tap **Choose topics** under **My topics**.
+2. Turn on any combination of Division B and C events, then tap **Done**.
+3. Tap a saved event to open its study program. Tap **Topics** from any study tab to return.
+
+Use **Edit topics** to add or remove shortcuts. The app remembers your choices and the last division you browsed on this device. Removing a shortcut keeps your progress and notes.
+
+To try a quick check, choose [Division B](https://www.soinc.org/events/2027-division-b-events) or [Division C](https://www.soinc.org/events/2027-division-c-events) below **My topics**. Browse the 23 events in that division by category or search by name. Tap an event, then **Check your answer** to reveal the explanation.
 
 Each new local study date gets a different lesson from the previous assignment. Unfinished units come first, starting with the least recently assigned. The last unfinished unit alternates with review. After all units are complete, reviews rotate through the curriculum. Skipped dates create no assignments.
 
@@ -19,6 +25,8 @@ Search titles and text within the event. The most recently edited note appears f
 ## Check the interface
 
 - In airplane mode, create a note with a formula and a bold word. Undo and redo an edit. Tap Done and reopen the app. Check the formatting, search by a word in the body, share a text copy, then switch events and verify the first event’s note is absent.
+
+- Choose a Division B event and a Division C event. Open each from My topics and return with Topics. Relaunch and check both shortcuts. Remove one and reopen it through the catalog to verify saved progress.
 
 - Switch divisions and search for an event. Reveal a quick check, return to Topics and open Thermodynamics. Confirm that viewing a lesson leaves today’s count unchanged. Finish it and check that the count rises by one.
 
