@@ -2,7 +2,7 @@
   {
     "id": "heredity-u1",
     "title": "Genes, alleles and traits",
-    "lesson": "A gene controls a trait. Different versions of a gene are called alleles. Each parent passes one allele to each child, so a child has two alleles for each gene. The genotype is the pair of alleles. The phenotype is the trait you can observe, which depends on the genotype and sometimes on the environment.",
+    "lesson": "A gene controls a trait. Different versions of a gene are called alleles. Each parent passes one allele to each child, so a child has two alleles for each gene. The genotype is the pair of alleles. The phenotype is the trait you can observe, which depends on the genotype and sometimes on the environment.\n\nWorked example\nIn a simple model of flower color, a plant inherits a purple allele from one parent and a white allele from the other. If purple is dominant, the flower looks purple but can still pass the white allele to offspring.\n\nSummary\nA gene can have different versions called alleles. The visible trait can hide part of the inherited combination.",
     "cards": [
       {
         "id": "heredity-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "heredity-u2",
     "title": "Punnett squares",
-    "lesson": "A Punnett square predicts the possible genotypes of offspring. Write one parent’s alleles across the top and the other parent’s alleles down the side. Each box combines one allele from each parent. Count the boxes to find the chance of each genotype. Each box has an equal chance when the parents are fixed for each allele.",
+    "lesson": "A Punnett square predicts the possible genotypes of offspring. Write one parent’s alleles across the top and the other parent’s alleles down the side. Each box combines one allele from each parent. Count the boxes to find the chance of each genotype. Each box has an equal chance when the parents are fixed for each allele.\n\nWorked example\nCross Aa with aa. The first parent can contribute A or a. The second always contributes a. Two of the four equally likely squares read Aa and two read aa, giving each combination a 50% chance.\n\nSummary\nEach square pairs one allele from each parent. Count every square that produces the outcome you want.",
     "cards": [
       {
         "id": "heredity-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "heredity-u3",
     "title": "Probability in genetics",
-    "lesson": "Probability describes how likely an outcome is. In genetics, each child has a fixed chance for each genotype. The chance of two independent events is found by multiplying their probabilities. Each new child is independent of earlier children.",
+    "lesson": "Probability describes how likely an outcome is. In genetics, each child has a fixed chance for each genotype. The chance of two independent events is found by multiplying their probabilities. Each new child is independent of earlier children.\n\nWorked example\nEach offspring has a 1 in 4 chance of a particular trait. For two independent offspring the chance both show it is ¼ × ¼ = 1 in 16. The first result leaves the next offspring’s chance at 1 in 4.\n\nSummary\nMultiply probabilities for independent events that must both happen. A predicted fraction can differ from the result in a small family.",
     "cards": [
       {
         "id": "heredity-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "heredity-u4",
     "title": "Pedigree charts",
-    "lesson": "A pedigree is a family tree that shows how a trait passes through generations. Squares are males and circles are females. A filled shape shows a person with the trait. A pedigree can help show whether a trait is dominant or recessive and how likely it is to be passed on.",
+    "lesson": "A pedigree is a family tree that shows how a trait passes through generations. Squares are males and circles are females. A filled shape shows a person with the trait. A pedigree can help show whether a trait is dominant or recessive and how likely it is to be passed on.\n\nWorked example\nIn a simple recessive model a child with genotype aa has two parents who lack the trait. Each supplied an a and each also needs an A to explain their own appearance. Both parents must be Aa in this model.\n\nSummary\nTrace alleles through parent and child connections. Apply the stated inheritance model before assigning genotypes.",
     "cards": [
       {
         "id": "heredity-u4-c1",

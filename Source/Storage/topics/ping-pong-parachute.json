@@ -2,7 +2,7 @@
   {
     "id": "ping-pong-parachute-u1",
     "title": "Weight, drag and falling",
-    "lesson": "A falling object is pulled down by its weight. Air resistance, or drag, pushes up against it. When drag grows until it equals weight, the net force is zero and the object falls at a steady speed called terminal velocity. A parachute makes the drag larger, so the steady falling speed is lower.",
+    "lesson": "A falling object is pulled down by its weight. Air resistance, or drag, pushes up against it. When drag grows until it equals weight, the net force is zero and the object falls at a steady speed called terminal velocity. A parachute makes the drag larger, so the steady falling speed is lower.\n\nWorked example\nA falling ball gains speed just after release because drag is small. As air pushes harder against the opened parachute, the downward acceleration shrinks. Once drag matches weight the ball keeps descending at steady speed.\n\nSummary\nWeight pulls down and drag opposes motion. At terminal speed the forces balance.",
     "cards": [
       {
         "id": "ping-pong-parachute-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "ping-pong-parachute-u2",
     "title": "Canopy size and speed",
-    "lesson": "A larger parachute canopy catches more air, which creates more drag at the same speed. With the same load, a larger canopy reaches terminal velocity at a lower speed. Shape also matters, because a rounded canopy can let air flow around it more smoothly.",
+    "lesson": "A larger parachute canopy catches more air, which creates more drag at the same speed. With the same load, a larger canopy reaches terminal velocity at a lower speed. Shape also matters, because a rounded canopy can let air flow around it more smoothly.\n\nWorked example\nCompare two circular canopies with diameters of 10 cm and 20 cm. Doubling the diameter multiplies the area by four. With the same payload and similar shape, the larger canopy can balance the weight at a lower speed.\n\nSummary\nA larger open area generally increases drag at the same speed. Compare canopies with the same payload.",
     "cards": [
       {
         "id": "ping-pong-parachute-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "ping-pong-parachute-u3",
     "title": "Measuring fall time",
-    "lesson": "To measure how a parachute falls, drop it from a known height and time the fall. Speed equals distance divided by time. Repeated drops reveal variation, and averaging several trials gives a more reliable value. Drops should be made from the same height and in the same conditions.",
+    "lesson": "To measure how a parachute falls, drop it from a known height and time the fall. Speed equals distance divided by time. Repeated drops reveal variation, and averaging several trials gives a more reliable value. Drops should be made from the same height and in the same conditions.\n\nWorked example\nA 3 m descent takes 2.4 s. Divide 3 by 2.4 for an average downward speed of 1.25 m/s. Starting a timer late shortens the recorded time and makes that calculated speed too high.\n\nSummary\nUse the same release and landing cues for each drop. Average speed equals distance divided by elapsed time.",
     "cards": [
       {
         "id": "ping-pong-parachute-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "ping-pong-parachute-u4",
     "title": "Improving a parachute",
-    "lesson": "Improving a parachute means changing one feature at a time and measuring the result. Canopy size, shape, string length and load all affect the fall. Designers keep records of each change and compare results with a control parachute.",
+    "lesson": "Improving a parachute means changing one feature at a time and measuring the result. Canopy size, shape, string length and load all affect the fall. Designers keep records of each change and compare results with a control parachute.\n\nWorked example\nA canopy opens crookedly in two of five trials. Measure the strings and find one shorter than the others. Match their lengths, then compare how often the canopy opens evenly in another five drops.\n\nSummary\nUse observations from poor drops to choose a change. Track how consistently the parachute opens as well as how long it falls.",
     "cards": [
       {
         "id": "ping-pong-parachute-u4-c1",

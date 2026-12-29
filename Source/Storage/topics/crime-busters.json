@@ -2,7 +2,7 @@
   {
     "id": "crime-busters-u1",
     "title": "Evidence and observation",
-    "lesson": "Crime scene investigators collect evidence carefully and record what they observe. Physical evidence can include fibers, fingerprints and paint chips. Careful records, photographs and sketches keep the evidence reliable. Samples must be handled without contamination so that results can be trusted.",
+    "lesson": "Crime scene investigators collect evidence carefully and record what they observe. Physical evidence can include fibers, fingerprints and paint chips. Careful records, photographs and sketches keep the evidence reliable. Samples must be handled without contamination so that results can be trusted.\n\nWorked example\nA white powder forms bubbles when mixed with a test liquid. Write down the bubbles first. A gas-producing reaction is one possible explanation, but trapped air could also escape. Compare with a control before choosing an explanation.\n\nSummary\nAn observation describes what you detect. An inference explains it and needs evidence.",
     "cards": [
       {
         "id": "crime-busters-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "crime-busters-u2",
     "title": "Chromatography",
-    "lesson": "Chromatography separates a mixture. In paper chromatography, a liquid carries the mixture’s parts up a strip of paper. Parts that stick less to the paper travel farther. A pattern of colored bands forms, and the pattern can be compared with known samples.",
+    "lesson": "Chromatography separates a mixture. In paper chromatography, a liquid carries the mixture’s parts up a strip of paper. Parts that stick less to the paper travel farther. A pattern of colored bands forms, and the pattern can be compared with known samples.\n\nWorked example\nA solvent moves 8 cm up paper while a spot moves 6 cm from the same starting line. Its travel ratio is 6 ÷ 8 = 0.75. Compare that ratio with reference spots run on the same paper in the same solvent.\n\nSummary\nA mixture can separate into spots as its ingredients travel at different rates. Measure each distance from the starting line.",
     "cards": [
       {
         "id": "crime-busters-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "crime-busters-u3",
     "title": "Fingerprints and fibers",
-    "lesson": "Fingerprints form from ridges on the skin, and their patterns are different for each person. Fibers from clothing and fabric can be compared under a microscope. Investigators examine pattern, color and structure, and they remember that a match is a strong clue, not proof on its own.",
+    "lesson": "Fingerprints form from ridges on the skin, and their patterns are different for each person. Fibers from clothing and fabric can be compared under a microscope. Investigators examine pattern, color and structure, and they remember that a match is a strong clue, not proof on its own.\n\nWorked example\nTwo blue threads look alike from across a room. Under magnification one has smooth strands and the other has twisted, uneven strands. The extra detail helps distinguish samples that color alone grouped together.\n\nSummary\nCompare several visible features. A shared feature can narrow the possible sources while leaving several candidates.",
     "cards": [
       {
         "id": "crime-busters-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "crime-busters-u4",
     "title": "Making fair comparisons",
-    "lesson": "Forensic science depends on fair comparisons. Investigators test known and unknown samples under the same conditions, record every step, and check their results. A fair test changes only what is being compared, so that any difference can be explained.",
+    "lesson": "Forensic science depends on fair comparisons. Investigators test known and unknown samples under the same conditions, record every step, and check their results. A fair test changes only what is being compared, so that any difference can be explained.\n\nWorked example\nTwo inks spread by different amounts, but one drop was twice as large. Retest equal drops on the same paper for equal times. If the difference persists, drop size is a less likely explanation.\n\nSummary\nMatch the test conditions and change only the sample. Repeat the comparison to check consistency.",
     "cards": [
       {
         "id": "crime-busters-u4-c1",

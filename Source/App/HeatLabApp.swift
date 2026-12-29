@@ -56,23 +56,6 @@ private enum Page: String, CaseIterable {
     }
 }
 
-private let ocean = Color(red: 0.66, green: 0.23, blue: 0.10)
-private let ink = Color(red: 0.12, green: 0.13, blue: 0.18)
-private let heat = Color(red: 1, green: 0.70, blue: 0.28)
-
-extension View {
-    func panel() -> some View {
-        self.frame(maxWidth: .infinity, alignment: .leading)
-            .padding(20)
-            .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 22))
-    }
-
-    func primaryAction() -> some View {
-        self.buttonStyle(.borderedProminent).controlSize(.large)
-            .buttonBorderShape(.roundedRectangle(radius: 15))
-    }
-}
-
 @MainActor
 private struct StudyHome: View {
     @Environment(\.scenePhase) private var phase
@@ -80,6 +63,7 @@ private struct StudyHome: View {
     @Environment(\.dynamicTypeSize) private var size
     let topic: Topic
     let showTopics: () -> Void
+    @ObservedObject private var colors = TopicColors.shared
     @State private var page = Page.today
     @State private var api: StudyAPI
     @State private var ready = false
@@ -115,7 +99,8 @@ private struct StudyHome: View {
         _api = State(initialValue: StudyAPI(topic: topic))
     }
 
-    private var accent: Color { scheme == .dark ? heat : ocean }
+    private var swatch: Swatch { colors.swatch(for: topic) }
+    private var accent: Color { swatch.tint(scheme) }
     private var queue: [String] { data.cards }
 
     private func columns(_ minimum: CGFloat) -> [GridItem] {
@@ -190,7 +175,7 @@ private struct StudyHome: View {
                         .frame(maxWidth: 680).padding()
                         .frame(maxWidth: .infinity)
                     }
-                    .background(Color(uiColor: .systemGroupedBackground))
+                    .background { TopicWash() }
                     .navigationTitle(tab.rawValue)
                     .toolbar {
                         if tab == .today || tab == .learn {
@@ -212,6 +197,7 @@ private struct StudyHome: View {
         .fullScreenCover(isPresented: $showNotes) {
             EventNotes(api: api, event: topic.title)
         }
+        .environment(\.topicSwatch, swatch)
     }
 
     private func showPractice() {
@@ -399,13 +385,13 @@ private struct StudyHome: View {
         Group {
             VStack(alignment: .leading, spacing: 16) {
                 HStack {
-                    Label(topic.title, systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(heat)
+                    Label(topic.title, systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(.white)
                     Spacer()
                     Text("2027").font(.caption2.weight(.semibold)).tracking(1.5).foregroundStyle(.white.opacity(0.8))
                 }
                 HStack(alignment: .center, spacing: 14) {
                     VStack(alignment: .leading, spacing: 8) {
-                        Text("Today’s lab").font(.subheadline.weight(.semibold)).foregroundStyle(heat)
+                        Text("Today’s lab").font(.subheadline.weight(.semibold)).foregroundStyle(.white.opacity(0.85))
                         Text(data.currentLesson?.title ?? "Daily study").font(.system(.largeTitle, design: .rounded, weight: .heavy))
                         Text(data.currentLesson?.level ?? "Foundation").font(.subheadline.weight(.medium))
                     }
@@ -413,10 +399,11 @@ private struct StudyHome: View {
                     if !size.isAccessibilitySize { HeatDial(fraction: Double(data.finishedSteps) / Double(data.dailySteps)) }
                 }
                 Button(data.dailyFinished ? "Review lesson" : "Begin lesson") { page = .learn }
-                    .primaryAction().tint(heat).foregroundStyle(ink)
+                    .primaryAction().tint(.white).foregroundStyle(swatch.deep)
             }
             .foregroundStyle(.white).padding(22).frame(maxWidth: .infinity, alignment: .leading)
-            .background(LinearGradient(colors: [ink, Color(red: 0.37, green: 0.19, blue: 0.22)], startPoint: .topLeading, endPoint: .bottomTrailing), in: RoundedRectangle(cornerRadius: 30))
+            .background(LinearGradient(colors: [swatch.tint(scheme), swatch.deep], startPoint: .topLeading, endPoint: .bottomTrailing), in: RoundedRectangle(cornerRadius: 30))
+            .shadow(color: swatch.deep.opacity(0.35), radius: 16, y: 8)
             HStack(alignment: .firstTextBaseline) {
                 Text("Today’s progress").font(.title2.bold())
                 Spacer()
@@ -482,13 +469,29 @@ private struct StudyHome: View {
         }.buttonStyle(.plain)
     }
 
+    private func lessonContent(_ content: LessonContent) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text(content.explanation)
+            if let example = content.example {
+                Text("Worked example").font(.headline).accessibilityAddTraits(.isHeader)
+                Text(example)
+            }
+            if !content.summary.isEmpty {
+                Divider()
+                Label("Summary", systemImage: "list.bullet")
+                    .font(.headline).foregroundStyle(accent).accessibilityAddTraits(.isHeader)
+                Text(content.summary)
+            }
+        }.lineSpacing(5)
+    }
+
     private var learning: some View {
         Group {
             if let lesson = data.currentLesson {
                 Text(lesson.title).font(.title.bold())
                 if lesson.id == "pilot" { ThermalDiagram() }
                 if data.generatedLesson != nil { Label("AI-personalized lesson", systemImage: "sparkles").font(.subheadline).foregroundStyle(accent) }
-                Text(data.dailyText ?? lesson.text).lineSpacing(5).panel()
+                lessonContent(LessonContent(lesson.text, personalized: data.generatedLesson)).panel()
                 if data.dailyFinished {
                     Button("Review flashcards") { page = .cards }.primaryAction()
                 } else {
@@ -505,7 +508,7 @@ private struct StudyHome: View {
                         Text("Unit \(index + 1) • \(lesson.completed ? "Completed" : lesson.id == data.lessonID ? "In progress" : "Upcoming")")
                             .font(.caption.weight(.semibold)).foregroundStyle(.secondary)
                         DisclosureGroup {
-                            Text(lesson.text).padding(.top, 8)
+                            lessonContent(LessonContent(lesson.text)).padding(.top, 8)
                         } label: { Text(lesson.title).font(.headline) }
                         if lesson.total > 0 { Text("\(lesson.level) · \(lesson.correct)/\(lesson.total) correct").font(.caption).foregroundStyle(.secondary) }
                     }
@@ -662,6 +665,11 @@ private struct StudyHome: View {
 
     private var progress: some View {
         Group {
+            VStack(alignment: .leading, spacing: 12) {
+                Label("Topic color", systemImage: "paintpalette").font(.headline)
+                Text("Used for \(topic.title) across the app.").font(.footnote).foregroundStyle(.secondary)
+                SwatchPicker(selected: swatch) { colors.set($0, for: topic) }
+            }.panel()
             VStack(alignment: .leading, spacing: 12) {
                 Text("First attempts").font(.headline)
                 if data.total == 0 { Text("No attempts yet") }
@@ -843,9 +851,9 @@ private struct HeatDial: View {
     var body: some View {
         ZStack {
             Circle().stroke(.white.opacity(0.16), lineWidth: 7)
-            Circle().trim(from: 0, to: fraction).stroke(heat, style: StrokeStyle(lineWidth: 7, lineCap: .round)).rotationEffect(.degrees(-90))
+            Circle().trim(from: 0, to: fraction).stroke(.white, style: StrokeStyle(lineWidth: 7, lineCap: .round)).rotationEffect(.degrees(-90))
             VStack(spacing: 2) {
-                Image(systemName: "thermometer.high").font(.title2).foregroundStyle(heat)
+                Image(systemName: "thermometer.high").font(.title2).foregroundStyle(.white)
                 Text("\(Int(fraction * 100))%").font(.caption.bold().monospacedDigit())
             }
         }.frame(width: 82, height: 82).accessibilityLabel("\(Int(fraction * 100)) percent of today’s work complete")

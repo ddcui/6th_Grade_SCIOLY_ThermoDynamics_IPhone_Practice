@@ -2,7 +2,7 @@
   {
     "id": "solar-system-u1",
     "title": "The Sun and planets",
-    "lesson": "The solar system has one star, the Sun, eight planets, and many moons, asteroids and comets. Gravity holds the planets in orbit. Inner planets are small and rocky, and outer planets are large and made mostly of gas and ice. Planets farther from the Sun take longer to orbit it.",
+    "lesson": "The solar system has one star, the Sun, eight planets, and many moons, asteroids and comets. Gravity holds the planets in orbit. Inner planets are small and rocky, and outer planets are large and made mostly of gas and ice. Planets farther from the Sun take longer to orbit it.\n\nWorked example\nImagine shrinking the Sun to a ball about 1 m across. Earth would be roughly 9 mm across and about 107 m away. Even on this scale there is room for a long walk between neighbors.\n\nSummary\nThe Sun contains most of the solar system’s mass. Planet sizes and the distances between them need very different amounts of space on a scale model.",
     "cards": [
       {
         "id": "solar-system-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "solar-system-u2",
     "title": "Orbits and gravity",
-    "lesson": "Planets move in ellipses around the Sun, with the Sun at one focus. Gravity pulls planets toward the Sun, and their sideways motion keeps them orbiting. Kepler’s third law says the square of a planet’s orbital period grows with the cube of its average distance from the Sun.",
+    "lesson": "Planets move in ellipses around the Sun, with the Sun at one focus. Gravity pulls planets toward the Sun, and their sideways motion keeps them orbiting. Kepler’s third law says the square of a planet’s orbital period grows with the cube of its average distance from the Sun.\n\nWorked example\nPicture an object moving sideways above a planet. Gravity bends its path downward. At the right speed the surface curves away as fast as the object falls, so it keeps circling the planet.\n\nSummary\nAn orbit combines forward motion with a continuous inward pull from gravity.",
     "cards": [
       {
         "id": "solar-system-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "solar-system-u3",
     "title": "Moons and comets",
-    "lesson": "Moons orbit planets, and most formed with their planets or were captured by gravity. Comets are icy bodies that release gas and dust when they approach the Sun, forming tails. Asteroids and comets are small leftovers from the formation of the solar system.",
+    "lesson": "Moons orbit planets, and most formed with their planets or were captured by gravity. Comets are icy bodies that release gas and dust when they approach the Sun, forming tails. Asteroids and comets are small leftovers from the formation of the solar system.\n\nWorked example\nA comet near the Sun develops a tail as ice releases gas and dust. Its ion tail points away from the Sun under the influence of the solar wind. As the comet heads outward that tail can lead the comet.\n\nSummary\nMoons orbit other bodies such as planets. A comet orbits the Sun and can develop tails as its ice warms.",
     "cards": [
       {
         "id": "solar-system-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "solar-system-u4",
     "title": "Exploring the solar system",
-    "lesson": "Spacecraft explore the solar system with cameras, spectrometers and other sensors. Missions are planned around launch windows and the travel times of planets. Scientists compare data across missions to learn how planets formed and whether they could support life.",
+    "lesson": "Spacecraft explore the solar system with cameras, spectrometers and other sensors. Missions are planned around launch windows and the travel times of planets. Scientists compare data across missions to learn how planets formed and whether they could support life.\n\nWorked example\nA probe is 300 million km away. A radio signal travels about 300,000 km each second. Division gives 1,000 seconds each way, so a reply takes over 33 minutes even with instant processing. A rover needs to handle some decisions locally.\n\nSummary\nMission planners match instruments to the question and allow time for signals to travel both ways.",
     "cards": [
       {
         "id": "solar-system-u4-c1",

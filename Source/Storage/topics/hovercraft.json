@@ -2,7 +2,7 @@
   {
     "id": "hovercraft-u1",
     "title": "Air cushions and lift",
-    "lesson": "A hovercraft floats on a cushion of air. A fan pushes air downward under the craft, and the pressure under it rises above the outside air pressure. That higher pressure pushes up and supports the craft’s weight. Less of the craft touches the floor, so friction is much smaller.",
+    "lesson": "A hovercraft floats on a cushion of air. A fan pushes air downward under the craft, and the pressure under it rises above the outside air pressure. That higher pressure pushes up and supports the craft’s weight. Less of the craft touches the floor, so friction is much smaller.\n\nWorked example\nA craft weighs 12 N and its cushion covers 0.3 m². To support it evenly, the air underneath needs an extra 12 ÷ 0.3 = 40 Pa above room pressure. A leak can lower that pressure and let the base touch down.\n\nSummary\nThe pressure difference across the base times its area gives the upward cushion force.",
     "cards": [
       {
         "id": "hovercraft-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "hovercraft-u2",
     "title": "Balance and stability",
-    "lesson": "A hovercraft must be balanced to float evenly. The cushion should spread the craft’s weight over its base. If the cushion leaks or the weight shifts, the craft can tilt. Designers place the fan and the skirt carefully to keep the craft stable.",
+    "lesson": "A hovercraft must be balanced to float evenly. The cushion should spread the craft’s weight over its base. If the cushion leaks or the weight shifts, the craft can tilt. Designers place the fan and the skirt carefully to keep the craft stable.\n\nWorked example\nA battery sits 4 cm left of center and the craft tilts left. Moving the battery toward the middle shortens the lever arm of its weight. The smaller turning effect helps the skirt sit more evenly.\n\nSummary\nPlace heavy components so the center of mass sits over the support area. Check for uneven air leakage if the craft tilts.",
     "cards": [
       {
         "id": "hovercraft-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "hovercraft-u3",
     "title": "Motion and forces",
-    "lesson": "A hovercraft moves when its propeller or fan pushes air backward, which pushes the craft forward. Newton’s third law says every action has an equal and opposite reaction. Forces that are balanced keep motion steady, while unbalanced forces change speed or direction.",
+    "lesson": "A hovercraft moves when its propeller or fan pushes air backward, which pushes the craft forward. Newton’s third law says every action has an equal and opposite reaction. Forces that are balanced keep motion steady, while unbalanced forces change speed or direction.\n\nWorked example\nA fan pushes forward with 3 N while drag pushes back with 1 N. The net forward force is 2 N. As speed rises, drag can grow to 3 N. The craft then continues at constant speed on a level path.\n\nSummary\nA net force changes velocity. Balanced forces allow steady motion.",
     "cards": [
       {
         "id": "hovercraft-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "hovercraft-u4",
     "title": "Testing a hovercraft design",
-    "lesson": "Engineers test designs with fair comparisons. They change one variable at a time, such as fan speed or skirt size, and measure how far or how fast the craft goes. Repeated trials show whether a change truly helps.",
+    "lesson": "Engineers test designs with fair comparisons. They change one variable at a time, such as fan speed or skirt size, and measure how far or how fast the craft goes. Repeated trials show whether a change truly helps.\n\nWorked example\nA craft drifts 8 cm right on every run. Turn the test course around and repeat. If the drift follows the same side of the room, a slope or draft could explain it. If it follows the craft, examine its alignment.\n\nSummary\nUse repeated runs and a change in direction to distinguish a design problem from an effect of the room.",
     "cards": [
       {
         "id": "hovercraft-u4-c1",

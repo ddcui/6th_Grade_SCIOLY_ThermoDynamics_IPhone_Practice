@@ -2,7 +2,7 @@
   {
     "id": "codebusters-u1",
     "title": "Letter patterns and substitution",
-    "lesson": "A substitution cipher replaces each letter with another letter or symbol using a fixed rule. Codebreakers look for patterns: common letters such as E, T and A appear often in English, and short words such as A and I stand alone. Repeated letter patterns can reveal which symbols match which letters.",
+    "lesson": "A substitution cipher replaces each letter with another letter or symbol using a fixed rule. Codebreakers look for patterns: common letters such as E, T and A appear often in English, and short words such as A and I stand alone. Repeated letter patterns can reveal which symbols match which letters.\n\nWorked example\nLook at the printed word LEVEL. The first and last letters match, as do the second and fourth. Reading it backward gives the same word. A word with five different letters could never have that symmetry.\n\nSummary\nDescribe a word by the positions of its repeated letters. Check each pair before deciding whether the word is symmetric.",
     "cards": [
       {
         "id": "codebusters-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "codebusters-u2",
     "title": "Counting arrangements",
-    "lesson": "Counting arrangements helps you know how many ways letters or tiles can be placed. With distinct items, the number of arrangements is found by multiplying choices: n items can be arranged in n × (n − 1) × … × 1 ways, written n!. Knowing this helps estimate how many codes are possible.",
+    "lesson": "Counting arrangements helps you know how many ways letters or tiles can be placed. With distinct items, the number of arrangements is found by multiplying choices: n items can be arranged in n × (n − 1) × … × 1 ways, written n!. Knowing this helps estimate how many codes are possible.\n\nWorked example\nThree runners fill three lanes. Any of the three can take the first lane, two choices remain for the second and one for the third. Multiply 3 × 2 × 1 to get six different lineups.\n\nSummary\nFor distinct objects used once each, count the choices left at each position and multiply.",
     "cards": [
       {
         "id": "codebusters-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "codebusters-u3",
     "title": "Logic and deduction",
-    "lesson": "Codebreakers use logic. They test a guess, check whether it creates contradictions, and narrow the possibilities. A clue that rules out options helps find the answer. Careful notes show each step, so a reasoning chain can be checked.",
+    "lesson": "Codebreakers use logic. They test a guess, check whether it creates contradictions, and narrow the possibilities. A clue that rules out options helps find the answer. Careful notes show each step, so a reasoning chain can be checked.\n\nWorked example\nA rock sits in one of three trays. The red tray is empty and the rock is in a tray beside the blue one. With only a green tray left, it must be green. Check that green is beside blue in the actual layout.\n\nSummary\nRecord what each clue requires and check that all the clues agree with your conclusion.",
     "cards": [
       {
         "id": "codebusters-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "codebusters-u4",
     "title": "Checking and explaining",
-    "lesson": "A codebreaker checks the final answer against every clue and explains the steps clearly. A good explanation shows the assumptions, the tests and the final result. Others can then follow and check the reasoning.",
+    "lesson": "A codebreaker checks the final answer against every clue and explains the steps clearly. A good explanation shows the assumptions, the tests and the final result. Others can then follow and check the reasoning.\n\nWorked example\nA teammate reports that a race took 80 seconds. Their notes show 1 minute and 20 seconds. Converting the minute to 60 seconds lets a second person verify the total and follow the reasoning.\n\nSummary\nState the evidence, show the intermediate steps and check the result against the original information.",
     "cards": [
       {
         "id": "codebusters-u4-c1",

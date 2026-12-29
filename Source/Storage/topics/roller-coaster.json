@@ -2,7 +2,7 @@
   {
     "id": "roller-coaster-u1",
     "title": "Potential and kinetic energy",
-    "lesson": "A roller coaster car has gravitational potential energy when it is high and kinetic energy when it moves. Potential energy depends on mass, gravity and height: PE = mgh. As the car drops, potential energy changes into kinetic energy. Friction and air resistance change some energy into thermal energy.",
+    "lesson": "A roller coaster car has gravitational potential energy when it is high and kinetic energy when it moves. Potential energy depends on mass, gravity and height: PE = mgh. As the car drops, potential energy changes into kinetic energy. Friction and air resistance change some energy into thermal energy.\n\nWorked example\nA 0.2 kg car drops 2 m. Using gravity of about 10 m/s², it loses 0.2 × 10 × 2 = 4 J of gravitational potential energy. With negligible friction all 4 J becomes extra kinetic energy.\n\nSummary\nA drop trades gravitational potential energy for motion. Use the vertical height change even on a winding track.",
     "cards": [
       {
         "id": "roller-coaster-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "roller-coaster-u2",
     "title": "Energy loss and friction",
-    "lesson": "No real ride keeps all of its energy. Friction between wheels and track, and air resistance, convert mechanical energy into thermal energy. This is why a car cannot reach its original height after a drop. Designers plan extra starting height to make up for these losses.",
+    "lesson": "No real ride keeps all of its energy. Friction between wheels and track, and air resistance, convert mechanical energy into thermal energy. This is why a car cannot reach its original height after a drop. Designers plan extra starting height to make up for these losses.\n\nWorked example\nA car starts with 10 J of mechanical energy. After a rough stretch it has 7 J. The missing 3 J went into other forms such as thermal energy and sound, leaving less energy to climb the next hill.\n\nSummary\nFriction transfers mechanical energy into other forms. A coasting car typically reaches a lower height on the next hill.",
     "cards": [
       {
         "id": "roller-coaster-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "roller-coaster-u3",
     "title": "Forces on a loop",
-    "lesson": "Riders feel forces when the car changes direction. At the top of a loop, the track and gravity both push toward the center, and the car must be moving fast enough to stay on the track. Centripetal force keeps the car moving in a circle. Riders feel heavier at the bottom and lighter at the top of a loop.",
+    "lesson": "Riders feel forces when the car changes direction. At the top of a loop, the track and gravity both push toward the center, and the car must be moving fast enough to stay on the track. Centripetal force keeps the car moving in a circle. Riders feel heavier at the bottom and lighter at the top of a loop.\n\nWorked example\nAt the top of a loop, the center lies below the car. Gravity already points toward that center. At the bottom, the center is above the car, so the track must push upward hard enough to overcome weight and bend the path.\n\nSummary\nFind the center of the turn first. The net inward force changes the direction of motion throughout the loop.",
     "cards": [
       {
         "id": "roller-coaster-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "roller-coaster-u4",
     "title": "Designing and testing a track",
-    "lesson": "Designing a track means choosing heights, curves and loops that keep the car safe and exciting. Engineers use energy calculations, test models and record speeds. They change one part of the design at a time and check whether the result matches their prediction.",
+    "lesson": "Designing a track means choosing heights, curves and loops that keep the car safe and exciting. Engineers use energy calculations, test models and record speeds. They change one part of the design at a time and check whether the result matches their prediction.\n\nWorked example\nA car clears a hill in four of ten runs. Lower that hill a little while keeping the release point fixed. If it now clears nine times, the larger energy margin made the design more reliable in these trials.\n\nSummary\nKeep the release point fixed when comparing track shapes. Count successful runs and record where failures happen.",
     "cards": [
       {
         "id": "roller-coaster-u4-c1",

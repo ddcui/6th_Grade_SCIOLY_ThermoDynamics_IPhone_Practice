@@ -2,7 +2,7 @@
   {
     "id": "botany-u1",
     "title": "Photosynthesis",
-    "lesson": "Plants make their own food. Leaves capture light energy with chlorophyll, and chloroplasts use that energy to combine carbon dioxide and water into glucose, a sugar. Oxygen is released as a byproduct. Glucose gives the plant energy and building material for growth.",
+    "lesson": "Plants make their own food. Leaves capture light energy with chlorophyll, and chloroplasts use that energy to combine carbon dioxide and water into glucose, a sugar. Oxygen is released as a byproduct. Glucose gives the plant energy and building material for growth.\n\nWorked example\nCover part of a green leaf with an opaque strip while the rest receives light. After earlier starch reserves are used up, the lit area can build more starch. The two areas share a water supply, making light the main difference.\n\nSummary\nPhotosynthesis uses light energy to make sugars from water and carbon dioxide. Plants can store some of that sugar as starch.",
     "cards": [
       {
         "id": "botany-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "botany-u2",
     "title": "Leaves and gas exchange",
-    "lesson": "Stomata are tiny pores, mostly on the underside of leaves. Two guard cells open and close each pore. Open stomata let in carbon dioxide for photosynthesis, but water vapor also escapes. This water loss, called transpiration, helps pull water up from the roots.",
+    "lesson": "Stomata are tiny pores, mostly on the underside of leaves. Two guard cells open and close each pore. Open stomata let in carbon dioxide for photosynthesis, but water vapor also escapes. This water loss, called transpiration, helps pull water up from the roots.\n\nWorked example\nOn a dry afternoon a plant closes many tiny pores called stomata. Less water vapor escapes, but less carbon dioxide enters too. Even in bright sunlight the plant may make sugar more slowly.\n\nSummary\nStomata control a tradeoff between saving water and taking in carbon dioxide.",
     "cards": [
       {
         "id": "botany-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "botany-u3",
     "title": "Roots, water and nutrients",
-    "lesson": "Roots anchor a plant and absorb water and minerals from the soil. Root hairs give roots a large surface area. Xylem tubes carry water and minerals upward from roots to leaves. Phloem tubes carry sugar made in the leaves to the rest of the plant.",
+    "lesson": "Roots anchor a plant and absorb water and minerals from the soil. Root hairs give roots a large surface area. Xylem tubes carry water and minerals upward from roots to leaves. Phloem tubes carry sugar made in the leaves to the rest of the plant.\n\nWorked example\nPicture a glass of water with a celery stalk in it. As water evaporates from leaves, it draws a connected column of water up narrow xylem tubes. A dye dissolved in the water traces that route along the stalk.\n\nSummary\nRoots absorb water and minerals. Water moving up the xylem replaces water lost from leaves.",
     "cards": [
       {
         "id": "botany-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "botany-u4",
     "title": "Flowers, seeds and germination",
-    "lesson": "Flowering plants make seeds. In pollination, pollen moves from an anther to a stigma, often carried by insects or wind. After fertilization, the ovule becomes a seed and the ovary grows into a fruit. A seed germinates when it has water, a suitable temperature and oxygen.",
+    "lesson": "Flowering plants make seeds. In pollination, pollen moves from an anther to a stigma, often carried by insects or wind. After fertilization, the ovule becomes a seed and the ovary grows into a fruit. A seed germinates when it has water, a suitable temperature and oxygen.\n\nWorked example\nTwo batches of the same seeds have warmth and moisture. One sits under deep water and sprouts poorly. Water fills spaces that would usually hold air, so the seeds may lack oxygen to release energy from stored food.\n\nSummary\nPollination can lead to fertilization and seed formation. Germinating seeds need suitable conditions to use their reserves.",
     "cards": [
       {
         "id": "botany-u4-c1",

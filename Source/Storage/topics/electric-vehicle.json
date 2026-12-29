@@ -2,7 +2,7 @@
   {
     "id": "electric-vehicle-u1",
     "title": "Wheels, distance and turns",
-    "lesson": "A wheel that rolls without slipping moves one circumference for each full turn. Circumference is π times the diameter. Distance equals the number of turns times the circumference. Gears change how many turns the wheel makes for each turn of the motor, which changes speed and force.",
+    "lesson": "A wheel that rolls without slipping moves one circumference for each full turn. Circumference is π times the diameter. Distance equals the number of turns times the circumference. Gears change how many turns the wheel makes for each turn of the motor, which changes speed and force.\n\nWorked example\nA wheel rolls 25 cm in one turn. A 2 m trip is 200 cm, so predict 200 ÷ 25 = 8 turns. If eight turns fall short, look for slipping or a smaller actual rolling circumference.\n\nSummary\nOne full turn without slipping moves the vehicle one wheel circumference. Match units before counting turns.",
     "cards": [
       {
         "id": "electric-vehicle-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "electric-vehicle-u2",
     "title": "Energy from batteries",
-    "lesson": "A battery stores chemical energy and changes it into electrical energy. The motor changes electrical energy into mechanical energy. Some energy is lost as thermal energy in the wires, the motor and the gears. Efficiency compares the useful energy output with the energy input.",
+    "lesson": "A battery stores chemical energy and changes it into electrical energy. The motor changes electrical energy into mechanical energy. Some energy is lost as thermal energy in the wires, the motor and the gears. Efficiency compares the useful energy output with the energy input.\n\nWorked example\nA motor draws 2 A from a 3 V battery for 5 s. The input is 6 watts, or 6 joules each second. In 5 seconds that adds up to 30 J. Some warms the wires and motor.\n\nSummary\nBatteries supply electrical energy. Only part of that energy becomes vehicle motion.",
     "cards": [
       {
         "id": "electric-vehicle-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "electric-vehicle-u3",
     "title": "Speed and acceleration",
-    "lesson": "Speed is distance divided by time. Acceleration is the change in speed divided by time. A vehicle with a higher average speed covers more distance in the same time. A test track measures speed by timing the vehicle over a known distance.",
+    "lesson": "Speed is distance divided by time. Acceleration is the change in speed divided by time. A vehicle with a higher average speed covers more distance in the same time. A test track measures speed by timing the vehicle over a known distance.\n\nWorked example\nA car goes from 1 m/s to 7 m/s in 3 s along a straight line. Its velocity increases by 6 m/s, so its average acceleration is 2 m/s each second. Once velocity stays steady, acceleration is zero.\n\nSummary\nSpeed describes how fast a car moves. Acceleration tracks changes in velocity over time.",
     "cards": [
       {
         "id": "electric-vehicle-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "electric-vehicle-u4",
     "title": "Designing for a challenge",
-    "lesson": "Vehicle challenges often reward a design that meets a goal, such as traveling far, carrying a load or stopping at a target. Designers balance speed, force, energy use and reliability. Testing a design and changing one feature at a time shows what truly helps.",
+    "lesson": "Vehicle challenges often reward a design that meets a goal, such as traveling far, carrying a load or stopping at a target. Designers balance speed, force, energy use and reliability. Testing a design and changing one feature at a time shows what truly helps.\n\nWorked example\nA car stops 6 cm, 5 cm and 7 cm beyond a target. The errors cluster around 6 cm long. Move the stopping setting a little earlier and repeat to see if the cluster moves toward zero.\n\nSummary\nA consistent miss suggests a setting to adjust. Widely scattered results call for checking repeatability.",
     "cards": [
       {
         "id": "electric-vehicle-u4-c1",

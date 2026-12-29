@@ -2,7 +2,7 @@
   {
     "id": "remote-sensing-u1",
     "title": "Light and the electromagnetic spectrum",
-    "lesson": "Remote sensing collects information about objects without touching them. Sensors on satellites and aircraft measure light that is reflected or emitted by Earth’s surface. Visible light is only a small part of the electromagnetic spectrum. Infrared and other wavelengths reveal things our eyes cannot see.",
+    "lesson": "Remote sensing collects information about objects without touching them. Sensors on satellites and aircraft measure light that is reflected or emitted by Earth’s surface. Visible light is only a small part of the electromagnetic spectrum. Infrared and other wavelengths reveal things our eyes cannot see.\n\nWorked example\nA satellite takes a visible image and a radar image of a cloudy coast. The first shows cloud tops. Many radar wavelengths can pass through clouds and return information about the surface, so the coastline may still appear in the second image.\n\nSummary\nDifferent wavelengths interact with matter in different ways. Choose a sensor that can detect the feature of interest.",
     "cards": [
       {
         "id": "remote-sensing-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "remote-sensing-u2",
     "title": "Healthy plants and vegetation",
-    "lesson": "Healthy green plants absorb much of the red light they receive for photosynthesis. They strongly reflect near-infrared light. Sensors compare these signals to make a vegetation index, which shows how healthy or dense plants are. Stressed or dead plants reflect less near-infrared light.",
+    "lesson": "Healthy green plants absorb much of the red light they receive for photosynthesis. They strongly reflect near-infrared light. Sensors compare these signals to make a vegetation index, which shows how healthy or dense plants are. Stressed or dead plants reflect less near-infrared light.\n\nWorked example\nA field looks dark in red light but bright in near infrared. Chlorophyll absorbs much of the red light while structures inside healthy leaves scatter near infrared. Comparing the two bands helps separate leafy patches from bare ground.\n\nSummary\nHealthy green leaves tend to absorb red light and reflect strongly in near infrared. Compare both bands to assess vegetation.",
     "cards": [
       {
         "id": "remote-sensing-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "remote-sensing-u3",
     "title": "Thermal and infrared imaging",
-    "lesson": "Warm objects emit infrared radiation. Thermal sensors record this heat and create images that show temperature differences. Thermal images can reveal leaks, buildings losing heat, or areas of heat stress. Thermal images show surface temperature, not the temperature inside an object.",
+    "lesson": "Warm objects emit infrared radiation. Thermal sensors record this heat and create images that show temperature differences. Thermal images can reveal leaks, buildings losing heat, or areas of heat stress. Thermal images show surface temperature, not the temperature inside an object.\n\nWorked example\nAt sunset a road and a lawn look equally dark in a photo. A thermal sensor may still show a warmer road because pavement stored energy during the day. Read the image key to learn which color represents the higher temperature.\n\nSummary\nThermal sensors detect emitted radiation. A temperature map can reveal differences invisible to the eye.",
     "cards": [
       {
         "id": "remote-sensing-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "remote-sensing-u4",
     "title": "Using satellite data",
-    "lesson": "Satellite data helps people make decisions about farming, water, forests and cities. Scientists check the data against ground measurements and consider clouds, shadows and sensor limits. Good use of remote sensing combines several kinds of data and states what the images can and cannot show.",
+    "lesson": "Satellite data helps people make decisions about farming, water, forests and cities. Scientists check the data against ground measurements and consider clouds, shadows and sensor limits. Good use of remote sensing combines several kinds of data and states what the images can and cannot show.\n\nWorked example\nOne pixel covers a square 30 m on each side. A pond fills 10 such pixels. Each covers 900 m², giving about 9,000 m² in total. Partly filled shoreline pixels make the estimate less certain.\n\nSummary\nCheck the ground size of a pixel, the image date and the legend before measuring features.",
     "cards": [
       {
         "id": "remote-sensing-u4-c1",

@@ -19,6 +19,23 @@ struct CatalogProblem: Decodable {
     let source: String?
 }
 
+public struct LessonContent: Sendable {
+    public let explanation: String
+    public let example: String?
+    public let summary: String
+
+    public init(_ text: String, personalized: String? = nil) {
+        let bundled = text.components(separatedBy: "\n\nSummary\n")
+        let daily = personalized?.components(separatedBy: "\n\nSummary\n") ?? bundled
+        let sections = daily[0].components(separatedBy: "\n\nWorked example\n")
+        explanation = sections[0]
+        example = sections.count > 1 ? sections[1] : nil
+        // Previously saved cloud lessons can lack a labeled summary.
+        let takeaway = daily.count > 1 ? daily[1].trimmingCharacters(in: .whitespacesAndNewlines) : ""
+        summary = takeaway.isEmpty ? (bundled.dropFirst().first ?? "") : takeaway
+    }
+}
+
 public struct Lesson: Sendable, Identifiable {
     public let id, title, text: String
     public let completed: Bool

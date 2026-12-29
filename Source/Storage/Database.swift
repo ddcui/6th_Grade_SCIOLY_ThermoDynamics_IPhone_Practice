@@ -258,7 +258,8 @@ extension Database {
             try query("""
                 INSERT INTO concept(id,title,position,lesson)
                 VALUES(?,?,(SELECT COALESCE(MAX(position),0)+1 FROM concept),?)
-                ON CONFLICT(id) DO NOTHING
+                ON CONFLICT(id) DO UPDATE SET lesson=excluded.lesson
+                WHERE concept.lesson <> excluded.lesson
                 """, [concept.id, concept.title, concept.lesson])
             for card in concept.cards {
                 guard !card.id.isEmpty, cardIDs.insert(card.id).inserted,

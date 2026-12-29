@@ -2,7 +2,7 @@
   {
     "id": "food-science-u1",
     "title": "Yeast and fermentation",
-    "lesson": "Yeast is a living fungus. When it has sugar, water and warmth, it ferments the sugar and releases carbon dioxide gas and alcohol. In bread, the gas bubbles are trapped in the stretchy dough, which makes it rise. Yeast works best at warm temperatures, and very hot temperatures can kill it.",
+    "lesson": "Yeast is a living fungus. When it has sugar, water and warmth, it ferments the sugar and releases carbon dioxide gas and alcohol. In bread, the gas bubbles are trapped in the stretchy dough, which makes it rise. Yeast works best at warm temperatures, and very hot temperatures can kill it.\n\nWorked example\nTwo identical dough samples contain yeast. One rises and develops many small pockets. As yeast breaks down sugars, carbon dioxide collects in the dough. The trapped gas expands the dough even though the amount of flour stays the same.\n\nSummary\nFermentation by yeast produces carbon dioxide and ethanol. Trapped gas helps dough rise.",
     "cards": [
       {
         "id": "food-science-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "food-science-u2",
     "title": "Sugars, starch and energy",
-    "lesson": "Starch is a long chain of sugar units. Enzymes break starch into simpler sugars such as glucose. Yeast and other microbes use simple sugars for energy. Food scientists study how sugars and starches change during cooking, baking and storage.",
+    "lesson": "Starch is a long chain of sugar units. Enzymes break starch into simpler sugars such as glucose. Yeast and other microbes use simple sugars for energy. Food scientists study how sugars and starches change during cooking, baking and storage.\n\nWorked example\nA cracker develops a sweeter taste as it is chewed. Saliva contains an enzyme that cuts long starch chains into smaller sugars. Those smaller molecules can stimulate sweet taste receptors.\n\nSummary\nStarch is built from linked sugar units. Digestion breaks those chains into smaller molecules the body can use.",
     "cards": [
       {
         "id": "food-science-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "food-science-u3",
     "title": "Preservation and microbes",
-    "lesson": "Microbes can spoil food, but preservation methods slow them down. Cooling slows microbe growth, drying removes water they need, and sugar or salt draw out water. Heating kills many microbes. Food scientists test preservation methods to choose the safest and most effective one.",
+    "lesson": "Microbes can spoil food, but preservation methods slow them down. Cooling slows microbe growth, drying removes water they need, and sugar or salt draw out water. Heating kills many microbes. Food scientists test preservation methods to choose the safest and most effective one.\n\nWorked example\nA fresh grape and a raisin come from the same fruit. Drying removes much of the water that microbes need to grow. The raisin also tastes sweeter because the remaining sugar is packed into less mass.\n\nSummary\nWater availability influences microbial growth. Drying changes both preservation and the concentration of ingredients.",
     "cards": [
       {
         "id": "food-science-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "food-science-u4",
     "title": "Testing food with care",
-    "lesson": "Food scientists test flavor, texture, safety and shelf life. A good test uses a fair comparison, a large enough group of samples and clear rules for scoring. Taste tests should keep conditions equal, and participants should not see which sample is which. Clear records help scientists trust the results.",
+    "lesson": "Food scientists test flavor, texture, safety and shelf life. A good test uses a fair comparison, a large enough group of samples and clear rules for scoring. Taste tests should keep conditions equal, and participants should not see which sample is which. Clear records help scientists trust the results.\n\nWorked example\nA team compares how much two flours absorb. They weigh 10 g of each and record the water needed to reach the same texture. Agreeing on a visible endpoint first makes the comparison easier to repeat.\n\nSummary\nMatch the sample amounts, define the endpoint and record the measurement for every trial.",
     "cards": [
       {
         "id": "food-science-u4-c1",

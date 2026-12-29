@@ -2,7 +2,7 @@
   {
     "id": "boomilever-u1",
     "title": "Torque and levers",
-    "lesson": "A boomilever is a cantilever, a beam supported at one end, that holds a load at the other. The load creates a turning effect called torque about the support. Torque equals force times the perpendicular distance from the pivot. Doubling the distance doubles the torque, so loads far from the support are harder to hold.",
+    "lesson": "A boomilever is a cantilever, a beam supported at one end, that holds a load at the other. The load creates a turning effect called torque about the support. Torque equals force times the perpendicular distance from the pivot. Doubling the distance doubles the torque, so loads far from the support are harder to hold.\n\nWorked example\nCompare a 2 N load 30 cm from a support with a 3 N load 10 cm away. For downward forces on a horizontal beam the turning effects are 60 and 30 N·cm. The lighter load produces twice the torque.\n\nSummary\nMultiply force by the perpendicular distance from the pivot to its line of action. A longer arm can outweigh a smaller force.",
     "cards": [
       {
         "id": "boomilever-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "boomilever-u2",
     "title": "Trusses and triangles",
-    "lesson": "Trusses are frameworks of straight members joined at points called joints. Triangles are rigid, because a triangle cannot change shape without changing the lengths of its sides. Members in a truss are either in tension, pulled apart, or in compression, pushed together. Good designs place members where the forces flow.",
+    "lesson": "Trusses are frameworks of straight members joined at points called joints. Triangles are rigid, because a triangle cannot change shape without changing the lengths of its sides. Members in a truss are either in tension, pulled apart, or in compression, pushed together. Good designs place members where the forces flow.\n\nWorked example\nImagine a square frame with hinges at the corners. Push the top sideways and the square leans into a diamond. A diagonal brace would have to stretch or shorten for that to happen, so it helps the frame keep its shape.\n\nSummary\nTriangles resist changes in shape. Trace which members get pulled in tension and which get squeezed in compression.",
     "cards": [
       {
         "id": "boomilever-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "boomilever-u3",
     "title": "Materials and mass",
-    "lesson": "A boomilever design balances strength and mass. Strong materials carry more load, but a heavier design may bend more. Engineers compare the load held with the mass of the structure. This ratio shows how efficient a design is.",
+    "lesson": "A boomilever design balances strength and mass. Strong materials carry more load, but a heavier design may bend more. Engineers compare the load held with the mass of the structure. This ratio shows how efficient a design is.\n\nWorked example\nTwo beams each support 4 kg. One weighs 10 g and the other weighs 8 g. Convert the load to 4,000 g. Each gram of beam supports 400 g in the first design and 500 g in the second.\n\nSummary\nCompare load to structure mass in matching units. Check which part fails before trimming material.",
     "cards": [
       {
         "id": "boomilever-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "boomilever-u4",
     "title": "Designing and reporting",
-    "lesson": "A strong design report explains the goal, the design choices, the test results and the reasons for changes. Engineers describe which parts carried the most force and why. Good reports include data, units and a clear conclusion.",
+    "lesson": "A strong design report explains the goal, the design choices, the test results and the reasons for changes. Engineers describe which parts carried the most force and why. Good reports include data, units and a clear conclusion.\n\nWorked example\nThree beams bend near the same joint. To test a fix, change only the overlap there. Build several of each version and record both the supported mass and the location of the first bend. A new weak point can appear elsewhere.\n\nSummary\nUse the failure location to choose one design change. Keep a record that another builder can reproduce.",
     "cards": [
       {
         "id": "boomilever-u4-c1",

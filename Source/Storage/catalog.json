@@ -2,7 +2,7 @@
   {
     "id": "pilot",
     "title": "Temperature and thermal energy",
-    "lesson": "Imagine a cup and a bucket of water, both at 40 °C. A thermometer gives the same reading in each. Temperature tells us about the average energy of particle motion.\n\nThe bucket contains many more water molecules. At the same temperature, the larger amount of water has more total thermal energy.\n\nNow put a cool spoon into the warm cup. Energy flows from the water to the spoon. We call energy transferred because of a temperature difference heat. When both reach the same temperature, the net transfer stops.",
+    "lesson": "Imagine a cup and a bucket of water, both at 40 °C. A thermometer gives the same reading in each. Temperature tells us about the average energy of particle motion.\n\nThe bucket contains many more water molecules. At the same temperature, the larger amount of water has more total thermal energy.\n\nNow put a cool spoon into the warm cup. Energy flows from the water to the spoon. We call energy transferred because of a temperature difference heat. When both reach the same temperature, the net transfer stops.\n\nWorked example\nPour two identical cups of water at 40 °C into an insulated jug. The jug now holds twice as much water, but its temperature is still 40 °C. Mixing did nothing to speed up the average molecule.\n\nSummary\nTemperature tracks average particle motion. Total thermal energy also depends on how much material you have. Heat flows from warmer to cooler objects.",
     "cards": [
       {
         "id": "heat-0",
@@ -159,7 +159,7 @@
   {
     "id": "scales",
     "title": "Temperature scales",
-    "lesson": "Celsius and Kelvin use the same size degree. Kelvin is measured from absolute zero: K = °C + 273.15. Fahrenheit uses a different degree size: °F = (9/5 × °C) + 32. For a temperature difference, multiply by 9/5 without adding 32. For example, 20 °C is 68 °F and a rise of 10 °C equals a rise of 18 °F.",
+    "lesson": "Celsius and Kelvin use the same size degree. Kelvin is measured from absolute zero: K = °C + 273.15. Fahrenheit uses a different degree size: °F = (9/5 × °C) + 32. For a temperature difference, multiply by 9/5 without adding 32. For example, 20 °C is 68 °F and a rise of 10 °C equals a rise of 18 °F.\n\nWorked example\nA tank warms from 5 °C to 15 °C. Convert the endpoints to 41 °F and 59 °F. Subtract to find an 18 °F rise. The extra 32 cancels because both readings include it.\n\nSummary\nFor a reading, convert the starting point and the scale. For a change, only the size of each step matters.",
     "cards": [
       {
         "id": "scales-card-1",
@@ -723,7 +723,7 @@
   {
     "id": "transfer",
     "title": "Conduction, convection and radiation",
-    "lesson": "Heat travels in three ways. Conduction transfers energy through interactions between neighboring particles, such as through a metal handle. Convection carries thermal energy by the movement of fluids. Warmer, less dense fluid often rises while cooler fluid sinks. Radiation transfers energy by electromagnetic waves and can travel through empty space. All three can occur at once.",
+    "lesson": "Heat travels in three ways. Conduction transfers energy through interactions between neighboring particles, such as through a metal handle. Convection carries thermal energy by the movement of fluids. Warmer, less dense fluid often rises while cooler fluid sinks. Radiation transfers energy by electromagnetic waves and can travel through empty space. All three can occur at once.\n\nWorked example\nPicture soup on a stove. The metal pot warms the soup touching its base. That soup rises and carries energy upward. Hold your hand to the side at a distance and you can feel radiation from the pot.\n\nSummary\nLook for contact, moving fluid or waves to identify conduction, convection or radiation. Several can happen together.",
     "cards": [
       {
         "id": "transfer-card-1",
@@ -1228,7 +1228,7 @@
   {
     "id": "capacity",
     "title": "Specific heat and calorimetry",
-    "lesson": "Specific heat capacity describes how much energy is needed to warm a unit mass by one degree. When there is no phase change, Q = mcΔT. With mass in grams and specific heat in J/(g·°C), energy is in joules. Water has a high specific heat of about 4.18 J/(g·°C). In an insulated mixture, heat lost by warmer material equals heat gained by cooler material.",
+    "lesson": "Specific heat capacity describes how much energy is needed to warm a unit mass by one degree. When there is no phase change, Q = mcΔT. With mass in grams and specific heat in J/(g·°C), energy is in joules. Water has a high specific heat of about 4.18 J/(g·°C). In an insulated mixture, heat lost by warmer material equals heat gained by cooler material.\n\nWorked example\nHow much energy warms 50 g of water from 18 °C to 22 °C? The change is 4 °C. Each gram needs 4.18 × 4 joules, so all 50 g need 50 × 4.18 × 4 = 836 J.\n\nSummary\nUse the temperature change in Q = mcΔT. Doubling the mass doubles the heat needed for the same rise.",
     "cards": [
       {
         "id": "capacity-card-1",
@@ -1858,7 +1858,7 @@
   {
     "id": "phases",
     "title": "Phase changes and latent heat",
-    "lesson": "Matter can change between solid, liquid and gas. During melting or boiling of a pure substance at fixed pressure, added energy changes particle arrangements while temperature stays constant. Latent heat is energy per unit mass for a phase change. Use Q = mL with consistent units. Freezing and condensation release energy, while melting and vaporization absorb energy.",
+    "lesson": "Matter can change between solid, liquid and gas. During melting or boiling of a pure substance at fixed pressure, added energy changes particle arrangements while temperature stays constant. Latent heat is energy per unit mass for a phase change. Use Q = mL with consistent units. Freezing and condensation release energy, while melting and vaporization absorb energy.\n\nWorked example\nIce at 0 °C takes about 334 J per gram to melt. Supply 668 J to 5 g of ice at its melting point. Only 668 ÷ 334 = 2 g melts. With ice still present, the mixture stays at 0 °C.\n\nSummary\nDuring a phase change at constant pressure, track how much material changes state. Multiply that mass by the latent heat.",
     "cards": [
       {
         "id": "phases-card-1",
@@ -2442,7 +2442,7 @@
   {
     "id": "experiment",
     "title": "Heat collection and experiments",
-    "lesson": "A heat collection device absorbs radiant energy and transfers it to water. A dark absorbing surface and good thermal contact can improve transfer, while insulation can reduce unwanted heat loss. Test one design variable at a time, keep water mass, lamp distance and starting conditions consistent, record temperature over time, and repeat trials. Use the slope ΔT/Δt to compare heating rates and Q = mcΔT to estimate energy gained.",
+    "lesson": "A heat collection device absorbs radiant energy and transfers it to water. A dark absorbing surface and good thermal contact can improve transfer, while insulation can reduce unwanted heat loss. Test one design variable at a time, keep water mass, lamp distance and starting conditions consistent, record temperature over time, and repeat trials. Use the slope ΔT/Δt to compare heating rates and Q = mcΔT to estimate energy gained.\n\nWorked example\nCollector A warms water by 6 °C in 3 minutes. B warms the same mass by 8 °C in 8 minutes. Divide rise by time. A averages 2 °C per minute and B averages 1 °C per minute, so A heats faster over its trial.\n\nSummary\nCompare rates over matching intervals under the same conditions. Repeat each test to see whether the advantage holds.",
     "cards": [
       {
         "id": "experiment-card-1",
@@ -2589,7 +2589,7 @@
   {
     "id": "equilibrium",
     "title": "Thermal equilibrium",
-    "lesson": "Imagine a warm spoon placed in a cool glass of water. Energy moves from the warmer object to the cooler one until they reach the same temperature. This is thermal equilibrium. The zeroth law says that if two objects are each in equilibrium with a third, they are in equilibrium with each other. In an insulated mixture, heat lost equals heat gained. Example: equal heat capacities at 20 °C and 80 °C meet at 50 °C.",
+    "lesson": "Imagine a warm spoon placed in a cool glass of water. Energy moves from the warmer object to the cooler one until they reach the same temperature. This is thermal equilibrium. The zeroth law says that if two objects are each in equilibrium with a third, they are in equilibrium with each other. In an insulated mixture, heat lost equals heat gained. Example: equal heat capacities at 20 °C and 80 °C meet at 50 °C.\n\nWorked example\nMix three cups of water at 20 °C with one at 60 °C in an insulated container. At 30 °C the cool cups each gain 10 degrees while the hot cup loses 30. The energy balances because each cup holds the same mass.\n\nSummary\nEquilibrium gives a common temperature. The larger amount of the same substance pulls the final reading closer to its starting temperature.",
     "cards": [
       {
         "id": "equilibrium-core",
@@ -2703,7 +2703,7 @@
   {
     "id": "gas",
     "title": "Gas laws and particles",
-    "lesson": "A gas is made of moving particles that collide with their container. Pressure comes from those collisions. Boyle’s law says P₁V₁ = P₂V₂ when temperature stays constant. When volume stays constant, pressure is proportional to absolute temperature. The ideal gas equation is PV = nRT. Use kelvin and matching units for R. Example: 2 L of gas at 3 atm expands to 6 L at 1 atm if temperature stays the same.",
+    "lesson": "A gas is made of moving particles that collide with their container. Pressure comes from those collisions. Boyle’s law says P₁V₁ = P₂V₂ when temperature stays constant. When volume stays constant, pressure is proportional to absolute temperature. The ideal gas equation is PV = nRT. Use kelvin and matching units for R. Example: 2 L of gas at 3 atm expands to 6 L at 1 atm if temperature stays the same.\n\nWorked example\nA sealed rigid tank holds an ideal gas at 300 K and 100 kPa. Warming it to 330 K raises its absolute temperature by 10%. Faster particles hit the walls harder and more often, so pressure rises to 110 kPa.\n\nSummary\nIdentify what stays fixed before choosing a gas law. Use kelvin for temperature ratios.",
     "cards": [
       {
         "id": "gas-core",
@@ -3165,7 +3165,7 @@
   {
     "id": "laws",
     "title": "Laws of thermodynamics",
-    "lesson": "The first law tracks energy: ΔU = Q − W, where Q is heat added and W is work done by the system. The second law explains why heat flows naturally from hot to cold and why real engines cannot convert all heat to work. Entropy describes how widely energy is spread. Isothermal means constant temperature; adiabatic means no heat exchange; isobaric means constant pressure; isochoric means constant volume.",
+    "lesson": "The first law tracks energy: ΔU = Q − W, where Q is heat added and W is work done by the system. The second law explains why heat flows naturally from hot to cold and why real engines cannot convert all heat to work. Entropy describes how widely energy is spread. Isothermal means constant temperature; adiabatic means no heat exchange; isobaric means constant pressure; isochoric means constant volume.\n\nWorked example\nA gas absorbs 90 J and pushes a piston outward, doing 35 J of work. Its internal energy rises by 90 − 35 = 55 J. Check the budget by adding the 35 J of work back to the 55 J stored.\n\nSummary\nEnergy entering as heat can leave as work. Track the direction of each transfer to get the sign right.",
     "cards": [
       {
         "id": "laws-core",
@@ -4253,7 +4253,7 @@
   {
     "id": "engines",
     "title": "Heat engines and efficiency",
-    "lesson": "A heat engine takes in heat from a hot source, converts some energy to work, and releases the rest to a cooler sink. Efficiency = useful work / heat input. The maximum ideal Carnot efficiency is 1 − Tcold/Thot, with both temperatures in kelvin. Example: 600 K and 300 K gives 50%. Power measures work per time in watts.",
+    "lesson": "A heat engine takes in heat from a hot source, converts some energy to work, and releases the rest to a cooler sink. Efficiency = useful work / heat input. The maximum ideal Carnot efficiency is 1 − Tcold/Thot, with both temperatures in kelvin. Example: 600 K and 300 K gives 50%. Power measures work per time in watts.\n\nWorked example\nAn engine receives 500 J per cycle and releases 350 J to its surroundings. That leaves 150 J for work. Divide 150 by 500 to get 30% efficiency. At two cycles per second it delivers 300 watts.\n\nSummary\nEfficiency tells you the fraction of input converted to work. Power tells you how quickly the engine does that work.",
     "cards": [
       {
         "id": "engines-core",
@@ -4582,7 +4582,7 @@
   {
     "id": "history",
     "title": "History, units and scientific reasoning",
-    "lesson": "James Prescott Joule connected mechanical work and heat; his name became the SI energy unit. Sadi Carnot studied steam engines and their efficiency. Robert Boyle studied gases. Gibbs developed ways to predict energy changes and equilibrium. SI pressure is measured in pascals, work in joules, power in watts, and conductivity in W/(m·K). A small calorie is about 4.184 J.",
+    "lesson": "James Prescott Joule connected mechanical work and heat; his name became the SI energy unit. Sadi Carnot studied steam engines and their efficiency. Robert Boyle studied gases. Gibbs developed ways to predict energy changes and equilibrium. SI pressure is measured in pascals, work in joules, power in watts, and conductivity in W/(m·K). A small calorie is about 4.184 J.\n\nWorked example\nTwo heaters each deliver 600 J. One takes 30 seconds and the other takes 60. Their powers are 20 W and 10 W because a watt is one joule per second. The faster heater delivers the same energy in half the time.\n\nSummary\nInclude units with each measurement. Dividing joules by seconds turns an energy total into a rate.",
     "cards": [
       {
         "id": "history-core",

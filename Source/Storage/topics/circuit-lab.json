@@ -2,7 +2,7 @@
   {
     "id": "circuit-lab-u1",
     "title": "Voltage, current and resistance",
-    "lesson": "A circuit is a closed loop that lets charge flow. A battery provides voltage, which pushes charge through the circuit. Current measures how much charge passes a point each second. Resistance opposes the flow of current. Ohm’s law connects the three: voltage equals current times resistance.",
+    "lesson": "A circuit is a closed loop that lets charge flow. A battery provides voltage, which pushes charge through the circuit. Current measures how much charge passes a point each second. Resistance opposes the flow of current. Ohm’s law connects the three: voltage equals current times resistance.\n\nWorked example\nA 6 V supply pushes current through a 30 Ω resistor. Divide voltage by resistance to get 0.2 A. If resistance doubles at the same voltage, each second only half as much charge passes through.\n\nSummary\nFor an ohmic resistor, I = V ÷ R. Higher voltage increases current and higher resistance reduces it.",
     "cards": [
       {
         "id": "circuit-lab-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "circuit-lab-u2",
     "title": "Series and parallel circuits",
-    "lesson": "In a series circuit, parts share one path, so the same current flows through each part. Total resistance is the sum of the resistances. In a parallel circuit, each part has its own branch connected to the same voltage. Current divides among the branches, and adding branches lowers the total resistance.",
+    "lesson": "In a series circuit, parts share one path, so the same current flows through each part. Total resistance is the sum of the resistances. In a parallel circuit, each part has its own branch connected to the same voltage. Current divides among the branches, and adding branches lowers the total resistance.\n\nWorked example\nTwo identical resistors share a 6 V supply in series. Each drops 3 V because the drops add to 6 V. Connect them in parallel and both ends of each branch connect directly across the supply, giving each 6 V.\n\nSummary\nSeries components share one current path. Parallel branches share the same voltage across their ends.",
     "cards": [
       {
         "id": "circuit-lab-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "circuit-lab-u3",
     "title": "Power and energy",
-    "lesson": "Power is how fast energy is transferred. In a circuit, electrical power equals voltage times current. Energy is power multiplied by time. Electrical energy is often measured in joules or kilowatt-hours. A device with higher power uses energy faster.",
+    "lesson": "Power is how fast energy is transferred. In a circuit, electrical power equals voltage times current. Energy is power multiplied by time. Electrical energy is often measured in joules or kilowatt-hours. A device with higher power uses energy faster.\n\nWorked example\nA small motor draws 0.5 A at 6 V. Its input power is 6 × 0.5 = 3 W. In 20 seconds it receives 60 J. Some energy warms the motor, so less than 60 J goes into lifting a load.\n\nSummary\nMultiply voltage by current to find electrical power. Multiply steady power by elapsed time to find energy.",
     "cards": [
       {
         "id": "circuit-lab-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "circuit-lab-u4",
     "title": "Building and testing circuits",
-    "lesson": "Safe circuit labs use low voltages and checked connections. Meters measure voltage and current, and they must be connected correctly: voltmeters in parallel and ammeters in series. Careful testing and clear data help you find faults such as loose wires or burned-out parts.",
+    "lesson": "Safe circuit labs use low voltages and checked connections. Meters measure voltage and current, and they must be connected correctly: voltmeters in parallel and ammeters in series. Careful testing and clear data help you find faults such as loose wires or burned-out parts.\n\nWorked example\nA circuit diagram shows one complete loop, but the lamp stays dark. Trace the actual connections in order. If two wires end in separate rows of a breadboard with no link, the gap breaks the path back to the supply.\n\nSummary\nA working loop needs a continuous path. Compare each physical connection with the diagram.",
     "cards": [
       {
         "id": "circuit-lab-u4-c1",

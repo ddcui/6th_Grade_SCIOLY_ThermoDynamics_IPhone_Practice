@@ -2,7 +2,7 @@
   {
     "id": "disease-detectives-u1",
     "title": "Counting cases",
-    "lesson": "Disease detectives track illness by counting people who got sick and people who were exposed. The attack rate is the number who became ill divided by the number exposed. Rates make it easier to compare groups of different sizes. A clear case definition helps everyone count the same way.",
+    "lesson": "Disease detectives track illness by counting people who got sick and people who were exposed. The attack rate is the number who became ill divided by the number exposed. Rates make it easier to compare groups of different sizes. A clear case definition helps everyone count the same way.\n\nWorked example\nClass A reports 6 cases among 30 students. Class B reports 8 among 80. Divide cases by students in each class. A has 20% affected and B has 10%, even though B has more cases.\n\nSummary\nUse the population at risk as the denominator. Compare groups over the same time period.",
     "cards": [
       {
         "id": "disease-detectives-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "disease-detectives-u2",
     "title": "How diseases spread",
-    "lesson": "Some diseases spread from person to person, some through food or water and some through insects or animals. An infectious agent must reach a host, get in, and multiply. Hand washing, clean water and vaccines break these chains. Knowing how a disease spreads guides how to stop it.",
+    "lesson": "Some diseases spread from person to person, some through food or water and some through insects or animals. An infectious agent must reach a host, get in, and multiply. Hand washing, clean water and vaccines break these chains. Knowing how a disease spreads guides how to stop it.\n\nWorked example\nSeveral people who ate lunch together got sick around the same time. Students who sat elsewhere but ate the same food also got sick. That pattern gives a reason to investigate a shared food exposure.\n\nSummary\nTrace what people shared and when symptoms began. Different routes of spread can produce different patterns.",
     "cards": [
       {
         "id": "disease-detectives-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "disease-detectives-u3",
     "title": "Finding the source",
-    "lesson": "Investigators interview people, check what they ate or did, and look for patterns. They compare who got sick with who did not. If the sick people shared an exposure and the healthy people did not, that exposure is a strong suspect. Investigators then test the suspect to confirm it.",
+    "lesson": "Investigators interview people, check what they ate or did, and look for patterns. They compare who got sick with who did not. If the sick people shared an exposure and the healthy people did not, that exposure is a strong suspect. Investigators then test the suspect to confirm it.\n\nWorked example\nOf 20 campers who drank from one cooler, 10 became ill. Of 20 who skipped it, 2 became ill. Compare 50% with 10%. The fivefold difference makes the cooler worth investigating alongside other shared exposures.\n\nSummary\nCompare illness rates in exposed and unexposed groups. Check other explanations before naming a source.",
     "cards": [
       {
         "id": "disease-detectives-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "disease-detectives-u4",
     "title": "Reporting and responding",
-    "lesson": "When investigators find an outbreak, they report it, warn the public and stop the source. Good records of dates, places and symptoms help the response. Reports should be clear, accurate and private for each person involved.",
+    "lesson": "When investigators find an outbreak, they report it, warn the public and stop the source. Good records of dates, places and symptoms help the response. Reports should be clear, accurate and private for each person involved.\n\nWorked example\nA report says 9 of 45 visitors became sick during one weekend. That gives readers the group, the time period and the fraction affected, 20%. Adding which interviews are still missing explains how the estimate might change.\n\nSummary\nReport who was counted, where and when. Explain the evidence behind each conclusion and any gaps.",
     "cards": [
       {
         "id": "disease-detectives-u4-c1",

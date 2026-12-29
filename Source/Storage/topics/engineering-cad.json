@@ -2,7 +2,7 @@
   {
     "id": "engineering-cad-u1",
     "title": "Dimensions and scale",
-    "lesson": "Engineering drawings describe real objects with dimensions. Length, width and height are measured in units such as millimeters. A scale drawing shows a real object smaller or larger by a fixed ratio. Accurate dimensions are needed so that parts fit and work together.",
+    "lesson": "Engineering drawings describe real objects with dimensions. Length, width and height are measured in units such as millimeters. A scale drawing shows a real object smaller or larger by a fixed ratio. Accurate dimensions are needed so that parts fit and work together.\n\nWorked example\nA drawing uses a scale of 1 to 5. A bracket measures 24 mm on paper. Each millimeter represents 5 mm on the part, so the bracket is 120 mm long. Dividing by five brings you back to the drawing.\n\nSummary\nRead the scale direction and units before converting between a drawing and the real object.",
     "cards": [
       {
         "id": "engineering-cad-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "engineering-cad-u2",
     "title": "Circles and radius",
-    "lesson": "A circle is defined by its center and radius. The diameter is twice the radius. The circumference is π times the diameter, and the area is π times the radius squared. Engineers use these relationships to design holes, wheels and round parts.",
+    "lesson": "A circle is defined by its center and radius. The diameter is twice the radius. The circumference is π times the diameter, and the area is π times the radius squared. Engineers use these relationships to design holes, wheels and round parts.\n\nWorked example\nA circular hole measures 14 mm across its center. A compass would stretch halfway across, or 7 mm. A radius field in a drawing program needs that smaller value to make a 14 mm hole.\n\nSummary\nDiameter spans the full circle through the center. Radius reaches from the center to the edge.",
     "cards": [
       {
         "id": "engineering-cad-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "engineering-cad-u3",
     "title": "Drawing views and layers",
-    "lesson": "Engineers show a part with several views, such as front, top and side. Each view shows different features. Layers organize lines, such as visible edges, hidden edges and dimensions, so the drawing stays clear.",
+    "lesson": "Engineers show a part with several views, such as front, top and side. Each view shows different features. Layers organize lines, such as visible edges, hidden edges and dimensions, so the drawing stays clear.\n\nWorked example\nA vertical cylinder looks like a circle from above and a rectangle from the front. The rectangle’s width must match the circle’s diameter. Comparing those two dimensions helps catch a view drawn at the wrong scale.\n\nSummary\nUse multiple views to recover depth. Keep dimensions and construction lines on identifiable layers.",
     "cards": [
       {
         "id": "engineering-cad-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "engineering-cad-u4",
     "title": "Reviewing a design",
-    "lesson": "Designers review drawings for errors, missing dimensions and unclear notes. A good review checks units, scale, tolerances and whether the parts fit. Reviewers record changes so the design history stays clear.",
+    "lesson": "Designers review drawings for errors, missing dimensions and unclear notes. A good review checks units, scale, tolerances and whether the parts fit. Reviewers record changes so the design history stays clear.\n\nWorked example\nA lid is 50 mm across and the opening is exactly 50 mm. Even a small manufacturing difference could make it stick. Check the allowed size range for each part to see how much space remains at the tightest fit.\n\nSummary\nReview how parts fit together and compare their dimensions in the same units.",
     "cards": [
       {
         "id": "engineering-cad-u4-c1",

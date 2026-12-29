@@ -2,6 +2,8 @@
 
 Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 372 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 171 reviewed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and five questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
 
+Learn and the curriculum map show an explanation, a worked example and a short summary for each bundled unit. Personalized lessons use the unit summary when the saved text lacks a summary heading.
+
 ## Choose a SciOly topic
 
 1. On the main screen, tap **Choose topics** under **My topics**.

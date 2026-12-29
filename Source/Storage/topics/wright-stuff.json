@@ -2,7 +2,7 @@
   {
     "id": "wright-stuff-u1",
     "title": "Lift and wings",
-    "lesson": "A model airplane flies when lift from its wings balances its weight. Lift depends on wing shape, wing area and airspeed. A thrust force from the propeller or rubber motor pulls the plane forward. Drag resists forward motion, and a plane flies steadily when these forces are balanced.",
+    "lesson": "A model airplane flies when lift from its wings balances its weight. Lift depends on wing shape, wing area and airspeed. A thrust force from the propeller or rubber motor pulls the plane forward. Drag resists forward motion, and a plane flies steadily when these forces are balanced.\n\nWorked example\nA wing redirects air downward and the air pushes the wing upward. In steady level flight that upward lift balances the plane’s weight. Adding a heavier propeller means the wings need more lift to maintain level flight.\n\nSummary\nLift comes from the interaction of wings with moving air. In level flight it balances weight.",
     "cards": [
       {
         "id": "wright-stuff-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "wright-stuff-u2",
     "title": "Thrust and motion",
-    "lesson": "Thrust moves the plane forward. A propeller pushes air backward, and the air pushes the plane forward with an equal and opposite reaction. Net force determines acceleration, and a plane at constant speed has balanced forces.",
+    "lesson": "Thrust moves the plane forward. A propeller pushes air backward, and the air pushes the plane forward with an equal and opposite reaction. Net force determines acceleration, and a plane at constant speed has balanced forces.\n\nWorked example\nA propeller pushes air backward. The air pushes the plane forward. At first thrust exceeds drag and the plane speeds up. When drag catches up to thrust in steady level flight, the plane holds its speed.\n\nSummary\nThrust drives the plane forward and drag opposes its motion. Their difference helps determine how speed changes.",
     "cards": [
       {
         "id": "wright-stuff-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "wright-stuff-u3",
     "title": "Testing repeatedly",
-    "lesson": "Flight tests vary because of wind, launch angle and small differences in construction. Repeating each flight several times shows the typical result and the spread. Averages and ranges help decide whether a change really improved the design.",
+    "lesson": "Flight tests vary because of wind, launch angle and small differences in construction. Repeating each flight several times shows the typical result and the spread. Averages and ranges help decide whether a change really improved the design.\n\nWorked example\nThree flights last 42, 44 and 43 seconds. Their mean is 43 seconds. A new setting gives 44 seconds once. That result falls within the original range, so more flights would help tell whether the setting improved the time.\n\nSummary\nCompare several flights under similar conditions. Weigh the size of a change against the usual variation.",
     "cards": [
       {
         "id": "wright-stuff-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "wright-stuff-u4",
     "title": "Adjusting and improving",
-    "lesson": "A model plane needs adjustments to fly well. Small changes to wing angle, tail size or weight can have large effects. Test after each change, keep records and stop when the plane flies reliably. Good records help you undo changes that do not help.",
+    "lesson": "A model plane needs adjustments to fly well. Small changes to wing angle, tail size or weight can have large effects. Test after each change, keep records and stop when the plane flies reliably. Good records help you undo changes that do not help.\n\nWorked example\nA plane repeatedly climbs steeply, slows and dips. A builder shifts a small balance weight slightly forward and repeats the same launch. Record whether the climb smooths out and whether flight time changes too.\n\nSummary\nLink one small adjustment to a specific flight pattern. Track the effect on stability and duration together.",
     "cards": [
       {
         "id": "wright-stuff-u4-c1",

@@ -2,7 +2,7 @@
   {
     "id": "meteorology-u1",
     "title": "Air, pressure and temperature",
-    "lesson": "Weather happens in the atmosphere, a layer of gases held by gravity. Warm air is less dense and rises, while cool air sinks. Differences in air pressure move air from high to low pressure, which creates wind. Temperature, pressure and humidity together describe the weather.",
+    "lesson": "Weather happens in the atmosphere, a layer of gases held by gravity. Warm air is less dense and rises, while cool air sinks. Differences in air pressure move air from high to low pressure, which creates wind. Temperature, pressure and humidity together describe the weather.\n\nWorked example\nSunlight warms a patch of ground. The air above it warms and expands at nearly the same pressure as its surroundings. The same mass takes up more space, so the air becomes less dense and tends to rise.\n\nSummary\nAir pressure comes from the force of air on a surface. Warming air can expand and rise when it is less dense than nearby air.",
     "cards": [
       {
         "id": "meteorology-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "meteorology-u2",
     "title": "Water in the air",
-    "lesson": "Water moves through the air as vapor. Relative humidity compares the water vapor in the air with the maximum it could hold at that temperature. When air cools to its dew point, it becomes saturated, and water vapor condenses into droplets on tiny particles, forming clouds, fog or dew.",
+    "lesson": "Water moves through the air as vapor. Relative humidity compares the water vapor in the air with the maximum it could hold at that temperature. When air cools to its dew point, it becomes saturated, and water vapor condenses into droplets on tiny particles, forming clouds, fog or dew.\n\nWorked example\nWater beads on the outside of a cold glass. Air touching the glass cools to its dew point. Some water vapor turns into liquid there. The drops can appear even if the glass holds a sealed bag of ordinary ice cubes.\n\nSummary\nCooling moist air to its dew point allows condensation. Relative humidity rises as air cools at constant water vapor content and pressure.",
     "cards": [
       {
         "id": "meteorology-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "meteorology-u3",
     "title": "Fronts and storms",
-    "lesson": "Air masses are large bodies of air with similar temperature and humidity. Where two air masses meet, a front forms. A cold front pushes under warm air and often brings sharp showers. A warm front slides over cold air and brings long, steady rain. Storms form when warm, moist air rises rapidly.",
+    "lesson": "Air masses are large bodies of air with similar temperature and humidity. Where two air masses meet, a front forms. A cold front pushes under warm air and often brings sharp showers. A warm front slides over cold air and brings long, steady rain. Storms form when warm, moist air rises rapidly.\n\nWorked example\nA wedge of cold dense air advances under warm moist air. The warm air rises quickly and cools. Water vapor condenses into clouds, and rapid uplift can produce a narrow band of heavy rain.\n\nSummary\nA front marks a boundary between air masses. How quickly moist air rises helps determine the clouds and precipitation.",
     "cards": [
       {
         "id": "meteorology-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "meteorology-u4",
     "title": "Forecasts and measurement",
-    "lesson": "Meteorologists use thermometers, barometers, rain gauges and weather satellites to measure conditions. They combine the data in computer models and compare patterns over time. Accurate forecasts depend on good measurements and an understanding of how the atmosphere moves.",
+    "lesson": "Meteorologists use thermometers, barometers, rain gauges and weather satellites to measure conditions. They combine the data in computer models and compare patterns over time. Accurate forecasts depend on good measurements and an understanding of how the atmosphere moves.\n\nWorked example\nA weather station records 1016, 1012 and 1008 hPa at three-hour intervals. Pressure fell 8 hPa in six hours. Look for increasing clouds and changing winds to check whether a storm system is approaching.\n\nSummary\nA trend needs several readings with times and units. Combine pressure, wind and cloud observations to make a forecast.",
     "cards": [
       {
         "id": "meteorology-u4-c1",

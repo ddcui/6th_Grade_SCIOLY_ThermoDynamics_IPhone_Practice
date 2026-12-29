@@ -109,6 +109,8 @@ struct Topics: View {
     let open: (Topic) -> Void
     @AppStorage("HeatLab.division") private var division = "B"
     @AppStorage("HeatLab.myTopics") private var savedIDs = ""
+    @ObservedObject private var colors = TopicColors.shared
+    @Environment(\.colorScheme) private var scheme
     @State private var choosingTopics = false
     @State private var search = ""
 
@@ -130,6 +132,21 @@ struct Topics: View {
         }
     }
 
+    /// Colored square with the event's icon, so each topic is recognizable at a glance.
+    private func badge(_ icon: String, _ topic: Topic) -> some View {
+        Image(systemName: icon)
+            .font(.subheadline.weight(.bold))
+            .foregroundStyle(.white)
+            .frame(width: 34, height: 34)
+            .background(colors.swatch(for: topic).tint(scheme), in: RoundedRectangle(cornerRadius: 10))
+            .accessibilityHidden(true)
+    }
+
+    /// Row background in the topic's color, so each event stands out in the list.
+    private func rowTint(_ topic: Topic) -> Color {
+        colors.swatch(for: topic).tint(scheme).opacity(scheme == .dark ? 0.22 : 0.12)
+    }
+
     private var topicPicker: some View {
         NavigationStack {
             List {
@@ -137,9 +154,14 @@ struct Topics: View {
                     Section(group.title) {
                         ForEach(group.events) { event in
                             Toggle(isOn: selection(for: event.topic)) {
-                                Text(event.name)
-                                Text(event.division.map { "Division \($0)" } ?? "Divisions B and C")
-                                    .font(.caption).foregroundStyle(.secondary)
+                                HStack(spacing: 12) {
+                                    badge(group.icon, event.topic)
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(event.name)
+                                        Text(event.division.map { "Division \($0)" } ?? "Divisions B and C")
+                                            .font(.caption).foregroundStyle(.secondary)
+                                    }
+                                }
                             }
                         }
                     }
@@ -161,12 +183,15 @@ struct Topics: View {
             ForEach(Event.groups, id: \.title) { group in
                 ForEach(group.events.filter { ids.contains($0.topic.id) }) { event in
                     Button { open(event.topic) } label: {
-                        Label(event.name, systemImage: group.icon)
-                            .font(.headline)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .padding(.vertical, 4)
-                            .contentShape(Rectangle())
+                        HStack(spacing: 12) {
+                            badge(group.icon, event.topic)
+                            Text(event.name).font(.headline)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(.vertical, 4)
+                        .contentShape(Rectangle())
                     }
+                    .listRowBackground(rowTint(event.topic))
                 }
             }
             Button { choosingTopics = true } label: {
@@ -187,11 +212,16 @@ struct Topics: View {
                 }.pickerStyle(.segmented)
                 if search.isEmpty && selectedIDs.isEmpty {
                     Button { open(.thermodynamics) } label: {
-                        VStack(alignment: .leading, spacing: 8) {
-                            Label("Thermodynamics", systemImage: "thermometer.medium").font(.headline)
-                            Text("Full study program: lessons, flashcards, daily practice and weekly challenge").foregroundStyle(.secondary)
+                        HStack(alignment: .top, spacing: 12) {
+                            badge("thermometer.medium", .thermodynamics)
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text("Thermodynamics").font(.headline)
+                                Text("Full study program: lessons, flashcards, daily practice and weekly challenge")
+                                    .font(.subheadline).foregroundStyle(.secondary)
+                            }
                         }.padding(.vertical, 6)
                     }
+                    .listRowBackground(rowTint(.thermodynamics))
                 }
                 ForEach(Event.groups, id: \.title) { group in
                     let events = group.events.filter {
@@ -202,40 +232,70 @@ struct Topics: View {
                         Section {
                             ForEach(events) { event in
                                 NavigationLink {
-                                    ScrollView {
-                                        VStack(alignment: .leading, spacing: 18) {
-                                            Text(event.name).font(.largeTitle.bold())
-                                            Text(event.question).font(.title2)
-                                            if let lesson = Event.lessons[event.name] {
-                                                VStack(alignment: .leading, spacing: 10) {
-                                                    Text("Lesson").font(.title3.bold())
-                                                    Text(lesson).lineSpacing(5)
-                                                }.panel()
-                                            }
-                                            DisclosureGroup("Check your answer") {
-                                                Text(event.explanation).padding(.top, 10)
-                                            }.panel()
-                                            Button("Open study program") { open(event.topic) }.primaryAction()
-                                            Link(destination: event.resources(in: division)) {
-                                                Label("Official Division \(division) resources", systemImage: "arrow.up.right.square")
-                                            }
-                                        }
-                                        .frame(maxWidth: .infinity, alignment: .leading)
-                                        .padding()
-                                    }
-                                    .navigationTitle("Quick check")
-                                    .navigationBarTitleDisplayMode(.inline)
+                                    QuickCheck(event: event, division: division, open: open)
                                 } label: {
-                                    Label(event.name, systemImage: group.icon)
+                                    HStack(spacing: 12) {
+                                        badge(group.icon, event.topic)
+                                        Text(event.name).font(.headline)
+                                    }.padding(.vertical, 2)
                                 }
+                                .listRowBackground(rowTint(event.topic))
                             }
                         } header: { Text(group.title) }
                     }
                 }
             }
+            .scrollContentBackground(.hidden)
+            .background {
+                LinearGradient(colors: [Swatch.ember.tint(scheme).opacity(0.22), Color(uiColor: .systemGroupedBackground)],
+                               startPoint: .top, endPoint: .center)
+                    .ignoresSafeArea()
+            }
             .navigationTitle("SciOly topics")
             .sheet(isPresented: $choosingTopics) { topicPicker }
             .searchable(text: $search, prompt: "Find a 2027 event")
         }
+    }
+}
+
+/// Quick check for one event. Its color applies to every panel and button on the page.
+private struct QuickCheck: View {
+    let event: Event
+    let division: String
+    let open: (Topic) -> Void
+    @ObservedObject private var colors = TopicColors.shared
+
+    private var swatch: Swatch { colors.swatch(for: event.topic) }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                Text(event.name).font(.largeTitle.bold())
+                Text(event.question).font(.title2)
+                if let lesson = Event.lessons[event.name] {
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text("Lesson").font(.title3.bold())
+                        Text(lesson).lineSpacing(5)
+                    }.panel()
+                }
+                DisclosureGroup("Check your answer") {
+                    Text(event.explanation).padding(.top, 10)
+                }.panel()
+                Button("Open study program") { open(event.topic) }.primaryAction()
+                Link(destination: event.resources(in: division)) {
+                    Label("Official Division \(division) resources", systemImage: "arrow.up.right.square")
+                }
+                VStack(alignment: .leading, spacing: 12) {
+                    Label("Topic color", systemImage: "paintpalette").font(.headline)
+                    SwatchPicker(selected: swatch) { colors.set($0, for: event.topic) }
+                }.panel()
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding()
+        }
+        .background { TopicWash() }
+        .environment(\.topicSwatch, swatch)
+        .navigationTitle("Quick check")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }

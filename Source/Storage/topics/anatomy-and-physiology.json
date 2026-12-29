@@ -2,7 +2,7 @@
   {
     "id": "anatomy-u1",
     "title": "Heart and blood flow",
-    "lesson": "The heart is a muscular pump with four chambers. Blood carries oxygen and nutrients to body cells and carries carbon dioxide and other wastes away. Arteries carry blood away from the heart, veins carry it back, and capillaries are tiny vessels where exchange happens. Each heartbeat pushes blood into the arteries, and the pulse you feel is that pressure wave passing along an artery.",
+    "lesson": "The heart is a muscular pump with four chambers. Blood carries oxygen and nutrients to body cells and carries carbon dioxide and other wastes away. Arteries carry blood away from the heart, veins carry it back, and capillaries are tiny vessels where exchange happens. Each heartbeat pushes blood into the arteries, and the pulse you feel is that pressure wave passing along an artery.\n\nWorked example\nFollow a drop of blood from a toe. It returns to the right side of the heart, travels to the lungs, then reaches the left side. The left side pushes it back out to the body. It passes through the heart twice on this trip.\n\nSummary\nThe right side pumps blood to the lungs. The left side pumps it to the body. Arteries carry blood away from the heart.",
     "cards": [
       {
         "id": "anatomy-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "anatomy-u2",
     "title": "Lungs and gas exchange",
-    "lesson": "Breathing brings air into the lungs, where oxygen passes into the blood through millions of tiny air sacs called alveoli. Carbon dioxide, a waste made by cells, moves the other way and leaves the body when you exhale. The alveoli have a very large total surface area with thin walls, which makes this exchange fast.",
+    "lesson": "Breathing brings air into the lungs, where oxygen passes into the blood through millions of tiny air sacs called alveoli. Carbon dioxide, a waste made by cells, moves the other way and leaves the body when you exhale. The alveoli have a very large total surface area with thin walls, which makes this exchange fast.\n\nWorked example\nImagine an air sac just after you inhale. It contains more oxygen per volume than the blood arriving nearby. Oxygen moves across the thin wall into the blood while carbon dioxide moves the other way and leaves when you exhale.\n\nSummary\nGas exchange happens across thin air sac walls. Each gas diffuses down its own concentration gradient.",
     "cards": [
       {
         "id": "anatomy-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "anatomy-u3",
     "title": "Exercise and energy",
-    "lesson": "Muscles need energy to move. Cells release energy from glucose and oxygen in a process called cellular respiration, which also makes carbon dioxide and water. During hard exercise, muscles need energy faster than oxygen can arrive, so the heart and lungs speed up to keep up.",
+    "lesson": "Muscles need energy to move. Cells release energy from glucose and oxygen in a process called cellular respiration, which also makes carbon dioxide and water. During hard exercise, muscles need energy faster than oxygen can arrive, so the heart and lungs speed up to keep up.\n\nWorked example\nA runner’s heart beats 75 times per minute at rest and 150 during a race. If each beat pumped the same volume, twice as much blood would reach the body each minute. That helps working muscles get oxygen and fuel.\n\nSummary\nBreathing supplies oxygen and circulation delivers it. Muscle cells use oxygen to release energy from food during aerobic respiration.",
     "cards": [
       {
         "id": "anatomy-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "anatomy-u4",
     "title": "Digestion and nutrients",
-    "lesson": "Digestion breaks food into small molecules the body can absorb. Enzymes speed up each step. Amylase in saliva starts breaking down starch in the mouth, and stomach acid and protease enzymes continue the work. Most absorption happens in the small intestine, where villi increase the surface area. Absorbed nutrients travel in the blood to the body’s cells.",
+    "lesson": "Digestion breaks food into small molecules the body can absorb. Enzymes speed up each step. Amylase in saliva starts breaking down starch in the mouth, and stomach acid and protease enzymes continue the work. Most absorption happens in the small intestine, where villi increase the surface area. Absorbed nutrients travel in the blood to the body’s cells.\n\nWorked example\nTrace a bite of bread. Enzymes in saliva start breaking starch into smaller pieces. Digestion continues in the small intestine until glucose can cross into the blood. Tiny folds and projections give nutrients more surface to cross.\n\nSummary\nDigestion breaks large molecules into smaller ones. Absorption moves those products into the body.",
     "cards": [
       {
         "id": "anatomy-u4-c1",

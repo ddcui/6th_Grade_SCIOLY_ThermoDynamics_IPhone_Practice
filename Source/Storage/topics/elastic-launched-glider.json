@@ -2,7 +2,7 @@
   {
     "id": "elastic-launched-glider-u1",
     "title": "Elastic energy",
-    "lesson": "Stretching an elastic band stores elastic potential energy. When the band is released, that energy transfers to the glider as kinetic energy, the energy of motion. Some energy is lost to friction and sound, so a glider always moves less than the stored energy could allow.",
+    "lesson": "Stretching an elastic band stores elastic potential energy. When the band is released, that energy transfers to the glider as kinetic energy, the energy of motion. Some energy is lost to friction and sound, so a glider always moves less than the stored energy could allow.\n\nWorked example\nSuppose a spring stretches twice as far and its pulling force doubles. The average force doubles over twice the distance, so it stores four times the energy. A real rubber band may behave differently, so its force needs measuring.\n\nSummary\nElastic energy depends on the pulling force throughout the stretch and the distance stretched.",
     "cards": [
       {
         "id": "elastic-launched-glider-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "elastic-launched-glider-u2",
     "title": "Motion and speed",
-    "lesson": "Speed is distance divided by time. A glider’s average speed can be found by measuring how far it flies and how long the flight takes. Acceleration happens while the band pushes the glider, and then the glider moves at a steadier speed until friction and air resistance slow it.",
+    "lesson": "Speed is distance divided by time. A glider’s average speed can be found by measuring how far it flies and how long the flight takes. Acceleration happens while the band pushes the glider, and then the glider moves at a steadier speed until friction and air resistance slow it.\n\nWorked example\nA glider covers 12 m in 4 s. Its average speed is 3 m/s. A second flight covers 15 m in 6 s, or 2.5 m/s. The longer flight covers more ground even though it moves more slowly on average.\n\nSummary\nDivide total distance traveled by total time. Compare flight time, distance and speed separately.",
     "cards": [
       {
         "id": "elastic-launched-glider-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "elastic-launched-glider-u3",
     "title": "Lift and drag",
-    "lesson": "A glider flies because of lift, an upward force from air flowing over its wings. Drag is the air resistance that slows it. Lift must be greater than weight for the glider to rise. A streamlined shape reduces drag, and a larger wing area can increase lift.",
+    "lesson": "A glider flies because of lift, an upward force from air flowing over its wings. Drag is the air resistance that slows it. Lift must be greater than weight for the glider to rise. A streamlined shape reduces drag, and a larger wing area can increase lift.\n\nWorked example\nA glider descends 1 m while traveling 6 m forward. Another descends 1 m in just 3 m forward. The first glider travels twice as far per meter lost, a sign of a better lift-to-drag ratio in a steady glide.\n\nSummary\nLift acts across the airflow and drag acts along it against motion. A shallow steady glide covers more distance per meter of descent.",
     "cards": [
       {
         "id": "elastic-launched-glider-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "elastic-launched-glider-u4",
     "title": "Fair launch testing",
-    "lesson": "A fair test changes one variable at a time, such as band stretch or glider mass. Repeated launches show how much results vary. Scientists keep the launch angle, surface and measuring method the same so any difference comes from the variable being tested.",
+    "lesson": "A fair test changes one variable at a time, such as band stretch or glider mass. Repeated launches show how much results vary. Scientists keep the launch angle, surface and measuring method the same so any difference comes from the variable being tested.\n\nWorked example\nA glider turns left after a tail adjustment, but the launch angle also changed. Restore the original angle and alternate trials with each tail setting. If the turn follows the tail setting, the evidence for its effect improves.\n\nSummary\nKeep the launch conditions consistent and compare several flights per setting.",
     "cards": [
       {
         "id": "elastic-launched-glider-u4-c1",

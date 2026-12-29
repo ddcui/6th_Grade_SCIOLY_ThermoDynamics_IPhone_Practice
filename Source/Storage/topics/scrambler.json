@@ -2,7 +2,7 @@
   {
     "id": "scrambler-u1",
     "title": "Inertia and motion",
-    "lesson": "Inertia is an object’s tendency to keep its motion. A moving passenger keeps moving when a cart stops suddenly, until a force such as a seat belt or a wall acts on them. Newton’s first law describes this: an object keeps its velocity unless a net force changes it.",
+    "lesson": "Inertia is an object’s tendency to keep its motion. A moving passenger keeps moving when a cart stops suddenly, until a force such as a seat belt or a wall acts on them. Newton’s first law describes this: an object keeps its velocity unless a net force changes it.\n\nWorked example\nA cart stops while a loose foam block on it slides forward. The cart experiences a stopping force first. The block keeps moving until friction or another contact changes its velocity.\n\nSummary\nInertia keeps an object moving at constant velocity unless a net force acts on it.",
     "cards": [
       {
         "id": "scrambler-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "scrambler-u2",
     "title": "Momentum and impulse",
-    "lesson": "Momentum is mass times velocity. Impulse is the force times the time it acts, and it equals the change in momentum. When a cart stops over a longer time, the average force is smaller for the same change in momentum. This is why cushions and seat belts help.",
+    "lesson": "Momentum is mass times velocity. Impulse is the force times the time it acts, and it equals the change in momentum. When a cart stops over a longer time, the average force is smaller for the same change in momentum. This is why cushions and seat belts help.\n\nWorked example\nA cart has 2 kg·m/s of momentum before stopping. A 0.1 s stop needs an average force of 20 N. Stretch the stop to 0.4 s and the same momentum change needs only 5 N on average.\n\nSummary\nImpulse equals change in momentum. More stopping time lowers the average force for a given momentum change.",
     "cards": [
       {
         "id": "scrambler-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "scrambler-u3",
     "title": "Acceleration and forces",
-    "lesson": "Newton’s second law says acceleration equals net force divided by mass. A larger net force makes a bigger acceleration, and a larger mass makes a smaller acceleration for the same force. Each cart on the track responds to the net forces acting on it.",
+    "lesson": "Newton’s second law says acceleration equals net force divided by mass. A larger net force makes a bigger acceleration, and a larger mass makes a smaller acceleration for the same force. Each cart on the track responds to the net forces acting on it.\n\nWorked example\nA 0.5 kg cart experiences a net forward force of 1 N. Divide force by mass to find an acceleration of 2 m/s². A 1 kg cart under the same net force gains speed half as quickly.\n\nSummary\nUse the sum of the forces in F = ma. For a fixed net force a larger mass gives less acceleration.",
     "cards": [
       {
         "id": "scrambler-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "scrambler-u4",
     "title": "Safe and fair testing",
-    "lesson": "Testing a cart or ride model should be safe and fair. Keep the cart speed low, use protective equipment, and change only one variable at a time. Measure the stopping time and distance, repeat each trial, and record the results with units.",
+    "lesson": "Testing a cart or ride model should be safe and fair. Keep the cart speed low, use protective equipment, and change only one variable at a time. Measure the stopping time and distance, repeat each trial, and record the results with units.\n\nWorked example\nA team tests two bumpers with the same cart. If the cart hits one bumper faster, the extra momentum can change the result. Measure speed just before contact and compare trials with matching speeds.\n\nSummary\nControl the approach speed and cart mass to compare stopping designs fairly.",
     "cards": [
       {
         "id": "scrambler-u4-c1",

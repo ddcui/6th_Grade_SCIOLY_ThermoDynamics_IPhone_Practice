@@ -2,7 +2,7 @@
   {
     "id": "dynamic-planet-u1",
     "title": "Inside Earth",
-    "lesson": "Earth has layers: a thin crust, a thick mantle, and a core of metal. The crust and the top of the mantle form rigid tectonic plates that float on the softer, hot mantle below. Heat from Earth’s interior drives slow movement of the mantle, which moves the plates.",
+    "lesson": "Earth has layers: a thin crust, a thick mantle, and a core of metal. The crust and the top of the mantle form rigid tectonic plates that float on the softer, hot mantle below. Heat from Earth’s interior drives slow movement of the mantle, which moves the plates.\n\nWorked example\nSome earthquake waves pass through solid rock but cannot cross liquids. Instruments on the far side of Earth miss these direct waves. Their absence along predictable paths helped scientists identify a liquid outer core.\n\nSummary\nSeismic waves reveal hidden layers because different materials change how waves travel.",
     "cards": [
       {
         "id": "dynamic-planet-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "dynamic-planet-u2",
     "title": "Plate boundaries",
-    "lesson": "Plates meet at three main types of boundaries. At divergent boundaries, plates move apart and new crust forms. At convergent boundaries, plates collide, and one may sink beneath the other. At transform boundaries, plates slide past each other, often causing earthquakes.",
+    "lesson": "Plates meet at three main types of boundaries. At divergent boundaries, plates move apart and new crust forms. At convergent boundaries, plates collide, and one may sink beneath the other. At transform boundaries, plates slide past each other, often causing earthquakes.\n\nWorked example\nPicture two ocean plates moving apart. Hot rock rises beneath the gap and some melts as pressure drops. Melt cools into new crust, so the youngest seafloor lies near the spreading ridge.\n\nSummary\nAt divergent boundaries plates separate, at convergent boundaries they meet, and at transform boundaries they slide past each other.",
     "cards": [
       {
         "id": "dynamic-planet-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "dynamic-planet-u3",
     "title": "Earthquakes and volcanoes",
-    "lesson": "Earthquakes happen when rock breaks and releases energy as seismic waves. Most earthquakes occur at plate boundaries. Volcanoes form where magma reaches the surface, often at plate boundaries and above hot spots in the mantle. Scientists use seismometers to record earthquakes and track changes.",
+    "lesson": "Earthquakes happen when rock breaks and releases energy as seismic waves. Most earthquakes occur at plate boundaries. Volcanoes form where magma reaches the surface, often at plate boundaries and above hot spots in the mantle. Scientists use seismometers to record earthquakes and track changes.\n\nWorked example\nA fault can stay stuck while rock on either side slowly bends. When the fault slips, stored energy travels outward as waves. This explains how years of slow motion can lead to seconds of shaking.\n\nSummary\nEarthquakes release stored energy through sudden slip. Volcanoes form where magma reaches the surface.",
     "cards": [
       {
         "id": "dynamic-planet-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "dynamic-planet-u4",
     "title": "Rock cycle",
-    "lesson": "Rocks change over time in the rock cycle. Magma cools to form igneous rock. Weathering and erosion break rocks into sediment, which is pressed and cemented into sedimentary rock. Heat and pressure change rocks into metamorphic rock. Melting can start the cycle again.",
+    "lesson": "Rocks change over time in the rock cycle. Magma cools to form igneous rock. Weathering and erosion break rocks into sediment, which is pressed and cemented into sedimentary rock. Heat and pressure change rocks into metamorphic rock. Melting can start the cycle again.\n\nWorked example\nFollow a grain weathered from granite. A river deposits it with other grains. Burial and cement can turn the sediment into sandstone. Later heat and pressure can turn that sandstone into quartzite while it stays solid.\n\nSummary\nIdentify the process that changed the rock. Sediment can become rock through cementation and existing rock can change under heat and pressure.",
     "cards": [
       {
         "id": "dynamic-planet-u4-c1",

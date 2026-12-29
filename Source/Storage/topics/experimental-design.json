@@ -2,7 +2,7 @@
   {
     "id": "experimental-design-u1",
     "title": "Variables",
-    "lesson": "A fair experiment tests one idea at a time. The independent variable is the factor you change on purpose. The dependent variable is what you measure. Controlled variables are kept the same so they do not affect the result. Naming the variables clearly makes the experiment easy to repeat.",
+    "lesson": "A fair experiment tests one idea at a time. The independent variable is the factor you change on purpose. The dependent variable is what you measure. Controlled variables are kept the same so they do not affect the result. Naming the variables clearly makes the experiment easy to repeat.\n\nWorked example\nYou want to know whether light affects plant height. Give groups different hours of light and measure growth in centimeters over a week. Use the same species, starting size, soil and watering schedule to narrow the possible causes.\n\nSummary\nChange the independent variable, measure the dependent variable and hold other conditions steady.",
     "cards": [
       {
         "id": "experimental-design-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "experimental-design-u2",
     "title": "Fair trials and repeats",
-    "lesson": "Scientists repeat trials because measurements vary. A good design includes enough trials to see the pattern and to calculate an average. Replicates are repeated measurements of the same condition, and controls show what happens without the change being tested.",
+    "lesson": "Scientists repeat trials because measurements vary. A good design includes enough trials to see the pattern and to calculate an average. Replicates are repeated measurements of the same condition, and controls show what happens without the change being tested.\n\nWorked example\nOne paper plane flies 9 m once but only 3 m on each of two more flights. Its mean is 15 ÷ 3 = 5 m. A plane flying 6 m every time has a higher mean and less variation.\n\nSummary\nRepeat trials to see both a typical result and how much individual results vary.",
     "cards": [
       {
         "id": "experimental-design-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "experimental-design-u3",
     "title": "Measuring and recording data",
-    "lesson": "Good data are measured with appropriate tools, recorded with units, and organized in tables. Precision depends on the tool, and a measurement should not claim more digits than the tool can give. Clear tables make patterns easier to see and compare.",
+    "lesson": "Good data are measured with appropriate tools, recorded with units, and organized in tables. Precision depends on the tool, and a measurement should not claim more digits than the tool can give. Clear tables make patterns easier to see and compare.\n\nWorked example\nA timer shows 2.40 s, 2.38 s and 2.42 s. Write each reading in a table before averaging. The mean is 2.40 s and the range is 0.04 s. Keeping the original readings lets a partner check both.\n\nSummary\nRecord raw data with units and consistent precision. Use the mean to describe the center and the range to describe spread.",
     "cards": [
       {
         "id": "experimental-design-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "experimental-design-u4",
     "title": "Drawing conclusions",
-    "lesson": "A conclusion states what the data show about the hypothesis. It uses the evidence, mentions limits, and suggests a next test. A conclusion should not claim more than the experiment can show.",
+    "lesson": "A conclusion states what the data show about the hypothesis. It uses the evidence, mentions limits, and suggests a next test. A conclusion should not claim more than the experiment can show.\n\nWorked example\nPlants grew 2 cm in dim light and 5 cm in bright light. That supports a light effect under these conditions. If the bright shelf was also warmer, repeat with matched temperatures to test the competing explanation.\n\nSummary\nConnect each claim to measurements. Name other variables that could explain the pattern.",
     "cards": [
       {
         "id": "experimental-design-u4-c1",

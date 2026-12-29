@@ -1,0 +1,155 @@
+import SwiftUI
+
+/// A color a student can give an event. Each swatch has a light-mode color, a brighter
+/// dark-mode color and a deep shade for gradients.
+enum Swatch: String, CaseIterable, Identifiable {
+    case ember, ocean, forest, violet, teal, rose, gold, indigo
+
+    var id: String { rawValue }
+    var name: String { rawValue.capitalized }
+
+    private var rgb: (light: (Double, Double, Double), dark: (Double, Double, Double), deep: (Double, Double, Double)) {
+        switch self {
+        case .ember: ((0.86, 0.34, 0.12), (1.00, 0.56, 0.30), (0.55, 0.18, 0.06))
+        case .ocean: ((0.09, 0.42, 0.84), (0.42, 0.67, 1.00), (0.05, 0.20, 0.45))
+        case .forest: ((0.12, 0.52, 0.31), (0.40, 0.82, 0.58), (0.05, 0.28, 0.17))
+        case .violet: ((0.46, 0.27, 0.80), (0.72, 0.58, 1.00), (0.25, 0.12, 0.45))
+        case .teal: ((0.04, 0.52, 0.56), (0.38, 0.84, 0.86), (0.03, 0.28, 0.31))
+        case .rose: ((0.82, 0.22, 0.42), (1.00, 0.52, 0.64), (0.48, 0.10, 0.24))
+        case .gold: ((0.74, 0.52, 0.04), (1.00, 0.82, 0.37), (0.45, 0.30, 0.02))
+        case .indigo: ((0.23, 0.25, 0.68), (0.56, 0.58, 1.00), (0.12, 0.13, 0.38))
+        }
+    }
+
+    /// The color for the current appearance.
+    func tint(_ scheme: ColorScheme) -> Color {
+        let (r, g, b) = scheme == .dark ? rgb.dark : rgb.light
+        return Color(red: r, green: g, blue: b)
+    }
+
+    var deep: Color {
+        let (r, g, b) = rgb.deep
+        return Color(red: r, green: g, blue: b)
+    }
+}
+
+/// Keeps each event's chosen color on this device. Events without a choice get a stable
+/// default, so the same event has the same color on every launch.
+@MainActor
+final class TopicColors: ObservableObject {
+    static let shared = TopicColors()
+    private static let key = "HeatLab.topicColors"
+
+    @Published private var chosen: [String: String]
+
+    private init() {
+        chosen = UserDefaults.standard.dictionary(forKey: Self.key) as? [String: String] ?? [:]
+    }
+
+    func swatch(for topic: Topic) -> Swatch {
+        if let raw = chosen[topic.id], let swatch = Swatch(rawValue: raw) { return swatch }
+        if topic == .thermodynamics { return .ember }
+        let all = Swatch.allCases
+        return all[Int(Self.hash(topic.id) % UInt64(all.count))]
+    }
+
+    func set(_ swatch: Swatch, for topic: Topic) {
+        chosen[topic.id] = swatch.rawValue
+        UserDefaults.standard.set(chosen, forKey: Self.key)
+    }
+
+    /// A djb2 hash. Swift's built-in hashing changes between launches, so it cannot pick defaults.
+    private static func hash(_ text: String) -> UInt64 {
+        var value: UInt64 = 5381
+        for byte in text.utf8 { value = value &* 33 &+ UInt64(byte) }
+        return value
+    }
+}
+
+private struct TopicSwatchKey: EnvironmentKey {
+    static let defaultValue = Swatch.ocean
+}
+
+extension EnvironmentValues {
+    /// The color of the topic that the enclosing screen belongs to.
+    var topicSwatch: Swatch {
+        get { self[TopicSwatchKey.self] }
+        set { self[TopicSwatchKey.self] = newValue }
+    }
+}
+
+/// A card tinted with the topic color, so pages are never plain black or white.
+private struct TintedPanel: ViewModifier {
+    @Environment(\.topicSwatch) private var swatch
+    @Environment(\.colorScheme) private var scheme
+
+    func body(content: Content) -> some View {
+        let tint = swatch.tint(scheme)
+        content
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(20)
+            .background {
+                RoundedRectangle(cornerRadius: 22)
+                    .fill(Color(uiColor: .secondarySystemGroupedBackground))
+                    .overlay(RoundedRectangle(cornerRadius: 22).fill(tint.opacity(scheme == .dark ? 0.18 : 0.09)))
+                    .overlay(RoundedRectangle(cornerRadius: 22).strokeBorder(tint.opacity(0.28), lineWidth: 1))
+            }
+    }
+}
+
+extension View {
+    func panel() -> some View {
+        modifier(TintedPanel())
+    }
+
+    func primaryAction() -> some View {
+        self.buttonStyle(.borderedProminent).controlSize(.large)
+            .buttonBorderShape(.roundedRectangle(radius: 15))
+    }
+}
+
+/// Page background: the topic color fades into the system background.
+struct TopicWash: View {
+    @Environment(\.topicSwatch) private var swatch
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        LinearGradient(colors: [swatch.tint(scheme).opacity(0.30), swatch.tint(scheme).opacity(0.08),
+                                Color(uiColor: .systemGroupedBackground)],
+                       startPoint: .top, endPoint: .bottom)
+            .ignoresSafeArea()
+    }
+}
+
+/// Row of color choices for a topic. The chosen swatch has a ring and is announced by VoiceOver.
+struct SwatchPicker: View {
+    let selected: Swatch
+    let choose: (Swatch) -> Void
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: 48), spacing: 10)], alignment: .leading, spacing: 10) {
+            ForEach(Swatch.allCases) { swatch in
+                Button { choose(swatch) } label: {
+                    Circle()
+                        .fill(swatch.tint(scheme))
+                        .frame(width: 34, height: 34)
+                        .overlay {
+                            if swatch == selected {
+                                Image(systemName: "checkmark").font(.caption.bold()).foregroundStyle(.white)
+                            }
+                        }
+                        .overlay {
+                            Circle().strokeBorder(swatch.tint(scheme), lineWidth: 2).frame(width: 44, height: 44)
+                                .opacity(swatch == selected ? 1 : 0)
+                        }
+                        .frame(width: 46, height: 46)
+                        .contentShape(Circle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(swatch.name)
+                .accessibilityAddTraits(swatch == selected ? .isSelected : [])
+            }
+        }
+    }
+}

@@ -2,7 +2,7 @@
   {
     "id": "mission-possible-u1",
     "title": "Simple machines",
-    "lesson": "Simple machines make work easier by changing the size or direction of a force. Levers, pulleys, wheels and axles, and inclined planes are common examples. Mechanical advantage tells how many times a machine multiplies the input force. Machines do not reduce the total work, but they can make a task easier.",
+    "lesson": "Simple machines make work easier by changing the size or direction of a force. Levers, pulleys, wheels and axles, and inclined planes are common examples. Mechanical advantage tells how many times a machine multiplies the input force. Machines do not reduce the total work, but they can make a task easier.\n\nWorked example\nA ramp rises 1 m over a 4 m path. Ignoring friction, moving a 40 N load up it takes a 10 N push along the ramp. The push covers four times the distance, so both methods require 40 J.\n\nSummary\nA simple machine can trade force for distance. Compare the work put in with the work delivered.",
     "cards": [
       {
         "id": "mission-possible-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "mission-possible-u2",
     "title": "Energy transfer and motion",
-    "lesson": "Energy can move from one object to another. A rolling ball can transfer energy to a lever, a ramp or a chain of parts. Each transfer loses some energy to friction, sound and thermal energy. A well-designed machine keeps the useful transfers as efficient as possible.",
+    "lesson": "Energy can move from one object to another. A rolling ball can transfer energy to a lever, a ramp or a chain of parts. Each transfer loses some energy to friction, sound and thermal energy. A well-designed machine keeps the useful transfers as efficient as possible.\n\nWorked example\nA falling weight releases 5 J and a rolling ball receives 3 J. The other 2 J may warm parts or set them vibrating. Follow each transfer to see where a change could send more energy to the ball.\n\nSummary\nTrack energy from the starting source through each step. Friction and sound reduce what reaches the next step.",
     "cards": [
       {
         "id": "mission-possible-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "mission-possible-u3",
     "title": "Forces and balance",
-    "lesson": "Forces can balance or unbalance. When forces on an object are balanced, it stays still or moves at a steady speed. When unbalanced, the object speeds up, slows down or changes direction. Levers balance forces around a fulcrum, using torque.",
+    "lesson": "Forces can balance or unbalance. When forces on an object are balanced, it stays still or moves at a steady speed. When unbalanced, the object speeds up, slows down or changes direction. Levers balance forces around a fulcrum, using torque.\n\nWorked example\nA 4 N weight hangs 10 cm left of a pivot. A 2 N weight 20 cm right gives the same 40 N·cm turning effect in the opposite direction. With the beam supported at its center, it can balance.\n\nSummary\nFor balance, check both the net force and the turning effects around the pivot.",
     "cards": [
       {
         "id": "mission-possible-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "mission-possible-u4",
     "title": "Planning a multi-step machine",
-    "lesson": "A multi-step machine needs a plan. Designers list each step, estimate energy and forces, test each part, and then connect them. Each step should have a clear start, a reliable trigger and a clear end. Recording results helps you troubleshoot.",
+    "lesson": "A multi-step machine needs a plan. Designers list each step, estimate energy and forces, test each part, and then connect them. Each step should have a clear start, a reliable trigger and a clear end. Recording results helps you troubleshoot.\n\nWorked example\nA ball reaches a lever every time but sometimes rolls off the side. Test the lever alone with the ball entering at several positions. Adding a guide can narrow the range of entry points and help the next step start reliably.\n\nSummary\nTest each step and the connection to the next one. Record the first point where the planned sequence breaks down.",
     "cards": [
       {
         "id": "mission-possible-u4-c1",

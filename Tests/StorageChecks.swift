@@ -22,6 +22,12 @@ struct StorageChecks {
         }
         let study = try await reopened.study(.load)
         precondition(study.problems.count == 5 && study.cards.count == 6)
+        TopicChecks.checkLessons(study.lessons)
+        let unit = study.currentLesson!
+        let legacy = LessonContent(unit.text, personalized: "Saved explanation")
+        precondition(legacy.explanation == "Saved explanation" && legacy.summary == LessonContent(unit.text).summary)
+        let daily = LessonContent(unit.text, personalized: "Predict.\n\nWorked example\nCompare.\n\nSummary\nRecap.")
+        precondition(daily.explanation == "Predict." && daily.example == "Compare." && daily.summary == "Recap.")
         let id = study.problems[0]
         let problem = study.problemCatalog[id]!
         let miss = (problem.answer + 1) % problem.choices.count
@@ -29,7 +35,9 @@ struct StorageChecks {
         _ = try await reopened.study(.finish)
         _ = try await reopened.study(.answer(id,miss,1))
         _ = try await reopened.study(.answer(id,problem.answer,2))
+        try await reopened.execute("UPDATE concept SET lesson='Earlier edition'")
         let saved = try await Database.testing(path).study(.rate(otherCard,2))
+        precondition(saved.currentLesson?.text == unit.text)
         precondition(saved.problems == study.problems && saved.completed && saved.correct == 0 && saved.total == 1)
         precondition(saved.mistakes == [id] && saved.responses[id] == [miss,problem.answer] && saved.cards.count == 4)
         let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: Date())!

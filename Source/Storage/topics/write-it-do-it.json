@@ -2,7 +2,7 @@
   {
     "id": "write-it-do-it-u1",
     "title": "Precise instructions",
-    "lesson": "Clear instructions help another person do exactly what you intend. Precise instructions name a starting point, a direction and a distance. Vague words such as near or over there leave too much room for guessing. In Write It Do It, a partner follows only the written words, so precision decides success.",
+    "lesson": "Clear instructions help another person do exactly what you intend. Precise instructions name a starting point, a direction and a distance. Vague words such as near or over there leave too much room for guessing. In Write It Do It, a partner follows only the written words, so precision decides success.\n\nWorked example\nRead “put the disk on the left.” A partner across the table sees a different left. Try “face the arrow toward you and place the disk 2 cm left of the arrow’s tip.” Both builders now share a viewpoint and a starting point.\n\nSummary\nDefine the viewpoint first. Name the object, reference point, direction and distance.",
     "cards": [
       {
         "id": "write-it-do-it-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "write-it-do-it-u2",
     "title": "Measuring with units",
-    "lesson": "Distances and sizes in instructions should use units. A centimeter is about the width of a fingernail. A meter is a little longer than a big step. Converting between units, such as 100 cm to 1 m, keeps instructions consistent across a team.",
+    "lesson": "Distances and sizes in instructions should use units. A centimeter is about the width of a fingernail. A meter is a little longer than a big step. Converting between units, such as 100 cm to 1 m, keeps instructions consistent across a team.\n\nWorked example\nA plan gives a gap of 0.04 m but your ruler shows centimeters. Multiply by 100 cm per meter to get 4 cm. Check that the gap fits on a ruler 30 cm long.\n\nSummary\nWrite a unit beside each size or distance. Convert to the tool’s units before placing a part.",
     "cards": [
       {
         "id": "write-it-do-it-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "write-it-do-it-u3",
     "title": "Sequencing steps",
-    "lesson": "Instructions often have several steps. Numbering the steps and putting them in order helps the listener follow along. Each step should be complete, and the order should match the way the task will be done.",
+    "lesson": "Instructions often have several steps. Numbering the steps and putting them in order helps the listener follow along. Each step should be complete, and the order should match the way the task will be done.\n\nWorked example\nAn instruction says to slide a bead onto a string after tying both ends together. A builder would have to undo a knot. Move the bead step before the final knot so each step is possible when the reader reaches it.\n\nSummary\nCheck which actions depend on earlier steps. Walk through the sequence using only what the reader knows so far.",
     "cards": [
       {
         "id": "write-it-do-it-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "write-it-do-it-u4",
     "title": "Communicating results",
-    "lesson": "Scientists and engineers must communicate clearly. A good description states what was done, what was measured and what happened. Precise language helps others repeat the work and understand the results.",
+    "lesson": "Scientists and engineers must communicate clearly. A good description states what was done, what was measured and what happened. Precise language helps others repeat the work and understand the results.\n\nWorked example\nTwo partners build different towers from the same directions. Compare the towers from the base up. If the first difference is the orientation of the second block, revise that step and ask another reader to test it.\n\nSummary\nFind the first point where the results differ. Improve the wording there and test the revised directions with a fresh reader.",
     "cards": [
       {
         "id": "write-it-do-it-u4-c1",

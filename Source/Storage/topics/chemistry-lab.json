@@ -2,7 +2,7 @@
   {
     "id": "chemistry-lab-u1",
     "title": "Mass, volume and density",
-    "lesson": "Mass measures how much matter an object contains. Volume measures how much space it takes up. Density is mass divided by volume. Solutions are mixtures in which one substance, the solute, dissolves in another, the solvent. The amount of solute compared with the whole solution is its concentration.",
+    "lesson": "Mass measures how much matter an object contains. Volume measures how much space it takes up. Density is mass divided by volume. Solutions are mixtures in which one substance, the solute, dissolves in another, the solvent. The amount of solute compared with the whole solution is its concentration.\n\nWorked example\nA stone has a mass of 54 g. Water in a cylinder rises from 30 mL to 50 mL when the stone is submerged. The stone occupies 20 mL, so its density is 54 ÷ 20 = 2.7 g/mL.\n\nSummary\nFind the volume displaced by subtracting the two readings. Divide mass by that volume to find density.",
     "cards": [
       {
         "id": "chemistry-lab-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "chemistry-lab-u2",
     "title": "Concentration",
-    "lesson": "Concentration tells how much solute is in a solution. Percent by mass is the mass of solute divided by the total mass of the solution, multiplied by 100. Molarity is the number of moles of solute per liter of solution. Dilution adds solvent to lower the concentration while the amount of solute stays the same.",
+    "lesson": "Concentration tells how much solute is in a solution. Percent by mass is the mass of solute divided by the total mass of the solution, multiplied by 100. Molarity is the number of moles of solute per liter of solution. Dilution adds solvent to lower the concentration while the amount of solute stays the same.\n\nWorked example\nA drink contains 6 g of sugar in 200 mL of solution. Add water until the total volume reaches 600 mL. Each 100 mL now contains 1 g of sugar because the same 6 g is spread across six equal portions.\n\nSummary\nConcentration measures the amount of solute per amount of solution. Dilution spreads the same solute through a larger volume.",
     "cards": [
       {
         "id": "chemistry-lab-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "chemistry-lab-u3",
     "title": "Measuring with care",
-    "lesson": "Accurate lab work depends on careful measurement and clear records. Significant figures show the precision of a measurement. Repeating a measurement and averaging the results reduces random error. Calibrated tools, such as graduated cylinders and pipettes, give more reliable volumes.",
+    "lesson": "Accurate lab work depends on careful measurement and clear records. Significant figures show the precision of a measurement. Repeating a measurement and averaging the results reduces random error. Calibrated tools, such as graduated cylinders and pipettes, give more reliable volumes.\n\nWorked example\nA cylinder reads 24 mL from above and 23 mL at eye level. Looking down shifts the apparent position against the marks. For water, line up your eye with the bottom of the curved surface and record the reading with units.\n\nSummary\nUse a consistent viewing angle and read the scale divisions before estimating between marks.",
     "cards": [
       {
         "id": "chemistry-lab-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "chemistry-lab-u4",
     "title": "Safety and records",
-    "lesson": "Safe labs protect people and results. Wear goggles, label containers, and never taste chemicals. Record data as you go, in clear tables with units, and keep notes that allow someone else to repeat the work. Good records show what was done, what was measured and what was concluded.",
+    "lesson": "Safe labs protect people and results. Wear goggles, label containers, and never taste chemicals. Record data as you go, in clear tables with units, and keep notes that allow someone else to repeat the work. Good records show what was done, what was measured and what was concluded.\n\nWorked example\nA notebook says a solution turned cloudy. A second entry says sample B went from clear to cloudy 20 seconds after mixing. The second record lets a partner identify the sample and compare the timing in another trial.\n\nSummary\nFollow lab instructions and keep sample labels, measurements and observations together. Record changes as they happen.",
     "cards": [
       {
         "id": "chemistry-lab-u4-c1",

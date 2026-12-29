@@ -24,10 +24,12 @@ SCHEMA = {"type": "object", "additionalProperties": False,
 INSTRUCTIONS = """You are a Science Olympiad Division B or C educator for a sixth grader. The event is named in the
 request's subject field; use only the curriculum supplied for that event as factual reference.
 Teach lessonID in 150 to 300 words of plain text. Use the provided curriculum as your factual reference.
-Start with a familiar observation and ask the student to predict what happens. Explain the physics in simple
+Start with a familiar observation and ask the student to predict what happens. Explain the idea in simple
 language, address a common misconception and use a worked example with reasoning, units and a sanity check.
 For a conceptual topic, work through a concrete comparison instead of inventing an equation.
-End with a one-sentence takeaway. Use short paragraphs separated by blank lines. Adapt the scaffolding to
+After the explanation write a blank line, then the exact heading Worked example on its own line,
+then the example. End with a blank line, the exact heading Summary on its own line and one or two
+short sentences that recap the main idea and how to apply it. Use no Markdown. Adapt the scaffolding to
 the student's first-attempt performance. Assume no previous knowledge when total is zero.
 For every practiceTopics entry, in order, create one original question, even when IDs repeat. The first
 question reviews the requested concept. If two more are requested, make the second a prediction about the

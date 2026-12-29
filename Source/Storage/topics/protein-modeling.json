@@ -2,7 +2,7 @@
   {
     "id": "protein-modeling-u1",
     "title": "Amino acids and proteins",
-    "lesson": "Proteins are chains of amino acids. There are 20 common amino acids, and each has a side group with its own properties. The order of amino acids in a chain is set by genes. A protein’s sequence determines how it folds and what job it can do.",
+    "lesson": "Proteins are chains of amino acids. There are 20 common amino acids, and each has a side group with its own properties. The order of amino acids in a chain is set by genes. A protein’s sequence determines how it folds and what job it can do.\n\nWorked example\nImagine a chain made from five beads of different colors. Switching the first and last beads keeps the same collection of colors but changes which beads are neighbors. In proteins the order changes where different amino acids can interact.\n\nSummary\nA protein contains a sequence of amino acids joined by peptide bonds. Their order influences how the chain folds.",
     "cards": [
       {
         "id": "protein-modeling-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "protein-modeling-u2",
     "title": "Folding and shape",
-    "lesson": "A protein folds into a specific three-dimensional shape. Folding is driven partly by attractions among amino acids, water, and the chain itself. Hydrogen bonds, charged attractions and hydrophobic effects help hold the shape. Shape determines function, so even small changes can matter.",
+    "lesson": "A protein folds into a specific three-dimensional shape. Folding is driven partly by attractions among amino acids, water, and the chain itself. Hydrogen bonds, charged attractions and hydrophobic effects help hold the shape. Shape determines function, so even small changes can matter.\n\nWorked example\nA chain folds so two amino acids far apart in its sequence touch. Together they form part of a pocket that holds another molecule. A change that shifts one side of the pocket can weaken binding.\n\nSummary\nFolding brings distant parts of a chain together. The resulting shape helps a protein recognize other molecules.",
     "cards": [
       {
         "id": "protein-modeling-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "protein-modeling-u3",
     "title": "Models and visualization",
-    "lesson": "Scientists use models to picture protein shapes. Physical models, drawings and computer graphics help show how a chain folds. Models simplify real molecules, so they must be checked against data and used with care.",
+    "lesson": "Scientists use models to picture protein shapes. Physical models, drawings and computer graphics help show how a chain folds. Models simplify real molecules, so they must be checked against data and used with care.\n\nWorked example\nA ribbon model makes a spiral easy to spot, while a surface model of the same protein shows a deep groove. Rotate both until the spiral lines up with the groove to locate the nearby part of the chain.\n\nSummary\nChoose a model to match the question. Ribbons reveal the chain’s path and surface views reveal pockets.",
     "cards": [
       {
         "id": "protein-modeling-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "protein-modeling-u4",
     "title": "Proteins in daily life",
-    "lesson": "Proteins do many jobs. Enzymes speed up reactions, antibodies help fight germs, and structural proteins such as collagen support tissues. Understanding how a protein’s shape supports its job helps scientists design medicines, foods and materials.",
+    "lesson": "Proteins do many jobs. Enzymes speed up reactions, antibodies help fight germs, and structural proteins such as collagen support tissues. Understanding how a protein’s shape supports its job helps scientists design medicines, foods and materials.\n\nWorked example\nEgg white turns firm and cloudy when heated. Heat unfolds many of its proteins. Newly exposed parts stick together in a network that traps water and scatters light, changing both texture and appearance.\n\nSummary\nA change in protein shape can change its behavior. Heat can unfold proteins and allow them to clump together.",
     "cards": [
       {
         "id": "protein-modeling-u4-c1",

@@ -2,7 +2,7 @@
   {
     "id": "forensics-u1",
     "title": "Comparing samples",
-    "lesson": "Forensic scientists compare an unknown sample with a known sample. A fair comparison tests both under the same conditions. Matching properties suggest the samples may be related, while differences can rule out a match. Scientists use several properties together rather than relying on a single test.",
+    "lesson": "Forensic scientists compare an unknown sample with a known sample. A fair comparison tests both under the same conditions. Matching properties suggest the samples may be related, while differences can rule out a match. Scientists use several properties together rather than relying on a single test.\n\nWorked example\nTwo samples match in color but differ in how easily they dissolve under the same conditions. Record the match and the difference. The second observation helps distinguish them even when the first one cannot.\n\nSummary\nCompare unknowns with reference samples using multiple properties. Keep a record of differences as well as matches.",
     "cards": [
       {
         "id": "forensics-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "forensics-u2",
     "title": "Evidence that changes",
-    "lesson": "Some evidence changes over time, such as blood drying or ink fading. Scientists record conditions like temperature and humidity, because these affect results. Storing evidence in stable conditions helps preserve it until testing.",
+    "lesson": "Some evidence changes over time, such as blood drying or ink fading. Scientists record conditions like temperature and humidity, because these affect results. Storing evidence in stable conditions helps preserve it until testing.\n\nWorked example\nA wet footprint is photographed immediately and again after drying. The edges become faint as water evaporates. A later observer might miss small marks, so the time of each image helps explain the difference.\n\nSummary\nEvidence can change with time and surroundings. Record the original condition and when it was observed.",
     "cards": [
       {
         "id": "forensics-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "forensics-u3",
     "title": "Measuring and recording results",
-    "lesson": "Forensic work depends on accurate measurements. Scientists use balances, scales and rulers, and they record units and uncertainty. Repeated tests and clear tables help others check the results. Good records make it possible to explain how a conclusion was reached.",
+    "lesson": "Forensic work depends on accurate measurements. Scientists use balances, scales and rulers, and they record units and uncertainty. Repeated tests and clear tables help others check the results. Good records make it possible to explain how a conclusion was reached.\n\nWorked example\nA fiber starts at the 2 mm mark and ends at 17 mm. Subtract 2 from 17 to get 15 mm. Including a scale beside the fiber in a photo lets a partner check the measurement.\n\nSummary\nRecord endpoints, units and sample identifiers so each result can be checked independently.",
     "cards": [
       {
         "id": "forensics-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "forensics-u4",
     "title": "Presenting forensic findings",
-    "lesson": "Scientists present findings clearly, stating what they tested, how they tested it and what the results show. They explain the limits of their evidence and avoid claiming more than the data support. Clear reports help others judge the work fairly.",
+    "lesson": "Scientists present findings clearly, stating what they tested, how they tested it and what the results show. They explain the limits of their evidence and avoid claiming more than the data support. Clear reports help others judge the work fairly.\n\nWorked example\nA fabric sample matches the color and weave of a jacket. Several jackets could use the same fabric. Report the matching features and explain that the available observations leave the source uncertain.\n\nSummary\nSeparate the observations from the conclusion. State how specifically the evidence can identify a source.",
     "cards": [
       {
         "id": "forensics-u4-c1",

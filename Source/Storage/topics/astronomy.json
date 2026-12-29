@@ -2,7 +2,7 @@
   {
     "id": "astronomy-u1",
     "title": "Light and distance",
-    "lesson": "Light travels at about 300,000 kilometers per second, but space is so large that light takes time to cross it. A light-year is the distance light travels in one year, about 9.46 trillion kilometers. When you see a distant star, you see light that left it long ago. Telescopes let astronomers collect more light and see fainter objects.",
+    "lesson": "Light travels at about 300,000 kilometers per second, but space is so large that light takes time to cross it. A light-year is the distance light travels in one year, about 9.46 trillion kilometers. When you see a distant star, you see light that left it long ago. Telescopes let astronomers collect more light and see fainter objects.\n\nWorked example\nTwo stars shine equally brightly at their surfaces and have the same size. One is twice as far away. Its light spreads over four times the area, so your telescope receives just a quarter as much light per second.\n\nSummary\nDistance affects both how far back in time you see and how bright a star appears.",
     "cards": [
       {
         "id": "astronomy-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "astronomy-u2",
     "title": "Stars",
-    "lesson": "Stars are huge balls of hot gas that make energy by nuclear fusion in their cores. Their brightness depends on their size, temperature and distance. A star’s color reveals its temperature: red stars are cooler than blue ones. Stars form from clouds of gas and dust and eventually run out of fuel.",
+    "lesson": "Stars are huge balls of hot gas that make energy by nuclear fusion in their cores. Their brightness depends on their size, temperature and distance. A star’s color reveals its temperature: red stars are cooler than blue ones. Stars form from clouds of gas and dust and eventually run out of fuel.\n\nWorked example\nA small hot blue star and a huge cool red star can give off the same total light. Each patch of the blue star shines more intensely, but the red star has many more patches of surface to shine from.\n\nSummary\nColor gives a clue to surface temperature. Total light output depends on temperature and size.",
     "cards": [
       {
         "id": "astronomy-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "astronomy-u3",
     "title": "Galaxies",
-    "lesson": "A galaxy is a huge group of stars, gas, dust and dark matter held together by gravity. The Milky Way is our galaxy, and our Sun is one of its many stars. Galaxies come in shapes such as spirals, ellipticals and irregular forms. Distant galaxies appear to move away from us, and this observation supports the expansion of the universe.",
+    "lesson": "A galaxy is a huge group of stars, gas, dust and dark matter held together by gravity. The Milky Way is our galaxy, and our Sun is one of its many stars. Galaxies come in shapes such as spirals, ellipticals and irregular forms. Distant galaxies appear to move away from us, and this observation supports the expansion of the universe.\n\nWorked example\nIn a telescope image, bright young stars trace arcs around a glowing center. The arcs suggest spiral arms. Dark lanes inside them can be dust blocking the light of stars behind it, so a dark patch can still contain matter.\n\nSummary\nUse the arrangement of stars, gas and dust to describe a galaxy. Our Sun is one star in the Milky Way.",
     "cards": [
       {
         "id": "astronomy-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "astronomy-u4",
     "title": "Planets and moons",
-    "lesson": "Planets orbit the Sun because of gravity. Inner planets are rocky and small, while outer planets are larger and made mostly of gas and ice. Moons orbit planets, and many were formed with their planets or were captured. Kepler’s third law relates a planet’s orbital period to its distance from the Sun.",
+    "lesson": "Planets orbit the Sun because of gravity. Inner planets are rocky and small, while outer planets are larger and made mostly of gas and ice. Moons orbit planets, and many were formed with their planets or were captured. Kepler’s third law relates a planet’s orbital period to its distance from the Sun.\n\nWorked example\nDuring a lunar eclipse Earth blocks sunlight from reaching much of the Moon. The Moon dims even though its distance from us barely changes. This gives evidence that ordinary moonlight comes from reflected sunlight.\n\nSummary\nPlanets orbit stars and moons orbit larger bodies such as planets. Both can shine by reflecting light.",
     "cards": [
       {
         "id": "astronomy-u4-c1",

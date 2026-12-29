@@ -2,7 +2,7 @@
   {
     "id": "designer-genes-u1",
     "title": "DNA and genes",
-    "lesson": "DNA is a long molecule that carries instructions for living things. A gene is a segment of DNA. Cells read genes to make RNA, and many RNA molecules are used to build proteins. Proteins do most of the work in cells and help determine a trait, such as eye color or leaf shape.",
+    "lesson": "DNA is a long molecule that carries instructions for living things. A gene is a segment of DNA. Cells read genes to make RNA, and many RNA molecules are used to build proteins. Proteins do most of the work in cells and help determine a trait, such as eye color or leaf shape.\n\nWorked example\nThink of a cell making a pigment. One gene provides instructions for a protein that helps make the pigment. If a cell uses more of those instructions, it may produce more of that protein even though its DNA sequence stays the same.\n\nSummary\nGenes are sections of DNA. Which genes a cell uses helps determine what it can do.",
     "cards": [
       {
         "id": "designer-genes-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "designer-genes-u2",
     "title": "Alleles and inheritance",
-    "lesson": "Each gene can exist in different versions called alleles. You inherit one allele from each parent. An allele that shows its trait when only one copy is present is dominant. A recessive allele shows its trait only when two copies are present. A Punnett square shows the possible genotypes of offspring.",
+    "lesson": "Each gene can exist in different versions called alleles. You inherit one allele from each parent. An allele that shows its trait when only one copy is present is dominant. A recessive allele shows its trait only when two copies are present. A Punnett square shows the possible genotypes of offspring.\n\nWorked example\nIn a simple pea model, T gives tall plants when paired with either T or t. A short plant must have tt. A tall plant could have TT or Tt, so height alone leaves two possibilities.\n\nSummary\nAn offspring inherits one allele from each parent for this gene. A dominant trait can hide a recessive allele.",
     "cards": [
       {
         "id": "designer-genes-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "designer-genes-u3",
     "title": "Mutations and variation",
-    "lesson": "A mutation is a change in DNA. Some mutations have no effect, some change a protein, and a few are helpful. Variation in a population comes from mutation, reshuffled alleles during reproduction and environment. Natural selection favors traits that help organisms survive and reproduce in their environment.",
+    "lesson": "A mutation is a change in DNA. Some mutations have no effect, some change a protein, and a few are helpful. Variation in a population comes from mutation, reshuffled alleles during reproduction and environment. Natural selection favors traits that help organisms survive and reproduce in their environment.\n\nWorked example\nA DNA change in a leaf cell may affect a patch of that leaf. A change in a cell that produces pollen could reach a seed. The location of a change helps tell whether future offspring can inherit it.\n\nSummary\nMutations introduce variation. Their effects depend on what changes and which cells carry the change.",
     "cards": [
       {
         "id": "designer-genes-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "designer-genes-u4",
     "title": "Reading and using genetic information",
-    "lesson": "Scientists use DNA to study relationships between organisms, identify species and diagnose some diseases. Genetic tests compare sequences. Because many traits depend on several genes and on the environment, simple one-gene predictions are often only part of the story.",
+    "lesson": "Scientists use DNA to study relationships between organisms, identify species and diagnose some diseases. Genetic tests compare sequences. Because many traits depend on several genes and on the environment, simple one-gene predictions are often only part of the story.\n\nWorked example\nTwo DNA samples have the same sequence except for one base. First mark the difference at the matching position. Then ask whether it changes a protein or how much is made. A sequence difference alone cannot tell you the effect.\n\nSummary\nCompare matching positions and distinguish a change in DNA from its possible effects on a trait.",
     "cards": [
       {
         "id": "designer-genes-u4-c1",
