@@ -2,6 +2,15 @@
 
 The confirmed goal is an iPhone study app for a sixth grader preparing for Science Olympiad, starting with thermodynamics, flashcards and daily problems. The following release boundaries, algorithms and technology choices are recommendations.
 
+## Event notes development scope
+
+1. Add a version 6 SQLite migration to each event store. Open notes through the unlocked StudyAPI. Preserve existing assignments and scores on upgrade. Include notes in the authenticated event reset transaction.
+2. Link Today and Learn to an event notebook. Show an empty state, newest edits first, title and body search, and confirmed deletion. Keep student notes separate from automatic mistake reviews.
+3. Build a document editor with a title, bold, italic, underline, session undo and redo, local autosave and plain text sharing. Show save failures and let students retry before closing.
+4. Check migration from version 5, formatting and Unicode after reopening, event isolation, lock, and reset rollback. On iPhone check typing, selection, search, sharing and relaunch in airplane mode.
+
+Future work includes team permissions, comments, live coediting and synced version history. The first release stores notes on the device.
+
 ## 1. Requirements
 
 A student should be able to open Today, finish one useful activity in a few minutes, and return later without losing work. A full session targets 20 minutes, with 3 for cards, 5 for a lesson, 7 for problems, 3 for explanations and 2 for progress. No countdown or penalty for stopping early.

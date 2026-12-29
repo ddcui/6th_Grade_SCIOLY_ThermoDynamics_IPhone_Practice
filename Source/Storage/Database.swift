@@ -52,7 +52,7 @@ public actor Database {
                 guard let file = bundle.url(forResource: "schema", withExtension: "sql")
                 else { throw StorageError.missingSchema }
                 try Self.execute(db, String(contentsOf: file, encoding: .utf8))
-            case 1, 2, 3, 4, 5: break
+            case 1, 2, 3, 4, 5, 6: break
             case let version: throw StorageError.incompatibleVersion(version)
             }
             // Some version-two installations have daily items but lack the lesson table.
@@ -140,6 +140,18 @@ public actor Database {
                     COMMIT;
                     """)
             }
+            if try Self.integer(db, "PRAGMA user_version") < 6 {
+                try Self.execute(db, """
+                    BEGIN IMMEDIATE;
+                    CREATE TABLE IF NOT EXISTS study_note (
+                        id TEXT PRIMARY KEY NOT NULL,
+                        document TEXT NOT NULL,
+                        modified REAL NOT NULL
+                    );
+                    PRAGMA user_version=6;
+                    COMMIT;
+                    """)
+            }
             _ = try Self.integer(db, "SELECT COUNT(*) FROM notebook")
             handle = db
         } catch {
@@ -194,6 +206,24 @@ extension Database {
             default: throw failure()
             }
         }
+    }
+
+    func notes() throws -> [StudyNote] {
+        try query("SELECT document FROM study_note ORDER BY modified DESC, rowid DESC").map {
+            try JSONDecoder().decode(StudyNote.self, from: Data($0[0].utf8))
+        }
+    }
+
+    func saveNote(_ note: StudyNote) throws {
+        let document = String(decoding: try JSONEncoder().encode(note), as: UTF8.self)
+        try query("""
+            INSERT INTO study_note(id, document, modified) VALUES (?, ?, ?)
+            ON CONFLICT(id) DO UPDATE SET document=excluded.document, modified=excluded.modified
+            """, [note.id.uuidString, document, String(Date().timeIntervalSince1970)])
+    }
+
+    func deleteNote(_ id: UUID) throws {
+        try query("DELETE FROM study_note WHERE id=?", [id.uuidString])
     }
 
     #if SWIFT_PACKAGE
@@ -364,7 +394,7 @@ extension Database {
         do {
             if !catalogImported { try importCatalog() }
             if case .reset = action {
-                for table in ["extra_practice", "weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "lesson_completion"] {
+                for table in ["study_note", "extra_practice", "weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "lesson_completion"] {
                     try query("DELETE FROM " + table)
                 }
                 try query("DELETE FROM problem_metadata WHERE problem_id LIKE 'ai-%'")

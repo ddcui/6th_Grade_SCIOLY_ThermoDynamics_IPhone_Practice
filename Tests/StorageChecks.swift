@@ -40,11 +40,16 @@ struct StorageChecks {
         precondition(next.problems.contains { next.problemCatalog[$0]?.conceptID == "scales" })
         let stable = try await reopened.study(.load, on: tomorrow)
         precondition(stable.problems == next.problems && stable.lessonID == next.lessonID)
-        try await reopened.execute("PRAGMA user_version = 6")
+        try await reopened.execute("DROP TABLE study_note; PRAGMA user_version = 5")
+        let upgraded = try Database.testing(path)
+        let afterUpgrade = try await upgraded.study(.load, on: tomorrow)
+        precondition(afterUpgrade.problems == stable.problems && afterUpgrade.total == stable.total)
+        try await checkNotes(path: path)
+        try await reopened.execute("PRAGMA user_version = 7")
         do {
             _ = try Database.testing(path)
             fatalError("Newer schema accepted")
-        } catch StorageError.incompatibleVersion(6) {}
+        } catch StorageError.incompatibleVersion(7) {}
         try await checkRotation(path: path + ".rotation")
         try await checkDailyTestQuestions(path: path + ".daily-tests")
         for version in [1, 2, 4] {
@@ -247,6 +252,45 @@ struct StorageChecks {
     }
 
     @MainActor
+    static func checkNotes(path: String) async throws {
+        let suite = UUID().uuidString
+        let preferences = UserDefaults(suiteName: suite)!
+        defer { preferences.removePersistentDomain(forName: suite) }
+        let api = StudyAPI.testing(preferences, store: try Database.testing(path)) { _ in true }
+        _ = try await api.start()
+        var note = StudyNote(title: "Water’s phases", text: "🧊 Heat", styles: [
+            .init(range: NSRange(location: 3, length: 4), bold: true, italic: false, underline: true)
+        ])
+        try await api.saveNote(note)
+        let second = StudyNote(text: "ΔT = 5 °C")
+        try await api.saveNote(second)
+        note.title = "Phase changes"
+        try await api.saveNote(note)
+        let reopened = StudyAPI.testing(preferences, store: try Database.testing(path)) { _ in true }
+        _ = try await reopened.start()
+        let saved = try await reopened.notes()
+        precondition(saved == [note, second])
+        precondition(note.matches("phase") && note.matches("HEAT") && !note.matches("botany"))
+        let other = StudyAPI.testing(preferences, store: try Database.testing(":memory:", topic: .event("Botany"))) { _ in true }
+        _ = try await other.start()
+        let separate = try await other.notes()
+        precondition(separate.isEmpty)
+        try await api.deleteNote(note.id)
+        let remaining = try await reopened.notes()
+        precondition(remaining == [second])
+        api.lock()
+        do {
+            _ = try await api.notes()
+            fatalError("Read notes while locked")
+        } catch StudyError.locked {}
+        do {
+            try await api.saveNote(note)
+            fatalError("Saved while locked")
+        } catch StudyError.locked {}
+        print("Passed version 5 upgrade, note editing, search, persistence, deletion and lock checks.")
+    }
+
+    @MainActor
     static func checkAPI() async throws {
         let suite = UUID().uuidString
         let preferences = UserDefaults(suiteName: suite)!
@@ -300,15 +344,21 @@ struct StorageChecks {
         let resumed = try await api.start()
         precondition(resumed.total == 1 && !resumed.completed && api.requiresUnlock)
         _ = try await api.perform(.finish, day: day)
+        let note = StudyNote(text: "Keep through rollback")
+        try await api.saveNote(note)
         try await db.execute("CREATE TRIGGER reject_reset BEFORE DELETE ON review BEGIN SELECT RAISE(ABORT,'test'); END")
         do {
             _ = try await api.perform(.reset, day: day)
             fatalError("Expected reset failure")
         } catch StorageError.sqlite {}
         let preserved = try await api.perform(.load, day: day)
+        let retained = try await api.notes()
+        precondition(retained == [note])
         precondition(preserved.completed && preserved.total == 1)
         try await db.execute("DROP TRIGGER reject_reset")
         let cleared = try await api.perform(.reset, day: day)
+        let empty = try await api.notes()
+        precondition(empty.isEmpty)
         precondition(!cleared.completed && cleared.total == 0 && cleared.cards.count == 6)
         precondition(cleared.mistakes.isEmpty && cleared.problems.count == 5 && api.requiresUnlock)
         try await api.setAppLock(false)

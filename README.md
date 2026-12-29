@@ -10,7 +10,15 @@ Each new local study date gets a different lesson from the previous assignment. 
 
 Today counts six tasks. Finish the lesson and submit an answer to each of the five daily questions. A first submission counts even when incorrect. Retries, browsing, flashcards and quick checks add no extra credit. The Progress tab tracks first-attempt accuracy and unique units finished across days.
 
+## Event notes
+
+Open an event and tap **Notes** on Today or Learn. Tap **New note**, type a title, then tap the page to write. Select words to apply bold, italic or underline. Undo and redo apply to the body during editing. Changes save automatically on the device. Tap Done to finish saving and return to the list.
+
+Search titles and text within the event. The most recently edited note appears first. Share sends a plain text copy through the iPhone share sheet. Swipe a note left and confirm to delete it. Resetting an event’s study progress also deletes its notes. Notes use the same app lock as progress and stay out of cloud study requests.
+
 ## Check the interface
+
+- In airplane mode, create a note with a formula and a bold word. Undo and redo an edit. Tap Done and reopen the app. Check the formatting, search by a word in the body, share a text copy, then switch events and verify the first event’s note is absent.
 
 - Switch divisions and search for an event. Reveal a quick check, return to Topics and open Thermodynamics. Confirm that viewing a lesson leaves today’s count unchanged. Finish it and check that the count rises by one.
 
@@ -36,7 +44,7 @@ From the repository root with Swift 5.9 or newer and Python 3, run
     python3 docs/test_schema.py
     python3 -B -m unittest discover -s server
 
-Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then applies migrations through version 5 for saved daily lessons, personalized content, weekly tests and five-question assignments. A saved three-question day keeps its original questions and scores. The next new study date gets five. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
+Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then applies migrations through version 6 for saved daily lessons, personalized content, weekly tests, five-question assignments and event notes. A saved three-question day keeps its original questions and scores. The next new study date gets five. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
 
 ## Local backend
 
@@ -49,7 +57,7 @@ The iPhone calls [StudyAPI](Source/Storage/StudyAPI.swift) directly. One learner
 | perform(.finish, day:) | Record the first completion of the day’s assigned lesson. |
 | perform(.rate(card, rating), day:) | Schedule an available card. Ratings 0, 1 and 2 mean Again, Hard and Got it. Again allows one extra review per session. |
 | perform(.answer(problem, choice, attempt), day:) | Use stable string problem IDs, zero-based choice indices and one-based attempt numbers. Matching replays return saved progress. Conflicting replays and skipped attempts fail. |
-| perform(.reset, day:) | Require device authentication, clear all learner history in one transaction and create a fresh daily set. Clear personalized generated content and weekly assessments, retain bundled content and app lock settings. |
+| perform(.reset, day:) | Require device authentication, clear the event’s notes and learner history in one transaction and create a fresh daily set. Clear personalized generated content and weekly assessments, retain bundled content and app lock settings. |
 | setAppLock(enabled) | Authenticate before changing the local lock preference. |
 | lock() | Drop the session and invalidate pending results. |
 

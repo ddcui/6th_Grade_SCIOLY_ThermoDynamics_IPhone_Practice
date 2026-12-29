@@ -85,6 +85,7 @@ private struct StudyHome: View {
     @State private var ready = false
     @State private var protected = false
     @State private var confirmReset = false
+    @State private var showNotes = false
     @State private var message = ""
     @State private var data = Study()
     @State private var busy = false
@@ -155,6 +156,7 @@ private struct StudyHome: View {
         .onChange(of: phase) { _, value in
             if value == .background && api.requiresUnlock {
                 cancelCloudGeneration()
+                showNotes = false
                 api.lock()
                 ready = false
                 protected = true
@@ -191,6 +193,12 @@ private struct StudyHome: View {
                     .background(Color(uiColor: .systemGroupedBackground))
                     .navigationTitle(tab.rawValue)
                     .toolbar {
+                        if tab == .today || tab == .learn {
+                            ToolbarItem(placement: .topBarTrailing) {
+                                Button("Notes", systemImage: "square.and.pencil") { showNotes = true }
+                                    .labelStyle(.titleAndIcon)
+                            }
+                        }
                         ToolbarItem(placement: .topBarLeading) {
                             Button("Topics", systemImage: "square.grid.2x2", action: showTopics)
                                 .labelStyle(.titleAndIcon)
@@ -200,6 +208,9 @@ private struct StudyHome: View {
                 .tabItem { Label(tab.rawValue, systemImage: tab.icon) }
                 .tag(tab)
             }
+        }
+        .fullScreenCover(isPresented: $showNotes) {
+            EventNotes(api: api, event: topic.title)
         }
     }
 
@@ -682,9 +693,9 @@ private struct StudyHome: View {
                 Button(protected ? "Turn off app lock" : "Enable app lock") { changeLock() }
                 Text("Use device authentication when you return to HeatLab.").font(.footnote)
                 Button("Reset study progress", role: .destructive) { confirmReset = true }
-                    .confirmationDialog("Delete all attempts, card schedules and lesson progress?",
+                    .confirmationDialog("Delete all notes, attempts, card schedules and lesson progress for this event?",
                                         isPresented: $confirmReset, titleVisibility: .visible) {
-                        Button("Delete progress", role: .destructive) { send(.reset) }
+                        Button("Delete notes and progress", role: .destructive) { send(.reset) }
                         Button("Cancel", role: .cancel) {}
                     }
             }.panel()
