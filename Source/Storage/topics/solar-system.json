@@ -50,6 +50,132 @@
             "explanation": "Mercury is the closest planet to the Sun.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p4",
+            "prompt": "What is the Sun mainly made of?",
+            "choices": [
+              "Hydrogen and helium",
+              "Iron and nickel",
+              "Carbon dioxide",
+              "Water ice"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hydrogen and helium make up almost all of the Sun's mass.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p5",
+            "prompt": "Which planet has the shortest day?",
+            "choices": [
+              "Jupiter",
+              "Mars",
+              "Neptune",
+              "Venus"
+            ],
+            "correctIndex": 0,
+            "explanation": "Jupiter rotates in about 10 hours, the fastest of the planets.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p6",
+            "prompt": "Which planet is known as the Red Planet?",
+            "choices": [
+              "Mars",
+              "Venus",
+              "Mercury",
+              "Uranus"
+            ],
+            "correctIndex": 0,
+            "explanation": "Iron oxide dust gives Mars its reddish color.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p7",
+            "prompt": "Which planet rotates on its side?",
+            "choices": [
+              "Uranus",
+              "Mars",
+              "Earth",
+              "Jupiter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Uranus is tilted almost on its side.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p8",
+            "prompt": "What is the Great Red Spot?",
+            "choices": [
+              "A volcano on Mars",
+              "A crater on Mercury",
+              "A giant storm on Jupiter",
+              "A lake on Earth"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Great Red Spot is a long-lived storm on Jupiter.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p9",
+            "prompt": "Which planet is the hottest?",
+            "choices": [
+              "Mercury",
+              "Mars",
+              "Venus",
+              "Jupiter"
+            ],
+            "correctIndex": 2,
+            "explanation": "A thick carbon dioxide atmosphere traps heat on Venus.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p10",
+            "prompt": "Why does Mercury have such extreme temperature changes?",
+            "choices": [
+              "It has many moons",
+              "It is very far from the Sun",
+              "It has almost no atmosphere to hold heat",
+              "It is covered by oceans"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without an atmosphere, Mercury heats and cools very quickly.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p11",
+            "prompt": "What role does the Sun play for the planets?",
+            "choices": [
+              "It creates their moons",
+              "It makes them colder",
+              "It provides most of their energy and holds them in orbit with gravity",
+              "It stops them spinning"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Sun's energy and gravity shape the solar system.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c1-p12",
+            "prompt": "What is the solar wind?",
+            "choices": [
+              "Wind on Mars only",
+              "A stream of charged particles from the Sun",
+              "Sunlight reflecting off clouds",
+              "A planet's atmosphere"
+            ],
+            "correctIndex": 1,
+            "explanation": "The solar wind is a constant flow of particles from the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -99,6 +225,118 @@
             "explanation": "Their interiors are rich in icy materials, which is why they are called ice giants.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p4",
+            "prompt": "What are sunspots?",
+            "choices": [
+              "Craters on the Moon",
+              "Storm systems on Earth",
+              "Dust clouds in space",
+              "Cooler, darker areas on the Sun's surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sunspots are cooler regions caused by strong magnetic fields.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p5",
+            "prompt": "Which planet has the strongest winds?",
+            "choices": [
+              "Earth",
+              "Venus",
+              "Mercury",
+              "Neptune"
+            ],
+            "correctIndex": 3,
+            "explanation": "Neptune has some of the fastest winds in the solar system.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p6",
+            "prompt": "About what share of the solar system's mass is in the Sun?",
+            "choices": [
+              "About 99.8 percent",
+              "Almost none",
+              "Equal to Jupiter",
+              "Less than Earth"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Sun contains nearly all of the solar system's mass.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p7",
+            "prompt": "How do planet sizes compare?",
+            "choices": [
+              "Rocky planets are larger",
+              "Gas giants are much larger than rocky planets",
+              "All planets are the same size",
+              "Gas giants are smaller"
+            ],
+            "correctIndex": 1,
+            "explanation": "The gas giants are far larger than the rocky inner planets.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p8",
+            "prompt": "Which planet is Earth's closest neighbor on average?",
+            "choices": [
+              "Mars",
+              "Mercury",
+              "Venus",
+              "Jupiter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Venus approaches Earth more closely than any other planet on average.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p9",
+            "prompt": "Why are the outer planets colder?",
+            "choices": [
+              "They spin faster",
+              "They are closer to Earth",
+              "They are farther from the Sun and get less sunlight",
+              "They have no gravity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sunlight weakens with distance from the Sun.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p10",
+            "prompt": "What is the main gas in the atmosphere of Mars?",
+            "choices": [
+              "Carbon dioxide",
+              "Helium",
+              "Water vapor",
+              "Oxygen"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mars has a thin atmosphere mostly made of carbon dioxide.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c2-p11",
+            "prompt": "Which is the smallest planet?",
+            "choices": [
+              "Venus",
+              "Neptune",
+              "Mars",
+              "Mercury"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mercury is the smallest planet in the solar system.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -147,6 +385,118 @@
             "correctIndex": 0,
             "explanation": "Jupiter’s gravity stirred up the material and kept it from clumping into a planet.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p4",
+            "prompt": "About how long is an Earth year?",
+            "choices": [
+              "About 365 days",
+              "About 1 hour",
+              "About 30 days",
+              "About 10 years"
+            ],
+            "correctIndex": 0,
+            "explanation": "An Earth year is the time for one orbit around the Sun.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p5",
+            "prompt": "Why is Earth in the habitable zone?",
+            "choices": [
+              "Its distance from the Sun allows liquid water",
+              "It is far from light",
+              "It has no atmosphere",
+              "It is very close to the Sun"
+            ],
+            "correctIndex": 0,
+            "explanation": "Earth's distance keeps water liquid on the surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p6",
+            "prompt": "What are the four terrestrial planets also called?",
+            "choices": [
+              "Ice giants",
+              "Rocky planets",
+              "Dwarf planets",
+              "Gas giants"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mercury, Venus, Earth and Mars are rocky planets.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p7",
+            "prompt": "Which layer of the Sun can we see from Earth?",
+            "choices": [
+              "Core",
+              "Corona only",
+              "Radiative zone",
+              "Photosphere"
+            ],
+            "correctIndex": 3,
+            "explanation": "The photosphere is the visible surface of the Sun.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p8",
+            "prompt": "What is the Sun's corona?",
+            "choices": [
+              "Earth's ozone layer",
+              "The Sun's outer atmosphere",
+              "A type of planet",
+              "A moon's surface"
+            ],
+            "correctIndex": 1,
+            "explanation": "The corona is the hot, thin outer atmosphere of the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p9",
+            "prompt": "Why is the Sun's core so hot?",
+            "choices": [
+              "Fusion releases energy there under very high pressure",
+              "Moons heat it",
+              "Lava flows from the surface",
+              "It is covered in ice"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fusion in the core releases energy and heat.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p10",
+            "prompt": "How long does sunlight take to reach Earth?",
+            "choices": [
+              "About 8 hours",
+              "About 8 minutes",
+              "About 8 days",
+              "About 8 seconds"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sunlight travels about 150 million kilometers.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u1-c3-p11",
+            "prompt": "What does a planet's atmosphere protect against?",
+            "choices": [
+              "Eclipses",
+              "Meteor showers only",
+              "Gravity",
+              "Harmful radiation and temperature extremes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Atmospheres shield surfaces from radiation and buffer temperatures.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]
@@ -204,6 +554,132 @@
             "explanation": "Earth’s gravity pulls the Moon, and the Moon’s sideways motion keeps it orbiting.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p4",
+            "prompt": "What shape are planetary orbits?",
+            "choices": [
+              "Ellipses",
+              "Straight lines",
+              "Perfect squares",
+              "Spirals"
+            ],
+            "correctIndex": 0,
+            "explanation": "Planets follow elliptical orbits.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p5",
+            "prompt": "What does Kepler's first law say?",
+            "choices": [
+              "Planets move only in perfect circles",
+              "Planets move in straight lines",
+              "Planets never move",
+              "Planets move in ellipses with the Sun at one focus"
+            ],
+            "correctIndex": 3,
+            "explanation": "Kepler's first law describes elliptical orbits.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p6",
+            "prompt": "What does Kepler's second law say?",
+            "choices": [
+              "All planets have the same speed",
+              "Speed never changes",
+              "A planet sweeps out equal areas in equal times",
+              "Orbits are square"
+            ],
+            "correctIndex": 2,
+            "explanation": "A planet moves faster when it is closer to the Sun.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p7",
+            "prompt": "Why do planets move faster when they are closer to the Sun?",
+            "choices": [
+              "Gravity is stronger there, so they speed up",
+              "Their mass grows",
+              "Wind pushes them",
+              "Sunlight pushes them"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stronger gravity accelerates a planet near the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p8",
+            "prompt": "What is an orbit's semimajor axis?",
+            "choices": [
+              "The length of a day",
+              "The temperature of the Sun",
+              "The mass of the planet",
+              "Half of the longest diameter of an elliptical orbit"
+            ],
+            "correctIndex": 3,
+            "explanation": "The semimajor axis is half the longest diameter of an ellipse.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p9",
+            "prompt": "What is perihelion?",
+            "choices": [
+              "A moon's crater",
+              "The point in an orbit closest to the Sun",
+              "The point farthest from the Sun",
+              "A type of comet"
+            ],
+            "correctIndex": 1,
+            "explanation": "Perihelion is the closest approach to the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p10",
+            "prompt": "What is aphelion?",
+            "choices": [
+              "The point in an orbit farthest from the Sun",
+              "The point closest to the Sun",
+              "A solar flare",
+              "A type of asteroid"
+            ],
+            "correctIndex": 0,
+            "explanation": "Aphelion is the farthest point in an orbit.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p11",
+            "prompt": "What does Newton's law of universal gravitation state?",
+            "choices": [
+              "Gravity affects only light",
+              "Gravity pushes objects apart",
+              "All masses attract each other, with force depending on mass and distance",
+              "Only planets attract each other"
+            ],
+            "correctIndex": 2,
+            "explanation": "The gravitational force grows with mass and shrinks with distance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c1-p12",
+            "prompt": "If a planet is farther from the Sun, how does its orbital period change?",
+            "choices": [
+              "It becomes shorter",
+              "It becomes longer",
+              "It becomes zero",
+              "It stays the same for every planet"
+            ],
+            "correctIndex": 1,
+            "explanation": "Farther planets move more slowly and take longer to orbit.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -253,6 +729,118 @@
             "explanation": "A larger orbit is longer and slower on average, so each orbit takes longer.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p4",
+            "prompt": "Why does the Moon not fall into Earth?",
+            "choices": [
+              "It has no mass",
+              "Its sideways motion keeps it moving around Earth",
+              "It is pushed away by sunlight",
+              "Earth has no gravity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gravity pulls the Moon inward while its motion carries it sideways.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p5",
+            "prompt": "What happens to orbital speed if a planet is moved farther from the Sun?",
+            "choices": [
+              "It slows down",
+              "It speeds up",
+              "It stops",
+              "It doubles every orbit"
+            ],
+            "correctIndex": 0,
+            "explanation": "Weaker gravity at greater distances lowers orbital speed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p6",
+            "prompt": "What is a Lagrange point?",
+            "choices": [
+              "A solar flare",
+              "A planet's ring",
+              "A point where gravity from two bodies balances for a spacecraft",
+              "A type of moon"
+            ],
+            "correctIndex": 2,
+            "explanation": "Spacecraft can stay near Lagrange points with little fuel.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p7",
+            "prompt": "What is escape velocity?",
+            "choices": [
+              "The speed of a comet's tail",
+              "The speed of a rover",
+              "The speed needed to break free from a body's gravity",
+              "The speed of sunlight"
+            ],
+            "correctIndex": 2,
+            "explanation": "Escape velocity is the speed required to leave a body's gravitational pull.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p8",
+            "prompt": "What does the Sun's gravity do to comets?",
+            "choices": [
+              "It orbits them around Mars",
+              "It keeps them in perfect circles",
+              "It stops gravity from acting on them",
+              "It pulls them into long, elliptical orbits"
+            ],
+            "correctIndex": 3,
+            "explanation": "Comets are bound to the Sun in elongated orbits.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p9",
+            "prompt": "About how long does the Moon take to orbit Earth once?",
+            "choices": [
+              "About 27 days",
+              "About one day",
+              "About one year",
+              "About one week"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Moon's orbit takes about 27 days relative to the stars.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p10",
+            "prompt": "What causes ocean tides?",
+            "choices": [
+              "Rivers flow backward",
+              "Earth's core heats water",
+              "Wind pushes water only",
+              "Gravity from the Moon and Sun pulls on Earth's oceans"
+            ],
+            "correctIndex": 3,
+            "explanation": "Gravitational pull on the oceans creates tidal bulges.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c2-p11",
+            "prompt": "Which planet has the longest year?",
+            "choices": [
+              "Mercury",
+              "Venus",
+              "Mars",
+              "Neptune"
+            ],
+            "correctIndex": 3,
+            "explanation": "Neptune takes about 165 Earth years to orbit the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -300,6 +888,118 @@
             ],
             "correctIndex": 1,
             "explanation": "Neptune is the farthest of the eight planets, so it has the longest year.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p4",
+            "prompt": "What is the most massive object in the solar system?",
+            "choices": [
+              "Saturn",
+              "The Sun",
+              "Jupiter",
+              "Earth"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Sun holds most of the solar system's mass.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p5",
+            "prompt": "How does an object's mass affect gravity?",
+            "choices": [
+              "Gravity depends only on color",
+              "More mass gives stronger gravity",
+              "Mass has no effect",
+              "Mass makes gravity weaker"
+            ],
+            "correctIndex": 1,
+            "explanation": "Greater mass produces a stronger gravitational pull.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p6",
+            "prompt": "What is a Hohmann transfer?",
+            "choices": [
+              "An efficient path that moves a spacecraft between two orbits",
+              "A type of sunspot",
+              "A moon's crater",
+              "A type of rover"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hohmann transfers use an elliptical path to change orbits efficiently.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p7",
+            "prompt": "What does an orbit's eccentricity describe?",
+            "choices": [
+              "How hot the surface is",
+              "How bright a planet looks",
+              "How long a day lasts",
+              "How stretched an orbit is"
+            ],
+            "correctIndex": 3,
+            "explanation": "Eccentricity of 0 is a circle, and values closer to 1 are more stretched.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p8",
+            "prompt": "Why are perfectly circular orbits rare?",
+            "choices": [
+              "Most orbits are at least slightly elliptical",
+              "Orbits are always square",
+              "Planets are too heavy",
+              "Gravity is zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Small disturbances make most orbits slightly elliptical.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p9",
+            "prompt": "Which planet has the fastest average orbital speed?",
+            "choices": [
+              "Mercury",
+              "Mars",
+              "Saturn",
+              "Neptune"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mercury is closest to the Sun, so it moves fastest.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p10",
+            "prompt": "What is orbital resonance?",
+            "choices": [
+              "A magnetic storm",
+              "A type of comet",
+              "A moon's rings",
+              "A repeating timing relationship between orbits, such as 2 to 1"
+            ],
+            "correctIndex": 3,
+            "explanation": "Resonances occur when orbital periods form simple ratios.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u2-c3-p11",
+            "prompt": "Which force keeps planets in closed orbits?",
+            "choices": [
+              "Sound",
+              "Gravity",
+              "Friction",
+              "Magnetism"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gravity holds planets in orbit around the Sun.",
             "difficulty": 1,
             "source": "HeatLab"
           }
@@ -358,6 +1058,132 @@
             "explanation": "Ganymede and Europa are moons of Jupiter.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p4",
+            "prompt": "Which moon has a dense atmosphere?",
+            "choices": [
+              "Titan",
+              "Io",
+              "Phobos",
+              "Europa"
+            ],
+            "correctIndex": 0,
+            "explanation": "Titan has a thick atmosphere made mostly of nitrogen.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p5",
+            "prompt": "Which moon is known for active volcanoes?",
+            "choices": [
+              "Europa",
+              "Mimas",
+              "Io",
+              "Titan"
+            ],
+            "correctIndex": 2,
+            "explanation": "Io is the most volcanically active body in the solar system.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p6",
+            "prompt": "What is Phobos?",
+            "choices": [
+              "A moon of Jupiter",
+              "A star",
+              "A comet",
+              "A small moon of Mars"
+            ],
+            "correctIndex": 3,
+            "explanation": "Phobos is one of Mars' two small moons.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p7",
+            "prompt": "Which moon is Neptune's largest?",
+            "choices": [
+              "Triton",
+              "Io",
+              "Titan",
+              "Ganymede"
+            ],
+            "correctIndex": 0,
+            "explanation": "Triton is Neptune's largest moon and orbits in the opposite direction to the planet's rotation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p8",
+            "prompt": "What is a comet's coma?",
+            "choices": [
+              "A glowing cloud around the nucleus",
+              "A volcano",
+              "A ring of ice",
+              "A core of rock"
+            ],
+            "correctIndex": 0,
+            "explanation": "The coma is the cloud of gas and dust around a comet's nucleus.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p9",
+            "prompt": "What is a comet's tail made of?",
+            "choices": [
+              "Frozen Earth air",
+              "Sand from asteroids",
+              "Solid iron",
+              "Gas and dust pushed away by sunlight and solar wind"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sunlight and solar wind push material away from the coma.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p10",
+            "prompt": "Where do most comets come from?",
+            "choices": [
+              "Inside Earth's core",
+              "Sunspots",
+              "The distant Oort Cloud and Kuiper Belt",
+              "Mars' craters"
+            ],
+            "correctIndex": 2,
+            "explanation": "Most comets come from distant reservoirs beyond Neptune.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p11",
+            "prompt": "What is a meteor?",
+            "choices": [
+              "A streak of light from a meteoroid burning up in the atmosphere",
+              "A comet's nucleus",
+              "A moon of Jupiter",
+              "A planet's ring"
+            ],
+            "correctIndex": 0,
+            "explanation": "A meteor is the light seen when a meteoroid enters the atmosphere.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c1-p12",
+            "prompt": "What is a meteorite?",
+            "choices": [
+              "A planet",
+              "A comet's tail",
+              "A meteoroid that survives and lands on Earth",
+              "A sunspot"
+            ],
+            "correctIndex": 2,
+            "explanation": "Meteorites are fragments that reach the ground.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -407,6 +1233,118 @@
             "explanation": "Heating causes ice to turn to gas, which releases dust and makes the comet glow.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p4",
+            "prompt": "What are asteroids mostly made of?",
+            "choices": [
+              "Liquid water",
+              "Rock and metal",
+              "Hydrogen gas",
+              "Ice only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Most asteroids are rock and metal.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p5",
+            "prompt": "What is a Trojan asteroid?",
+            "choices": [
+              "An asteroid sharing a planet's orbit at a stable Lagrange point",
+              "A moon that is hot",
+              "A comet with two tails",
+              "A spacecraft"
+            ],
+            "correctIndex": 0,
+            "explanation": "Trojans share an orbit with a planet near a Lagrange point.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p6",
+            "prompt": "How did Earth's Moon most likely form?",
+            "choices": [
+              "Captured from another star",
+              "Formed from comets only",
+              "A large impact with a young Earth",
+              "Grew from Earth's ocean"
+            ],
+            "correctIndex": 2,
+            "explanation": "The giant impact hypothesis is the leading explanation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p7",
+            "prompt": "Why do some comets have two tails?",
+            "choices": [
+              "One is ice and one is metal",
+              "Each tail points to a planet",
+              "One is dust and one is gas",
+              "They have two nuclei"
+            ],
+            "correctIndex": 2,
+            "explanation": "A dust tail and an ion tail can form together.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p8",
+            "prompt": "What is the Oort Cloud?",
+            "choices": [
+              "A group of planets",
+              "A distant shell of icy bodies surrounding the solar system",
+              "A cloud of Earth's air",
+              "A ring of asteroids near Mars"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Oort Cloud is a huge reservoir of icy objects far from the Sun.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p9",
+            "prompt": "Which mission landed a probe on a comet?",
+            "choices": [
+              "Juno",
+              "Voyager 1",
+              "Rosetta's Philae lander",
+              "New Horizons"
+            ],
+            "correctIndex": 2,
+            "explanation": "Philae landed on comet 67P in 2014.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p10",
+            "prompt": "Which moon is the largest in the solar system?",
+            "choices": [
+              "Europa",
+              "Ganymede",
+              "Io",
+              "Callisto"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ganymede is the largest moon in the solar system and orbits Jupiter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c2-p11",
+            "prompt": "What do scientists look for beneath Europa's icy surface?",
+            "choices": [
+              "Volcanic ash clouds",
+              "A subsurface ocean",
+              "Coal fields",
+              "Dry deserts"
+            ],
+            "correctIndex": 1,
+            "explanation": "Evidence suggests a salty ocean beneath Europa's ice.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -454,6 +1392,118 @@
             ],
             "correctIndex": 2,
             "explanation": "84 ÷ 28 = 3 orbits.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p4",
+            "prompt": "Why are impact craters useful to scientists?",
+            "choices": [
+              "They produce rain",
+              "They help date surfaces",
+              "They make moons spin",
+              "They block sunlight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Counting craters helps estimate how old a surface is.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p5",
+            "prompt": "What is tidal heating on a moon?",
+            "choices": [
+              "Heating from radioactive rock only",
+              "Heating from sunlight",
+              "Heating from lightning",
+              "Heating from gravitational squeezing by a planet"
+            ],
+            "correctIndex": 3,
+            "explanation": "Tides flex the moon's interior and generate heat.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p6",
+            "prompt": "What is a shepherd moon?",
+            "choices": [
+              "A moon made of ice only",
+              "A moon that herds animals",
+              "A moon whose gravity helps shape a planet's ring",
+              "A moon hotter than the Sun"
+            ],
+            "correctIndex": 2,
+            "explanation": "Shepherd moons confine ring particles with their gravity.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p7",
+            "prompt": "How do comets and asteroids differ?",
+            "choices": [
+              "Comets are always larger",
+              "Asteroids have tails",
+              "Comets are icy and develop tails near the Sun; asteroids are rocky",
+              "They are the same thing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comets contain ice that sublimates near the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p8",
+            "prompt": "What is the nucleus of a comet?",
+            "choices": [
+              "The solid, icy core",
+              "The gas cloud",
+              "A planet",
+              "The bright tail"
+            ],
+            "correctIndex": 0,
+            "explanation": "The nucleus is the solid core of a comet.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p9",
+            "prompt": "What keeps a moon's same side facing its planet?",
+            "choices": [
+              "Clouds",
+              "Sunlight",
+              "Tidal locking",
+              "Magnetic fields"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tidal forces slow the rotation until it matches the orbit.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p10",
+            "prompt": "Which moon of Saturn has icy geysers?",
+            "choices": [
+              "Mimas",
+              "Iapetus",
+              "Enceladus",
+              "Rhea"
+            ],
+            "correctIndex": 2,
+            "explanation": "Enceladus ejects water vapor and ice from its south pole.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u3-c3-p11",
+            "prompt": "Why study moons?",
+            "choices": [
+              "To predict weather on Earth",
+              "To measure the Sun's spin",
+              "To learn about planetary formation and possible life",
+              "To count stars"
+            ],
+            "correctIndex": 2,
+            "explanation": "Moons can reveal how planets formed and whether they could support life.",
             "difficulty": 1,
             "source": "HeatLab"
           }
@@ -512,6 +1562,132 @@
             "explanation": "Spectrometers split light into its wavelengths, which reveals chemical fingerprints.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p4",
+            "prompt": "Which spacecraft visited Pluto?",
+            "choices": [
+              "New Horizons",
+              "Cassini",
+              "Juno",
+              "Voyager 2"
+            ],
+            "correctIndex": 0,
+            "explanation": "New Horizons flew past Pluto in 2015.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p5",
+            "prompt": "Which spacecraft orbited Saturn for many years?",
+            "choices": [
+              "Juno",
+              "Galileo",
+              "Cassini",
+              "Voyager 1"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cassini orbited Saturn from 2004 to 2017.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p6",
+            "prompt": "Which spacecraft orbits Jupiter to study its atmosphere?",
+            "choices": [
+              "New Horizons",
+              "Juno",
+              "Rosetta",
+              "Cassini"
+            ],
+            "correctIndex": 1,
+            "explanation": "Juno studies Jupiter's interior and atmosphere from orbit.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p7",
+            "prompt": "What is a flyby?",
+            "choices": [
+              "A rover's wheel",
+              "A type of rocket",
+              "A spacecraft passing close to an object without entering orbit",
+              "A spacecraft landing on an object"
+            ],
+            "correctIndex": 2,
+            "explanation": "Flybys collect data during a close pass.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p8",
+            "prompt": "What is an orbiter?",
+            "choices": [
+              "A spacecraft that circles a body",
+              "A rover that drives",
+              "A moon of a planet",
+              "A lander that stays still"
+            ],
+            "correctIndex": 0,
+            "explanation": "Orbiters stay in orbit to collect data over time.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p9",
+            "prompt": "What is a lander?",
+            "choices": [
+              "A spacecraft that touches down on a surface",
+              "A comet",
+              "A spacecraft that stays in orbit",
+              "A telescope"
+            ],
+            "correctIndex": 0,
+            "explanation": "Landers stay on the surface to take measurements.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p10",
+            "prompt": "What is a rover's robotic arm used for?",
+            "choices": [
+              "Collecting samples and placing instruments",
+              "Measuring rainfall",
+              "Flying",
+              "Cutting trees"
+            ],
+            "correctIndex": 0,
+            "explanation": "Robotic arms help rovers examine rocks and soil.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p11",
+            "prompt": "Why do spacecraft use gravity assists?",
+            "choices": [
+              "To gain speed by passing near a planet",
+              "To slow down completely",
+              "To block radiation",
+              "To change the Sun's color"
+            ],
+            "correctIndex": 0,
+            "explanation": "A gravity assist borrows momentum from a planet.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c1-p12",
+            "prompt": "What is a main energy source for distant spacecraft?",
+            "choices": [
+              "Burning wood",
+              "Water wheels",
+              "Radioisotope or solar power",
+              "Wind turbines"
+            ],
+            "correctIndex": 2,
+            "explanation": "Distant probes often use radioisotope generators because sunlight is weak.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -561,6 +1737,118 @@
             "explanation": "45 m × 6 = 270 m.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p4",
+            "prompt": "Why is communication with distant probes slow?",
+            "choices": [
+              "Radio signals take time to travel across space",
+              "Earth has no antenna",
+              "Probes speak only in code",
+              "Radio fails in space"
+            ],
+            "correctIndex": 0,
+            "explanation": "Radio waves travel at light speed, so signals take time.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p5",
+            "prompt": "What is a sample return mission?",
+            "choices": [
+              "A mission that never lands",
+              "A mission to the Sun",
+              "A mission that brings material back to Earth",
+              "A mission that only takes photos"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sample return missions collect material and bring it home.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p6",
+            "prompt": "What did the Apollo program achieve?",
+            "choices": [
+              "The first Sun probe",
+              "The first comet landing",
+              "The first Mars rover",
+              "The first crewed Moon landings"
+            ],
+            "correctIndex": 3,
+            "explanation": "Apollo 11 landed the first humans on the Moon in 1969.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p7",
+            "prompt": "Which planet has had many rovers on its surface?",
+            "choices": [
+              "Mars",
+              "Jupiter",
+              "Neptune",
+              "Venus"
+            ],
+            "correctIndex": 0,
+            "explanation": "Several rovers have explored Mars.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p8",
+            "prompt": "Why do Mars rovers use solar panels?",
+            "choices": [
+              "Mars has no sunlight",
+              "They use wind only",
+              "They burn Martian gas",
+              "Sunlight is available there for power"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mars receives enough sunlight to power solar arrays.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p9",
+            "prompt": "What is a key advantage of a telescope in space?",
+            "choices": [
+              "It makes planets bigger",
+              "It blocks all light",
+              "It heats rocks",
+              "It avoids the blurring effect of Earth's atmosphere"
+            ],
+            "correctIndex": 3,
+            "explanation": "Space telescopes see sharper images without atmospheric distortion.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p10",
+            "prompt": "What does a probe do?",
+            "choices": [
+              "Heats the Sun",
+              "Changes an orbit",
+              "Makes rain",
+              "Explores a place or object and sends back data"
+            ],
+            "correctIndex": 3,
+            "explanation": "Probes collect and transmit scientific data.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c2-p11",
+            "prompt": "Why must spacecraft be cleaned before missions?",
+            "choices": [
+              "To make them shine",
+              "To keep them cold",
+              "To avoid contaminating other worlds with Earth microbes",
+              "To fit in rockets"
+            ],
+            "correctIndex": 2,
+            "explanation": "Planetary protection prevents contamination.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -609,6 +1897,118 @@
             "correctIndex": 3,
             "explanation": "Combining independent data sources makes conclusions more reliable.",
             "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p4",
+            "prompt": "What is a spacecraft's scientific payload?",
+            "choices": [
+              "The rocket's engine",
+              "The instruments that collect scientific data",
+              "Fuel",
+              "The launch crew"
+            ],
+            "correctIndex": 1,
+            "explanation": "Payload instruments make the measurements.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p5",
+            "prompt": "What can studying Venus's clouds teach scientists?",
+            "choices": [
+              "How to see the Moon",
+              "How greenhouse effects can trap heat",
+              "How to grow crops",
+              "How to make oceans"
+            ],
+            "correctIndex": 1,
+            "explanation": "Venus's runaway greenhouse effect shows how heat can be trapped.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p6",
+            "prompt": "What is a planetary protection rule?",
+            "choices": [
+              "A guideline to protect other worlds from contamination",
+              "A rule about rocket size",
+              "A law about Moon ownership",
+              "A plan for weather control"
+            ],
+            "correctIndex": 0,
+            "explanation": "Planetary protection rules limit contamination of other worlds.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p7",
+            "prompt": "Why do some missions orbit an asteroid?",
+            "choices": [
+              "To study it closely over a long time",
+              "To make it a planet",
+              "To use it as fuel",
+              "To move it to Earth"
+            ],
+            "correctIndex": 0,
+            "explanation": "Orbiting lets a mission observe the target for an extended period.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p8",
+            "prompt": "What was the Hayabusa2 mission known for?",
+            "choices": [
+              "Studying Pluto",
+              "Collecting samples from asteroid Ryugu",
+              "Landing on Venus",
+              "Flying to Jupiter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hayabusa2 returned samples from asteroid Ryugu to Earth.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p9",
+            "prompt": "What have Mars rovers found about ancient water?",
+            "choices": [
+              "Mars has oceans today",
+              "Evidence of past liquid water in some places",
+              "Mars has no minerals",
+              "Mars has no past water at all"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rovers found minerals and rock features that formed in water.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p10",
+            "prompt": "Why do missions take years to reach distant planets?",
+            "choices": [
+              "Space has no gravity",
+              "Planets move away",
+              "Spacecraft travel at limited speeds across huge distances",
+              "Rockets must stop midway"
+            ],
+            "correctIndex": 2,
+            "explanation": "Distances are huge, so even fast spacecraft need years.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u4-c3-p11",
+            "prompt": "What is a benefit of international space missions?",
+            "choices": [
+              "They remove competition",
+              "Shared costs and combined expertise",
+              "They are always cheaper",
+              "They make rockets shorter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Countries share costs, data and skills.",
+            "difficulty": 1,
             "source": "HeatLab"
           }
         ]

@@ -50,6 +50,132 @@
             "explanation": "Rocks are solid aggregates of minerals, sometimes with organic material or glass.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p4",
+            "prompt": "Which mineral has a hardness of 10 on the Mohs scale?",
+            "choices": [
+              "Diamond",
+              "Calcite",
+              "Talc",
+              "Quartz"
+            ],
+            "correctIndex": 0,
+            "explanation": "Diamond is the hardest mineral on the Mohs scale.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p5",
+            "prompt": "Which mineral is the softest on the Mohs scale?",
+            "choices": [
+              "Quartz",
+              "Talc",
+              "Feldspar",
+              "Diamond"
+            ],
+            "correctIndex": 1,
+            "explanation": "Talc is rated 1, the softest value on the Mohs scale.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p6",
+            "prompt": "Which common object has a hardness of about 2.5?",
+            "choices": [
+              "A diamond",
+              "A fingernail",
+              "A steel nail",
+              "A glass plate"
+            ],
+            "correctIndex": 1,
+            "explanation": "A fingernail scratches talc and gypsum but not calcite.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p7",
+            "prompt": "What is native gold?",
+            "choices": [
+              "A type of quartz",
+              "A volcanic glass",
+              "A rock made of shells",
+              "Gold found as a pure element in nature"
+            ],
+            "correctIndex": 3,
+            "explanation": "Native elements such as gold occur uncombined.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p8",
+            "prompt": "What is a mineral's crystal structure?",
+            "choices": [
+              "A group of minerals in a mine",
+              "A type of volcano",
+              "The color scheme of rocks",
+              "The repeating pattern of atoms that gives a mineral its shape"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ordered atoms create the internal structure of a crystal.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p9",
+            "prompt": "Can a mineral be made by living things?",
+            "choices": [
+              "Only humans make minerals",
+              "Yes, all minerals come from animals",
+              "Yes, plants make most minerals",
+              "No, minerals form by natural inorganic processes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Minerals are inorganic, so living things do not make them.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p10",
+            "prompt": "What does streak describe?",
+            "choices": [
+              "Its length",
+              "Its weight",
+              "Its shape",
+              "The color of a mineral's powder"
+            ],
+            "correctIndex": 3,
+            "explanation": "Streak is the color of the powder left when rubbed on a tile.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p11",
+            "prompt": "What is the streak color of hematite?",
+            "choices": [
+              "Reddish brown",
+              "Green",
+              "White",
+              "Blue"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hematite leaves a reddish-brown streak.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c1-p12",
+            "prompt": "Why can a mineral's color vary?",
+            "choices": [
+              "Color depends on its weight",
+              "Only sunlight changes it",
+              "Color is always identical",
+              "Impurities and small composition differences can change it"
+            ],
+            "correctIndex": 3,
+            "explanation": "Trace elements can change the color of the same mineral.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -97,6 +223,118 @@
             ],
             "correctIndex": 1,
             "explanation": "Powder left behind can look like a scratch. A true scratch is a groove in the surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p4",
+            "prompt": "Why is streak often more reliable than color?",
+            "choices": [
+              "Streak changes with the weather",
+              "Streak measures weight",
+              "Streak is always white",
+              "Streak is the powder color, which is usually more consistent"
+            ],
+            "correctIndex": 3,
+            "explanation": "Powder color is more consistent than surface color.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p5",
+            "prompt": "What does a mineral's chemical formula show?",
+            "choices": [
+              "A list of its owners",
+              "Which elements it contains and their ratio",
+              "A count of its layers",
+              "A map of its color"
+            ],
+            "correctIndex": 1,
+            "explanation": "A formula gives the elements and their proportions.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p6",
+            "prompt": "What is native copper?",
+            "choices": [
+              "Copper found as a pure element in nature",
+              "A type of quartz",
+              "A volcanic glass",
+              "A rock of shells"
+            ],
+            "correctIndex": 0,
+            "explanation": "Copper can occur uncombined in nature.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p7",
+            "prompt": "Why are minerals considered 'naturally occurring'?",
+            "choices": [
+              "They are created by people",
+              "They are made from plastic",
+              "They are lab-made",
+              "They form by natural geological processes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Minerals form without human involvement.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p8",
+            "prompt": "What does it mean that a mineral's atoms are ordered?",
+            "choices": [
+              "They are sorted by size",
+              "They are arranged in a repeating pattern",
+              "They are scattered without pattern",
+              "They move randomly in a liquid"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ordered atoms repeat in a regular three-dimensional pattern.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p9",
+            "prompt": "Which of these is NOT a mineral?",
+            "choices": [
+              "Coal",
+              "Calcite",
+              "Quartz",
+              "Halite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Coal is organic and does not have an ordered crystal structure.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p10",
+            "prompt": "Why is halite (rock salt) considered a mineral?",
+            "choices": [
+              "It is alive",
+              "It is a naturally occurring solid with an ordered crystal structure",
+              "It is made by cooking",
+              "It is a liquid"
+            ],
+            "correctIndex": 1,
+            "explanation": "Halite is a natural, solid, inorganic crystal.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c2-p11",
+            "prompt": "What is mica known for?",
+            "choices": [
+              "Dissolving in water",
+              "Being extremely hard",
+              "Flat, easy cleavage into thin sheets",
+              "Being magnetic"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mica splits easily into thin, flexible sheets.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -147,6 +385,118 @@
             "correctIndex": 0,
             "explanation": "Pyrite is a gold-colored mineral with a black streak, which shows why surface color can mislead.",
             "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p4",
+            "prompt": "What does a mineral's density describe?",
+            "choices": [
+              "Hardness",
+              "Color",
+              "Mass per unit volume",
+              "Brightness"
+            ],
+            "correctIndex": 2,
+            "explanation": "Density compares mass to volume.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p5",
+            "prompt": "How is hardness tested for a mineral?",
+            "choices": [
+              "By shining light on it",
+              "By weighing it only",
+              "By seeing which materials scratch it",
+              "By boiling it"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hardness is judged by which materials can scratch the mineral.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p6",
+            "prompt": "What is a crystal in mineral science?",
+            "choices": [
+              "A glass bottle",
+              "A type of cloud",
+              "A rock with no atoms",
+              "A solid with atoms in an ordered, repeating pattern"
+            ],
+            "correctIndex": 3,
+            "explanation": "Crystals have ordered internal structures.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p7",
+            "prompt": "Which property describes how a mineral breaks?",
+            "choices": [
+              "Fracture or cleavage",
+              "Luster only",
+              "Streak color only",
+              "Taste"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cleavage and fracture describe how minerals break.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p8",
+            "prompt": "What is a common mineral in beach sand?",
+            "choices": [
+              "Quartz",
+              "Diamond",
+              "Talc",
+              "Gold"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quartz is resistant to weathering, so it dominates many sands.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p9",
+            "prompt": "Why does a mineral's hardness depend on its atomic bonds?",
+            "choices": [
+              "Strong bonds resist scratching",
+              "Bonds only control color",
+              "Weak bonds make it harder",
+              "Bonds have no effect"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stronger bonds make it harder to scratch.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p10",
+            "prompt": "What is magnetite?",
+            "choices": [
+              "A plastic",
+              "An iron oxide mineral that is magnetic",
+              "A type of sand",
+              "A soft clay"
+            ],
+            "correctIndex": 1,
+            "explanation": "Magnetite is strongly magnetic and contains iron.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u1-c3-p11",
+            "prompt": "How many cleavage directions does halite typically have?",
+            "choices": [
+              "Three, at right angles",
+              "None",
+              "One",
+              "Six"
+            ],
+            "correctIndex": 0,
+            "explanation": "Halite breaks into cubes along three perpendicular directions.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]
@@ -204,6 +554,132 @@
             "explanation": "Fracture is an irregular break that does not follow flat atomic planes.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p4",
+            "prompt": "What is fracture?",
+            "choices": [
+              "Breaking along smooth, flat planes",
+              "Changing color",
+              "Breaking along irregular, uneven surfaces",
+              "Melting into liquid"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fracture produces uneven surfaces instead of flat planes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p5",
+            "prompt": "Which luster describes gold or pyrite?",
+            "choices": [
+              "Dull",
+              "Glassy",
+              "Pearly",
+              "Metallic"
+            ],
+            "correctIndex": 3,
+            "explanation": "Metallic minerals reflect light like polished metal.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p6",
+            "prompt": "Which luster describes talc?",
+            "choices": [
+              "Pearly",
+              "Glassy",
+              "Metallic",
+              "Adamantine"
+            ],
+            "correctIndex": 0,
+            "explanation": "Talc has a pearly or greasy luster.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p7",
+            "prompt": "What is specific gravity?",
+            "choices": [
+              "The ratio of a mineral's density to the density of water",
+              "Its hardness",
+              "Its weight on Earth",
+              "Its color strength"
+            ],
+            "correctIndex": 0,
+            "explanation": "Specific gravity compares a mineral with water.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p8",
+            "prompt": "Why can two minerals of similar color have different densities?",
+            "choices": [
+              "Density depends on color",
+              "They have the same atoms",
+              "They have different atoms and atomic packing",
+              "Density is always identical"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heavier atoms and tighter packing increase density.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p9",
+            "prompt": "Which unit is commonly used for the density of solids?",
+            "choices": [
+              "Degrees",
+              "Newtons",
+              "Grams per cubic centimeter",
+              "Liters"
+            ],
+            "correctIndex": 2,
+            "explanation": "Density of solids is often given in grams per cubic centimeter.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p10",
+            "prompt": "What would make a rock sink in water?",
+            "choices": [
+              "A density less than 1 g/cm³",
+              "Having a leaf inside",
+              "A density greater than water's density, about 1 g/cm³",
+              "Being lighter than air"
+            ],
+            "correctIndex": 2,
+            "explanation": "Objects denser than water sink.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p11",
+            "prompt": "What is the density of pure water?",
+            "choices": [
+              "About 10 grams per cubic centimeter",
+              "About 1 gram per cubic centimeter",
+              "About 100 grams per cubic centimeter",
+              "About 0.1 gram per cubic centimeter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pure water is about 1 g/cm³ near room temperature.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c1-p12",
+            "prompt": "Which mineral splits into cubes?",
+            "choices": [
+              "Mica",
+              "Talc",
+              "Quartz",
+              "Halite (table salt)"
+            ],
+            "correctIndex": 3,
+            "explanation": "Halite cleaves into cube shapes.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -251,6 +727,118 @@
             ],
             "correctIndex": 2,
             "explanation": "Luster is one property among several, so combining properties gives a more reliable identification.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p4",
+            "prompt": "Why do cleavage planes form?",
+            "choices": [
+              "Heat melts certain planes",
+              "Weak bonds run along certain directions in the crystal",
+              "Light cuts them",
+              "Rain erodes them"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cleavage follows planes where atomic bonds are weakest.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p5",
+            "prompt": "Which mineral shows conchoidal fracture?",
+            "choices": [
+              "Mica",
+              "Calcite",
+              "Halite",
+              "Quartz"
+            ],
+            "correctIndex": 3,
+            "explanation": "Quartz breaks with curved, shell-like surfaces.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p6",
+            "prompt": "Which property helps separate pyrite from gold?",
+            "choices": [
+              "Weight alone",
+              "Streak color",
+              "Sound",
+              "Taste"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pyrite leaves a greenish-black streak, while gold leaves a yellow streak.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p7",
+            "prompt": "Why is luster useful?",
+            "choices": [
+              "It shows hardness",
+              "It helps describe how a mineral looks in light",
+              "It shows density",
+              "It proves chemistry"
+            ],
+            "correctIndex": 1,
+            "explanation": "Luster is a visual property.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p8",
+            "prompt": "Which mineral has a glassy luster?",
+            "choices": [
+              "Galena",
+              "Pyrite",
+              "Quartz",
+              "Mica"
+            ],
+            "correctIndex": 2,
+            "explanation": "Quartz is a common example of a glassy luster.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p9",
+            "prompt": "Which mineral has a dull luster?",
+            "choices": [
+              "Quartz",
+              "Clay minerals",
+              "Gold",
+              "Diamond"
+            ],
+            "correctIndex": 1,
+            "explanation": "Clay minerals are typically dull.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p10",
+            "prompt": "Which mineral has a metallic luster and high density?",
+            "choices": [
+              "Gypsum",
+              "Talc",
+              "Galena",
+              "Mica"
+            ],
+            "correctIndex": 2,
+            "explanation": "Galena is a dense, metallic lead ore.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c2-p11",
+            "prompt": "Which cleavage gives thin, flexible sheets?",
+            "choices": [
+              "Feldspar",
+              "Halite",
+              "Mica",
+              "Calcite"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mica cleaves into thin, flexible sheets.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -301,6 +889,118 @@
             "correctIndex": 1,
             "explanation": "Mass = density × volume = 2.5 × 40 = 100 g.",
             "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p4",
+            "prompt": "Why do scientists measure a mineral's density?",
+            "choices": [
+              "To count layers",
+              "To change its color",
+              "To make it hotter",
+              "To help identify it"
+            ],
+            "correctIndex": 3,
+            "explanation": "Density is one of several properties used to identify minerals.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p5",
+            "prompt": "A block has a volume of 10 cm³ and a mass of 27 g. What is its density?",
+            "choices": [
+              "27 g/cm³",
+              "0.37 g/cm³",
+              "270 g/cm³",
+              "2.7 g/cm³"
+            ],
+            "correctIndex": 3,
+            "explanation": "Density is mass divided by volume: 27 ÷ 10 = 2.7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p6",
+            "prompt": "What is rhombohedral cleavage?",
+            "choices": [
+              "No cleavage",
+              "Cleavage into cubes",
+              "Cleavage into needles",
+              "Cleavage that breaks into rhombus-shaped pieces, as in calcite"
+            ],
+            "correctIndex": 3,
+            "explanation": "Calcite breaks into rhombohedra.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p7",
+            "prompt": "What affects a mineral's luster?",
+            "choices": [
+              "How smooth its surface is and how light reflects from it",
+              "Its weight alone",
+              "Its temperature only",
+              "Its shape only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Surface smoothness and light interaction determine luster.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p8",
+            "prompt": "What does a mineral with perfect cleavage do?",
+            "choices": [
+              "Changes color",
+              "Floats in water",
+              "Melts easily",
+              "Breaks cleanly along flat faces"
+            ],
+            "correctIndex": 3,
+            "explanation": "Perfect cleavage produces smooth, flat faces.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p9",
+            "prompt": "Which mineral has a silky luster?",
+            "choices": [
+              "Gypsum (satin spar)",
+              "Pyrite",
+              "Quartz",
+              "Galena"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fibrous gypsum can look silky.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p10",
+            "prompt": "Which factor makes a mineral denser?",
+            "choices": [
+              "Larger crystals only",
+              "Color intensity",
+              "More surface shine",
+              "Heavier atoms packed tightly"
+            ],
+            "correctIndex": 3,
+            "explanation": "Heavy atoms and tight packing increase density.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u2-c3-p11",
+            "prompt": "What does a vitreous luster look like?",
+            "choices": [
+              "Dull",
+              "Glassy",
+              "Pearly",
+              "Metallic"
+            ],
+            "correctIndex": 1,
+            "explanation": "Vitreous luster means glassy.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]
@@ -358,6 +1058,132 @@
             "explanation": "Quartz is 7 on the Mohs scale, which is hard enough to scratch glass.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p4",
+            "prompt": "Which mineral is a main component of granite along with feldspar?",
+            "choices": [
+              "Halite",
+              "Galena",
+              "Quartz",
+              "Calcite"
+            ],
+            "correctIndex": 2,
+            "explanation": "Granite is rich in quartz and feldspar.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p5",
+            "prompt": "What is feldspar?",
+            "choices": [
+              "A common group of rock-forming minerals",
+              "A liquid rock",
+              "A type of fossil",
+              "A kind of ice"
+            ],
+            "correctIndex": 0,
+            "explanation": "Feldspars are the most common minerals in Earth's crust.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p6",
+            "prompt": "How does mica look in granite?",
+            "choices": [
+              "Thin wires",
+              "Round balls",
+              "Liquid drops",
+              "Shiny, flat flakes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mica forms flat, shiny sheets within rocks.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p7",
+            "prompt": "Which mineral makes up most limestone?",
+            "choices": [
+              "Mica",
+              "Calcite",
+              "Quartz",
+              "Feldspar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Limestone is mostly calcium carbonate in the form of calcite.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p8",
+            "prompt": "What do shells and coral skeletons contain?",
+            "choices": [
+              "Calcium carbonate",
+              "Silicon dioxide",
+              "Iron oxide",
+              "Sodium chloride"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shells and skeletons are made of calcium carbonate.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p9",
+            "prompt": "Which mineral forms rock salt deposits?",
+            "choices": [
+              "Halite",
+              "Gypsum",
+              "Quartz",
+              "Talc"
+            ],
+            "correctIndex": 0,
+            "explanation": "Halite is sodium chloride and forms in evaporite deposits.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p10",
+            "prompt": "Which mineral is common in clay-rich shale?",
+            "choices": [
+              "Clay minerals",
+              "Diamond",
+              "Gold",
+              "Ruby"
+            ],
+            "correctIndex": 0,
+            "explanation": "Clay minerals form from weathered feldspar and other minerals.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p11",
+            "prompt": "Which mineral is a main ore of iron?",
+            "choices": [
+              "Calcite",
+              "Talc",
+              "Halite",
+              "Hematite (or magnetite)"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hematite and magnetite are important iron ores.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c1-p12",
+            "prompt": "Which mineral often gives many rocks a red color?",
+            "choices": [
+              "Quartz",
+              "Hematite",
+              "Halite",
+              "Calcite"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hematite is an iron oxide that colors rocks red.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -407,6 +1233,118 @@
             "explanation": "The harder mineral, quartz, scratches the softer calcite.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p4",
+            "prompt": "How does gypsum usually form?",
+            "choices": [
+              "By cooling lava",
+              "By evaporation of saline water",
+              "By burning coal",
+              "By melting granite"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gypsum forms when evaporating water leaves minerals behind.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p5",
+            "prompt": "What is quartz's chemical composition?",
+            "choices": [
+              "Silicon dioxide",
+              "Iron sulfide",
+              "Calcium carbonate",
+              "Sodium chloride"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quartz is silicon dioxide, SiO₂.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p6",
+            "prompt": "What is pyrite often called?",
+            "choices": [
+              "Coal",
+              "Fool's gold",
+              "Chalk",
+              "Silver"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pyrite's metallic gold color has earned it the nickname.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p7",
+            "prompt": "Why does quartz survive weathering so well?",
+            "choices": [
+              "It melts easily",
+              "It dissolves in water",
+              "It is hard and chemically stable",
+              "It is soft"
+            ],
+            "correctIndex": 2,
+            "explanation": "Quartz resists both scratching and chemical breakdown.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p8",
+            "prompt": "What are the main minerals in basalt?",
+            "choices": [
+              "Plagioclase feldspar and pyroxene",
+              "Talc and gypsum",
+              "Halite and calcite",
+              "Galena and pyrite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Basalt is rich in plagioclase and pyroxene.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p9",
+            "prompt": "Which mineral is common in many volcanic rocks?",
+            "choices": [
+              "Talc",
+              "Olivine",
+              "Gypsum",
+              "Halite"
+            ],
+            "correctIndex": 1,
+            "explanation": "Olivine is common in basaltic and mantle rocks.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p10",
+            "prompt": "What is a rock-forming mineral?",
+            "choices": [
+              "A mineral that makes up a large part of a rock",
+              "A synthetic mineral",
+              "A mineral found only in mines",
+              "A mineral used only in jewelry"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rock-forming minerals are abundant in rocks.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c2-p11",
+            "prompt": "What does the mineral content of granite suggest?",
+            "choices": [
+              "It cooled slowly from magma underground",
+              "It formed from ocean salt",
+              "It is metamorphic",
+              "It is a fossil"
+            ],
+            "correctIndex": 0,
+            "explanation": "Large crystals in granite point to slow cooling.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -454,6 +1392,118 @@
             ],
             "correctIndex": 2,
             "explanation": "100% − 40% − 30% − 10% = 20%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p4",
+            "prompt": "Why does granite have visible crystals?",
+            "choices": [
+              "It was buried in ice",
+              "It cooled quickly in air",
+              "It contains no minerals",
+              "It cooled slowly underground, letting crystals grow"
+            ],
+            "correctIndex": 3,
+            "explanation": "Slow cooling allows large crystals to form.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p5",
+            "prompt": "Which mineral fizzes when exposed to acid in limestone?",
+            "choices": [
+              "Mica",
+              "Feldspar",
+              "Calcite",
+              "Quartz"
+            ],
+            "correctIndex": 2,
+            "explanation": "Calcite reacts with acid, releasing carbon dioxide.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p6",
+            "prompt": "What is gypsum used for?",
+            "choices": [
+              "Making plaster and wallboard",
+              "Making paper only",
+              "Making glass",
+              "Making steel"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gypsum is used in plaster and drywall.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p7",
+            "prompt": "What is the main mineral in sandstone?",
+            "choices": [
+              "Quartz",
+              "Halite",
+              "Galena",
+              "Calcite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sandstone is mostly cemented quartz grains.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p8",
+            "prompt": "Which rock formed from fast-cooled lava contains no crystals?",
+            "choices": [
+              "Granite",
+              "Obsidian",
+              "Marble",
+              "Limestone"
+            ],
+            "correctIndex": 1,
+            "explanation": "Obsidian is volcanic glass that cooled too fast for crystals to grow.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p9",
+            "prompt": "Which mineral produces the shiny flakes often seen in schist?",
+            "choices": [
+              "Quartz",
+              "Calcite",
+              "Mica",
+              "Halite"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mica flakes give schist its sparkle.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p10",
+            "prompt": "Which mineral is common in coal-bearing rocks?",
+            "choices": [
+              "Pyrite",
+              "Gypsum",
+              "Halite",
+              "Calcite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pyrite often forms in sedimentary rocks with coal.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u3-c3-p11",
+            "prompt": "Why are minerals in rocks useful to geologists?",
+            "choices": [
+              "They measure ocean depth",
+              "They reveal how and where the rock formed",
+              "They tell the age of the Moon",
+              "They show tomorrow's weather"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mineral assemblages record temperature and pressure conditions.",
             "difficulty": 1,
             "source": "HeatLab"
           }
@@ -512,6 +1562,132 @@
             "explanation": "Hard stone resists scratching and wear from repeated use.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p4",
+            "prompt": "Which mineral is used in cutting tools?",
+            "choices": [
+              "Diamond",
+              "Calcite",
+              "Gypsum",
+              "Talc"
+            ],
+            "correctIndex": 0,
+            "explanation": "Diamond's hardness makes it useful for cutting and grinding.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p5",
+            "prompt": "Which mineral is used in pencil lead?",
+            "choices": [
+              "Graphite",
+              "Galena",
+              "Gypsum",
+              "Quartz"
+            ],
+            "correctIndex": 0,
+            "explanation": "Graphite is a form of carbon used in pencil lead.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p6",
+            "prompt": "Which ore is mined for aluminum?",
+            "choices": [
+              "Halite",
+              "Calcite",
+              "Gypsum",
+              "Bauxite"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bauxite is the main ore of aluminum.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p7",
+            "prompt": "Which mineral is a main ingredient of glass?",
+            "choices": [
+              "Gypsum",
+              "Galena",
+              "Quartz (silica) sand",
+              "Mica"
+            ],
+            "correctIndex": 2,
+            "explanation": "Silica sand is the main raw material for glass.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p8",
+            "prompt": "Why is talc used in powders?",
+            "choices": [
+              "It is soft and slippery",
+              "It is very hard",
+              "It is magnetic",
+              "It is radioactive"
+            ],
+            "correctIndex": 0,
+            "explanation": "Talc's softness and slipperiness make it useful in powders.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p9",
+            "prompt": "What is copper mostly used for?",
+            "choices": [
+              "Pencil lead",
+              "Making glass",
+              "Plaster",
+              "Electrical wiring"
+            ],
+            "correctIndex": 3,
+            "explanation": "Copper conducts electricity well, so it is used in wiring.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p10",
+            "prompt": "What is reclamation after mining?",
+            "choices": [
+              "Drilling for oil",
+              "Mining more land",
+              "Restoring land after mining is finished",
+              "Making mines bigger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reclamation returns mined land to a usable condition.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p11",
+            "prompt": "What is a gemstone?",
+            "choices": [
+              "A type of fossil",
+              "A metal only",
+              "A mineral valued for beauty and durability",
+              "A volcanic gas"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gemstones are minerals valued for beauty and durability.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c1-p12",
+            "prompt": "Which mineral is the main component of table salt?",
+            "choices": [
+              "Calcite",
+              "Mica",
+              "Halite",
+              "Gypsum"
+            ],
+            "correctIndex": 2,
+            "explanation": "Table salt is sodium chloride, the mineral halite.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -559,6 +1735,118 @@
             ],
             "correctIndex": 0,
             "explanation": "20% of 500 = 0.20 × 500 = 100 tons.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p4",
+            "prompt": "What is an ore?",
+            "choices": [
+              "A fossil shell",
+              "A pure gold nugget",
+              "A rock containing a valuable mineral in enough quantity to mine",
+              "A type of soil"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ores contain enough of a valuable mineral to be worth mining.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p5",
+            "prompt": "Why are minerals recycled?",
+            "choices": [
+              "To raise sea levels",
+              "To reduce the need for new mining",
+              "To change their color",
+              "To make rocks lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Recycling metals reduces the need to mine new ore.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p6",
+            "prompt": "Which minerals are used in batteries and electronics?",
+            "choices": [
+              "Gypsum",
+              "Lithium-bearing minerals",
+              "Halite",
+              "Talc"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lithium minerals are key ingredients in many batteries.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p7",
+            "prompt": "What is an abrasive?",
+            "choices": [
+              "A liquid mineral",
+              "A fossil",
+              "A type of rock that floats",
+              "A material used to grind or polish"
+            ],
+            "correctIndex": 3,
+            "explanation": "Abrasives wear away material to shape or smooth it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p8",
+            "prompt": "Why is garnet used as sandpaper?",
+            "choices": [
+              "It is hard and breaks into sharp grains",
+              "It is liquid",
+              "It is magnetic",
+              "It is soft and sticky"
+            ],
+            "correctIndex": 0,
+            "explanation": "Garnet's hardness and sharp fragments make it a useful abrasive.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p9",
+            "prompt": "What do geologists use to identify unknown minerals in the field?",
+            "choices": [
+              "A stopwatch",
+              "A ruler only",
+              "A hardness kit and streak plate",
+              "A magnet only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hardness and streak tests help narrow down identification.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p10",
+            "prompt": "What is a good first step to identify a mineral?",
+            "choices": [
+              "Observe its color, luster and shape",
+              "Freeze it",
+              "Taste it",
+              "Burn it"
+            ],
+            "correctIndex": 0,
+            "explanation": "Careful observation is the first step in identification.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c2-p11",
+            "prompt": "Why are some minerals used in medicine?",
+            "choices": [
+              "They cure infections alone",
+              "They change blood color",
+              "Some supply needed elements, such as calcium",
+              "They make bodies stronger instantly"
+            ],
+            "correctIndex": 2,
+            "explanation": "Calcium carbonate is used in some supplements.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -609,6 +1897,118 @@
             "correctIndex": 3,
             "explanation": "It is harder than the coin (3) but softer than the nail (5.5), so it is between 3 and 5.5.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p4",
+            "prompt": "What does a mineral's economic value depend on?",
+            "choices": [
+              "Its weight only",
+              "Its name",
+              "Rarity, usefulness and demand",
+              "Its color only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Value depends on how rare and useful a mineral is.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p5",
+            "prompt": "Why must water be protected when mining?",
+            "choices": [
+              "Mines add water to air",
+              "Mining can contaminate water supplies",
+              "Mines need water to run",
+              "Water makes mines hotter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mining waste can pollute groundwater and rivers.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p6",
+            "prompt": "What do clay minerals contribute to ceramics?",
+            "choices": [
+              "Quartz that melts them",
+              "Color through halite",
+              "Diamonds to cook them",
+              "They shape easily and harden with heat"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clays become hard and durable when fired.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p7",
+            "prompt": "What are rare earth elements used for?",
+            "choices": [
+              "Making bread",
+              "Filling holes",
+              "Growing plants",
+              "Magnets and electronics"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rare earth elements are used in magnets and electronic devices.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p8",
+            "prompt": "Which mineral is used as an abrasive in toothpaste?",
+            "choices": [
+              "Silica",
+              "Galena",
+              "Gypsum",
+              "Halite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Silica is used as a gentle abrasive in toothpaste.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p9",
+            "prompt": "Why use hardness data in engineering?",
+            "choices": [
+              "To find lakes",
+              "To pick flavors",
+              "To choose materials that resist wear",
+              "To choose colors"
+            ],
+            "correctIndex": 2,
+            "explanation": "Harder materials resist scratching and wear.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p10",
+            "prompt": "What is a mineral resource?",
+            "choices": [
+              "A naturally occurring material that people can use",
+              "A type of cloud",
+              "A kind of soil only",
+              "A hot spring"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mineral resources are useful natural materials.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u4-c3-p11",
+            "prompt": "How does a mineral identification chart help?",
+            "choices": [
+              "It measures wind",
+              "It compares tests like streak and hardness with known minerals",
+              "It predicts rainfall",
+              "It shows ocean depth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Identification charts match test results with known minerals.",
+            "difficulty": 1,
             "source": "HeatLab"
           }
         ]

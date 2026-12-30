@@ -50,6 +50,132 @@
             "explanation": "The mantle is the thick layer between the crust and the core.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p4",
+            "prompt": "What is Earth's outermost solid layer?",
+            "choices": [
+              "Outer core",
+              "Crust",
+              "Inner core",
+              "Mantle"
+            ],
+            "correctIndex": 1,
+            "explanation": "The crust is the thin, rocky layer on which we live.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p5",
+            "prompt": "What is the outer core made of?",
+            "choices": [
+              "Solid iron and nickel",
+              "Liquid water",
+              "Liquid iron and nickel",
+              "Solid granite"
+            ],
+            "correctIndex": 2,
+            "explanation": "The outer core is liquid metal, mostly iron and nickel.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p6",
+            "prompt": "What is the inner core made of?",
+            "choices": [
+              "Crust rock",
+              "Liquid iron and nickel",
+              "Hot water vapor",
+              "Solid iron and nickel"
+            ],
+            "correctIndex": 3,
+            "explanation": "The inner core is solid iron and nickel.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p7",
+            "prompt": "Why is the inner core solid even though it is very hot?",
+            "choices": [
+              "It is covered by crust",
+              "Pressure there is extremely high",
+              "It contains only water",
+              "It is cooler than the outer core"
+            ],
+            "correctIndex": 1,
+            "explanation": "Very high pressure keeps the iron and nickel solid.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p8",
+            "prompt": "Which layer is Earth's thickest?",
+            "choices": [
+              "Outer core",
+              "Crust",
+              "Inner core",
+              "Mantle"
+            ],
+            "correctIndex": 3,
+            "explanation": "The mantle lies between the crust and the core and is the thickest layer.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p9",
+            "prompt": "Which layer is the densest?",
+            "choices": [
+              "Crust",
+              "Core",
+              "Mantle",
+              "Atmosphere"
+            ],
+            "correctIndex": 1,
+            "explanation": "The core is made of heavy metals, so it has the highest density.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p10",
+            "prompt": "Which process carries heat upward through the mantle?",
+            "choices": [
+              "Convection",
+              "Condensation",
+              "Evaporation",
+              "Photosynthesis"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hot mantle rock rises, cools and sinks, creating slow circulation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p11",
+            "prompt": "What is the lithosphere?",
+            "choices": [
+              "The gas layer around Earth",
+              "The layer of ocean water",
+              "The liquid outer core",
+              "The rigid outer layer of crust and upper mantle"
+            ],
+            "correctIndex": 3,
+            "explanation": "The lithosphere is the rigid shell that breaks into tectonic plates.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c1-p12",
+            "prompt": "Tectonic plates float on which layer?",
+            "choices": [
+              "The softer, hotter mantle",
+              "The inner core",
+              "The ocean floor water",
+              "The atmosphere"
+            ],
+            "correctIndex": 0,
+            "explanation": "Plates ride on the softer part of the mantle below them.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -97,6 +223,118 @@
             ],
             "correctIndex": 1,
             "explanation": "Heat from Earth’s interior causes slow convection in the mantle, which moves the plates.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p4",
+            "prompt": "What is the main source of Earth's internal heat?",
+            "choices": [
+              "Radioactive decay and leftover heat from formation",
+              "Sunlight reaching the core",
+              "Burning fossil fuels",
+              "Lightning strikes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Radioactive decay and heat left from Earth's formation keep the interior hot.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p5",
+            "prompt": "Where does magma usually form?",
+            "choices": [
+              "In sand heated by sunlight",
+              "In frozen ocean water",
+              "In hot air above the atmosphere",
+              "In the mantle and lower crust, where rock partly melts"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rock melts partly in the hot mantle and lower crust to form magma.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p6",
+            "prompt": "What is lava?",
+            "choices": [
+              "Sand dune",
+              "Magma still underground",
+              "Ice sheet",
+              "Magma that has reached the surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "Once magma erupts onto the surface, it is called lava.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p7",
+            "prompt": "Which layer creates Earth's magnetic field?",
+            "choices": [
+              "Atmosphere",
+              "Inner core",
+              "Crust",
+              "Outer core"
+            ],
+            "correctIndex": 3,
+            "explanation": "Movement of liquid iron in the outer core generates the magnetic field.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p8",
+            "prompt": "Which seismic wave cannot pass through liquid?",
+            "choices": [
+              "S-wave",
+              "P-wave",
+              "Sound wave",
+              "Light wave"
+            ],
+            "correctIndex": 0,
+            "explanation": "S-waves stop at the liquid outer core, which is how scientists found it is liquid.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p9",
+            "prompt": "What is the boundary between the crust and mantle called?",
+            "choices": [
+              "Richter line",
+              "Mohs scale",
+              "Moho",
+              "Ring of Fire"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Moho is where seismic wave speeds change sharply.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p10",
+            "prompt": "What kind of rock makes up most continental crust?",
+            "choices": [
+              "Pure ice",
+              "Liquid iron",
+              "Rocks rich in silica, such as granite",
+              "Sulfur gas"
+            ],
+            "correctIndex": 2,
+            "explanation": "Continental crust is mostly lighter silica-rich rock like granite.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c2-p11",
+            "prompt": "Which layer is hotter, the inner core or the outer core?",
+            "choices": [
+              "The crust",
+              "Outer core",
+              "Both are equally cool",
+              "Inner core"
+            ],
+            "correctIndex": 3,
+            "explanation": "The inner core is hotter than the outer core, even though it is solid.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -147,6 +385,118 @@
             "correctIndex": 0,
             "explanation": "Oceanic crust is thinner and denser than continental crust.",
             "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p4",
+            "prompt": "Earth's magnetic field protects us from what?",
+            "choices": [
+              "Ocean tides",
+              "Charged particles from the Sun",
+              "Earthquakes",
+              "Rain"
+            ],
+            "correctIndex": 1,
+            "explanation": "The magnetic field deflects many charged particles from the solar wind.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p5",
+            "prompt": "What evidence suggests Earth's core is mostly metal?",
+            "choices": [
+              "Its bright color seen from space",
+              "Lava flows on the surface",
+              "Ocean salinity",
+              "Earth's high average density and magnetic field"
+            ],
+            "correctIndex": 3,
+            "explanation": "Earth's average density is higher than surface rocks, and the magnetic field requires a conducting metal.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p6",
+            "prompt": "What is the upper mantle?",
+            "choices": [
+              "Liquid water",
+              "Solid, hot rock that flows very slowly over long times",
+              "Loose sand",
+              "Metal gas"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mantle rock is solid but can flow over millions of years.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p7",
+            "prompt": "Why does the mantle move slowly?",
+            "choices": [
+              "It is made of loose gravel",
+              "Heat makes the rock soft enough to flow over long times",
+              "It is filled with liquid water",
+              "It rotates faster than the crust"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mantle rock flows like very thick putty over millions of years.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p8",
+            "prompt": "Which description fits the crust?",
+            "choices": [
+              "Liquid metal",
+              "Made of gas",
+              "Thick and hot",
+              "Thin, cool and rocky"
+            ],
+            "correctIndex": 3,
+            "explanation": "The crust is the thin, cool, rocky outer layer.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p9",
+            "prompt": "How do scientists learn about Earth's deep interior?",
+            "choices": [
+              "By studying seismic waves from earthquakes",
+              "By measuring rainfall",
+              "By digging to the center",
+              "By counting volcanoes on the Moon"
+            ],
+            "correctIndex": 0,
+            "explanation": "Seismic waves travel through layers at different speeds, revealing their structure.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p10",
+            "prompt": "Which layer lies between the crust and the outer core?",
+            "choices": [
+              "Hydrosphere",
+              "Mantle",
+              "Atmosphere",
+              "Inner core"
+            ],
+            "correctIndex": 1,
+            "explanation": "The mantle lies between the crust and the outer core.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u1-c3-p11",
+            "prompt": "What is the boundary between the mantle and the outer core called?",
+            "choices": [
+              "Ring of Fire",
+              "Core-mantle boundary",
+              "Mohs line",
+              "Moho"
+            ],
+            "correctIndex": 1,
+            "explanation": "The core-mantle boundary separates the rocky mantle from the metallic core.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]
@@ -204,6 +554,132 @@
             "explanation": "Rift valleys and ridges form where plates pull apart.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p4",
+            "prompt": "Which boundary type forms new oceanic crust at mid-ocean ridges?",
+            "choices": [
+              "Dormant",
+              "Transform",
+              "Divergent",
+              "Convergent"
+            ],
+            "correctIndex": 2,
+            "explanation": "Plates pull apart at ridges, letting magma rise to form new crust.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p5",
+            "prompt": "At a subduction zone, which plate usually sinks?",
+            "choices": [
+              "Neither plate moves",
+              "The plate with more mountains",
+              "The continental plate",
+              "The denser oceanic plate"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dense oceanic crust is heavier, so it bends down into the mantle.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p6",
+            "prompt": "What forms where two continental plates collide?",
+            "choices": [
+              "Mountain ranges such as the Himalayas",
+              "Sand dunes",
+              "Deep ocean trenches only",
+              "Mid-ocean ridges"
+            ],
+            "correctIndex": 0,
+            "explanation": "Collision pushes and folds rock upward into mountains.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p7",
+            "prompt": "The San Andreas Fault is which type of boundary?",
+            "choices": [
+              "Hot spot",
+              "Convergent",
+              "Transform",
+              "Divergent"
+            ],
+            "correctIndex": 2,
+            "explanation": "Plates slide horizontally past each other along the San Andreas.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p8",
+            "prompt": "What forms at a continental divergent boundary?",
+            "choices": [
+              "Subduction trenches",
+              "Volcanic island arcs",
+              "Glaciers",
+              "Rift valleys"
+            ],
+            "correctIndex": 3,
+            "explanation": "Crust stretches and drops, forming rift valleys such as the East African Rift.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p9",
+            "prompt": "Where do deep ocean trenches usually form?",
+            "choices": [
+              "At mid-ocean ridges",
+              "Along transform faults only",
+              "Where one plate sinks beneath another",
+              "In the middle of continents"
+            ],
+            "correctIndex": 2,
+            "explanation": "Trenches mark where oceanic lithosphere bends down into the mantle.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p10",
+            "prompt": "Where is the youngest seafloor found?",
+            "choices": [
+              "In the middle of continents",
+              "At deep ocean trenches",
+              "At the edges of continents far from ridges",
+              "At mid-ocean ridges"
+            ],
+            "correctIndex": 3,
+            "explanation": "New crust forms at ridges and gets older as it moves away.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p11",
+            "prompt": "Why do earthquakes occur often at transform boundaries?",
+            "choices": [
+              "Plates move apart into space",
+              "Plates melt into magma",
+              "Plates lock by friction, then slip suddenly",
+              "Plates stop moving completely"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stress builds until it is released in an earthquake.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c1-p12",
+            "prompt": "The Mariana Trench forms at what kind of boundary?",
+            "choices": [
+              "Divergent",
+              "Transform",
+              "Convergent",
+              "Hot spot"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Pacific plate sinks beneath the Mariana plate, forming the trench.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -253,6 +729,118 @@
             "explanation": "Collisions between continental plates crumple and lift the crust into mountains.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p4",
+            "prompt": "Why do hot spots stay in one place while plates move?",
+            "choices": [
+              "Plume material rises from a fixed deep source",
+              "Plates stop moving over them",
+              "They sit on the Moon's gravity",
+              "Friction holds them in place"
+            ],
+            "correctIndex": 0,
+            "explanation": "Deep mantle plumes are thought to be relatively fixed, so a moving plate carries volcanoes away from them.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p5",
+            "prompt": "How did most of the Hawaiian Islands form?",
+            "choices": [
+              "By sliding transform faults",
+              "Over a hot spot as the Pacific plate moved",
+              "By continents colliding",
+              "By erosion of one mountain"
+            ],
+            "correctIndex": 1,
+            "explanation": "A stationary hot spot built volcanoes as the plate moved over it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p6",
+            "prompt": "The Andes mountains formed at what kind of boundary?",
+            "choices": [
+              "Convergent",
+              "Rift",
+              "Transform",
+              "Divergent"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Nazca plate subducts beneath South America, lifting the Andes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p7",
+            "prompt": "What happens when two oceanic plates converge?",
+            "choices": [
+              "Both plates melt instantly",
+              "One plate subducts and an island arc may form",
+              "They spread apart to form new ocean",
+              "They slide quietly without earthquakes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Subduction can build volcanic island arcs.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p8",
+            "prompt": "Who proposed the idea of continental drift?",
+            "choices": [
+              "Charles Darwin",
+              "Marie Curie",
+              "Isaac Newton",
+              "Alfred Wegener"
+            ],
+            "correctIndex": 3,
+            "explanation": "Wegener argued that the continents were once joined and have since drifted apart.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p9",
+            "prompt": "What evidence supports continental drift?",
+            "choices": [
+              "Ocean tides at the poles",
+              "Glacier sizes",
+              "Lightning strikes on mountains",
+              "Matching fossils and rock layers on continents across oceans"
+            ],
+            "correctIndex": 3,
+            "explanation": "Similar fossils on distant continents suggest they were once connected.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p10",
+            "prompt": "The East African Rift is an example of what?",
+            "choices": [
+              "A divergent boundary forming on land",
+              "A transform fault in the sea",
+              "A hot spot in Antarctica",
+              "A convergent boundary under the ocean"
+            ],
+            "correctIndex": 0,
+            "explanation": "Africa is slowly splitting apart along this rift.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c2-p11",
+            "prompt": "Where do most of Earth's active volcanoes occur?",
+            "choices": [
+              "Along plate boundaries, such as the Ring of Fire",
+              "Only in polar regions",
+              "Only in deserts",
+              "Only in the middle of continents"
+            ],
+            "correctIndex": 0,
+            "explanation": "Most volcanoes form where plates meet or over hot spots.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -301,6 +889,118 @@
             "correctIndex": 1,
             "explanation": "Stress builds while the plates are stuck and releases suddenly as an earthquake when they slip.",
             "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p4",
+            "prompt": "What is a fault?",
+            "choices": [
+              "A type of volcano",
+              "A layer of the atmosphere",
+              "A mountain of ice",
+              "A crack in rock where blocks move past each other"
+            ],
+            "correctIndex": 3,
+            "explanation": "Faults are fractures where rock moves, causing earthquakes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p5",
+            "prompt": "About how fast do tectonic plates move?",
+            "choices": [
+              "Not at all",
+              "Several meters per second",
+              "A few centimeters per year, about as fast as fingernails grow",
+              "Hundreds of kilometers per hour"
+            ],
+            "correctIndex": 2,
+            "explanation": "Plate movement is very slow but adds up over millions of years.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p6",
+            "prompt": "What drives plate movement?",
+            "choices": [
+              "Rotation of the atmosphere alone",
+              "Mantle convection and the sinking of dense plates",
+              "Wind blowing on the continents",
+              "Tides from the Moon only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heat in the mantle drives circulation, and sinking plates pull others along.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p7",
+            "prompt": "What is the Ring of Fire?",
+            "choices": [
+              "A band of glaciers in Antarctica",
+              "A zone of volcanoes and earthquakes around the Pacific Ocean",
+              "A ring of coral reefs in the Atlantic",
+              "A circle of mountains on the Moon"
+            ],
+            "correctIndex": 1,
+            "explanation": "Most of the world's active volcanoes and earthquakes lie around the Pacific.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p8",
+            "prompt": "What forms at a transform boundary?",
+            "choices": [
+              "Faults and earthquakes, usually without large volcanoes",
+              "New oceanic crust",
+              "Deep ocean trenches",
+              "Large volcanic mountains"
+            ],
+            "correctIndex": 0,
+            "explanation": "Transform boundaries slide sideways, so they typically lack volcanoes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p9",
+            "prompt": "How do scientists measure small, steady plate motion?",
+            "choices": [
+              "By measuring ocean temperature",
+              "By counting tree rings",
+              "By finding underground lakes",
+              "With GPS readings taken over time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Repeated GPS measurements reveal plate motion of a few centimeters per year.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p10",
+            "prompt": "Which feature forms where plates pull apart under the ocean?",
+            "choices": [
+              "Mid-ocean ridge",
+              "Glacier",
+              "Subduction trench",
+              "Mountain range"
+            ],
+            "correctIndex": 0,
+            "explanation": "New crust rises at mid-ocean ridges as plates separate.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u2-c3-p11",
+            "prompt": "How is a continental plate different from an oceanic plate?",
+            "choices": [
+              "Continental crust is thinner and denser",
+              "Continental crust is only water ice",
+              "Continental crust is liquid metal",
+              "Continental crust is thicker and less dense"
+            ],
+            "correctIndex": 3,
+            "explanation": "Continental crust is lighter and thicker than oceanic crust.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]
@@ -358,6 +1058,132 @@
             "explanation": "A seismometer detects and records the ground motion from seismic waves.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p4",
+            "prompt": "What is an earthquake's focus?",
+            "choices": [
+              "The point on the surface directly above",
+              "The top edge of a fault in the ocean",
+              "The center of Earth",
+              "The point underground where rock first breaks"
+            ],
+            "correctIndex": 3,
+            "explanation": "The focus, or hypocenter, is the origin of the quake underground.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p5",
+            "prompt": "What is the epicenter?",
+            "choices": [
+              "The center of Earth's core",
+              "The deepest point in the ocean",
+              "The place where magma first erupts",
+              "The point on the surface directly above the focus"
+            ],
+            "correctIndex": 3,
+            "explanation": "The epicenter lies on the surface above the focus.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p6",
+            "prompt": "Which seismic wave arrives first at a seismograph?",
+            "choices": [
+              "Surface wave",
+              "P-wave",
+              "S-wave",
+              "Tidal wave"
+            ],
+            "correctIndex": 1,
+            "explanation": "P-waves are the fastest seismic waves, so they arrive first.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p7",
+            "prompt": "Why can P-waves pass through liquids while S-waves cannot?",
+            "choices": [
+              "P-waves are slower",
+              "Liquids are colder",
+              "S-waves are louder",
+              "S-waves are shear waves that need solid material"
+            ],
+            "correctIndex": 3,
+            "explanation": "S-waves move material sideways, which liquids cannot support.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p8",
+            "prompt": "What does a seismograph record?",
+            "choices": [
+              "Rainfall",
+              "Wind speed",
+              "Ground movement from seismic waves",
+              "Air temperature"
+            ],
+            "correctIndex": 2,
+            "explanation": "A seismograph detects vibrations in the ground.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p9",
+            "prompt": "Which scale describes earthquake size by energy released?",
+            "choices": [
+              "Mohs scale",
+              "Richter (or moment magnitude) scale",
+              "Beaufort scale",
+              "pH scale"
+            ],
+            "correctIndex": 1,
+            "explanation": "The magnitude scale compares how much energy an earthquake releases.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p10",
+            "prompt": "Why do volcanoes erupt?",
+            "choices": [
+              "Sunlight melts the crust directly",
+              "Magma rises when it is less dense than surrounding rock and gas pressure builds",
+              "Rain dissolves rock upward",
+              "Wind pushes lava up"
+            ],
+            "correctIndex": 1,
+            "explanation": "Magma that is less dense than the surrounding rock rises, and gases build pressure.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p11",
+            "prompt": "Which volcano type has steep sides and thick, sticky lava?",
+            "choices": [
+              "Stratovolcano",
+              "Mud pit",
+              "Lava plain",
+              "Shield volcano"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stratovolcanoes are built from layers of lava and ash.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c1-p12",
+            "prompt": "Shield volcanoes are usually built from what?",
+            "choices": [
+              "Ice and snow only",
+              "Runny lava that flows far",
+              "Sand dunes",
+              "Thick, sticky ash only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Low-silica lava flows easily and spreads into broad mounds.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -407,6 +1233,118 @@
             "explanation": "Subduction zones release water and melt rock, which often forms chains of volcanoes.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p4",
+            "prompt": "Which volcanoes usually produce the most explosive eruptions?",
+            "choices": [
+              "Those in dry deserts only",
+              "Those that sit on sand",
+              "Those with thick, gas-rich magma",
+              "Those with runny basalt lava"
+            ],
+            "correctIndex": 2,
+            "explanation": "Thick magma traps gas, which can burst out violently.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p5",
+            "prompt": "What is a caldera?",
+            "choices": [
+              "A large crater formed when a volcano collapses after a big eruption",
+              "A type of seismic wave",
+              "A layer of atmospheric gas",
+              "A small hill of ash"
+            ],
+            "correctIndex": 0,
+            "explanation": "Calderas form when the magma chamber empties and the ground collapses.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p6",
+            "prompt": "What usually causes a tsunami?",
+            "choices": [
+              "Changes in the Moon's phases",
+              "Melting sea ice",
+              "Large undersea earthquakes or landslides that displace water",
+              "Strong winds on the coast"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sudden movement of the seafloor pushes a large volume of water.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p7",
+            "prompt": "Each whole-number step on the Richter scale represents about how much more ground motion?",
+            "choices": [
+              "About 2 times more",
+              "Exactly the same",
+              "About 100 times more",
+              "About 10 times more"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each step represents a tenfold increase in measured amplitude.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p8",
+            "prompt": "What is the recommended action during an earthquake indoors?",
+            "choices": [
+              "Drop, cover and hold on",
+              "Run outside immediately",
+              "Hide in an elevator",
+              "Stand under a window"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dropping and covering protects you from falling objects.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p9",
+            "prompt": "What is the main cause of most earthquakes?",
+            "choices": [
+              "Ocean currents",
+              "Wind erosion",
+              "Sudden release of stored energy in rock",
+              "Lightning strikes"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rocks slip along faults when stress exceeds their strength.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p10",
+            "prompt": "Hawaii's volcanoes are which type?",
+            "choices": [
+              "Calderas only",
+              "Shield volcanoes",
+              "Stratovolcanoes",
+              "Cinder cones only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hot-spot volcanoes in Hawaii are mostly broad shield volcanoes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c2-p11",
+            "prompt": "Which plate boundary produces the most explosive volcanoes?",
+            "choices": [
+              "Divergent",
+              "Hot spot",
+              "Convergent",
+              "Transform"
+            ],
+            "correctIndex": 2,
+            "explanation": "Subduction zones create gas-rich magma that erupts explosively.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -454,6 +1392,118 @@
             ],
             "correctIndex": 2,
             "explanation": "Speed = distance ÷ time = 60 km ÷ 10 s = 6 km/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p4",
+            "prompt": "What is volcanic ash made of?",
+            "choices": [
+              "Tiny fragments of rock and glass",
+              "Helium gas",
+              "Pure water vapor",
+              "Sugar crystals"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ash forms when gas bursts magma into small pieces.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p5",
+            "prompt": "Why are earthquakes more common near plate boundaries?",
+            "choices": [
+              "Boundaries are warmer than the rest",
+              "Boundaries have no rock",
+              "Plates push, pull and slide, storing stress in rock",
+              "Earthquakes happen only in deserts"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stress builds where plates interact, then releases as quakes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p6",
+            "prompt": "What is an aftershock?",
+            "choices": [
+              "The last eruption of a volcano",
+              "A shake that comes before a big quake",
+              "A smaller earthquake that follows a larger one in the same area",
+              "A wave in the atmosphere"
+            ],
+            "correctIndex": 2,
+            "explanation": "Aftershocks occur as the rock adjusts after a main shock.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p7",
+            "prompt": "Pumice is a volcanic rock that is what?",
+            "choices": [
+              "Sea salt crystal",
+              "Dense iron ore",
+              "Full of gas bubbles, so it can float",
+              "Ice that forms in caves"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gas bubbles trapped in cooling lava make pumice light.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p8",
+            "prompt": "Why are volcanic ash clouds a hazard to airplanes?",
+            "choices": [
+              "Lava boils the air into rain",
+              "Sunlight reflects off the ash",
+              "Ash makes planes faster",
+              "Ash can damage jet engines"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ash particles can melt inside hot engines and damage them.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p9",
+            "prompt": "How do scientists monitor volcanoes before eruptions?",
+            "choices": [
+              "By measuring rainfall only",
+              "By checking the Moon's phase",
+              "By tracking ground swelling, gas and small earthquakes",
+              "By counting birds"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rising magma causes ground deformation and small quakes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p10",
+            "prompt": "What is a hot-spot volcano's main source of magma?",
+            "choices": [
+              "A plume of hot mantle rock rising from deep below",
+              "Frozen lava",
+              "Glacier melt",
+              "Melted ocean crust"
+            ],
+            "correctIndex": 0,
+            "explanation": "Plumes from deep in the mantle supply magma to hot-spot volcanoes.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u3-c3-p11",
+            "prompt": "Which rocks slip past each other along a fault during an earthquake?",
+            "choices": [
+              "Only surface water",
+              "Only the air above",
+              "Rocks on opposite sides of the fault",
+              "Only the core"
+            ],
+            "correctIndex": 2,
+            "explanation": "Movement happens between blocks of rock on either side of a fault.",
             "difficulty": 1,
             "source": "HeatLab"
           }
@@ -512,6 +1562,132 @@
             "explanation": "Slow cooling gives crystals time to grow larger.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p4",
+            "prompt": "What are the three main rock types?",
+            "choices": [
+              "Granite, marble and sand",
+              "Igneous, sedimentary and metamorphic",
+              "Liquid, solid and gas",
+              "Quartz, calcite and mica"
+            ],
+            "correctIndex": 1,
+            "explanation": "These are the three groups classified by how they form.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p5",
+            "prompt": "Which rock type forms from cooling magma or lava?",
+            "choices": [
+              "Igneous",
+              "Fossil",
+              "Sedimentary",
+              "Metamorphic"
+            ],
+            "correctIndex": 0,
+            "explanation": "Igneous rocks cool and crystallize from molten rock.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p6",
+            "prompt": "Which rock type most often contains fossils?",
+            "choices": [
+              "Sedimentary",
+              "Granite",
+              "Metamorphic",
+              "Igneous"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fossils are preserved in layers of sediment as they harden.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p7",
+            "prompt": "Marble forms from which original rock?",
+            "choices": [
+              "Basalt",
+              "Loose sand",
+              "Limestone",
+              "Melted ice"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heat and pressure change limestone into marble.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p8",
+            "prompt": "What is weathering?",
+            "choices": [
+              "Hardening sand into glass",
+              "Melting rock into magma deep underground",
+              "Forming crystals from seawater only",
+              "Breaking rock into smaller pieces at Earth's surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "Weathering breaks rock apart by physical or chemical processes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p9",
+            "prompt": "What is erosion?",
+            "choices": [
+              "Heating rock until it melts",
+              "Movement of weathered material by water, wind or ice",
+              "Building new mountains",
+              "Freezing lava into glass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Erosion carries weathered particles away.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p10",
+            "prompt": "What is compaction?",
+            "choices": [
+              "Spreading new seafloor",
+              "Dissolving minerals in lava",
+              "Heating rock to melt it",
+              "Pressing sediment layers together to squeeze out water"
+            ],
+            "correctIndex": 3,
+            "explanation": "The weight of overlying layers presses sediment into solid rock.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p11",
+            "prompt": "What is cementation?",
+            "choices": [
+              "Lava hardening in air",
+              "Ice melting into rain",
+              "Wind building sand dunes",
+              "Minerals dissolved in water glue sediment grains together"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dissolved minerals crystallize between grains and bind them.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c1-p12",
+            "prompt": "Which process turns magma into solid rock?",
+            "choices": [
+              "Condensation",
+              "Photosynthesis",
+              "Crystallization as magma cools",
+              "Evaporation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Minerals form crystals as molten rock cools and hardens.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -561,6 +1737,118 @@
             "explanation": "In undisturbed layers, the bottom layer is deposited first and is oldest.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p4",
+            "prompt": "Why do intrusive igneous rocks have large crystals?",
+            "choices": [
+              "They form from ice",
+              "They cool quickly in air",
+              "They cool slowly underground",
+              "They contain no minerals"
+            ],
+            "correctIndex": 2,
+            "explanation": "Slow cooling gives crystals time to grow large.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p5",
+            "prompt": "Why does basalt have small crystals?",
+            "choices": [
+              "It contains no minerals at all",
+              "It cooled very slowly deep underground",
+              "It cooled quickly at the surface",
+              "It formed from ice"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fast cooling leaves little time for crystals to grow.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p6",
+            "prompt": "What is a key clue that a rock is sedimentary?",
+            "choices": [
+              "Visible layers or grains",
+              "A sulfur smell",
+              "Only sparkly crystals",
+              "A shiny glassy surface"
+            ],
+            "correctIndex": 0,
+            "explanation": "Layers and grains show sediment that was deposited and cemented.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p7",
+            "prompt": "What is metamorphism?",
+            "choices": [
+              "Change in rock caused by heat and pressure without melting",
+              "Forming sand from shells",
+              "Freezing water into ice",
+              "Melting rock into magma"
+            ],
+            "correctIndex": 0,
+            "explanation": "Metamorphism changes rock while it stays solid.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p8",
+            "prompt": "What does shale become under heat and pressure?",
+            "choices": [
+              "Limestone",
+              "Granite",
+              "Basalt",
+              "Slate"
+            ],
+            "correctIndex": 3,
+            "explanation": "Shale is a fine-grained sedimentary rock that becomes slate when metamorphosed.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p9",
+            "prompt": "Which rock forms from cemented quartz sand?",
+            "choices": [
+              "Slate",
+              "Obsidian",
+              "Marble",
+              "Sandstone"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sandstone is made of cemented sand grains.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p10",
+            "prompt": "What is obsidian?",
+            "choices": [
+              "A mineral with perfect cleavage",
+              "A metamorphic rock like marble",
+              "Volcanic glass that cools very quickly",
+              "A sedimentary rock of shells"
+            ],
+            "correctIndex": 2,
+            "explanation": "Obsidian has no crystals because it cooled too fast.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c2-p11",
+            "prompt": "What does the rock cycle describe?",
+            "choices": [
+              "Rocks that never change once formed",
+              "Rocks made only from living things",
+              "Rocks that form only on the ocean floor",
+              "Rocks changing from one type to another over time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Any rock can be weathered, buried, melted or changed.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -609,6 +1897,118 @@
             "correctIndex": 3,
             "explanation": "When rock melts into magma, it can cool again to form new igneous rock.",
             "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p4",
+            "prompt": "Which process can melt rock back into magma?",
+            "choices": [
+              "Freezing at the surface",
+              "Compaction of sediment alone",
+              "Deep burial and heating in the crust or mantle",
+              "Erosion by wind"
+            ],
+            "correctIndex": 2,
+            "explanation": "Deep heat can melt rock, starting the cycle again.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p5",
+            "prompt": "What is a conglomerate?",
+            "choices": [
+              "Sedimentary rock of rounded pebbles cemented together",
+              "Metamorphic rock with color bands",
+              "A mineral with metallic luster",
+              "Igneous rock with large crystals"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rounded pebbles in a cemented matrix make conglomerate.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p6",
+            "prompt": "What happens to rock pushed deep near a magma chamber?",
+            "choices": [
+              "It may be metamorphosed by the heat",
+              "It becomes lighter and floats",
+              "Nothing changes",
+              "It turns into water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Contact heat can change rock without melting it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p7",
+            "prompt": "Which is a mineral, not a rock?",
+            "choices": [
+              "Basalt",
+              "Quartz",
+              "Sandstone",
+              "Granite"
+            ],
+            "correctIndex": 1,
+            "explanation": "Quartz is a single mineral; rocks are made of one or more minerals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p8",
+            "prompt": "Why do scientists study the rock cycle?",
+            "choices": [
+              "To measure river speed",
+              "To count the stars",
+              "To understand how Earth's materials change over very long times",
+              "To predict tomorrow's weather"
+            ],
+            "correctIndex": 2,
+            "explanation": "The rock cycle links how rocks form, change and reform.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p9",
+            "prompt": "What is breccia?",
+            "choices": [
+              "A soft mineral",
+              "Metamorphic rock with stripes",
+              "Igneous rock with glassy texture",
+              "Sedimentary rock of angular broken fragments"
+            ],
+            "correctIndex": 3,
+            "explanation": "Breccia has sharp, angular fragments cemented together.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p10",
+            "prompt": "Which rock is often layered and may show ripple marks?",
+            "choices": [
+              "Igneous",
+              "Metamorphic",
+              "Obsidian",
+              "Sedimentary"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ripples form in sand or mud, then get buried and preserved.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u4-c3-p11",
+            "prompt": "Limestone is mostly made of which mineral?",
+            "choices": [
+              "Feldspar",
+              "Mica",
+              "Calcite",
+              "Quartz"
+            ],
+            "correctIndex": 2,
+            "explanation": "Limestone is made mainly of calcite, calcium carbonate.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

@@ -50,6 +50,132 @@
             "explanation": "The pavement heats the air, making it less dense so it rises.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p4",
+            "prompt": "What happens to cold air relative to warm air?",
+            "choices": [
+              "It rises above warm air",
+              "It is lighter",
+              "It is less dense",
+              "It is denser and sinks"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cold air is denser, so it sinks below warmer air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p5",
+            "prompt": "Which direction does wind flow?",
+            "choices": [
+              "Only along coastlines",
+              "Straight up",
+              "From high pressure toward low pressure",
+              "From low pressure toward high pressure"
+            ],
+            "correctIndex": 2,
+            "explanation": "Air flows from higher to lower pressure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p6",
+            "prompt": "Which instrument records air pressure over time as a chart?",
+            "choices": [
+              "Barograph",
+              "Hygrometer",
+              "Rain gauge",
+              "Anemometer"
+            ],
+            "correctIndex": 0,
+            "explanation": "A barograph draws a continuous record of pressure.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p7",
+            "prompt": "What does rising barometric pressure often indicate?",
+            "choices": [
+              "Snow is certain",
+              "Fair weather is likely",
+              "Lightning will strike",
+              "A storm is coming"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rising pressure usually brings clearer skies.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p8",
+            "prompt": "What does a thermometer measure?",
+            "choices": [
+              "Wind direction",
+              "Rainfall amount",
+              "Air temperature",
+              "Air pressure"
+            ],
+            "correctIndex": 2,
+            "explanation": "Thermometers record temperature.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p9",
+            "prompt": "How does air pressure at sea level compare with pressure on a mountaintop?",
+            "choices": [
+              "Zero at sea level",
+              "Lower at sea level",
+              "The same everywhere",
+              "Higher at sea level"
+            ],
+            "correctIndex": 3,
+            "explanation": "Air above sea level pushes down with more weight, so pressure is higher.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p10",
+            "prompt": "Which unit is commonly used for air pressure on weather maps?",
+            "choices": [
+              "Meters per second",
+              "Millimeters of rain",
+              "Hectopascals (millibars)",
+              "Degrees Celsius"
+            ],
+            "correctIndex": 2,
+            "explanation": "Weather maps show pressure in hectopascals or millibars.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p11",
+            "prompt": "What does a wind vane show?",
+            "choices": [
+              "Air pressure",
+              "Humidity",
+              "Wind speed",
+              "Wind direction"
+            ],
+            "correctIndex": 3,
+            "explanation": "A wind vane points toward the direction the wind comes from.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c1-p12",
+            "prompt": "What does an anemometer measure?",
+            "choices": [
+              "Wind speed",
+              "Rainfall",
+              "Temperature",
+              "Air pressure"
+            ],
+            "correctIndex": 0,
+            "explanation": "Anemometers spin faster in stronger winds.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -99,6 +225,118 @@
             "explanation": "Air converges and rises in low pressure, which often brings clouds and precipitation.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p4",
+            "prompt": "Why do land and sea breezes form?",
+            "choices": [
+              "Rivers push the air",
+              "The Moon pulls the air",
+              "Land and water heat at different rates",
+              "Clouds push the air"
+            ],
+            "correctIndex": 2,
+            "explanation": "Uneven heating creates pressure differences.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p5",
+            "prompt": "Why does a daytime sea breeze blow toward land?",
+            "choices": [
+              "Land heats faster, so the air above it rises and cooler sea air moves in",
+              "Wind is pulled by the sea's tides",
+              "Sea air is warmer",
+              "Land is colder at noon"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rising warm air over land draws in cooler air from the sea.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p6",
+            "prompt": "What is a high-pressure system usually associated with?",
+            "choices": [
+              "Strong thunderstorms only",
+              "Snowstorms only",
+              "Rising air and heavy rain",
+              "Sinking air and clear skies"
+            ],
+            "correctIndex": 3,
+            "explanation": "High pressure is linked to sinking, drying air.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p7",
+            "prompt": "What is a low-pressure system usually associated with?",
+            "choices": [
+              "Rising air, clouds and precipitation",
+              "Fog only",
+              "Clear skies",
+              "Sinking dry air"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rising air cools and forms clouds and rain.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p8",
+            "prompt": "Which way does air circulate around a low-pressure system in the Northern Hemisphere?",
+            "choices": [
+              "It does not rotate",
+              "Counterclockwise",
+              "Clockwise",
+              "Straight down"
+            ],
+            "correctIndex": 1,
+            "explanation": "Earth's rotation turns the air counterclockwise around lows in the Northern Hemisphere.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p9",
+            "prompt": "Why does air temperature usually drop with altitude?",
+            "choices": [
+              "Air gets heavier with height",
+              "Sunlight is weaker only at high altitude",
+              "Air expands and cools as pressure drops with height",
+              "Clouds block all heat"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rising air expands because pressure is lower, and expansion cools it.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p10",
+            "prompt": "Which temperature scale is most commonly used in weather reports worldwide?",
+            "choices": [
+              "Newtons",
+              "Degrees Celsius",
+              "Rankine",
+              "Kelvin"
+            ],
+            "correctIndex": 1,
+            "explanation": "Most of the world reports temperature in degrees Celsius.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c2-p11",
+            "prompt": "Which instrument measures humidity?",
+            "choices": [
+              "Rain gauge",
+              "Barometer",
+              "Hygrometer",
+              "Anemometer"
+            ],
+            "correctIndex": 2,
+            "explanation": "A hygrometer measures how much water vapor is in the air.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -146,6 +384,118 @@
             ],
             "correctIndex": 0,
             "explanation": "1000 is less than 1013, so it is lower than standard sea-level pressure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p4",
+            "prompt": "Why is the wind often stronger over open water?",
+            "choices": [
+              "Water is warmer at night",
+              "The air is thinner",
+              "Rain pushes the wind",
+              "There is less friction from the surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "Land and buildings slow the wind more than open water does.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p5",
+            "prompt": "What is the main gas in Earth's atmosphere?",
+            "choices": [
+              "Nitrogen",
+              "Carbon dioxide",
+              "Helium",
+              "Oxygen"
+            ],
+            "correctIndex": 0,
+            "explanation": "Nitrogen makes up about 78 percent of the air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p6",
+            "prompt": "What does the ozone layer help block?",
+            "choices": [
+              "Rain",
+              "Wind",
+              "Harmful ultraviolet radiation",
+              "Snow"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ozone absorbs most of the Sun's harmful ultraviolet light.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p7",
+            "prompt": "Why do large-scale winds curve?",
+            "choices": [
+              "Earth's rotation (the Coriolis effect)",
+              "The Moon's gravity alone",
+              "Friction from clouds",
+              "Magnetic pull"
+            ],
+            "correctIndex": 0,
+            "explanation": "Earth's rotation deflects moving air.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p8",
+            "prompt": "What is the troposphere?",
+            "choices": [
+              "The Moon's layer",
+              "The outer space layer",
+              "The lowest layer of the atmosphere, where most weather occurs",
+              "The ocean floor"
+            ],
+            "correctIndex": 2,
+            "explanation": "Most weather occurs in the troposphere, the lowest atmospheric layer.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p9",
+            "prompt": "How does the ground warm the air above it?",
+            "choices": [
+              "Heat travels through empty space to the air",
+              "The ground absorbs sunlight and warms the air touching it",
+              "Sound waves heat the air",
+              "The Moon's light heats the air"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heat moves from the warm ground into the air touching it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p10",
+            "prompt": "What happens to air when it is compressed?",
+            "choices": [
+              "It warms",
+              "It becomes solid",
+              "It disappears",
+              "It cools"
+            ],
+            "correctIndex": 0,
+            "explanation": "Compressing a gas increases its temperature.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u1-c3-p11",
+            "prompt": "Why can a hot-air balloon rise?",
+            "choices": [
+              "Helium is the only thing inside",
+              "It is lighter than air forever",
+              "The heated air inside is less dense than the cooler air outside",
+              "Clouds push it upward"
+            ],
+            "correctIndex": 2,
+            "explanation": "Less dense air inside the balloon is buoyant in the cooler air outside.",
             "difficulty": 1,
             "source": "HeatLab"
           }
@@ -204,6 +554,132 @@
             "explanation": "At 100 percent relative humidity, the air holds all the water vapor it can at that temperature.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p4",
+            "prompt": "What is relative humidity?",
+            "choices": [
+              "The amount of rain that fell",
+              "The speed of the wind",
+              "The percentage of the water vapor the air could hold at its temperature",
+              "The air's pressure"
+            ],
+            "correctIndex": 2,
+            "explanation": "Relative humidity compares current vapor with the air's capacity.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p5",
+            "prompt": "Why does dew form on grass on cool mornings?",
+            "choices": [
+              "Grass releases oil",
+              "Sunlight produces water",
+              "Air cools to its dew point and water vapor condenses on surfaces",
+              "Frost melts from below"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cooling air reaches its dew point, and vapor condenses on cold surfaces.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p6",
+            "prompt": "What is condensation?",
+            "choices": [
+              "Water vapor changing into liquid",
+              "Solid turning into gas",
+              "Ice melting into lakes",
+              "Liquid water turning into vapor"
+            ],
+            "correctIndex": 0,
+            "explanation": "Condensation forms droplets from water vapor.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p7",
+            "prompt": "What is evaporation?",
+            "choices": [
+              "Solid ice forming",
+              "Liquid water changing into water vapor",
+              "Vapor turning into liquid",
+              "Snowflakes falling"
+            ],
+            "correctIndex": 1,
+            "explanation": "Evaporation adds water vapor to the air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p8",
+            "prompt": "What process moves water from the ocean into the air?",
+            "choices": [
+              "Weathering",
+              "Erosion",
+              "Condensation",
+              "Evaporation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Evaporation carries water vapor from the ocean into the air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p9",
+            "prompt": "What is the stage of the water cycle in which water falls back to Earth?",
+            "choices": [
+              "Evaporation",
+              "Condensation",
+              "Precipitation",
+              "Erosion"
+            ],
+            "correctIndex": 2,
+            "explanation": "Precipitation includes rain, snow, sleet and hail.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p10",
+            "prompt": "Why can warm air hold more water vapor than cold air?",
+            "choices": [
+              "Cold air has no molecules",
+              "Warm air has more energy, so its molecules can stay mixed with more vapor",
+              "Warm air is thinner",
+              "Cold air is heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Warmer air can hold more water vapor because it has more energy.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p11",
+            "prompt": "What is precipitation?",
+            "choices": [
+              "Water released from clouds as rain, snow, sleet or hail",
+              "Dew on grass",
+              "Water vapor rising from lakes",
+              "Ice melting in streams"
+            ],
+            "correctIndex": 0,
+            "explanation": "Precipitation is water that falls from clouds.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c1-p12",
+            "prompt": "Which cloud type is flat and layered?",
+            "choices": [
+              "Cumulonimbus",
+              "Stratus",
+              "Cirrus",
+              "Cumulus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stratus clouds form flat, gray layers.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -253,6 +729,118 @@
             "explanation": "Condensation nuclei, such as dust or salt, give water vapor a surface to form droplets.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p4",
+            "prompt": "Which cloud type is high, thin and wispy?",
+            "choices": [
+              "Nimbostratus",
+              "Cirrus",
+              "Stratus",
+              "Cumulus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cirrus clouds form high in the sky from ice crystals.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p5",
+            "prompt": "Which cloud type is associated with thunderstorms?",
+            "choices": [
+              "Cirrus",
+              "Cumulonimbus",
+              "Altostratus",
+              "Stratus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cumulonimbus clouds are tall storm clouds.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p6",
+            "prompt": "Why do clouds look white?",
+            "choices": [
+              "They are made of white paint",
+              "They reflect the ocean's color",
+              "Clouds only look white at night",
+              "They scatter all colors of sunlight"
+            ],
+            "correctIndex": 3,
+            "explanation": "Water droplets scatter all visible wavelengths equally, so clouds look white.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p7",
+            "prompt": "What is a cloud made of?",
+            "choices": [
+              "Tiny water droplets or ice crystals",
+              "Dust only",
+              "Pure water vapor only",
+              "Smoke only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Clouds contain tiny liquid droplets or ice crystals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p8",
+            "prompt": "What is fog?",
+            "choices": [
+              "A cloud at ground level",
+              "Rain falling slowly",
+              "Ice on lakes",
+              "Smoke from fires"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fog is a cloud that forms near the ground.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p9",
+            "prompt": "Why does hail form in strong storms?",
+            "choices": [
+              "Hail forms only on lakes",
+              "Wind freezes raindrops once",
+              "Hail falls from space",
+              "Updrafts carry ice up repeatedly, adding layers"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hailstones grow in layers each time updrafts lift them.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p10",
+            "prompt": "What is sleet?",
+            "choices": [
+              "Hailstones",
+              "Snow that melts on the ground",
+              "Dew on windows",
+              "Rain that refreezes into ice pellets as it falls"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sleet forms when raindrops freeze into small ice pellets.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c2-p11",
+            "prompt": "What is the main source of water vapor in the air?",
+            "choices": [
+              "Evaporation from oceans, lakes and plants",
+              "Volcanoes only",
+              "Rocks melting",
+              "Clouds turning into air"
+            ],
+            "correctIndex": 0,
+            "explanation": "Most water vapor comes from oceans and other water surfaces.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -300,6 +888,118 @@
             ],
             "correctIndex": 1,
             "explanation": "Stratus clouds are low, layered and can bring light drizzle.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p4",
+            "prompt": "Why does humidity feel high on hot days?",
+            "choices": [
+              "The air has no water",
+              "Wind removes all vapor",
+              "Sunlight adds water",
+              "Sweat evaporates slowly when the air is already moist"
+            ],
+            "correctIndex": 3,
+            "explanation": "Moist air slows evaporation from your skin.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p5",
+            "prompt": "What is a saturated air mass?",
+            "choices": [
+              "Dry air with no vapor",
+              "Air that is frozen",
+              "Air with no pressure",
+              "Air holding all the water vapor it can at its temperature"
+            ],
+            "correctIndex": 3,
+            "explanation": "Saturated air cannot hold more vapor at that temperature.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p6",
+            "prompt": "What happens when saturated air cools further?",
+            "choices": [
+              "It disappears",
+              "Water vapor condenses into droplets",
+              "It becomes warmer",
+              "It becomes less dense"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooling saturated air causes vapor to condense.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p7",
+            "prompt": "Why do raindrops usually fall instead of staying in clouds?",
+            "choices": [
+              "They grow large enough to overcome updrafts",
+              "Clouds are too cold",
+              "Clouds are heavier than the sky",
+              "Clouds have no air"
+            ],
+            "correctIndex": 0,
+            "explanation": "Droplets collide and grow until they are heavy enough to fall.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p8",
+            "prompt": "What do condensation nuclei do?",
+            "choices": [
+              "Stop storms from forming",
+              "Give water vapor a surface to condense onto",
+              "Melt ice",
+              "Make plants absorb water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tiny particles such as dust or salt give vapor a surface to condense on.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p9",
+            "prompt": "What is a rain shadow?",
+            "choices": [
+              "Lots of rain on a plain",
+              "Lightning above the sea",
+              "A dry area on the side of mountains away from the wind",
+              "Snow at the equator"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mountains block moist air, so the leeward side stays dry.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p10",
+            "prompt": "What does a hygrometer measure?",
+            "choices": [
+              "Rainfall",
+              "Humidity",
+              "Wind speed",
+              "Air pressure"
+            ],
+            "correctIndex": 1,
+            "explanation": "A hygrometer measures the moisture in the air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u2-c3-p11",
+            "prompt": "Why is fog more common in the early morning?",
+            "choices": [
+              "Fog only forms in summer",
+              "The air cools overnight and reaches its dew point",
+              "Wind blows fog into cities",
+              "The Sun creates fog at dawn"
+            ],
+            "correctIndex": 1,
+            "explanation": "Overnight cooling can bring air to its dew point.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -358,6 +1058,132 @@
             "explanation": "The boundary between two air masses is called a front.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p4",
+            "prompt": "Where do air masses usually get their temperature and moisture?",
+            "choices": [
+              "Their source regions, such as oceans or polar land",
+              "The stratosphere only",
+              "Random clouds",
+              "The Moon"
+            ],
+            "correctIndex": 0,
+            "explanation": "Air takes on the properties of the land or water below it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p5",
+            "prompt": "What is a front?",
+            "choices": [
+              "The boundary between two air masses",
+              "An ocean current",
+              "A mountain range",
+              "The eye of a storm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fronts separate air masses with different properties.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p6",
+            "prompt": "What happens at a cold front?",
+            "choices": [
+              "Warm air slides slowly over cold air",
+              "Cold air pushes under warm air and lifts it quickly",
+              "Nothing changes",
+              "Air becomes still"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dense cold air wedges under warm air and lifts it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p7",
+            "prompt": "Which front often brings brief, heavy showers and sometimes thunderstorms?",
+            "choices": [
+              "Lake front",
+              "Warm front",
+              "Calm front",
+              "Cold front"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cold fronts move quickly and can produce intense, short-lived storms.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p8",
+            "prompt": "What forms when a cold front catches up with a warm front?",
+            "choices": [
+              "An occluded front",
+              "A hurricane eye",
+              "A tornado",
+              "A dust devil"
+            ],
+            "correctIndex": 0,
+            "explanation": "An occlusion forms when a cold front overtakes a warm front.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p9",
+            "prompt": "What is a stationary front?",
+            "choices": [
+              "A front over the ocean only",
+              "A front that moves very fast",
+              "A front that barely moves and can bring long periods of cloud and rain",
+              "A front formed by mountains"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stationary fronts stall and bring extended cloudy, rainy weather.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p10",
+            "prompt": "What type of weather does a warm front usually bring?",
+            "choices": [
+              "Clear, dry skies only",
+              "Long, steady rain or drizzle",
+              "Hail only",
+              "Brief heavy showers"
+            ],
+            "correctIndex": 1,
+            "explanation": "Warm air rising gently over cold air produces steady precipitation.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p11",
+            "prompt": "What is a thunderstorm?",
+            "choices": [
+              "Dry wind across deserts",
+              "A storm with lightning and thunder formed by strong rising air",
+              "A type of cloud shadow",
+              "A snowstorm in summer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thunderstorms form from strong updrafts in unstable, moist air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c1-p12",
+            "prompt": "What is needed for a thunderstorm to form?",
+            "choices": [
+              "Moist air, rising motion and instability",
+              "Frozen oceans",
+              "Clear skies only",
+              "Dry air and no wind"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thunderstorms need moisture, lift and unstable air.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -407,6 +1233,118 @@
             "explanation": "Behind a cold front, cooler and drier air typically arrives.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p4",
+            "prompt": "What causes thunder?",
+            "choices": [
+              "Rain hitting the ground",
+              "Wind hitting mountains",
+              "Clouds crashing together",
+              "Rapid heating and expansion of air by lightning"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lightning heats air so fast it expands with a shock wave.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p5",
+            "prompt": "What causes lightning?",
+            "choices": [
+              "Sunlight reflecting off ice",
+              "Hot air rising from lakes",
+              "Wind hitting trees",
+              "Electric charge separating inside clouds and discharging"
+            ],
+            "correctIndex": 3,
+            "explanation": "Charge builds up inside storm clouds and discharges as lightning.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p6",
+            "prompt": "What is a tornado?",
+            "choices": [
+              "A fog bank",
+              "A cloud shadow",
+              "A rapidly spinning column of air touching the ground",
+              "A slow breeze over water"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tornadoes are violent rotating columns of air.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p7",
+            "prompt": "Which feature usually forms in severe thunderstorms with rotating updrafts?",
+            "choices": [
+              "Tornadoes",
+              "Mist",
+              "Drizzle",
+              "Fog banks"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rotating updrafts can produce tornadoes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p8",
+            "prompt": "What is a hurricane called in the western Pacific?",
+            "choices": [
+              "Monsoon",
+              "Blizzard",
+              "Tsunami",
+              "Typhoon"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hurricanes are called typhoons in the western Pacific.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p9",
+            "prompt": "Where do hurricanes usually form?",
+            "choices": [
+              "Over warm tropical oceans",
+              "Over cold polar land",
+              "On high mountains",
+              "Inside deserts"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hurricanes need warm ocean water to form and strengthen.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p10",
+            "prompt": "What powers a hurricane?",
+            "choices": [
+              "Wind from polar ice",
+              "Lightning alone",
+              "Heat and moisture from warm ocean water",
+              "Volcanic heat"
+            ],
+            "correctIndex": 2,
+            "explanation": "Warm ocean water evaporates and feeds the storm with energy.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c2-p11",
+            "prompt": "What is the calm center of a hurricane called?",
+            "choices": [
+              "The core",
+              "The crest",
+              "The vent",
+              "The eye"
+            ],
+            "correctIndex": 3,
+            "explanation": "The eye is the calm center surrounded by the eyewall.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -455,6 +1393,118 @@
             "correctIndex": 2,
             "explanation": "Warm fronts generally produce longer periods of steady precipitation.",
             "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p4",
+            "prompt": "What is a blizzard?",
+            "choices": [
+              "A summer heat wave",
+              "A fog over the sea",
+              "A thunderstorm with hail",
+              "A snowstorm with strong winds and low visibility"
+            ],
+            "correctIndex": 3,
+            "explanation": "Blizzards combine heavy snow, strong winds and poor visibility.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p5",
+            "prompt": "What is a squall line?",
+            "choices": [
+              "A row of clouds in calm air",
+              "A tidal wave",
+              "A type of hail",
+              "A line of strong thunderstorms"
+            ],
+            "correctIndex": 3,
+            "explanation": "Squall lines are long lines of strong storms.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p6",
+            "prompt": "What does a severe weather watch mean?",
+            "choices": [
+              "The storm has ended",
+              "Conditions are favorable for severe weather",
+              "No weather is expected",
+              "Severe weather is happening now"
+            ],
+            "correctIndex": 1,
+            "explanation": "A watch means severe weather is possible in the area.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p7",
+            "prompt": "What does a severe weather warning mean?",
+            "choices": [
+              "Severe weather is occurring or imminent, so take action",
+              "The forecast is cancelled",
+              "Conditions are calm",
+              "Only light rain is expected"
+            ],
+            "correctIndex": 0,
+            "explanation": "A warning means danger is present or about to arrive.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p8",
+            "prompt": "What does a cold front often leave behind?",
+            "choices": [
+              "Snow only",
+              "Cooler, drier air",
+              "Fog for weeks",
+              "Warmer, wetter air"
+            ],
+            "correctIndex": 1,
+            "explanation": "Behind a cold front, air is usually cooler and drier.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p9",
+            "prompt": "Why do cold fronts often move faster than warm fronts?",
+            "choices": [
+              "Cold air is denser and pushes warm air upward",
+              "Warm fronts are pulled by the Moon",
+              "Cold fronts are smaller",
+              "Warm air has no weight"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dense cold air can plow under warm air and advance quickly.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p10",
+            "prompt": "What is a microburst?",
+            "choices": [
+              "A lightning strike on the ocean",
+              "A short burst of sunshine",
+              "A small, strong downdraft of air from a thunderstorm",
+              "A tiny cloud"
+            ],
+            "correctIndex": 2,
+            "explanation": "Microbursts are intense downward rushes of air.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u3-c3-p11",
+            "prompt": "Which radar feature helps spot rotation in a storm?",
+            "choices": [
+              "The color of rain",
+              "Water temperature",
+              "Doppler velocity data",
+              "The lightning count"
+            ],
+            "correctIndex": 2,
+            "explanation": "Doppler data show whether air is moving toward or away from the radar.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]
@@ -512,6 +1562,132 @@
             "explanation": "Nearby walls and trees can block or divert rain, making the gauge read too low or too high.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p4",
+            "prompt": "Why should a rain gauge be placed in an open area?",
+            "choices": [
+              "To measure wind only",
+              "To attract more rain",
+              "To avoid being sheltered by buildings or trees",
+              "To keep the water warm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sheltered gauges can catch less rain than open ones.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p5",
+            "prompt": "What does a weather radar detect?",
+            "choices": [
+              "Sound from thunder",
+              "Earthquakes",
+              "Sunlight",
+              "Precipitation by bouncing radio waves off droplets"
+            ],
+            "correctIndex": 3,
+            "explanation": "Radar sends radio pulses that reflect off rain and snow.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p6",
+            "prompt": "What is a weather model?",
+            "choices": [
+              "A computer simulation of the atmosphere using physics equations",
+              "A map of ocean currents only",
+              "A thermometer",
+              "A plastic toy of clouds"
+            ],
+            "correctIndex": 0,
+            "explanation": "Forecast models use equations to predict how the atmosphere will change.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p7",
+            "prompt": "Why do meteorologists use many weather stations?",
+            "choices": [
+              "To block wind",
+              "To gather data across a wide area for forecasts",
+              "To paint clouds",
+              "To count birds"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dense observations help forecasters see what is happening across a region.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p8",
+            "prompt": "What is a weather balloon used for?",
+            "choices": [
+              "Measuring temperature, humidity and pressure higher in the atmosphere",
+              "Blocking sunlight",
+              "Making rain",
+              "Carrying tourists"
+            ],
+            "correctIndex": 0,
+            "explanation": "Radiosondes on balloons record conditions as they rise.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p9",
+            "prompt": "Which satellite type helps track hurricanes continuously from space?",
+            "choices": [
+              "Geostationary weather satellites",
+              "Radio telescopes",
+              "Deep-space probes",
+              "GPS navigation satellites"
+            ],
+            "correctIndex": 0,
+            "explanation": "Geostationary satellites stay over the same spot and watch storms continuously.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p10",
+            "prompt": "What does a 40 percent chance of rain mean?",
+            "choices": [
+              "Rain will fall 40 millimeters",
+              "Rain is expected to fall in about 40 out of 100 similar situations",
+              "It will rain in 40 percent of the city only",
+              "It will rain for 40 percent of the day"
+            ],
+            "correctIndex": 1,
+            "explanation": "Probability forecasts express how often rain occurs in similar conditions.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p11",
+            "prompt": "What does a psychrometer measure?",
+            "choices": [
+              "Rainfall depth",
+              "Wind direction",
+              "Ocean salt",
+              "Humidity, using wet and dry thermometers"
+            ],
+            "correctIndex": 3,
+            "explanation": "The temperature difference between wet and dry bulbs gives humidity.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c1-p12",
+            "prompt": "Which unit do forecasters use for rainfall depth?",
+            "choices": [
+              "Millimeters or inches",
+              "Degrees",
+              "Meters per second",
+              "Kilograms"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rainfall is measured as a depth of water.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -559,6 +1735,118 @@
             ],
             "correctIndex": 0,
             "explanation": "Swirling clouds often indicate low-pressure systems and storms.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p4",
+            "prompt": "Why are air temperature sensors placed about 1.5 to 2 meters above ground?",
+            "choices": [
+              "To standardize readings away from the ground's direct heat",
+              "To avoid rain",
+              "To be closer to the clouds",
+              "To stay underwater"
+            ],
+            "correctIndex": 0,
+            "explanation": "Standard heights make temperature readings comparable across stations.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p5",
+            "prompt": "Why do forecasters compare different models?",
+            "choices": [
+              "To find the Moon's phase",
+              "To make rain",
+              "Models can disagree, so comparing them shows forecast confidence",
+              "Models always agree"
+            ],
+            "correctIndex": 2,
+            "explanation": "When models agree, forecasters have more confidence in the prediction.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p6",
+            "prompt": "What does a Doppler radar measure?",
+            "choices": [
+              "Rock hardness",
+              "Motion of precipitation toward or away from the radar",
+              "Sunspot count",
+              "Ocean depth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Doppler radar detects motion using frequency shifts in reflected waves.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p7",
+            "prompt": "What does a wind chill index describe?",
+            "choices": [
+              "Wind direction",
+              "The actual air pressure",
+              "How cold it feels due to wind and temperature",
+              "Water depth"
+            ],
+            "correctIndex": 2,
+            "explanation": "Wind makes the air feel colder by carrying heat away from skin.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p8",
+            "prompt": "What is a heat index?",
+            "choices": [
+              "The cloud height",
+              "Lightning frequency",
+              "The amount of sunlight",
+              "How hot it feels given temperature and humidity"
+            ],
+            "correctIndex": 3,
+            "explanation": "High humidity makes the air feel hotter than the thermometer reads.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p9",
+            "prompt": "What is an advantage of combining ground and satellite observations?",
+            "choices": [
+              "They replace weather balloons",
+              "They cover both the surface and the wider atmosphere",
+              "They make weather change faster",
+              "They block clouds"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each method adds information that the other lacks.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p10",
+            "prompt": "What does a forecast's skill describe?",
+            "choices": [
+              "How well a forecast matches what actually happens",
+              "How long the forecast is",
+              "How many colors the map uses",
+              "How expensive it is to produce"
+            ],
+            "correctIndex": 0,
+            "explanation": "Skill is measured by comparing forecasts to observed outcomes.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c2-p11",
+            "prompt": "What is a climate normal?",
+            "choices": [
+              "A prediction for next year",
+              "An average of weather over about 30 years",
+              "One day's weather",
+              "A single record high"
+            ],
+            "correctIndex": 1,
+            "explanation": "Climate normals are averages used to compare current weather.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -609,6 +1897,118 @@
             "correctIndex": 3,
             "explanation": "Temperature, pressure and humidity together describe how air is behaving.",
             "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p4",
+            "prompt": "Why are temperature readings taken at the same times each day?",
+            "choices": [
+              "To make the Sun brighter",
+              "To please meteorologists",
+              "So readings can be compared consistently over time",
+              "To reduce rainfall"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistent timing makes daily records comparable.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p5",
+            "prompt": "What does a barograph record?",
+            "choices": [
+              "Sky color",
+              "Wind direction only",
+              "Changes in air pressure over time",
+              "Rain amount only"
+            ],
+            "correctIndex": 2,
+            "explanation": "A barograph draws a continuous record of pressure.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p6",
+            "prompt": "What is a cloud ceiling in aviation?",
+            "choices": [
+              "The length of a cloud",
+              "The height of the lowest cloud layer covering more than half the sky",
+              "The density of a cloud",
+              "The top of the highest cloud"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ceiling height tells pilots how high the clouds are above ground.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p7",
+            "prompt": "What does visibility describe in a forecast?",
+            "choices": [
+              "How fast the wind blows",
+              "How bright the Sun is",
+              "How far you can see clearly",
+              "How tall clouds are"
+            ],
+            "correctIndex": 2,
+            "explanation": "Visibility is the distance at which objects can be seen clearly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p8",
+            "prompt": "Along with pressure, which measurements help forecasters predict storms?",
+            "choices": [
+              "Temperature and humidity",
+              "Number of trees",
+              "Ocean color",
+              "Shoe size"
+            ],
+            "correctIndex": 0,
+            "explanation": "Temperature, humidity and pressure together describe air mass behavior.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p9",
+            "prompt": "What do isobars on a weather map connect?",
+            "choices": [
+              "Points of equal pressure",
+              "Ocean depths",
+              "Points of equal rainfall only",
+              "Earthquake faults"
+            ],
+            "correctIndex": 0,
+            "explanation": "Isobars are lines of equal sea-level pressure.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p10",
+            "prompt": "What do isotherms show on a weather map?",
+            "choices": [
+              "Lines of equal temperature",
+              "Lines of equal rainfall",
+              "Plate boundaries",
+              "Wind paths only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Isotherms connect places with the same temperature.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u4-c3-p11",
+            "prompt": "What does 'partly cloudy' mean in a forecast?",
+            "choices": [
+              "Clouds cover the entire sky",
+              "Only high clouds appear",
+              "There are no clouds",
+              "Clouds cover some but not most of the sky"
+            ],
+            "correctIndex": 3,
+            "explanation": "Partly cloudy means clouds cover a portion of the sky.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

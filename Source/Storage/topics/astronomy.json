@@ -50,6 +50,132 @@
             "explanation": "The sunlight you see left the Sun about 8 minutes earlier.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p4",
+            "prompt": "How far does light travel in one year?",
+            "choices": [
+              "About 9.46 trillion kilometers",
+              "About 1 kilometer",
+              "About 384,000 kilometers",
+              "About 150 million kilometers"
+            ],
+            "correctIndex": 0,
+            "explanation": "One light-year is the distance light travels in a year.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p5",
+            "prompt": "What is the average distance from Earth to the Sun?",
+            "choices": [
+              "About 150 million kilometers",
+              "About 9.46 trillion kilometers",
+              "About 384,000 kilometers",
+              "About 6,400 kilometers"
+            ],
+            "correctIndex": 0,
+            "explanation": "This distance is one astronomical unit.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p6",
+            "prompt": "What is the average distance from Earth to the Moon?",
+            "choices": [
+              "About 1 million kilometers",
+              "About 150 million kilometers",
+              "About 6,400 kilometers",
+              "About 384,000 kilometers"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Moon orbits about 384,000 km away on average.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p7",
+            "prompt": "What does an astronomical unit measure?",
+            "choices": [
+              "Brightness of a star",
+              "Speed of light",
+              "Size of a galaxy",
+              "Average distance from Earth to the Sun"
+            ],
+            "correctIndex": 3,
+            "explanation": "One astronomical unit is about 150 million km.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p8",
+            "prompt": "Why does light from distant stars take a long time to reach us?",
+            "choices": [
+              "Stars emit light slowly",
+              "The stars are very far away and light travels at a finite speed",
+              "Earth's atmosphere delays light",
+              "Light slows down in space"
+            ],
+            "correctIndex": 1,
+            "explanation": "Light takes time to cross enormous distances.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p9",
+            "prompt": "What mainly determines a telescope's light-gathering power?",
+            "choices": [
+              "The weight of its base",
+              "The size of its main lens or mirror",
+              "The color of its paint",
+              "The number of nearby stars"
+            ],
+            "correctIndex": 1,
+            "explanation": "A bigger mirror or lens collects more light.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p10",
+            "prompt": "Why are some telescopes placed above the atmosphere?",
+            "choices": [
+              "Space is warmer",
+              "To see the Moon's far side only",
+              "The air blurs and absorbs some light",
+              "To avoid gravity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Atmosphere distorts images, so space telescopes see sharper views.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p11",
+            "prompt": "What does a spectrum show?",
+            "choices": [
+              "Which wavelengths of light an object emits or absorbs",
+              "How heavy a star is",
+              "The shape of a galaxy",
+              "The distance to the Moon"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dark lines in a spectrum reveal the elements in a star.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c1-p12",
+            "prompt": "What does a prism do to white light?",
+            "choices": [
+              "Stops it from traveling",
+              "Converts it into sound",
+              "Splits it into its colors",
+              "Makes it brighter"
+            ],
+            "correctIndex": 2,
+            "explanation": "A prism separates white light into a rainbow.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -99,6 +225,118 @@
             "explanation": "Air turbulence and light pollution reduce image quality, so dark high sites give clearer views.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p4",
+            "prompt": "About how fast does light travel in a vacuum?",
+            "choices": [
+              "About 300,000 km per second",
+              "About 3,000 km per hour",
+              "About 300 km per second",
+              "About 30 km per second"
+            ],
+            "correctIndex": 0,
+            "explanation": "Light travels at about 300,000 kilometers each second.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p5",
+            "prompt": "Why does a faint star become visible through a telescope?",
+            "choices": [
+              "The telescope moves the star closer",
+              "The telescope adds light",
+              "The star grows bigger",
+              "The telescope collects more light than the eye"
+            ],
+            "correctIndex": 3,
+            "explanation": "Light-gathering power makes faint objects visible.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p6",
+            "prompt": "Which kind of light is invisible to human eyes but used in astronomy?",
+            "choices": [
+              "Red",
+              "Violet",
+              "Green",
+              "Infrared"
+            ],
+            "correctIndex": 3,
+            "explanation": "Infrared and ultraviolet lie beyond the range of human vision.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p7",
+            "prompt": "How is a light-year different from a year?",
+            "choices": [
+              "They measure the same thing",
+              "A light-year is a unit of time",
+              "A light-year measures distance, a year measures time",
+              "A year measures distance"
+            ],
+            "correctIndex": 2,
+            "explanation": "A light-year is the distance light travels in one year.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p8",
+            "prompt": "Which instrument spreads light into colors to reveal composition?",
+            "choices": [
+              "Spectroscope",
+              "Barometer",
+              "Thermometer",
+              "Seismograph"
+            ],
+            "correctIndex": 0,
+            "explanation": "A spectroscope spreads light into colors to reveal what an object is made of.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p9",
+            "prompt": "What does 'lookback time' mean?",
+            "choices": [
+              "The time a telescope takes to aim",
+              "The age of Earth",
+              "The time between eclipses",
+              "The time light took to reach us from a distant object"
+            ],
+            "correctIndex": 3,
+            "explanation": "Looking far away means looking back in time.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p10",
+            "prompt": "About how long does sunlight take to reach Earth?",
+            "choices": [
+              "About 8 seconds",
+              "About 8 minutes",
+              "About 8 days",
+              "About 8 hours"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sunlight travels about 150 million km, which takes about 8 minutes.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c2-p11",
+            "prompt": "What do refracting telescopes use to gather light?",
+            "choices": [
+              "Lenses",
+              "Mirrors only",
+              "Radio dishes",
+              "Only sunlight"
+            ],
+            "correctIndex": 0,
+            "explanation": "Refracting telescopes bend light with lenses.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -147,6 +385,118 @@
             "correctIndex": 0,
             "explanation": "Different colors bend by different amounts, so white light spreads into a rainbow. This is dispersion.",
             "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p4",
+            "prompt": "What do reflecting telescopes use to gather light?",
+            "choices": [
+              "A sound sensor",
+              "Only a prism",
+              "A curved mirror",
+              "A thermometer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reflecting telescopes collect light with a large curved mirror.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p5",
+            "prompt": "Besides light output, what else affects how bright a star looks from Earth?",
+            "choices": [
+              "Its name",
+              "Its color only",
+              "Its shape",
+              "Its distance from Earth"
+            ],
+            "correctIndex": 3,
+            "explanation": "A nearby dim star can look brighter than a distant bright one.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p6",
+            "prompt": "Why do astronomers use infrared detectors?",
+            "choices": [
+              "To see the colors of planets only",
+              "To see through dust and cool objects",
+              "To measure gravity",
+              "To hear the stars"
+            ],
+            "correctIndex": 1,
+            "explanation": "Infrared passes through some dust that blocks visible light.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p7",
+            "prompt": "What is a light-year used to measure?",
+            "choices": [
+              "Temperature of the Sun",
+              "Weight of planets",
+              "Distances between stars and galaxies",
+              "Time between eclipses"
+            ],
+            "correctIndex": 2,
+            "explanation": "Light-years are used for very large distances in space.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p8",
+            "prompt": "What does a star's spectrum reveal about its temperature?",
+            "choices": [
+              "Its mass alone",
+              "Its color and absorption pattern",
+              "Its shape",
+              "Its name"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hotter stars emit more blue light, which appears in their spectra.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p9",
+            "prompt": "Why do telescopes need precise focusing?",
+            "choices": [
+              "To stop light from entering",
+              "To heat the lens",
+              "To make distant objects sharp and clear",
+              "To change the Moon's orbit"
+            ],
+            "correctIndex": 2,
+            "explanation": "Focus makes images sharp.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p10",
+            "prompt": "What do telescope mirrors need to reflect light well?",
+            "choices": [
+              "A layer of liquid water",
+              "A soft fabric coating",
+              "A rough, dull surface",
+              "A smooth, shiny surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "A smooth surface reflects light efficiently.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u1-c3-p11",
+            "prompt": "What is the unit equal to about 9.46 trillion km?",
+            "choices": [
+              "An astronomical unit",
+              "A solar mass",
+              "A light-second",
+              "A light-year"
+            ],
+            "correctIndex": 3,
+            "explanation": "A light-year is about 9.46 trillion km.",
+            "difficulty": 1,
             "source": "HeatLab"
           }
         ]
@@ -204,6 +554,132 @@
             "explanation": "Stars form when gravity pulls together clouds of gas and dust, which heat up and ignite.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p4",
+            "prompt": "What powers most stars?",
+            "choices": [
+              "Burning coal",
+              "Radioactive decay of rock",
+              "Chemical reactions with oxygen",
+              "Nuclear fusion in the core"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fusion combines hydrogen into helium and releases energy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p5",
+            "prompt": "Which element is most common in stars?",
+            "choices": [
+              "Oxygen",
+              "Gold",
+              "Hydrogen",
+              "Iron"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hydrogen makes up most of a typical star.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p6",
+            "prompt": "Why are blue stars hotter than red stars?",
+            "choices": [
+              "Blue stars are older",
+              "Their surfaces are hotter, emitting more energetic, bluer light",
+              "Blue stars are closer",
+              "Red stars are bigger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hotter surfaces emit more energetic, bluer light.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p7",
+            "prompt": "What does a star's color reveal?",
+            "choices": [
+              "Its distance only",
+              "Its shape",
+              "Its surface temperature",
+              "Its name"
+            ],
+            "correctIndex": 2,
+            "explanation": "Color reveals temperature.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p8",
+            "prompt": "What may happen when a star runs out of hydrogen in its core?",
+            "choices": [
+              "It turns into a comet",
+              "It moves to the Moon",
+              "It stops shining at once",
+              "It may expand into a red giant"
+            ],
+            "correctIndex": 3,
+            "explanation": "Stars grow larger and cooler when core fusion changes.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p9",
+            "prompt": "What is the Sun?",
+            "choices": [
+              "A planet",
+              "A galaxy",
+              "A medium-sized star",
+              "A comet"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Sun is a medium-sized star on the main sequence.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p10",
+            "prompt": "What is the first stage of star formation?",
+            "choices": [
+              "A supernova explosion",
+              "A cloud of gas and dust collapsing under gravity",
+              "A black hole forming",
+              "A planet forming around a star"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stars begin when gravity pulls gas and dust together.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p11",
+            "prompt": "What force makes a star collapse as it forms?",
+            "choices": [
+              "Magnetism only",
+              "Friction",
+              "Sound waves",
+              "Gravity"
+            ],
+            "correctIndex": 3,
+            "explanation": "Gravity pulls gas together until fusion begins.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c1-p12",
+            "prompt": "What is a supernova?",
+            "choices": [
+              "A type of comet",
+              "A cold dust cloud",
+              "A huge explosion at the end of some stars' lives",
+              "A small planet"
+            ],
+            "correctIndex": 2,
+            "explanation": "Supernovas release vast energy and spread elements.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -253,6 +729,118 @@
             "explanation": "6,000 ÷ 3,000 = 2, so the first is twice as hot in kelvins.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p4",
+            "prompt": "What do supernovae help spread through space?",
+            "choices": [
+              "Water to planets",
+              "Sand",
+              "Heavy elements",
+              "Only light"
+            ],
+            "correctIndex": 2,
+            "explanation": "Supernovae scatter heavy elements into space.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p5",
+            "prompt": "What is a main-sequence star?",
+            "choices": [
+              "A dead star",
+              "A planet's moon",
+              "A comet's tail",
+              "A star fusing hydrogen into helium in its core"
+            ],
+            "correctIndex": 3,
+            "explanation": "Most stars, including the Sun, are main-sequence stars.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p6",
+            "prompt": "Which kind of star is typically the most massive?",
+            "choices": [
+              "Planets",
+              "Small red dwarfs",
+              "Brown dwarfs",
+              "Massive blue stars"
+            ],
+            "correctIndex": 3,
+            "explanation": "Massive stars are hot and bright.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p7",
+            "prompt": "What is a red dwarf?",
+            "choices": [
+              "A galaxy",
+              "A type of comet",
+              "A giant planet",
+              "A small, cool, long-lived star"
+            ],
+            "correctIndex": 3,
+            "explanation": "Red dwarfs are the most common stars and burn slowly.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p8",
+            "prompt": "What is a white dwarf?",
+            "choices": [
+              "A cloud of dust",
+              "A young planet",
+              "The hot, dense remnant of a Sun-like star",
+              "A moon of Jupiter"
+            ],
+            "correctIndex": 2,
+            "explanation": "White dwarfs are the leftover cores of medium-sized stars.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p9",
+            "prompt": "What is a neutron star?",
+            "choices": [
+              "A cloud of gas",
+              "A small comet",
+              "A cool planet",
+              "An extremely dense remnant of a massive star"
+            ],
+            "correctIndex": 3,
+            "explanation": "Neutron stars form when massive stars collapse.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p10",
+            "prompt": "What is a constellation?",
+            "choices": [
+              "A type of galaxy",
+              "A pattern of stars as seen from Earth",
+              "A planet's ring",
+              "A spacecraft"
+            ],
+            "correctIndex": 1,
+            "explanation": "Constellations are groups of stars that look connected from Earth.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c2-p11",
+            "prompt": "Why do stars appear to move across the sky at night?",
+            "choices": [
+              "Telescopes move them",
+              "Stars orbit Earth quickly",
+              "Earth rotates",
+              "Clouds move them"
+            ],
+            "correctIndex": 2,
+            "explanation": "Earth's rotation makes the sky appear to turn.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -300,6 +888,118 @@
             ],
             "correctIndex": 1,
             "explanation": "Apparent brightness is how bright the star appears from our location.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p4",
+            "prompt": "What is a binary star?",
+            "choices": [
+              "A star inside a comet",
+              "Two stars orbiting each other",
+              "A star with one planet",
+              "A dim star only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Binary stars orbit a common center of mass.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p5",
+            "prompt": "What does a star's mass mostly determine?",
+            "choices": [
+              "Its distance from Earth",
+              "Its name",
+              "How long it lives and how it ends",
+              "Its color only"
+            ],
+            "correctIndex": 2,
+            "explanation": "More massive stars burn faster and die sooner.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p6",
+            "prompt": "Why do massive stars live shorter lives?",
+            "choices": [
+              "They have no fuel",
+              "They are farther away",
+              "They burn fuel much faster",
+              "They are cooler"
+            ],
+            "correctIndex": 2,
+            "explanation": "Greater mass means higher core temperature and faster fusion.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p7",
+            "prompt": "What element is produced when stars fuse hydrogen?",
+            "choices": [
+              "Helium",
+              "Sand",
+              "Water",
+              "Gold only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fusion joins hydrogen nuclei to form helium.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p8",
+            "prompt": "Where are heavy elements like iron made?",
+            "choices": [
+              "In comets' tails",
+              "On Mars",
+              "Inside the Moon",
+              "Inside stars and in supernovae"
+            ],
+            "correctIndex": 3,
+            "explanation": "Stars build heavy elements during fusion and explosions.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p9",
+            "prompt": "What is a nebula?",
+            "choices": [
+              "A moon's crater",
+              "A spacecraft",
+              "A type of star",
+              "A cloud of gas and dust where stars can form"
+            ],
+            "correctIndex": 3,
+            "explanation": "Nebulas are the raw material for new stars.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p10",
+            "prompt": "Which diagram helps astronomers classify stars?",
+            "choices": [
+              "A seismograph record",
+              "A barometer chart",
+              "The Hertzsprung–Russell diagram",
+              "A thermometer reading"
+            ],
+            "correctIndex": 2,
+            "explanation": "The H-R diagram plots luminosity against temperature.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u2-c3-p11",
+            "prompt": "How does a star's apparent brightness change with distance?",
+            "choices": [
+              "It appears dimmer when farther away",
+              "It grows larger",
+              "It stays the same",
+              "It becomes bluer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Light spreads out, so distant stars look dimmer.",
             "difficulty": 1,
             "source": "HeatLab"
           }
@@ -358,6 +1058,132 @@
             "explanation": "Our Sun is located in one of the spiral arms, far from the galactic center.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p4",
+            "prompt": "What is a galaxy?",
+            "choices": [
+              "A system of stars, gas, dust and dark matter held together by gravity",
+              "A planet with rings",
+              "A spacecraft",
+              "A single star"
+            ],
+            "correctIndex": 0,
+            "explanation": "Galaxies contain billions of stars.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p5",
+            "prompt": "What feature identifies a spiral galaxy?",
+            "choices": [
+              "A single bright dot",
+              "A ball with no structure",
+              "A ring with no stars",
+              "A flat disk with curved arms"
+            ],
+            "correctIndex": 3,
+            "explanation": "Spiral galaxies have a flat disk with arms of stars and gas.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p6",
+            "prompt": "Which galaxy is oval-shaped and holds mostly older stars?",
+            "choices": [
+              "Spiral galaxy",
+              "Elliptical galaxy",
+              "Nebula",
+              "Dwarf moon"
+            ],
+            "correctIndex": 1,
+            "explanation": "Elliptical galaxies have little new star formation.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p7",
+            "prompt": "Where is the Sun located within the Milky Way?",
+            "choices": [
+              "At the exact center",
+              "Outside the galaxy",
+              "Inside a black hole",
+              "In a spiral arm, away from the galaxy's center"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Sun lies in one of the Milky Way's spiral arms.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p8",
+            "prompt": "What is the nearest large galaxy to the Milky Way?",
+            "choices": [
+              "Pinwheel",
+              "Whirlpool",
+              "Andromeda",
+              "Sombrero"
+            ],
+            "correctIndex": 2,
+            "explanation": "Andromeda is a large spiral galaxy about 2.5 million light-years away.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p9",
+            "prompt": "What does redshift suggest about a distant galaxy?",
+            "choices": [
+              "It has no stars",
+              "It is colder",
+              "It is getting closer",
+              "It is moving away from us"
+            ],
+            "correctIndex": 3,
+            "explanation": "Light stretched toward red wavelengths shows motion away from us.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p10",
+            "prompt": "What is dark matter?",
+            "choices": [
+              "Cold stars",
+              "Dark-colored dust clouds only",
+              "Black holes only",
+              "Invisible matter that affects the gravity of galaxies"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dark matter is inferred from its gravitational effects.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p11",
+            "prompt": "Which force is the main reason stars stay together in a galaxy?",
+            "choices": [
+              "Friction",
+              "Magnetism",
+              "Gravity",
+              "Electric sparks"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gravity binds the stars, gas and dark matter in a galaxy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c1-p12",
+            "prompt": "What is a galaxy cluster?",
+            "choices": [
+              "A group of galaxies bound by gravity",
+              "A cluster of comets",
+              "A group of planets",
+              "A star with planets"
+            ],
+            "correctIndex": 0,
+            "explanation": "Galaxy clusters are groups of galaxies.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -407,6 +1233,118 @@
             "explanation": "Irregular galaxies have no regular shape, often due to interactions with other galaxies.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p4",
+            "prompt": "What is the Big Bang theory?",
+            "choices": [
+              "A supernova explosion",
+              "The formation of the Moon",
+              "The universe began from a hot, dense state and has been expanding",
+              "A comet's collision"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Big Bang describes the universe's expansion from an early hot state.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p5",
+            "prompt": "What evidence suggests the universe is expanding?",
+            "choices": [
+              "Stars grow larger every day",
+              "Planets push galaxies apart",
+              "Light speeds up",
+              "Distant galaxies are moving apart, as shown by redshift"
+            ],
+            "correctIndex": 3,
+            "explanation": "Redshift shows distant galaxies moving away.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p6",
+            "prompt": "What is an irregular galaxy?",
+            "choices": [
+              "A type of comet",
+              "A galaxy with no regular shape",
+              "A spiral galaxy with a ring",
+              "A planet's orbit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Irregular galaxies lack a clear spiral or oval shape.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p7",
+            "prompt": "Where do spiral galaxies form most new stars?",
+            "choices": [
+              "Outside the galaxy",
+              "Only in their centers",
+              "In their arms",
+              "Only in black holes"
+            ],
+            "correctIndex": 2,
+            "explanation": "Star-forming gas clouds are concentrated in spiral arms.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p8",
+            "prompt": "Why are light-years used for galaxy distances?",
+            "choices": [
+              "They measure time of day",
+              "Galaxies are so far apart that light-years are the practical unit",
+              "They measure temperature",
+              "They measure weight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Galaxies are so far apart that light-years are used.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p9",
+            "prompt": "What shape is the Milky Way?",
+            "choices": [
+              "Flat ring",
+              "Cube",
+              "Perfect sphere",
+              "Barred spiral"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Milky Way is a barred spiral galaxy.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p10",
+            "prompt": "What is a quasar?",
+            "choices": [
+              "A very bright core of an active galaxy powered by a black hole",
+              "A small comet",
+              "A moon's crater",
+              "A planet with rings"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quasars are powered by matter falling into supermassive black holes.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c2-p11",
+            "prompt": "Why is the Milky Way hard to see from cities?",
+            "choices": [
+              "Clouds are always present",
+              "Planets hide it",
+              "Light pollution washes out faint light",
+              "The galaxy moved away"
+            ],
+            "correctIndex": 2,
+            "explanation": "Artificial light drowns out faint stars.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -454,6 +1392,118 @@
             ],
             "correctIndex": 2,
             "explanation": "Redshift stretches the wavelength of light toward longer, redder values.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p4",
+            "prompt": "What is the Local Group?",
+            "choices": [
+              "The group of galaxies that includes the Milky Way and Andromeda",
+              "A group of stars in one constellation",
+              "A ring around Jupiter",
+              "A set of comets"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Local Group contains dozens of galaxies.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p5",
+            "prompt": "What makes up most of a galaxy's mass, according to measurements?",
+            "choices": [
+              "Dust clouds",
+              "Dark matter",
+              "Planets",
+              "Visible stars"
+            ],
+            "correctIndex": 1,
+            "explanation": "Measured motions of stars imply far more mass than visible matter provides.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p6",
+            "prompt": "What is a supermassive black hole?",
+            "choices": [
+              "A huge black hole, often at a galaxy's center",
+              "A small planet",
+              "A spiral arm",
+              "A star cluster"
+            ],
+            "correctIndex": 0,
+            "explanation": "Most large galaxies host a supermassive black hole at the center.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p7",
+            "prompt": "What is a globular cluster?",
+            "choices": [
+              "A ring of planets",
+              "A type of supernova",
+              "A cloud of comets",
+              "A dense ball of old stars orbiting a galaxy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Globular clusters contain many old stars.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p8",
+            "prompt": "What is thought to trigger the spiral arms of many galaxies?",
+            "choices": [
+              "Density waves that compress gas and trigger star formation",
+              "Wind from planets",
+              "Comets crashing",
+              "Light pressure only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Density waves compress gas, which can form new stars in the arms.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p9",
+            "prompt": "What is usually found in a galaxy's central region?",
+            "choices": [
+              "Only comets",
+              "Planets",
+              "Older stars and sometimes a supermassive black hole",
+              "Liquid water"
+            ],
+            "correctIndex": 2,
+            "explanation": "Central regions hold dense, old stars.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p10",
+            "prompt": "Which telescope type helps see distant galaxies in infrared?",
+            "choices": [
+              "A thermometer",
+              "A barometer",
+              "A space infrared telescope such as Webb",
+              "A hand lens"
+            ],
+            "correctIndex": 2,
+            "explanation": "Webb observes infrared light from distant galaxies.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u3-c3-p11",
+            "prompt": "About how many stars might the Milky Way contain?",
+            "choices": [
+              "Only the Sun",
+              "Exactly one million",
+              "Only a few hundred",
+              "Hundreds of billions"
+            ],
+            "correctIndex": 3,
+            "explanation": "Estimates suggest hundreds of billions of stars.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -512,6 +1562,132 @@
             "explanation": "Earth’s gravity pulls the Moon, which keeps it in orbit.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p4",
+            "prompt": "What keeps planets in orbit around the Sun?",
+            "choices": [
+              "Gravity",
+              "Wind",
+              "Magnetism",
+              "Friction"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gravity pulls planets inward while their motion keeps them moving around the Sun.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p5",
+            "prompt": "Which planets are the inner planets?",
+            "choices": [
+              "Uranus and Neptune",
+              "Jupiter and Saturn",
+              "Mercury, Venus, Earth and Mars",
+              "Pluto and Ceres"
+            ],
+            "correctIndex": 2,
+            "explanation": "Inner planets are small and rocky.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p6",
+            "prompt": "Which planets are gas giants?",
+            "choices": [
+              "Earth and Mars",
+              "Mercury and Venus",
+              "Pluto and Ceres",
+              "Jupiter and Saturn"
+            ],
+            "correctIndex": 3,
+            "explanation": "Jupiter and Saturn are mostly hydrogen and helium.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p7",
+            "prompt": "What is the largest planet?",
+            "choices": [
+              "Jupiter",
+              "Neptune",
+              "Saturn",
+              "Earth"
+            ],
+            "correctIndex": 0,
+            "explanation": "Jupiter is the largest planet in the solar system.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p8",
+            "prompt": "Which planet is famous for its prominent ring system?",
+            "choices": [
+              "Venus",
+              "Saturn",
+              "Mars",
+              "Mercury"
+            ],
+            "correctIndex": 1,
+            "explanation": "Saturn's rings are the most famous in the solar system.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p9",
+            "prompt": "Which planet is closest to the Sun?",
+            "choices": [
+              "Venus",
+              "Mercury",
+              "Earth",
+              "Mars"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mercury is the innermost planet.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p10",
+            "prompt": "Why does Mars look red?",
+            "choices": [
+              "Iron oxide dust covers its surface",
+              "Red-hot lava",
+              "Sunlight reflects off red oceans",
+              "Its atmosphere is red"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rust-colored iron oxide covers Mars' surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p11",
+            "prompt": "Which planet has the thickest atmosphere?",
+            "choices": [
+              "Mercury",
+              "Mars",
+              "Venus",
+              "Pluto"
+            ],
+            "correctIndex": 2,
+            "explanation": "Venus has a very dense carbon dioxide atmosphere.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c1-p12",
+            "prompt": "What is a moon?",
+            "choices": [
+              "A star that orbits a planet",
+              "A spacecraft",
+              "A natural object that orbits a planet",
+              "A comet's tail"
+            ],
+            "correctIndex": 2,
+            "explanation": "Moons orbit planets, and Earth has one large moon.",
+            "difficulty": 1,
+            "source": "HeatLab"
           }
         ]
       },
@@ -561,6 +1737,118 @@
             "explanation": "Closer planets receive more sunlight, so they are generally warmer.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p4",
+            "prompt": "How many natural moons does Earth have?",
+            "choices": [
+              "None",
+              "Two",
+              "One",
+              "Four"
+            ],
+            "correctIndex": 2,
+            "explanation": "Earth has one natural satellite, the Moon.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p5",
+            "prompt": "What causes the phases of the Moon?",
+            "choices": [
+              "Earth's shadow only",
+              "Its position relative to Earth and the Sun",
+              "Clouds covering it",
+              "The Moon changing color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Phases show how much of the sunlit side we see.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p6",
+            "prompt": "Which moon of Jupiter may have a liquid ocean beneath its icy crust?",
+            "choices": [
+              "Europa",
+              "Phobos",
+              "Titan",
+              "Io"
+            ],
+            "correctIndex": 0,
+            "explanation": "Europa shows evidence of a salty ocean under its ice.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p7",
+            "prompt": "What is Titan known for?",
+            "choices": [
+              "Being the Sun's closest moon",
+              "Having no atmosphere",
+              "A thick atmosphere, and it is Saturn's largest moon",
+              "Being made of ice only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Titan is Saturn's largest moon, with a thick atmosphere.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p8",
+            "prompt": "What is a dwarf planet?",
+            "choices": [
+              "A round body that orbits the Sun but has not cleared its orbit",
+              "A planet with no gravity",
+              "A moon that orbits Mars",
+              "A small comet"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pluto is an example of a dwarf planet.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p9",
+            "prompt": "What is the asteroid belt?",
+            "choices": [
+              "A region of rocky objects between Mars and Jupiter",
+              "A group of moons around Neptune",
+              "A ring around Saturn",
+              "A cloud of comets beyond Neptune"
+            ],
+            "correctIndex": 0,
+            "explanation": "Most asteroids orbit in the belt between Mars and Jupiter.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p10",
+            "prompt": "Which planet is tilted almost on its side?",
+            "choices": [
+              "Uranus",
+              "Earth",
+              "Mercury",
+              "Mars"
+            ],
+            "correctIndex": 0,
+            "explanation": "Uranus is tilted almost on its side.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c2-p11",
+            "prompt": "Which planet has the hottest surface?",
+            "choices": [
+              "Mars",
+              "Venus",
+              "Neptune",
+              "Mercury"
+            ],
+            "correctIndex": 1,
+            "explanation": "A thick carbon dioxide atmosphere traps heat on Venus.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -608,6 +1896,118 @@
             ],
             "correctIndex": 3,
             "explanation": "T² = 1.5³ = 3.375, so T ≈ 1.84, close to 1.8 years.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p4",
+            "prompt": "What are the ice giants?",
+            "choices": [
+              "Earth and Mars",
+              "Mercury and Venus",
+              "Jupiter and Saturn",
+              "Uranus and Neptune"
+            ],
+            "correctIndex": 3,
+            "explanation": "Uranus and Neptune contain more ice and other volatiles than gas giants.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p5",
+            "prompt": "Why does Earth have seasons?",
+            "choices": [
+              "Earth's tilted axis changes the angle of sunlight through the year",
+              "The Moon blocks sunlight in winter",
+              "The Sun changes its brightness daily",
+              "Earth moves closer to the Sun every summer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Earth's axial tilt changes how directly sunlight reaches each hemisphere.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p6",
+            "prompt": "What is the Kuiper Belt?",
+            "choices": [
+              "A ring around Jupiter",
+              "A region beyond Neptune with icy bodies",
+              "A group of inner planets",
+              "A spacecraft"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Kuiper Belt contains icy objects like Pluto.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p7",
+            "prompt": "What shape are planetary orbits?",
+            "choices": [
+              "Perfect squares",
+              "Ellipses",
+              "Spirals",
+              "Straight lines"
+            ],
+            "correctIndex": 1,
+            "explanation": "Planets follow elliptical orbits, nearly circular for most.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p8",
+            "prompt": "What is a planet's rotation period?",
+            "choices": [
+              "Time for light to reach Earth",
+              "Time for one orbit around the Sun",
+              "Time between eclipses",
+              "Time for one full spin on its axis"
+            ],
+            "correctIndex": 3,
+            "explanation": "A planet's day is set by how long it takes to spin once.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p9",
+            "prompt": "Which planet with the thick atmosphere is hotter than Mercury?",
+            "choices": [
+              "Venus",
+              "Uranus",
+              "Neptune",
+              "Mars"
+            ],
+            "correctIndex": 0,
+            "explanation": "Venus' dense greenhouse atmosphere traps heat, making it hotter than Mercury.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p10",
+            "prompt": "What is a planet's year?",
+            "choices": [
+              "One eclipse cycle",
+              "One spin on its axis",
+              "One orbit around its moon",
+              "One orbit around the Sun"
+            ],
+            "correctIndex": 3,
+            "explanation": "A planet's year is the time for one full orbit.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u4-c3-p11",
+            "prompt": "Which planet has no moons and a weak magnetic field?",
+            "choices": [
+              "Venus",
+              "Mercury",
+              "Mars",
+              "Earth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mercury has no moons and a magnetic field, though weak. Venus has no moons but no global magnetic field.",
             "difficulty": 3,
             "source": "HeatLab"
           }
