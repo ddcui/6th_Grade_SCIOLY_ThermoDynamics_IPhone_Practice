@@ -90,6 +90,7 @@ private struct StudyHome: View {
     @State private var offlineDay = ""
     @State private var cloudTask: Task<Void, Never>?
     @State private var cloudTicket = UUID()
+    @State private var showRandomTest = false
     @State private var showWeekly = false
     @State private var weeklySlot = 0
 
@@ -142,6 +143,7 @@ private struct StudyHome: View {
             if value == .background && api.requiresUnlock {
                 cancelCloudGeneration()
                 showNotes = false
+                showRandomTest = false
                 api.lock()
                 ready = false
                 protected = true
@@ -193,6 +195,9 @@ private struct StudyHome: View {
                 .tabItem { Label(tab.rawValue, systemImage: tab.icon) }
                 .tag(tab)
             }
+        }
+        .fullScreenCover(isPresented: $showRandomTest) {
+            RandomTestPage(study: data)
         }
         .fullScreenCover(isPresented: $showNotes) {
             EventNotes(api: api, event: topic.title)
@@ -436,6 +441,7 @@ private struct StudyHome: View {
                 tile(.practice, "\(data.responses.count) of \(data.problems.count) answered")
                 tile(.stats, "\(data.completedLessons) units completed")
             }
+            randomTestButton
             Button {
                 showWeekly = true
                 weeklySlot = 0
@@ -552,7 +558,23 @@ private struct StudyHome: View {
         }
     }
 
+    private var randomTestButton: some View {
+        Button { showRandomTest = true } label: {
+            HStack(spacing: 14) {
+                Image(systemName: "shuffle").font(.title).foregroundStyle(accent)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Random test").font(.headline)
+                    Text("Choose how many questions to draw from \(topic.title).")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                }
+                Spacer()
+                Image(systemName: "chevron.right").foregroundStyle(.secondary)
+            }.panel()
+        }.buttonStyle(.plain)
+    }
+
     @ViewBuilder private var practice: some View {
+        randomTestButton
         let allProblems = data.problems + data.extraProblems
         if allProblems.indices.contains(slot), let item = data.problemCatalog[allProblems[slot]] {
             let i = item.id
@@ -626,13 +648,7 @@ private struct StudyHome: View {
                 }.panel()
                 ForEach(test.problems, id: \.self) { id in
                     if let problem = data.problemCatalog[id] {
-                        DisclosureGroup {
-                            Text("Your answer: \(test.responses[id].map { problem.choices[$0] } ?? "—")")
-                            Text("Correct: \(problem.choices[problem.answer])").bold()
-                            Text(problem.why)
-                        } label: {
-                            Label(problem.question, systemImage: test.responses[id] == problem.answer ? "checkmark.circle" : "xmark.circle")
-                        }.panel()
+                        AnswerReview(problem: problem, response: test.responses[id])
                     }
                 }
             } else if test.problems.indices.contains(weeklySlot), let problem = data.problemCatalog[test.problems[weeklySlot]] {
@@ -758,6 +774,143 @@ private struct StudyHome: View {
                 }
             }
         }
+    }
+}
+
+private struct RandomTestPage: View {
+    @Environment(\.dismiss) private var dismiss
+    let study: Study
+    @State private var count = 10
+    @State private var test: RandomTest?
+    @State private var index = 0
+    @State private var confirmEnd = false
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
+                    if let test {
+                        if let score = test.score {
+                            results(test, score: score)
+                        } else {
+                            question(test)
+                        }
+                    } else if study.problemCatalog.isEmpty {
+                        ContentUnavailableView("No questions available", systemImage: "questionmark.folder")
+                    } else {
+                        setup
+                    }
+                }
+                .frame(maxWidth: 680, alignment: .leading).padding()
+                .frame(maxWidth: .infinity)
+            }
+            .id(index)
+            .id(test?.score)
+            .background { TopicWash() }
+            .navigationTitle("Random test")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("Close") {
+                        if let test, test.score == nil {
+                            confirmEnd = true
+                        } else {
+                            dismiss()
+                        }
+                    }
+                }
+            }
+            .confirmationDialog("Discard this test and your answers?", isPresented: $confirmEnd,
+                                titleVisibility: .visible) {
+                Button("Discard test", role: .destructive) { dismiss() }
+                Button("Keep working", role: .cancel) {}
+            }
+        }
+    }
+
+    private var setup: some View {
+        let available = study.problemCatalog.count
+        return VStack(alignment: .leading, spacing: 18) {
+            Label(study.subject, systemImage: "shuffle").font(.title2.bold())
+            Text("\(available) questions available").foregroundStyle(.secondary)
+            Picker("Number of questions", selection: $count) {
+                ForEach(1...available, id: \.self) { number in
+                    Text("\(number)").tag(number)
+                }
+            }.pickerStyle(.wheel).panel()
+            Text("Questions are drawn at random without repeats. Submit to see your score and explanations. Closing the test clears your results.")
+                .foregroundStyle(.secondary)
+            Button("Start test") {
+                test = study.randomTest(count: count)
+            }.primaryAction()
+        }
+        .onAppear { count = min(count, available) }
+    }
+
+    @ViewBuilder private func question(_ session: RandomTest) -> some View {
+        let item = session.questions[index]
+        let total = session.questions.count
+        let answered = session.responses.count
+        Text("Question \(index + 1) of \(total)").font(.headline)
+        ProgressView(value: Double(answered), total: Double(total)) {
+            Text("\(answered) answered").font(.subheadline)
+        }
+        Text(item.question).font(.title2.bold())
+        ForEach(item.choices.indices, id: \.self) { choice in
+            let selected = session.responses[item.id] == choice
+            Button { test?.answer(at: index, choice: choice) } label: {
+                HStack {
+                    Text(item.choices[choice]).font(.headline)
+                    Spacer()
+                    Image(systemName: selected ? "checkmark.circle.fill" : "circle")
+                        .foregroundStyle(Color.accentColor).accessibilityHidden(true)
+                }.panel()
+            }.buttonStyle(.plain).accessibilityAddTraits(selected ? .isSelected : [])
+        }
+        HStack {
+            Button("Previous") { index -= 1 }.buttonStyle(.bordered).disabled(index == 0)
+            Spacer()
+            if index + 1 < total {
+                Button("Next") { index += 1 }.primaryAction()
+            } else if let missing = session.questions.firstIndex(where: { session.responses[$0.id] == nil }),
+                      missing != index {
+                Button("Go to unanswered") { index = missing }.primaryAction()
+            } else {
+                Button("Submit test") { test?.submit() }.primaryAction().disabled(answered < total)
+            }
+        }
+    }
+
+    @ViewBuilder private func results(_ session: RandomTest, score: Int) -> some View {
+        Text("\(score) of \(session.questions.count) correct").font(.largeTitle.bold())
+        Button("Create another test") {
+            index = 0
+            test = nil
+        }.primaryAction()
+        ForEach(session.questions) { item in
+            AnswerReview(problem: item, response: session.responses[item.id])
+        }
+    }
+}
+
+private struct AnswerReview: View {
+    let problem: Problem
+    let response: Int?
+
+    var body: some View {
+        let correct = response == problem.answer
+        DisclosureGroup {
+            Text("Your answer: \(response.map { problem.choices[$0] } ?? "—")")
+            Text("Correct: \(problem.choices[problem.answer])").bold()
+            Text(problem.why)
+        } label: {
+            Label {
+                Text(problem.question)
+            } icon: {
+                Image(systemName: correct ? "checkmark.circle" : "xmark.circle")
+                    .accessibilityLabel(correct ? "Correct" : "Incorrect")
+            }
+        }.panel()
     }
 }
 

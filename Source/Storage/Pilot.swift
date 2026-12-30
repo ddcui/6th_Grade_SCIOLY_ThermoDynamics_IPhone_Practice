@@ -104,7 +104,35 @@ public struct Study: Sendable {
         }
         return DailyRequest(day: day, subject: subject, lessonID: lessonID, topics: topics, practiceTopics: [last.conceptID, lessonID, lessonID])
     }
+    public func randomTest(count: Int) -> RandomTest? {
+        guard count > 0, count <= problemCatalog.count else { return nil }
+        return RandomTest(questions: Array(problemCatalog.values.shuffled().prefix(count)))
+    }
+
     public init() {}
+}
+
+/// Independent practice session. Only a complete submission reveals a score.
+public struct RandomTest: Sendable {
+    public let questions: [Problem]
+    public private(set) var responses: [String: Int] = [:]
+    public private(set) var score: Int?
+
+    fileprivate init(questions: [Problem]) {
+        self.questions = questions
+    }
+
+    public mutating func answer(at index: Int, choice: Int) {
+        guard score == nil, questions.indices.contains(index) else { return }
+        let question = questions[index]
+        guard question.choices.indices.contains(choice) else { return }
+        responses[question.id] = choice
+    }
+
+    public mutating func submit() {
+        guard responses.count == questions.count else { return }
+        score = questions.filter { responses[$0.id] == $0.answer }.count
+    }
 }
 
 public enum Action: Sendable {

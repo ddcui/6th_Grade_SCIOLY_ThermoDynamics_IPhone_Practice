@@ -18,6 +18,12 @@ Each new local study date gets a different lesson from the previous assignment. 
 
 Today counts six tasks. Finish the lesson and submit an answer to each of the five daily questions. A first submission counts even when incorrect. Retries, browsing, flashcards and quick checks add no extra credit. The Progress tab tracks first-attempt accuracy and unique units finished across days.
 
+## Random tests
+
+From Today or Practice, tap **Random test**. Choose a length from one to the number of questions in the current event, then tap **Start test**. Each test draws questions without replacement. Use Previous and Next to change answers. On the last question, **Go to unanswered** finds skipped questions. Submit once all questions have answers, then expand any result to review the solution.
+
+The test works offline. Closing it clears the session. Scores stay separate from daily progress and weekly challenges.
+
 ## Event notes
 
 Open an event and tap **Notes** on Today or Learn. Tap **New note**, type a title, then tap the page to write. Select words to apply bold, italic or underline. Undo and redo apply to the body during editing. Changes save automatically on the device. Tap Done to finish saving and return to the list.
@@ -148,3 +154,9 @@ The bundled Thermodynamics catalog now includes 171 reviewed workbook questions,
 **Practice and scoring.** Each new study day has five questions. Finishing the lesson and submitting each first answer count toward six daily tasks. Retries leave first-attempt accuracy intact. Misses appear in the mistake notebook and schedule a related card for tomorrow. Students can also try two optional lesson questions when available. The weekly challenge draws from studied units first and expands to other units when needed to reach ten questions.
 
 **Verification.** Storage checks passed for all 31 new catalogs, including daily sets, ten-question weekly challenges and separate progress. Catalog validation, two schema tests and ten gateway tests passed. The catalog checks verify structure and answer indices. Scientific accuracy and alignment with event rules still need human review.
+
+### 2026-12-29 — Random tests
+
+Students can open **Random test** from Today or Practice, choose a length, and draw questions from the current event without repeats. They can revisit answers and jump to skipped questions before submitting. Results show the score, each answer, and its explanation. Closing the test clears the session. Random tests score independently of daily practice and weekly challenges.
+
+**Verification.** Storage checks passed for test length limits, unique questions, answer changes, incomplete submissions, scoring, and locking answers after submission. Both schema tests passed. The app compiled and linked against the iOS Simulator SDK. CoreSimulator refused the connection, so the screens still need a hands-on walkthrough.

@@ -4,6 +4,29 @@ import UserNotifications
 
 @main
 struct StorageChecks {
+    static func checkRandomTest(_ study: Study) {
+        let count = study.problemCatalog.count
+        precondition(study.randomTest(count: 0) == nil)
+        precondition(study.randomTest(count: count + 1) == nil)
+        let full = study.randomTest(count: count)!
+        precondition(Set(full.questions.map(\.id)) == Set(study.problemCatalog.keys))
+        var test = study.randomTest(count: 5)!
+        precondition(test.questions.count == 5 && Set(test.questions.map(\.id)).count == 5)
+        test.answer(at: 0, choice: -1)
+        precondition(test.responses.isEmpty)
+        test.submit()
+        precondition(test.score == nil)
+        for (index, question) in test.questions.enumerated() {
+            test.answer(at: index, choice: question.answer)
+        }
+        let first = test.questions[0]
+        test.answer(at: 0, choice: (first.answer + 1) % first.choices.count)
+        test.submit()
+        precondition(test.score == 4)
+        test.answer(at: 0, choice: first.answer)
+        precondition(test.responses[first.id] != first.answer)
+    }
+
     static func main() async throws {
         let path = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).path
         defer { try? FileManager.default.removeItem(atPath: path) }
@@ -23,6 +46,7 @@ struct StorageChecks {
         let study = try await reopened.study(.load)
         precondition(study.problems.count == 5 && study.cards.count == 6)
         TopicChecks.checkLessons(study.lessons)
+        checkRandomTest(study)
         let unit = study.currentLesson!
         let legacy = LessonContent(unit.text, personalized: "Saved explanation")
         precondition(legacy.explanation == "Saved explanation" && legacy.summary == LessonContent(unit.text).summary)
