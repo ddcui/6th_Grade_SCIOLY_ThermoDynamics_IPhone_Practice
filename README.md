@@ -100,14 +100,16 @@ On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoin
 
 Opening Thermodynamics for the first time each study day requests one age-appropriate lesson and one daily practice question and two optional questions about the lesson, adapted to the student's level. The finished lesson and practice progress are saved locally. While a request is running, Today and daily lesson/practice show progress, with an option to use the offline plan. If the cloud service is unavailable, HeatLab shows the connection error and uses the bundled curriculum. The student can retry a failed generation before starting the day’s study. The gateway checks response structure and the app verifies topic, difficulty, uniqueness of choices, and answer bounds. Generated explanations and scientific answers may still need review.
 
-### Deploy on Render
+### Deploy the gateway as a Docker container
 
-1. Push the branch containing [render.yaml](render.yaml) to your Git provider. In the Render dashboard, choose **New → Blueprint**, connect the repository and select that branch.
-2. Review the free Docker web service and enter `OPENAI_API_KEY` and `HEATLAB_TOKEN` when prompted. Generate a separate token with `openssl rand -hex 32` and save it for the iPhone. Apply the Blueprint. Render supplies `PORT`.
-3. Open `https://<your-service>.onrender.com/healthz` using the assigned hostname. A running gateway returns `{"status": "ok"}` without contacting OpenAI. An unauthenticated request to `/health` should return HTTP 401.
-4. Save the base HTTPS URL and `HEATLAB_TOKEN` in **Progress → Cloud AI tutor** and tap **Check connection**. If needed, set `OPENAI_MODEL` in Render to a structured-output model available to your account. Open Thermodynamics on a fresh study day to verify generation.
+The repository has no Render Blueprint. Build [server/Dockerfile](server/Dockerfile) as a container on any host that provides HTTPS and secret environment variables, such as a Render Docker web service.
 
-Free instances can take longer to wake than the app’s 20-second connection check allows. If it times out, wait for `/healthz` to respond and retry. Offline study remains available.
+1. Set `HEATLAB_TOKEN` to a separate random value, for example the output of `openssl rand -hex 32`, and save it for the iPhone. Set `FREE_AI_API_KEY` or `OPENAI_API_KEY`. The gateway refuses to start without a provider key.
+2. Start the container. It runs `python main.py` and listens on `PORT` (default 8080). Put it behind the host's HTTPS proxy.
+3. Check the deployment with `GET /health` and `Authorization: Bearer <HEATLAB_TOKEN>`. A valid token returns `{"status": "ready"}` after the gateway confirms the provider model is reachable. A missing or wrong token returns HTTP 401.
+4. Save the base HTTPS URL and `HEATLAB_TOKEN` in **Progress → Cloud AI tutor** and tap **Check connection**. If needed, set `OPENAI_MODEL` to a structured-output model available to your account. Open Thermodynamics on a fresh study day to verify generation.
+
+The app’s connection check times out after 20 seconds. If a host that sleeps when idle is slow to wake, wait for it to respond and tap **Check connection** again. Offline study remains available.
 
 ## Competition practice and weekly assessments
 
