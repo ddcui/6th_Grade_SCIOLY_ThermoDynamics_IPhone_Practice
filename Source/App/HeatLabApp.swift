@@ -90,6 +90,12 @@ private struct StudyHome: View {
     @State private var cloudTicket = UUID()
     @State private var showWeekly = false
     @State private var weeklySlot = 0
+    @State private var signedIn = false
+    @State private var learners: [Learner] = []
+    @State private var learnerName = ""
+    @State private var deleting: Learner?
+    @State private var entered = false
+    @AppStorage("HeatLab.lastLearnerID") private var lastLearnerID = ""
 
     private var accent: Color { scheme == .dark ? heat : ocean }
     private var queue: [String] { data.cards }
@@ -101,7 +107,17 @@ private struct StudyHome: View {
 
     var body: some View {
         Group {
-            if !ready {
+            if !entered {
+                TitlePage(lastLearner: learners.first { $0.id == lastLearnerID },
+                          onEnter: { enter() },
+                          onSignIn: { entered = true })
+            } else if !signedIn {
+                ProfilePicker(learners: learners, busy: busy, message: message,
+                              onSignIn: { signIn($0) },
+                              onCreate: { createProfile($0) },
+                              onDelete: { deleting = $0 },
+                              onBack: { entered = false })
+            } else if !ready {
                 if !busy && (failed || protected) {
                     ContentUnavailableView {
                         Label(protected ? "HeatLab is locked" : "Study data unavailable", systemImage: "lock.fill")
@@ -131,11 +147,24 @@ private struct StudyHome: View {
         }
         .tint(accent)
         .onAppear {
+            learners = api.learners
+            guard let learner = api.activeLearner else { return }
+            signedIn = true
+            learnerName = learner.name
             protected = api.requiresUnlock
             if !protected && !ready { send(.load) }
         }
         .onChange(of: router.openPractice, initial: true) { _, requested in
             if requested && ready && !busy { showPractice() }
+        }
+        .confirmationDialog("Delete this profile and all of its progress?",
+                            isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }),
+                            titleVisibility: .visible) {
+            Button("Delete profile", role: .destructive) {
+                if let learner = deleting { deleteProfile(learner) }
+                deleting = nil
+            }
+            Button("Cancel", role: .cancel) { deleting = nil }
         }
         .onChange(of: phase) { _, value in
             if value == .background && api.requiresUnlock {
@@ -196,6 +225,64 @@ private struct StudyHome: View {
         router.openPractice = false
     }
 
+    private func signIn(_ learner: Learner) {
+        lastLearnerID = learner.id
+        send(.load, signingIn: learner)
+    }
+
+    /// Opens the title page's Enter action: resume the last profile used here, or choose one.
+    private func enter() {
+        entered = true
+        if let learner = learners.first(where: { $0.id == lastLearnerID }) { signIn(learner) }
+    }
+
+    private func createProfile(_ name: String) -> Bool {
+        do {
+            _ = try api.createLearner(named: name)
+            learners = api.learners
+            message = ""
+            return true
+        } catch {
+            message = "Couldn’t create that profile. Use a name with 1 to 40 characters."
+            return false
+        }
+    }
+
+    private func deleteProfile(_ learner: Learner) {
+        guard !busy else { return }
+        busy = true
+        Task {
+            defer { busy = false }
+            do {
+                try await api.deleteLearner(learner)
+                learners = api.learners
+                message = ""
+            } catch StudyError.cancelled {
+                message = ""
+            } catch {
+                message = "Couldn’t delete the profile. Try again."
+            }
+        }
+    }
+
+    private func switchProfile() {
+        cancelCloudGeneration()
+        api.signOut()
+        signedIn = false
+        entered = false
+        ready = false
+        protected = false
+        confirmReset = false
+        revealed = false
+        data = Study()
+        learnerName = ""
+        learners = api.learners
+        message = ""
+        failed = false
+        choosingTopic = true
+        page = .today
+    }
+
     private func changeLock() {
         guard !busy else { return }
         busy = true
@@ -211,7 +298,7 @@ private struct StudyHome: View {
         }
     }
 
-    @MainActor private func send(_ action: Action) {
+    @MainActor private func send(_ action: Action, signingIn learner: Learner? = nil) {
         guard !busy else { return }
         busy = true
         failed = false
@@ -219,7 +306,8 @@ private struct StudyHome: View {
             defer { busy = false }
             do {
                 let updated: Study
-                if ready { updated = try await api.perform(action, day: data.day) }
+                if let learner { updated = try await api.signIn(learner) }
+                else if ready { updated = try await api.perform(action, day: data.day) }
                 else { updated = try await api.start() }
                 if updated.day != data.day {
                     cancelCloudGeneration()
@@ -246,6 +334,21 @@ private struct StudyHome: View {
                 }
                 if data.cards.first != updated.cards.first { revealed = false }
                 if case .rate = action { revealed = false }
+                if learner != nil {
+                    // A new profile starts on Topics with its own cloud and practice state.
+                    signedIn = true
+                    learnerName = api.activeLearner?.name ?? ""
+                    choosingTopic = true
+                    page = .today
+                    showWeekly = false
+                    weeklySlot = 0
+                    retry = false
+                    revealed = false
+                    attemptedCloudDay = ""
+                    offlineDay = ""
+                    cloudMessage = ""
+                    message = ""
+                }
                 data = updated
                 ready = true
                 if router.openPractice { showPractice() }
@@ -615,6 +718,11 @@ private struct StudyHome: View {
     private var progress: some View {
         Group {
             VStack(alignment: .leading, spacing: 12) {
+                Label("Signed in as \(learnerName)", systemImage: "person.crop.circle.fill").font(.headline)
+                Button("Switch profile") { switchProfile() }
+                Text("Each profile keeps its own lessons, cards, scores and notebook.").font(.footnote).foregroundStyle(.secondary)
+            }.panel()
+            VStack(alignment: .leading, spacing: 12) {
                 Text("First attempts").font(.headline)
                 if data.total == 0 { Text("No attempts yet") }
                 else {
@@ -644,8 +752,8 @@ private struct StudyHome: View {
                 Text("Privacy and data").font(.headline)
                 Button(protected ? "Turn off app lock" : "Enable app lock") { changeLock() }
                 Text("Use device authentication when you return to HeatLab.").font(.footnote)
-                Button("Reset study progress", role: .destructive) { confirmReset = true }
-                    .confirmationDialog("Delete all attempts, card schedules and lesson progress?",
+                Button("Reset this profile’s progress", role: .destructive) { confirmReset = true }
+                    .confirmationDialog("Delete this profile’s attempts, card schedules and lesson progress?",
                                         isPresented: $confirmReset, titleVisibility: .visible) {
                         Button("Delete progress", role: .destructive) { send(.reset) }
                         Button("Cancel", role: .cancel) {}
@@ -698,6 +806,110 @@ private struct StudyHome: View {
                 }
             }
         }
+    }
+}
+
+private struct TitlePage: View {
+    let lastLearner: Learner?
+    let onEnter: () -> Void
+    let onSignIn: () -> Void
+
+    var body: some View {
+        ScrollView {
+            VStack(spacing: 28) {
+                Spacer(minLength: 48)
+                Image(systemName: "flame.fill")
+                    .font(.system(size: 64))
+                    .foregroundStyle(heat)
+                    .accessibilityHidden(true)
+                VStack(spacing: 8) {
+                    Text("HeatLab").font(.system(.largeTitle, design: .rounded, weight: .heavy))
+                    Text("Science Olympiad thermodynamics, one day at a time.")
+                        .font(.title3).multilineTextAlignment(.center).foregroundStyle(.secondary)
+                }
+                VStack(spacing: 14) {
+                    Button(action: onEnter) {
+                        Label(lastLearner.map { "Enter as \($0.name)" } ?? "Enter HeatLab", systemImage: "arrow.right.circle.fill")
+                            .frame(maxWidth: .infinity)
+                    }
+                    .primaryAction()
+                    Button(action: onSignIn) {
+                        Label("Sign in or create profile", systemImage: "person.crop.circle.badge.plus")
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.bordered).controlSize(.large)
+                }
+                .frame(maxWidth: 420)
+                Text("Profiles stay on this device. Each keeps its own lessons, cards, scores and notebook.")
+                    .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            }
+            .padding()
+            .frame(maxWidth: .infinity)
+        }
+        .background(Color(uiColor: .systemGroupedBackground))
+    }
+}
+
+private struct ProfilePicker: View {
+    let learners: [Learner]
+    let busy: Bool
+    let message: String
+    let onSignIn: (Learner) -> Void
+    let onCreate: (String) -> Bool
+    let onDelete: (Learner) -> Void
+    let onBack: () -> Void
+    @State private var name = ""
+
+    private var canCreate: Bool {
+        !busy && !name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                Button(action: onBack) { Label("Back", systemImage: "chevron.left") }
+                    .disabled(busy)
+                Text("Who is studying?").font(.largeTitle.bold())
+                Text("Choose a profile to sign in. Each profile keeps its own lessons, cards, scores and notebook.")
+                    .foregroundStyle(.secondary)
+                if !message.isEmpty {
+                    Text(message).font(.footnote).foregroundStyle(.red)
+                }
+                ForEach(learners) { learner in
+                    HStack(spacing: 12) {
+                        Button { onSignIn(learner) } label: {
+                            Label(learner.name, systemImage: "person.crop.circle.fill")
+                                .font(.title3.weight(.semibold))
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                        .buttonStyle(.plain)
+                        .disabled(busy)
+                        Button(role: .destructive) { onDelete(learner) } label: {
+                            Image(systemName: "trash")
+                        }
+                        .accessibilityLabel("Delete \(learner.name)")
+                        .disabled(busy)
+                    }
+                    .panel()
+                }
+                VStack(alignment: .leading, spacing: 12) {
+                    Text("Add profile").font(.headline)
+                    TextField("Name", text: $name)
+                        .textFieldStyle(.roundedBorder)
+                        .submitLabel(.done)
+                    Button("Create profile") {
+                        if onCreate(name) { name = "" }
+                    }
+                    .primaryAction()
+                    .disabled(!canCreate)
+                }
+                .panel()
+            }
+            .frame(maxWidth: 680)
+            .padding()
+            .frame(maxWidth: .infinity)
+        }
+        .background(Color(uiColor: .systemGroupedBackground))
     }
 }
 

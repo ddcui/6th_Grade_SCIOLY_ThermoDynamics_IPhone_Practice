@@ -46,8 +46,9 @@ struct StorageChecks {
             try await checkMigrationAndPlanner(path: path + ".legacy-\(version)", version: version)
         }
         try await checkAPI()
+        try await checkProfiles()
         try await checkCloudAndWeekly()
-        try await checkStudyFlow(path: path + ".integration")
+        try await checkStudyFlow()
         let reminder = ReminderTime(Date())
         let request = Reminders.testRequest(reminder)
         let trigger = request.trigger as! UNCalendarNotificationTrigger
@@ -214,12 +215,18 @@ struct StorageChecks {
     static func checkAPI() async throws {
         let suite = UUID().uuidString
         let preferences = UserDefaults(suiteName: suite)!
-        defer { preferences.removePersistentDomain(forName: suite) }
-        let db = try Database.testing(":memory:")
-        let api = StudyAPI.testing(preferences, store: db) { _ in true }
-        let denied = StudyAPI.testing(preferences, store: db) { _ in false }
-        let first = try await api.start()
+        let folder = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        defer {
+            preferences.removePersistentDomain(forName: suite)
+            try? FileManager.default.removeItem(at: folder)
+        }
+        let registry = LearnerRegistry(folder: folder)
+        let learner = try registry.create(named: "Ada")
+        let api = StudyAPI.testing(preferences, registry: registry) { _ in true }
+        let denied = StudyAPI.testing(preferences, registry: registry) { _ in false }
+        let first = try await api.signIn(learner)
         let day = first.day
+        let db = try Database.testing(registry.databasePath(learner.id))
         _ = try await api.perform(.rate("heat-2", 0), day: day)
         _ = try await api.perform(.rate("heat-2", 2), day: day)
         do {
@@ -244,7 +251,7 @@ struct StorageChecks {
             _ = try await api.perform(.finish, day: "2000-01-01")
             fatalError("Stale change accepted")
         } catch StudyError.staleDay {}
-        _ = try await denied.start()
+        _ = try await denied.signIn(learner)
         do {
             _ = try await denied.perform(.reset, day: day)
             fatalError("Unauthenticated reset accepted")
@@ -280,13 +287,105 @@ struct StorageChecks {
     }
 
     @MainActor
-    static func checkStudyFlow(path: String) async throws {
-        defer { try? FileManager.default.removeItem(atPath: path) }
+    static func checkProfiles() async throws {
         let suite = UUID().uuidString
         let preferences = UserDefaults(suiteName: suite)!
-        defer { preferences.removePersistentDomain(forName: suite) }
-        let api = StudyAPI.testing(preferences, store: try Database.testing(path)) { _ in true }
-        let initial = try await api.start()
+        let folder = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        defer {
+            preferences.removePersistentDomain(forName: suite)
+            try? FileManager.default.removeItem(at: folder)
+        }
+        let registry = LearnerRegistry(folder: folder)
+        let api = StudyAPI.testing(preferences, registry: registry) { _ in true }
+        precondition(api.learners.isEmpty && api.activeLearner == nil)
+        do {
+            _ = try await api.signIn(Learner(id: "missing", name: "Ghost"))
+            fatalError("Unknown profile accepted")
+        } catch StudyError.unknownLearner {}
+        do {
+            _ = try api.createLearner(named: "   ")
+            fatalError("Blank profile name accepted")
+        } catch StudyError.invalidRequest {}
+        do {
+            _ = try api.createLearner(named: String(repeating: "x", count: 41))
+            fatalError("Long profile name accepted")
+        } catch StudyError.invalidRequest {}
+        let ada = try api.createLearner(named: "  Ada  ")
+        let ben = try api.createLearner(named: "Ben")
+        precondition(ada.name == "Ada" && api.learners == [ada, ben])
+        // Created after the profiles so its list is current.
+        let denied = StudyAPI.testing(preferences, registry: registry) { _ in false }
+
+        let adaFirst = try await api.signIn(ada)
+        _ = try await api.perform(.finish, day: adaFirst.day)
+        api.signOut()
+        precondition(api.activeLearner == nil)
+        do {
+            _ = try await api.start()
+            fatalError("Signed-out start accepted")
+        } catch StudyError.signedOut {}
+        let benFirst = try await api.signIn(ben)
+        precondition(!benFirst.completed && benFirst.total == 0)
+        api.signOut()
+        let adaAgain = try await api.signIn(ada)
+        precondition(adaAgain.completed && adaAgain.day == adaFirst.day)
+
+        try await api.setAppLock(true)
+        api.signOut()
+        do {
+            _ = try await denied.signIn(ben)
+            fatalError("Sign-in without authentication accepted")
+        } catch StudyError.cancelled {}
+        precondition(denied.activeLearner == nil)
+        let benLocked = try await api.signIn(ben)
+        precondition(benLocked.total == 0 && api.activeLearner == ben)
+        api.lock()
+        precondition(api.activeLearner == ben)
+        let resumedBen = try await api.start()
+        precondition(resumedBen.total == 0)
+
+        do {
+            try await denied.deleteLearner(ben)
+            fatalError("Unauthenticated profile deletion accepted")
+        } catch StudyError.cancelled {}
+        precondition(api.learners.count == 2)
+        let benPath = registry.databasePath(ben.id)
+        try await api.deleteLearner(ben)
+        precondition(api.learners == [ada] && api.activeLearner == nil)
+        precondition(!FileManager.default.fileExists(atPath: benPath))
+        let adaRemaining = try await api.signIn(ada)
+        precondition(adaRemaining.completed)
+        try await api.setAppLock(false)
+
+        // Installs from before profiles keep their progress as the first profile.
+        let legacy = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        try FileManager.default.createDirectory(at: legacy, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: legacy) }
+        do {
+            let oldStore = try Database.testing(legacy.appendingPathComponent("study.sqlite").path)
+            _ = try await oldStore.study(.finish)
+        }
+        let migrated = try LearnerRegistry(folder: legacy).all()
+        precondition(migrated.count == 1 && migrated[0].name == "Main profile")
+        precondition(!FileManager.default.fileExists(atPath: legacy.appendingPathComponent("study.sqlite").path))
+        let moved = try await Database.testing(LearnerRegistry(folder: legacy).databasePath(migrated[0].id)).study(.load)
+        precondition(moved.completed)
+        print("Passed profile creation, validation, sign-in isolation, lock resume, authenticated deletion and legacy migration checks.")
+    }
+
+    @MainActor
+    static func checkStudyFlow() async throws {
+        let suite = UUID().uuidString
+        let preferences = UserDefaults(suiteName: suite)!
+        let folder = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        defer {
+            preferences.removePersistentDomain(forName: suite)
+            try? FileManager.default.removeItem(at: folder)
+        }
+        let registry = LearnerRegistry(folder: folder)
+        let learner = try registry.create(named: "Study Flow")
+        let api = StudyAPI.testing(preferences, registry: registry) { _ in true }
+        let initial = try await api.signIn(learner)
         let day = initial.day
         _ = try await api.perform(.finish, day: day)
         let first = initial.cards[0]
@@ -308,8 +407,8 @@ struct StorageChecks {
         }
         try await api.setAppLock(true)
         api.lock()
-        let restarted = StudyAPI.testing(preferences, store: try Database.testing(path)) { _ in true }
-        let result = try await restarted.start()
+        let restarted = StudyAPI.testing(preferences, registry: registry) { _ in true }
+        let result = try await restarted.signIn(learner)
         precondition(result.completed && result.correct == 2 && result.total == 3)
         precondition(result.responses.count == 3 && result.mistakes == [initial.problems[0]])
         precondition(result.cards.isEmpty && restarted.requiresUnlock)

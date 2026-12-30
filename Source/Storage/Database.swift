@@ -9,18 +9,6 @@ public actor Database {
     private let handle: OpaquePointer
     private var catalogImported = false
 
-    static func open() throws -> Database {
-        let base = try FileManager.default.url(for: .applicationSupportDirectory,
-            in: .userDomainMask, appropriateFor: nil, create: true)
-        let folder = base.appendingPathComponent("HeatLab", isDirectory: true)
-        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        #if os(iOS)
-        try FileManager.default.setAttributes([.protectionKey: FileProtectionType.complete],
-                                              ofItemAtPath: folder.path)
-        #endif
-        return try Database(path: folder.appendingPathComponent("study.sqlite").path)
-    }
-
     #if SWIFT_PACKAGE
     package static func testing(_ path: String) throws -> Database { try Database(path: path) }
     package func execute(_ sql: String) throws { try Self.execute(handle, sql) }

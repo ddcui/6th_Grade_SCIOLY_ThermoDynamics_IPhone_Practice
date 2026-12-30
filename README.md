@@ -35,22 +35,28 @@ From the repository root with Swift 5.9 or newer and Python 3, run
     swift run StorageChecks
     python3 docs/test_schema.py
 
-Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then upgrades through versions 2 and 3 for saved daily lessons, personalized content and weekly tests. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
+Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app keeps one database per profile at Application Support/HeatLab/learners/<profile-id>/study.sqlite inside its container, with the profile list in learners.json. A single actor serializes access. An install from before profiles has its study.sqlite moved into a profile named “Main profile” on first launch. On first launch the schema transaction creates version 1, then upgrades through versions 2 and 3 for saved daily lessons, personalized content and weekly tests. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
 
 ## Local backend
 
-The iPhone calls [StudyAPI](Source/Storage/StudyAPI.swift) directly. One learner uses one device. There is no HTTP listener, remote account or sync. All study operations return a refreshed Study snapshot.
+The iPhone calls [StudyAPI](Source/Storage/StudyAPI.swift) directly. A device can hold several local profiles, and each profile has separate progress. There is no HTTP listener, remote account or sync. All study operations return a refreshed Study snapshot.
 
 | API | Behavior |
 |---|---|
-| start() | Authenticate when app lock is on, open storage and load today’s set. |
+| createLearner(named:) | Add a profile. Names are trimmed and must have 1 to 40 characters. |
+| signIn(learner) | Open a profile and load today’s set. Authenticate first when app lock is on. |
+| signOut() | End the session and return to the profile list. |
+| deleteLearner(learner) | Require device authentication, then remove that profile and its progress. Signing out first if it is active. |
+| start() | Resume the signed-in profile after unlock. Fails with signedOut if no profile is signed in. |
 | perform(.load, day:) | Refresh the current local date, questions, due cards, notebook and scores. |
 | perform(.finish, day:) | Record the first completion of the day’s assigned lesson. |
 | perform(.rate(card, rating), day:) | Schedule an available card. Ratings 0, 1 and 2 mean Again, Hard and Got it. Again allows one extra review per session. |
 | perform(.answer(problem, choice, attempt), day:) | Use stable string problem IDs, zero-based choice indices and one-based attempt numbers. Matching replays return saved progress. Conflicting replays and skipped attempts fail. |
 | perform(.reset, day:) | Require device authentication, clear all learner history in one transaction and create a fresh daily set. Clear personalized generated content and weekly assessments, retain bundled content and app lock settings. |
 | setAppLock(enabled) | Authenticate before changing the local lock preference. |
-| lock() | Drop the session and invalidate pending results. |
+| lock() | Drop the open database and invalidate pending results. The signed-in profile stays selected so unlocking resumes it. |
+
+Profiles are local. Signing in does not ask for device authentication unless app lock is on. Deleting a profile always does. There are no passwords or accounts, so a profile is not protected from someone who can already unlock the device.
 
 Use the snapshot’s day for writes. On a stale date, reload before submitting again. Errors leave the UI free to retry. A failed transaction rolls back. A completed write can persist even if the session closes before the UI receives its result.
 
