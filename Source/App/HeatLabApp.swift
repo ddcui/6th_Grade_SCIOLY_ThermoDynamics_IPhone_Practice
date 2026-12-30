@@ -27,18 +27,119 @@ struct HeatLabApp: App {
     }
 }
 
-/// Shows the SciOly topic list, or the study program for the chosen event.
 /// Each topic has its own store, so the study view is rebuilt when the topic changes.
 @MainActor
 private struct AppRoot: View {
+    @EnvironmentObject private var router: ReminderRouter
+    @State private var showingTopics = false
     @State private var topic: Topic?
 
     var body: some View {
         if let topic {
             StudyHome(topic: topic) { self.topic = nil }.id(topic.id)
         } else {
-            Topics { self.topic = $0 }
+            NavigationStack {
+                TitlePage { showingTopics = true }
+                    .navigationDestination(isPresented: $showingTopics) {
+                        Topics { self.topic = $0 }
+                    }
+            }
+            .onChange(of: router.openPractice, initial: true) { _, requested in
+                if requested { showingTopics = true }
+            }
         }
+    }
+}
+
+private struct TitlePage: View {
+    let enter: () -> Void
+    private let amber = Color(red: 1, green: 0.68, blue: 0.32)
+    private let navy = Color(red: 0.035, green: 0.07, blue: 0.16)
+
+    var body: some View {
+        GeometryReader { page in
+            ScrollView {
+                VStack(spacing: 0) {
+                    Spacer(minLength: 24)
+                    atom(side: min(page.size.width * 0.8, page.size.height * 0.42, 360))
+                    wordmark
+                    Spacer(minLength: 44)
+                    Button(action: enter) {
+                        HStack(spacing: 12) {
+                            Text("Explore topics")
+                            Image(systemName: "arrow.right").accessibilityHidden(true)
+                        }
+                        .font(.headline)
+                        .foregroundStyle(navy)
+                        .padding(.vertical, 18)
+                        .frame(maxWidth: .infinity)
+                        .background(amber.gradient, in: Capsule())
+                    }
+                    .buttonStyle(.plain)
+                    .frame(maxWidth: 400)
+                    .padding(.bottom, 28)
+                }
+                .padding(.horizontal, 28)
+                .frame(maxWidth: .infinity, minHeight: page.size.height)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+        }
+        .foregroundStyle(.white)
+        .background {
+            LinearGradient(colors: [Color(red: 0.09, green: 0.17, blue: 0.33), navy],
+                           startPoint: .top, endPoint: .bottom)
+                .ignoresSafeArea()
+        }
+        .navigationTitle("HeatLab")
+        .toolbar(.hidden, for: .navigationBar)
+        .toolbarColorScheme(.dark, for: .navigationBar)
+    }
+
+    private var wordmark: some View {
+        let heat = Text("HEAT")
+            .font(.system(size: 78, weight: .black).width(.condensed))
+            .tracking(-2)
+        let lab = Text("Lab")
+            .font(.system(size: 82, weight: .bold, design: .serif).italic())
+            .foregroundStyle(amber)
+
+        return VStack(spacing: 10) {
+            Text("\(heat)\(lab)")
+                .lineLimit(1)
+                .minimumScaleFactor(0.5)
+                .accessibilityLabel("HeatLab")
+                .accessibilityAddTraits(.isHeader)
+            Text("Science Olympiad practice")
+                .textCase(.uppercase)
+                .font(.system(.subheadline, design: .monospaced, weight: .semibold))
+                .tracking(1.5)
+                .minimumScaleFactor(0.85)
+                .multilineTextAlignment(.center)
+                .foregroundStyle(Color(red: 0.76, green: 0.84, blue: 0.96))
+        }
+    }
+
+    private func atom(side: CGFloat) -> some View {
+        ZStack {
+            ForEach(0..<3) { orbit in
+                ZStack {
+                    Ellipse().stroke(.white.opacity(0.55), lineWidth: 1.5)
+                    Circle()
+                        .fill(orbit == 1 ? amber : Color.cyan)
+                        .frame(width: side * 0.055)
+                        .offset(x: side * 0.46)
+                }
+                .frame(width: side * 0.92, height: side * 0.35)
+                .rotationEffect(.degrees(Double(orbit) * 120 - 15))
+            }
+            Circle()
+                .fill(LinearGradient(colors: [.yellow, amber, .orange, .red],
+                                     startPoint: .topLeading, endPoint: .bottomTrailing))
+                .frame(width: side * 0.34)
+                .shadow(color: .orange.opacity(0.55), radius: side * 0.1)
+        }
+        .frame(width: side, height: side)
+        .accessibilityHidden(true)
     }
 }
 

@@ -6,7 +6,7 @@ Learn and the curriculum map show an explanation, a worked example and a short s
 
 ## Choose a SciOly topic
 
-1. On the main screen, tap **Choose topics** under **My topics**.
+1. Tap **Explore topics** on the HeatLab title page, then **Choose topics** under **My topics**.
 2. Turn on any combination of Division B and C events, then tap **Done**.
 3. Tap a saved event to open its study program. Tap **Topics** from any study tab to return.
 
@@ -160,3 +160,9 @@ The bundled Thermodynamics catalog now includes 171 reviewed workbook questions,
 Students can open **Random test** from Today or Practice, choose a length, and draw questions from the current event without repeats. They can revisit answers and jump to skipped questions before submitting. Results show the score, each answer, and its explanation. Closing the test clears the session. Random tests score independently of daily practice and weekly challenges.
 
 **Verification.** Storage checks passed for test length limits, unique questions, answer changes, incomplete submissions, scoring, and locking answers after submission. Both schema tests passed. The app compiled and linked against the iOS Simulator SDK. CoreSimulator refused the connection, so the screens still need a hands-on walkthrough.
+
+### 2026-12-29 — HeatLab title page
+
+HeatLab opens with a glowing atom above a two-tone title that pairs condensed **HEAT** lettering with an italic amber *Lab*. The subtitle uses spaced monospaced capitals. Tap **Explore topics** to open the SciOly topic list or use the back button there to return to the title page. Practice reminders skip the title page.
+
+**Verification.** The app compiled and linked against the iOS Simulator SDK. Storage checks and both schema tests passed. CoreSimulator refused the connection, so the small-screen layout, back navigation and reminder flow still need a walkthrough on an iPhone or simulator.

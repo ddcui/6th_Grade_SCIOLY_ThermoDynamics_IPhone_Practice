@@ -203,58 +203,56 @@ struct Topics: View {
     }
 
     var body: some View {
-        NavigationStack {
-            List {
-                if search.isEmpty { myTopics }
-                Picker("2027 division", selection: $division) {
-                    Text("B · Middle school").tag("B")
-                    Text("C · High school").tag("C")
-                }.pickerStyle(.segmented)
-                if search.isEmpty && selectedIDs.isEmpty {
-                    Button { open(.thermodynamics) } label: {
-                        HStack(alignment: .top, spacing: 12) {
-                            badge("thermometer.medium", .thermodynamics)
-                            VStack(alignment: .leading, spacing: 6) {
-                                Text("Thermodynamics").font(.headline)
-                                Text("Full study program: lessons, flashcards, daily practice and weekly challenge")
-                                    .font(.subheadline).foregroundStyle(.secondary)
-                            }
-                        }.padding(.vertical, 6)
-                    }
-                    .listRowBackground(rowTint(.thermodynamics))
+        List {
+            if search.isEmpty { myTopics }
+            Picker("2027 division", selection: $division) {
+                Text("B · Middle school").tag("B")
+                Text("C · High school").tag("C")
+            }.pickerStyle(.segmented)
+            if search.isEmpty && selectedIDs.isEmpty {
+                Button { open(.thermodynamics) } label: {
+                    HStack(alignment: .top, spacing: 12) {
+                        badge("thermometer.medium", .thermodynamics)
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("Thermodynamics").font(.headline)
+                            Text("Full study program: lessons, flashcards, daily practice and weekly challenge")
+                                .font(.subheadline).foregroundStyle(.secondary)
+                        }
+                    }.padding(.vertical, 6)
                 }
-                ForEach(Event.groups, id: \.title) { group in
-                    let events = group.events.filter {
-                        ($0.division == nil || $0.division == division) &&
-                        (search.isEmpty || $0.name.localizedCaseInsensitiveContains(search))
-                    }
-                    if !events.isEmpty {
-                        Section {
-                            ForEach(events) { event in
-                                NavigationLink {
-                                    QuickCheck(event: event, division: division, open: open)
-                                } label: {
-                                    HStack(spacing: 12) {
-                                        badge(group.icon, event.topic)
-                                        Text(event.name).font(.headline)
-                                    }.padding(.vertical, 2)
-                                }
-                                .listRowBackground(rowTint(event.topic))
+                .listRowBackground(rowTint(.thermodynamics))
+            }
+            ForEach(Event.groups, id: \.title) { group in
+                let events = group.events.filter {
+                    ($0.division == nil || $0.division == division) &&
+                    (search.isEmpty || $0.name.localizedCaseInsensitiveContains(search))
+                }
+                if !events.isEmpty {
+                    Section {
+                        ForEach(events) { event in
+                            NavigationLink {
+                                QuickCheck(event: event, division: division, open: open)
+                            } label: {
+                                HStack(spacing: 12) {
+                                    badge(group.icon, event.topic)
+                                    Text(event.name).font(.headline)
+                                }.padding(.vertical, 2)
                             }
-                        } header: { Text(group.title) }
-                    }
+                            .listRowBackground(rowTint(event.topic))
+                        }
+                    } header: { Text(group.title) }
                 }
             }
-            .scrollContentBackground(.hidden)
-            .background {
-                LinearGradient(colors: [Swatch.ember.tint(scheme).opacity(0.22), Color(uiColor: .systemGroupedBackground)],
-                               startPoint: .top, endPoint: .center)
-                    .ignoresSafeArea()
-            }
-            .navigationTitle("SciOly topics")
-            .sheet(isPresented: $choosingTopics) { topicPicker }
-            .searchable(text: $search, prompt: "Find a 2027 event")
         }
+        .scrollContentBackground(.hidden)
+        .background {
+            LinearGradient(colors: [Swatch.ember.tint(scheme).opacity(0.22), Color(uiColor: .systemGroupedBackground)],
+                           startPoint: .top, endPoint: .center)
+                .ignoresSafeArea()
+        }
+        .navigationTitle("SciOly topics")
+        .sheet(isPresented: $choosingTopics) { topicPicker }
+        .searchable(text: $search, prompt: "Find a 2027 event")
     }
 }
 
