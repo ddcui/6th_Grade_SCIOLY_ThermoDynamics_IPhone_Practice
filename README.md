@@ -127,7 +127,7 @@ Weekly challenge is available from Today or Practice. It selects up to ten quest
 
 ### 2026-12-28 — Topic colors, Mistakes tab and weekly challenge
 
-**Topic colors.** Each event has one of eight colors, chosen from its quick-check page or from Progress in its study program. The choice is saved on the device in `HeatLab.topicColors`; events without a choice get a stable default, and Thermodynamics defaults to orange. [TopicStyle.swift](Source/App/TopicStyle.swift) holds the swatches, the tinted panel, the page wash and the picker. Commits `e69c539`, `3aea315` and `2f14234` apply the color to the study screens and topic list. Pages are no longer plain black or white: panels and page backgrounds carry the topic color, with separate dark-mode shades.
+**Topic colors.** Each event has one of 32 colors, chosen from its quick-check page or from Progress in its study program. The choice is saved on the device in `HeatLab.topicColors`; events without a choice get a stable default, and Thermodynamics defaults to orange. [TopicStyle.swift](Source/App/TopicStyle.swift) holds the swatches, the tinted panel, the page wash and the picker. Commits `e69c539`, `3aea315` and `2f14234` apply the color to the study screens and topic list. Pages are no longer plain black or white: panels and page backgrounds carry the topic color, with separate dark-mode shades.
 
 **Mistakes tab.** The mistake notebook is a separate tab, and Progress no longer contains it. Commit `17673b8`.
 
@@ -166,3 +166,9 @@ Students can open **Random test** from Today or Practice, choose a length, and d
 HeatLab opens with a glowing atom above a two-tone title that pairs condensed **HEAT** lettering with an italic amber *Lab*. The subtitle uses spaced monospaced capitals. Tap **Explore topics** to open the SciOly topic list or use the back button there to return to the title page. Practice reminders skip the title page.
 
 **Verification.** The app compiled and linked against the iOS Simulator SDK. Storage checks and both schema tests passed. CoreSimulator refused the connection, so the small-screen layout, back navigation and reminder flow still need a walkthrough on an iPhone or simulator.
+
+### 2026-12-29 — More topic colors
+
+Students can now choose from 32 colors, up from eight, on each event’s **Quick check** page or **Progress** tab. The picker groups similar shades together and uses a black checkmark in dark mode and a white one in light mode. Existing choices and default colors carry over.
+
+**Verification.** All 32 topics kept their original defaults. A Swift check saved a different color for each topic and reloaded all 32 choices successfully. The app compiled and linked against the iOS Simulator SDK. Storage checks and both schema tests passed. CoreSimulator refused the connection, so the picker still needs a visual check in light and dark mode.
