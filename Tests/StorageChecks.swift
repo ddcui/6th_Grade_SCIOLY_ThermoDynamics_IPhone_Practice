@@ -27,7 +27,49 @@ struct StorageChecks {
         precondition(test.responses[first.id] != first.answer)
     }
 
+    static func checkLearnerProfile() throws {
+        let suite = "HeatLab.checks.profile.\(UUID().uuidString)"
+        let defaults = UserDefaults(suiteName: suite)!
+        defer { defaults.removePersistentDomain(forName: suite) }
+        precondition(LearnerProfile.load(from: defaults) == nil)
+
+        let saved = try LearnerProfile(name: "  Maya  ", grade: 6)
+        precondition(saved.name == "Maya" && saved.grade == 6)
+        try saved.save(to: defaults)
+        precondition(LearnerProfile.load(from: defaults) == saved)
+
+        let edited = try LearnerProfile(name: "Maya Chen", grade: 7)
+        try edited.save(to: defaults)
+        precondition(LearnerProfile.load(from: defaults) == edited)
+
+        func rejects(_ name: String, _ grade: Int, _ expected: ProfileError) {
+            do {
+                _ = try LearnerProfile(name: name, grade: grade)
+                preconditionFailure("Accepted name \"\(name)\" with grade \(grade).")
+            } catch {
+                precondition((error as? ProfileError) == expected)
+            }
+        }
+        rejects("", 6, .emptyName)
+        rejects(" \n\t ", 6, .emptyName)
+        rejects(String(repeating: "a", count: 31), 6, .nameTooLong)
+        rejects("Maya", 3, .gradeOutOfRange)
+        rejects("Maya", 13, .gradeOutOfRange)
+        let longest = try LearnerProfile(name: String(repeating: "a", count: 30), grade: 4)
+        precondition(longest.name.count == 30)
+        let highest = try LearnerProfile(name: "Maya", grade: 12)
+        precondition(highest.grade == 12)
+
+        // Invalid stored data is treated as no profile instead of reaching the interface.
+        for stored in [#"{"name":"  ","grade":6}"#, #"{"name":"Maya","grade":2}"#, #"{"name":"Maya"}"#, "not json"] {
+            defaults.set(Data(stored.utf8), forKey: LearnerProfile.key)
+            precondition(LearnerProfile.load(from: defaults) == nil)
+        }
+        print("Passed learner profile validation, persistence, edit and invalid stored data checks.")
+    }
+
     static func main() async throws {
+        try checkLearnerProfile()
         let path = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).path
         defer { try? FileManager.default.removeItem(atPath: path) }
         do {

@@ -53,6 +53,8 @@ private struct AppRoot: View {
 
 private struct TitlePage: View {
     let enter: () -> Void
+    @State private var profile = LearnerProfile.load()
+    @State private var editingProfile = false
     private let amber = Color(red: 1, green: 0.68, blue: 0.32)
     private let navy = Color(red: 0.035, green: 0.07, blue: 0.16)
 
@@ -63,7 +65,11 @@ private struct TitlePage: View {
                     Spacer(minLength: 24)
                     atom(side: min(page.size.width * 0.8, page.size.height * 0.42, 360))
                     wordmark
-                    Spacer(minLength: 44)
+                    Spacer(minLength: 32)
+                    profileCard
+                        .frame(maxWidth: 400)
+                        .padding(.bottom, 20)
+                    Spacer(minLength: 12)
                     Button(action: enter) {
                         HStack(spacing: 12) {
                             Text("Explore topics")
@@ -93,6 +99,39 @@ private struct TitlePage: View {
         .navigationTitle("HeatLab")
         .toolbar(.hidden, for: .navigationBar)
         .toolbarColorScheme(.dark, for: .navigationBar)
+        .sheet(isPresented: $editingProfile) {
+            ProfileEditor(profile: profile) { profile = $0 }
+        }
+    }
+
+    /// Shows a greeting once a profile exists. Creating one is optional, so existing installations are unchanged.
+    @ViewBuilder private var profileCard: some View {
+        if let profile {
+            VStack(spacing: 6) {
+                Text("Hi, \(profile.name)")
+                    .font(.title3.weight(.semibold))
+                    .multilineTextAlignment(.center)
+                Text("Grade \(profile.grade)")
+                    .font(.subheadline)
+                    .foregroundStyle(Color(red: 0.76, green: 0.84, blue: 0.96))
+                Button("Edit profile") { editingProfile = true }
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(amber)
+                    .padding(.top, 4)
+            }
+            .frame(maxWidth: .infinity)
+            .accessibilityElement(children: .combine)
+        } else {
+            Button { editingProfile = true } label: {
+                Label("Create profile", systemImage: "person.crop.circle.badge.plus")
+                    .font(.headline)
+                    .foregroundStyle(amber)
+                    .padding(.vertical, 14)
+                    .frame(maxWidth: .infinity)
+                    .overlay(Capsule().stroke(amber, lineWidth: 1.5))
+            }
+            .buttonStyle(.plain)
+        }
     }
 
     private var wordmark: some View {

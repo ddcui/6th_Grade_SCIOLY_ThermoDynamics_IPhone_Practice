@@ -18,6 +18,10 @@ Each new local study date gets a different lesson from the previous assignment. 
 
 Today counts six tasks. Finish the lesson and submit an answer to each of the five daily questions. A first submission counts even when incorrect. Retries, browsing, flashcards and quick checks add no extra credit. The Progress tab tracks first-attempt accuracy and unique units finished across days.
 
+## Learner profile
+
+The title page has a **Create profile** button. The learner enters a name of 1 to 30 characters and chooses a grade from 4 to 12, with 6 as the default. After saving, the title page greets them with their name and grade, and **Edit profile** changes either value. Creating a profile is optional. The profile is stored only on this device, separate from study progress, and is not sent to the AI tutor or added to notes. Resetting an event's progress does not remove it. See [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md) for scope and decisions.
+
 ## Random tests
 
 From Today or Practice, tap **Random test**. Choose a length from one to the number of questions in the current event, then tap **Start test**. Each test draws questions without replacement. Use Previous and Next to change answers. On the last question, **Go to unanswered** finds skipped questions. Submit once all questions have answers, then expand any result to review the solution.
@@ -180,3 +184,9 @@ HeatLab opens with a glowing atom above a two-tone title that pairs condensed **
 Students can now choose from 32 colors, up from eight, on each event’s **Quick check** page or **Progress** tab. The picker groups similar shades together and uses a black checkmark in dark mode and a white one in light mode. Existing choices and default colors carry over.
 
 **Verification.** All 32 topics kept their original defaults. A Swift check saved a different color for each topic and reloaded all 32 choices successfully. The app compiled and linked against the iOS Simulator SDK. Storage checks and both schema tests passed. CoreSimulator refused the connection, so the picker still needs a visual check in light and dark mode.
+
+### 2026-12-30 — Learner profile
+
+The learner can create an optional profile with a name of 1 to 30 characters and a grade from 4 to 12, defaulting to 6. The title page shows **Create profile** until one exists, then greets the learner by name and grade with an **Edit profile** button. The profile is stored in `UserDefaults` under `HeatLab.profile`, like the other device settings, so no SQLite migration was needed and existing progress is unchanged. Stored data that fails validation loads as no profile. Scope and acceptance criteria are in [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md). Code: [LearnerProfile.swift](Source/Storage/LearnerProfile.swift) and [ProfileEditor.swift](Source/App/ProfileEditor.swift).
+
+**Verification.** `swift run StorageChecks` passed, including the new profile checks for trimming, name and grade limits, edit persistence and invalid stored data. `python3 docs/test_schema.py` passed, and `git diff --check` was clean. The iOS app built for the Simulator. After launch, the title page showed the Create profile button. Creating, editing and cancelling the profile form were not exercised interactively in this session.

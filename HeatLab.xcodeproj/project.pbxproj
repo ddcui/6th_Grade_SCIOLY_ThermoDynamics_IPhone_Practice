@@ -19,6 +19,8 @@
 		A00000000000000000000031 /* Source/Storage/CloudStudy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000030 /* Source/Storage/CloudStudy.swift */; };
 		A00000000000000000000033 /* Source/App/Topics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000032 /* Source/App/Topics.swift */; };
 		A00000000000000000000073 /* Source/App/Notes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000072 /* Source/App/Notes.swift */; };
+		A00000000000000000000078 /* Source/Storage/LearnerProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000076 /* Source/Storage/LearnerProfile.swift */; };
+		A00000000000000000000079 /* Source/App/ProfileEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000077 /* Source/App/ProfileEditor.swift */; };
 		A00000000000000000000074 /* Source/App/TopicStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000075 /* Source/App/TopicStyle.swift */; };
 /* End PBXBuildFile section */
 
@@ -37,6 +39,8 @@
 		A00000000000000000000030 /* Source/Storage/CloudStudy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Storage/CloudStudy.swift; sourceTree = "<group>"; };
 		A00000000000000000000032 /* Source/App/Topics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/App/Topics.swift; sourceTree = "<group>"; };
 		A00000000000000000000072 /* Source/App/Notes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/App/Notes.swift; sourceTree = "<group>"; };
+		A00000000000000000000076 /* Source/Storage/LearnerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Storage/LearnerProfile.swift; sourceTree = "<group>"; };
+		A00000000000000000000077 /* Source/App/ProfileEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/App/ProfileEditor.swift; sourceTree = "<group>"; };
 		A00000000000000000000075 /* Source/App/TopicStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/App/TopicStyle.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -58,6 +62,8 @@
 				A00000000000000000000032 /* Source/App/Topics.swift */,
 				A00000000000000000000072 /* Source/App/Notes.swift */,
 				A00000000000000000000075 /* Source/App/TopicStyle.swift */,
+				A00000000000000000000077 /* Source/App/ProfileEditor.swift */,
+				A00000000000000000000076 /* Source/Storage/LearnerProfile.swift */,
 				A00000000000000000000028 /* Source/Storage/catalog.json */,
 				A00000000000000000000037 /* Source/Storage/Topic.swift */,
 				A00000000000000000000035 /* Source/Storage/topics */,
@@ -148,6 +154,8 @@
 				A00000000000000000000033 /* Source/App/Topics.swift in Sources */,
 				A00000000000000000000073 /* Source/App/Notes.swift in Sources */,
 				A00000000000000000000074 /* Source/App/TopicStyle.swift in Sources */,
+				A00000000000000000000079 /* Source/App/ProfileEditor.swift in Sources */,
+				A00000000000000000000078 /* Source/Storage/LearnerProfile.swift in Sources */,
 				A00000000000000000000027 /* Source/Storage/Reminders.swift in Sources */,
 				A00000000000000000000025 /* Source/Storage/StudyAPI.swift in Sources */,
 				A00000000000000000000023 /* Source/Storage/Pilot.swift in Sources */,
