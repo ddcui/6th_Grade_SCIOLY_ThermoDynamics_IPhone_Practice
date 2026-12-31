@@ -26,7 +26,7 @@ The [2027 Division B standards chart](https://www.soinc.org/sites/default/files/
 
 ### Daily problems
 
-- Each local calendar day, offer three problems covering a recent lesson, a weak concept and an older topic. Start beginners with temperature and thermal energy. Mix conceptual questions with calculations as students learn the required formulas.
+- Each local calendar day, offer five problems drawn at random from the event’s full bank, the same way a random test draws questions: unseen problems first, then the least recently assigned. Start beginners with temperature and thermal energy. Mix conceptual questions with calculations as students learn the required formulas.
 - Save the day's set and answers so students can pause and resume. Show first-attempt accuracy separately from retries. After each answer, explain the reasoning and show calculation steps with units when applicable.
 - Add misses to the mistake notebook and queue a related flashcard for tomorrow. Reuse an existing card when available. Offer a similar problem in a later set to check understanding.
 - Show completion, cards due and accuracy by concept on the dashboard. Missed days do not create a backlog of problem sets.

@@ -1,6 +1,6 @@
 # HeatLab
 
-Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 372 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 171 reviewed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice across current and previously studied concepts, and due flashcards. The app saves the lesson and five questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
+Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 372 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 171 reviewed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice drawn at random from the whole event bank, and due flashcards. The app saves the lesson and five questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
 
 Learn and the curriculum map show an explanation, a worked example and a short summary for each bundled unit. Personalized lessons use the unit summary when the saved text lacks a summary heading.
 
@@ -87,7 +87,7 @@ StorageChecks uses isolated databases and simulated authentication outcomes. On 
 
 Edit [catalog.json](Source/Storage/catalog.json) to add concepts in curriculum order, each with a stable ID, title, lesson, cards, and problems linked to those cards. Each multiple-choice problem includes its own ID, prompt, choices, zero-based correctIndex and explanation. The app validates and imports content transactionally into SQLite. Keep existing IDs and their content immutable because saved answers refer to those IDs. Use new IDs for new material.
 
-Daily practice draws five distinct questions from the event’s bundled catalog. Three slots target the lesson, a weak concept and a recent concept when available. Two draw from the entire event, prioritizing reviewed workbook questions in Thermodynamics. Selection uses unseen questions first, then the least recently assigned. Ties rotate randomly and SQLite saves the order for the local date. Difficulty adapts after three attempts per concept. A generated lesson and question can be added before the student finishes the lesson or answers a question that day, then the assigned set stays fixed. Due flashcards are shown before unseen cards from the current or completed lessons.
+Daily practice draws five distinct questions from the event’s whole bundled catalog, the same way a random test does: unseen questions come first, then the least recently assigned, in random order. SQLite saves the set and its order for the local date. Difficulty adapts after three attempts per concept. A generated lesson and question can be added before the student finishes the lesson or answers a question that day, then the assigned set stays fixed. Due flashcards are shown before unseen cards from the current or completed lessons.
 
 
 Extra practice adds two optional questions in Today and Practice. After finishing an offline lesson, the student receives two bundled questions when available. Cloud lessons include a prediction and an application question. HeatLab saves each extra answer and shows the explanation. These questions are excluded from required tasks, accuracy, the mistake notebook and review scheduling.
@@ -154,6 +154,12 @@ The bundled Thermodynamics catalog now includes 171 reviewed workbook questions,
 **Practice and scoring.** Each new study day has five questions. Finishing the lesson and submitting each first answer count toward six daily tasks. Retries leave first-attempt accuracy intact. Misses appear in the mistake notebook and schedule a related card for tomorrow. Students can also try two optional lesson questions when available. The weekly challenge draws from studied units first and expands to other units when needed to reach ten questions.
 
 **Verification.** Storage checks passed for all 31 new catalogs, including daily sets, ten-question weekly challenges and separate progress. Catalog validation, two schema tests and ten gateway tests passed. The catalog checks verify structure and answer indices. Scientific accuracy and alignment with event rules still need human review.
+
+### 2026-12-30 — Daily questions use the random test method
+
+Daily practice now draws its five questions the way Random test does: from the whole event bank, unseen questions first, then the least recently assigned, in random order. The set is still saved for the local date. This replaces the 2026-12-28 slot rules (lesson, weak and recent concepts, and the workbook quota) for daily practice; the lesson rotation and the cloud request format are unchanged.
+
+**Verification.** Storage checks pass, including the 30-day no-repeat rotation and the upgrade checks. Schema and gateway tests pass.
 
 ### 2026-12-29 — Random tests
 

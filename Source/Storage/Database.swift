@@ -311,9 +311,6 @@ extension Database {
             SELECT c.concept_id FROM daily_item d JOIN problem p ON p.id=d.problem_id
             JOIN card c ON c.id=p.card_id WHERE d.day=? ORDER BY d.slot LIMIT 1
             """, [today]).first?.first
-        let weak = lessons.filter { $0.total > 0 }.min {
-            Double($0.correct) / Double($0.total) < Double($1.correct) / Double($1.total)
-        }
         // Rotate by assignment date. Opening a lesson never marks the unit complete.
         let previous = try query("""
             SELECT concept_id, MAX(day) FROM daily_lesson WHERE day < ?
@@ -335,46 +332,17 @@ extension Database {
             return target
         }
 
-        let recent = try query("""
-            SELECT c.id FROM lesson_completion l JOIN concept c ON c.id=l.concept_id
-            WHERE c.active=1 ORDER BY l.completed_at DESC,c.position DESC LIMIT 1
-            """).first?.first
-        let eligible = Set(lessons.filter { $0.completed || $0.id == target || $0.total > 0 }.map(\.id))
-        // Keep the whole event bank available even when only one lesson has been opened.
-        let candidates = try query("""
-            SELECT p.id,c.concept_id,COALESCE(m.difficulty,1),MAX(d.day)
-            FROM problem p JOIN card c ON c.id=p.card_id JOIN concept t ON t.id=c.concept_id
-            LEFT JOIN problem_metadata m ON m.problem_id=p.id
+        // Draw like the random test: the whole event bank, unseen questions first, then the least recently assigned, in random order.
+        let picks = try query("""
+            SELECT p.id FROM problem p
+            JOIN card c ON c.id=p.card_id JOIN concept t ON t.id=c.concept_id
             LEFT JOIN daily_item d ON d.problem_id=p.id AND d.day<?
             WHERE p.active=1 AND c.active=1 AND t.active=1 AND p.choices_json IS NOT NULL AND p.id NOT LIKE 'ai-%'
-            GROUP BY p.id ORDER BY MAX(d.day), p.id LIKE 'wb-%' DESC, random()
-            """, [today])
-        var selected: [[String]] = []
-        for preferred in [target, weak?.id ?? recent ?? target, recent ?? target] {
-            let remaining = candidates.filter { candidate in !selected.contains { $0[0] == candidate[0] } }
-            guard let oldest = remaining.first else { throw StorageError.invalidStore }
-            // Exhaust unseen questions before recycling the least recently assigned ones.
-            let pool = remaining.prefix { $0[3] == oldest[3] }
-            let covered = Set(selected.map { $0[1] })
-            let matched = pool.filter { $0[1] == preferred && !covered.contains(preferred) }
-            let lesson = lessons.first { $0.id == preferred }
-            let level = lesson?.difficulty ?? 1
-            let adapted = (lesson?.total ?? 0) >= 3 ? matched.min { a, b in
-                abs((Int(a[2]) ?? 1) - level) < abs((Int(b[2]) ?? 1) - level)
-            } : matched.first
-            let choice = adapted
-                ?? pool.first { eligible.contains($0[1]) && !covered.contains($0[1]) }
-                ?? pool.first { $0[1] == preferred }
-                ?? pool.first { eligible.contains($0[1]) }
-                ?? oldest
-            selected.append(choice)
-        }
-        // Mix in two bank questions. Keep the final review slot available for cloud personalization.
-        let bank = candidates.filter { candidate in !selected.contains { $0[0] == candidate[0] } }
-        guard bank.count >= 2 else { throw StorageError.invalidStore }
-        selected.insert(contentsOf: bank.prefix(2), at: 1)
-        for (index, row) in selected.enumerated() {
-            try query("INSERT INTO daily_item VALUES(?,?,?)", [today, String(index + 1), row[0]])
+            GROUP BY p.id ORDER BY MAX(d.day), random() LIMIT 5
+            """, [today]).map { $0[0] }
+        guard picks.count == 5 else { throw StorageError.invalidStore }
+        for (index, id) in picks.enumerated() {
+            try query("INSERT INTO daily_item VALUES(?,?,?)", [today, String(index + 1), id])
         }
         return target
     }

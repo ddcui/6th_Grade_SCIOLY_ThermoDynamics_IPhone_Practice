@@ -33,7 +33,7 @@ Use the device's local Gregorian calendar day at the time of the action. Add cal
 - **Again** resets the step to zero, schedules tomorrow and puts the card at the end of the current session for one extra review. The last rating wins.
 - **Hard** resets the step to zero and schedules tomorrow.
 - **Got it** increments the step up to five. Steps one through five schedule review in 1, 3, 7, 14 and 30 days. A missed problem resets the linked step to zero.
-- **Daily selection** draws three questions for the lesson and review plus two from the full event catalog. Favor reviewed workbook questions for the two bank slots. Prefer unseen questions, then the least recently assigned. Save five distinct IDs in order for the local date.
+- **Daily selection** draws five distinct questions at random from the full event catalog, the same way a random test does. Prefer unseen questions, then the least recently assigned. Save the five IDs in order for the local date.
 
 ### Scope and decisions
 
