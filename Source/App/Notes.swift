@@ -109,6 +109,9 @@ private struct NoteEditor: View {
     @State private var saving = false
     @State private var failed = false
     @State private var closing = false
+    @State private var deleted = false
+    @State private var confirmDelete = false
+    @State private var deleteFailed = false
     @FocusState private var titleFocused: Bool
 
     init(api: StudyAPI, original: StudyNote) {
@@ -152,6 +155,9 @@ private struct NoteEditor: View {
                         Label("Share text copy", systemImage: "square.and.arrow.up")
                     }
                 }
+                ToolbarItem(placement: .bottomBar) {
+                    Button("Delete note", systemImage: "trash", role: .destructive) { confirmDelete = true }
+                }
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Done") {
                         textView.endEditing(true)
@@ -160,6 +166,17 @@ private struct NoteEditor: View {
                         Task { await save() }
                     }
                 }
+            }
+            .alert("Delete this note?", isPresented: $confirmDelete) {
+                Button("Delete", role: .destructive) { Task { await remove() } }
+                Button("Cancel", role: .cancel) {}
+            } message: {
+                Text("“\(draft.displayTitle)” will be permanently deleted.")
+            }
+            .alert("Couldn’t delete note", isPresented: $deleteFailed) {
+                Button("OK", role: .cancel) {}
+            } message: {
+                Text("The note is still saved on this device. Try again.")
             }
             .disabled(closing)
             .onAppear { titleFocused = original.title.isEmpty && original.text.isEmpty }
@@ -184,7 +201,7 @@ private struct NoteEditor: View {
 
     @MainActor
     private func save() async {
-        guard !saving else { return }
+        guard !saving, !deleted else { return }
         saving = true
         defer { saving = false }
         failed = false
@@ -198,6 +215,22 @@ private struct NoteEditor: View {
         } catch {
             closing = false
             failed = true
+        }
+    }
+
+    @MainActor
+    private func remove() async {
+        // Block autosaves first so a pending edit cannot recreate the note.
+        deleted = true
+        closing = true
+        textView.endEditing(true)
+        do {
+            try await api.deleteNote(original.id)
+            dismiss()
+        } catch {
+            deleted = false
+            closing = false
+            deleteFailed = true
         }
     }
 }

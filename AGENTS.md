@@ -42,7 +42,7 @@ The normal study flow is SwiftUI → StudyAPI → Database → updated Study sna
 
 ## 4. Implement
 
-1. Use the current working branch or an appropriate feature branch or isolated worktree, depending on the task. Preserve existing uncommitted work.
+1. Always commit directly to `main`. Check the active branch before committing and preserve existing uncommitted work.
 2. Make focused changes in the relevant files. Keep presentation, learning rules, persistence and network operations in their appropriate layers.
 3. For cross-layer changes, implement the foundational data and behavior first, then the application API and UI. Keep Swift Package Manager and the Xcode target consistent when adding source files or resources.
 4. Handle retries, cancellation, invalid inputs and partial failures where relevant. Keep database changes transactional.
