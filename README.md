@@ -206,3 +206,9 @@ The Practice tab lists three tests for each topic: **Daily test**, **Random test
 **Verification.** The iOS app typechecks against the iOS Simulator SDK. `swift run StorageChecks` passed, and `git diff --check` was clean for the changed Swift file. The three pages, the back navigation and the discard prompt were not checked in the Simulator, so they need a manual walkthrough on a simulator or device.
 
 Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+
+### 2026-12-30 — Topic color previews
+
+Open **Color** in the study toolbar or **Topic color** on Progress to preview all 32 colors. Each name has a colored dot beside it. A checkmark inside the dot identifies the current choice.
+
+**Verification.** On an iPhone 17e simulator, selecting a new color changed the page tint and moved the checkmark in both menus. Screenshots showed light mode even after switching the simulator to dark mode, so dark-mode previews still need a visual check. The simulator build, storage checks, schema tests, topic checks and `git diff --check` passed.

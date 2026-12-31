@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// A color a student can give an event. Each swatch has a light-mode color, a brighter
 /// dark-mode color and a deep shade for gradients.
@@ -151,8 +152,7 @@ struct TopicWash: View {
     }
 }
 
-/// Drop-down menu for a topic color. The label, supplied by the caller, shows the color in use;
-/// the menu marks the current choice and is announced with its name by VoiceOver.
+/// Each option previews its topic tint, with a checkmark on the current choice.
 struct SwatchMenu<Content: View>: View {
     let selected: Swatch
     let choose: (Swatch) -> Void
@@ -166,8 +166,13 @@ struct SwatchMenu<Content: View>: View {
                     Label {
                         Text(swatch.name)
                     } icon: {
-                        Image(systemName: swatch == selected ? "checkmark.circle.fill" : "circle.fill")
-                            .foregroundStyle(swatch.tint(scheme))
+                        let symbol = swatch == selected ? "checkmark.circle.fill" : "circle.fill"
+                        // Preserve each tint when the system menu applies its own icon styling.
+                        if let icon = UIImage(systemName: symbol) {
+                            let tint = UIColor(swatch.tint(scheme))
+                            Image(uiImage: icon.withTintColor(tint, renderingMode: .alwaysOriginal))
+                                .renderingMode(.original)
+                        }
                     }
                 }
             }
