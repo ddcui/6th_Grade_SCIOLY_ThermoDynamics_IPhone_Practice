@@ -151,37 +151,29 @@ struct TopicWash: View {
     }
 }
 
-/// The chosen swatch has a ring and is announced by VoiceOver.
-struct SwatchPicker: View {
+/// Drop-down menu for a topic color. The label, supplied by the caller, shows the color in use;
+/// the menu marks the current choice and is announced with its name by VoiceOver.
+struct SwatchMenu<Content: View>: View {
     let selected: Swatch
     let choose: (Swatch) -> Void
+    @ViewBuilder let content: () -> Content
     @Environment(\.colorScheme) private var scheme
 
     var body: some View {
-        LazyVGrid(columns: [GridItem(.adaptive(minimum: 44), spacing: 4)], spacing: 4) {
+        Menu {
             ForEach(Swatch.allCases) { swatch in
                 Button { choose(swatch) } label: {
-                    Circle()
-                        .fill(swatch.tint(scheme))
-                        .frame(width: 34, height: 34)
-                        .overlay {
-                            if swatch == selected {
-                                Image(systemName: "checkmark")
-                                    .font(.system(size: 16, weight: .bold))
-                                    .foregroundStyle(scheme == .dark ? Color.black : Color.white)
-                            }
-                        }
-                        .overlay {
-                            Circle().strokeBorder(swatch.tint(scheme), lineWidth: 2).frame(width: 44, height: 44)
-                                .opacity(swatch == selected ? 1 : 0)
-                        }
-                        .frame(width: 44, height: 44)
-                        .contentShape(Circle())
+                    Label {
+                        Text(swatch.name)
+                    } icon: {
+                        Image(systemName: swatch == selected ? "checkmark.circle.fill" : "circle.fill")
+                            .foregroundStyle(swatch.tint(scheme))
+                    }
                 }
-                .buttonStyle(.plain)
-                .accessibilityLabel(swatch.name)
-                .accessibilityAddTraits(swatch == selected ? .isSelected : [])
             }
+        } label: {
+            content()
         }
+        .accessibilityValue("\(selected.name) selected")
     }
 }

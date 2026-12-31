@@ -194,6 +194,7 @@ private struct StudyHome: View {
     @State private var showRandomTest = false
     @State private var showWeekly = false
     @State private var weeklySlot = 0
+    @AppStorage("HeatLab.division") private var division = "B"
 
     init(topic: Topic, showTopics: @escaping () -> Void) {
         self.topic = topic
@@ -290,6 +291,12 @@ private struct StudyHome: View {
                         ToolbarItem(placement: .topBarLeading) {
                             Button("Topics", systemImage: "square.grid.2x2", action: showTopics)
                                 .labelStyle(.titleAndIcon)
+                        }
+                        ToolbarItem(placement: .topBarTrailing) {
+                            SwatchMenu(selected: swatch) { colors.set($0, for: topic) } content: {
+                                Label("Color", systemImage: "paintpalette")
+                            }
+                            .labelStyle(.titleAndIcon)
                         }
                     }
                 }
@@ -489,6 +496,9 @@ private struct StudyHome: View {
 
     private var dashboard: some View {
         Group {
+            if let event = Event.named(topic) {
+                QuickCheckCard(event: event, division: division)
+            }
             VStack(alignment: .leading, spacing: 16) {
                 HStack {
                     Label(topic.title, systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(.white)
@@ -785,7 +795,17 @@ private struct StudyHome: View {
             VStack(alignment: .leading, spacing: 12) {
                 Label("Topic color", systemImage: "paintpalette").font(.headline)
                 Text("Used for \(topic.title) across the app.").font(.footnote).foregroundStyle(.secondary)
-                SwatchPicker(selected: swatch) { colors.set($0, for: topic) }
+                SwatchMenu(selected: swatch) { colors.set($0, for: topic) } content: {
+                    HStack(spacing: 12) {
+                        Circle().fill(accent).frame(width: 24, height: 24)
+                        Text(swatch.name)
+                        Spacer()
+                        Image(systemName: "chevron.up.chevron.down").font(.caption.weight(.semibold))
+                    }
+                    .padding(12)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(accent.opacity(0.12), in: RoundedRectangle(cornerRadius: 12))
+                }
             }.panel()
             VStack(alignment: .leading, spacing: 12) {
                 Text("First attempts").font(.headline)

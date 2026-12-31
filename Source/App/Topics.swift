@@ -1,11 +1,16 @@
 import SwiftUI
 
-private struct Event: Identifiable {
+struct Event: Identifiable {
     let name: String
     let question: String
     let explanation: String
     let division: String?
     var id: String { name }
+
+    /// The event whose study program is open, if it is one of the 2027 events.
+    static func named(_ topic: Topic) -> Event? {
+        groups.flatMap { $0.events }.first { $0.topic == topic }
+    }
 
     init(_ name: String, _ question: String, _ explanation: String, division: String? = nil) {
         self.name = name
@@ -230,13 +235,14 @@ struct Topics: View {
                 if !events.isEmpty {
                     Section {
                         ForEach(events) { event in
-                            NavigationLink {
-                                QuickCheck(event: event, division: division, open: open)
-                            } label: {
+                            Button { open(event.topic) } label: {
                                 HStack(spacing: 12) {
                                     badge(group.icon, event.topic)
                                     Text(event.name).font(.headline)
-                                }.padding(.vertical, 2)
+                                }
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .padding(.vertical, 2)
+                                .contentShape(Rectangle())
                             }
                             .listRowBackground(rowTint(event.topic))
                         }
@@ -256,44 +262,29 @@ struct Topics: View {
     }
 }
 
-/// Quick check for one event. Its color applies to every panel and button on the page.
-private struct QuickCheck: View {
+/// Quick check for one event, shown as the first card of its study program.
+/// It takes the topic color from the environment, like the other panels on the page.
+struct QuickCheckCard: View {
     let event: Event
     let division: String
-    let open: (Topic) -> Void
-    @ObservedObject private var colors = TopicColors.shared
-
-    private var swatch: Swatch { colors.swatch(for: event.topic) }
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 18) {
-                Text(event.name).font(.largeTitle.bold())
-                Text(event.question).font(.title2)
-                if let lesson = Event.lessons[event.name] {
-                    VStack(alignment: .leading, spacing: 10) {
-                        Text("Lesson").font(.title3.bold())
-                        Text(lesson).lineSpacing(5)
-                    }.panel()
+        VStack(alignment: .leading, spacing: 14) {
+            Label("Quick check", systemImage: "questionmark.circle").font(.headline)
+            Text(event.question).font(.title3.bold())
+            if let lesson = Event.lessons[event.name] {
+                VStack(alignment: .leading, spacing: 10) {
+                    Text("Lesson").font(.headline)
+                    Text(lesson).lineSpacing(5)
                 }
-                DisclosureGroup("Check your answer") {
-                    Text(event.explanation).padding(.top, 10)
-                }.panel()
-                Button("Open study program") { open(event.topic) }.primaryAction()
-                Link(destination: event.resources(in: division)) {
-                    Label("Official Division \(division) resources", systemImage: "arrow.up.right.square")
-                }
-                VStack(alignment: .leading, spacing: 12) {
-                    Label("Topic color", systemImage: "paintpalette").font(.headline)
-                    SwatchPicker(selected: swatch) { colors.set($0, for: event.topic) }
-                }.panel()
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding()
+            DisclosureGroup("Check your answer") {
+                Text(event.explanation).padding(.top, 10)
+            }
+            Link(destination: event.resources(in: division)) {
+                Label("Official Division \(division) resources", systemImage: "arrow.up.right.square")
+            }
         }
-        .background { TopicWash() }
-        .environment(\.topicSwatch, swatch)
-        .navigationTitle("Quick check")
-        .navigationBarTitleDisplayMode(.inline)
+        .panel()
     }
 }

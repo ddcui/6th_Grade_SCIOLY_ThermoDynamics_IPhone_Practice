@@ -12,7 +12,7 @@ Learn and the curriculum map show an explanation, a worked example and a short s
 
 Use **Edit topics** to add or remove shortcuts. The app remembers your choices and the last division you browsed on this device. Removing a shortcut keeps your progress and notes.
 
-To try a quick check, choose [Division B](https://www.soinc.org/events/2027-division-b-events) or [Division C](https://www.soinc.org/events/2027-division-c-events) below **My topics**. Browse the 23 events in that division by category or search by name. Tap an event, then **Check your answer** to reveal the explanation.
+To try a quick check, choose [Division B](https://www.soinc.org/events/2027-division-b-events) or [Division C](https://www.soinc.org/events/2027-division-c-events) below **My topics**. Browse the 23 events in that division by category or search by name. Tap an event to open its study program directly. The quick check at the top of **Today** shows the question and lesson; tap **Check your answer** to reveal the explanation.
 
 Each new local study date gets a different lesson from the previous assignment. Unfinished units come first, starting with the least recently assigned. The last unfinished unit alternates with review. After all units are complete, reviews rotate through the curriculum. Skipped dates create no assignments.
 
@@ -127,7 +127,7 @@ Weekly challenge is available from Today or Practice. It selects up to ten quest
 
 ### 2026-12-28 — Topic colors, Mistakes tab and weekly challenge
 
-**Topic colors.** Each event has one of 32 colors, chosen from its quick-check page or from Progress in its study program. The choice is saved on the device in `HeatLab.topicColors`; events without a choice get a stable default, and Thermodynamics defaults to orange. [TopicStyle.swift](Source/App/TopicStyle.swift) holds the swatches, the tinted panel, the page wash and the picker. Commits `e69c539`, `3aea315` and `2f14234` apply the color to the study screens and topic list. Pages are no longer plain black or white: panels and page backgrounds carry the topic color, with separate dark-mode shades.
+**Topic colors.** Each event has one of 32 colors, chosen from the drop-down **Color** menu in the study program's toolbar or from the drop-down on its Progress tab. The choice is saved on the device in `HeatLab.topicColors`; events without a choice get a stable default, and Thermodynamics defaults to orange. [TopicStyle.swift](Source/App/TopicStyle.swift) holds the swatches, the tinted panel, the page wash and the drop-down color menu. Commits `e69c539`, `3aea315` and `2f14234` apply the color to the study screens and topic list. Pages are no longer plain black or white: panels and page backgrounds carry the topic color, with separate dark-mode shades.
 
 **Mistakes tab.** The mistake notebook is a separate tab, and Progress no longer contains it. Commit `17673b8`.
 
@@ -157,9 +157,11 @@ The bundled Thermodynamics catalog now includes 171 reviewed workbook questions,
 
 ### 2026-12-30 — Daily questions use the random test method
 
-Daily practice now draws its five questions the way Random test does: from the whole event bank, unseen questions first, then the least recently assigned, in random order. The set is still saved for the local date. This replaces the 2026-12-28 slot rules (lesson, weak and recent concepts, and the workbook quota) for daily practice; the lesson rotation and the cloud request format are unchanged.
+Daily practice now draws its five questions the way Random test does: from the whole event bank, unseen questions first, then the least recently assigned, in random order. The set is still saved for the local date. This replaces the 2026-12-28 slot rules (lesson, weak and recent concepts, and the workbook quota) for daily practice. The lesson rotation and the cloud request format are unchanged.
 
-**Verification.** Storage checks pass, including the 30-day no-repeat rotation and the upgrade checks. Schema and gateway tests pass.
+**Consolidation.** The Random test commits and the daily change from the separate gptdev checkout now live in this repository. The uncommitted daily change was applied here. The README introduction, [CONTEXT.md](CONTEXT.md) and [docs/PLAN.md](docs/PLAN.md) were updated to match. The gptdev checkout and the HeatLab build caches and logs outside the project were removed. Its six chat logs were copied into this folder.
+
+**Verification.** `swift run StorageChecks` passes, including the 30-day no-repeat rotation, the upgrade checks and the cloud request checks. `python3 docs/test_schema.py` and the gateway tests pass. The iOS app target was not built or run on a simulator or device.
 
 ### 2026-12-29 — Random tests
 
