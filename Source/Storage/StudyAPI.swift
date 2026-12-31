@@ -4,7 +4,7 @@ import LocalAuthentication
 #endif
 
 public enum StudyError: Error {
-    case locked, cancelled, invalidRequest, conflict, staleDay
+    case locked, cancelled, invalidRequest, conflict, staleDay, unknownLearner
 }
 
 public struct StudyNote: Identifiable, Codable, Equatable, Sendable {
@@ -43,6 +43,141 @@ public struct StudyNote: Identifiable, Codable, Equatable, Sendable {
     }
 }
 
+/// A profile on this device. Its progress, profile details and topic choices stay in its own folder.
+public struct Learner: Codable, Hashable, Identifiable, Sendable {
+    public let id: String
+    public let name: String
+
+    public init(id: String, name: String) {
+        self.id = id
+        self.name = name
+    }
+}
+
+/// Keeps the profile list in learners.json. Each profile has a folder with profile.json and one SQLite
+/// file per event. Division and My topics are stored in UserDefaults under keys that include the profile ID.
+public struct LearnerRegistry {
+    public let folder: URL
+    let defaults: UserDefaults
+
+    public init(folder: URL, defaults: UserDefaults = .standard) {
+        self.folder = folder
+        self.defaults = defaults
+    }
+
+    public static func standard(defaults: UserDefaults = .standard) throws -> LearnerRegistry {
+        let base = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask,
+                                               appropriateFor: nil, create: true)
+        let folder = base.appendingPathComponent("HeatLab", isDirectory: true)
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        #if os(iOS)
+        try FileManager.default.setAttributes([.protectionKey: FileProtectionType.complete], ofItemAtPath: folder.path)
+        #endif
+        return LearnerRegistry(folder: folder, defaults: defaults)
+    }
+
+    /// The registry for the app's folder. If that folder cannot be created, every path below fails and study actions report an error.
+    public static func appDefault() -> LearnerRegistry {
+        (try? standard()) ?? LearnerRegistry(folder: URL(fileURLWithPath: "/dev/null/HeatLab"))
+    }
+
+    public static func divisionKey(_ learner: String) -> String { "HeatLab.division.\(learner)" }
+    public static func myTopicsKey(_ learner: String) -> String { "HeatLab.myTopics.\(learner)" }
+
+    public func all() throws -> [Learner] {
+        let manifest = folder.appendingPathComponent("learners.json")
+        if FileManager.default.fileExists(atPath: manifest.path) {
+            return try JSONDecoder().decode([Learner].self, from: Data(contentsOf: manifest))
+        }
+        // Installs from before profiles kept each event's database at the top of this folder, and kept the
+        // profile and My topics in UserDefaults. Move them all into a "Main profile".
+        let databases = legacyDatabaseFiles()
+        let legacy = LearnerProfile.legacy(from: defaults)
+        let legacyDivision = defaults.string(forKey: "HeatLab.division")
+        let legacyTopics = defaults.string(forKey: "HeatLab.myTopics")
+        guard !databases.isEmpty || legacy != nil || legacyTopics != nil else { return [] }
+
+        let learner = Learner(id: UUID().uuidString, name: legacy?.name ?? "Main profile")
+        try makeDirectory(for: learner.id)
+        for name in databases {
+            try FileManager.default.moveItem(at: folder.appendingPathComponent(name),
+                                             to: directory(for: learner.id).appendingPathComponent(name))
+        }
+        if let legacy { try writeProfile(legacy, for: learner.id) }
+        if let legacyDivision { defaults.set(legacyDivision, forKey: Self.divisionKey(learner.id)) }
+        if let legacyTopics { defaults.set(legacyTopics, forKey: Self.myTopicsKey(learner.id)) }
+        try writeList([learner])
+        defaults.removeObject(forKey: LearnerProfile.key)
+        defaults.removeObject(forKey: "HeatLab.division")
+        defaults.removeObject(forKey: "HeatLab.myTopics")
+        return [learner]
+    }
+
+    /// Creates a profile and its folder. Each event's database is created the first time that event is studied.
+    public func create(_ profile: LearnerProfile) throws -> Learner {
+        let learner = Learner(id: UUID().uuidString, name: profile.name)
+        let existing = try all()
+        try writeProfile(profile, for: learner.id)
+        try writeList(existing + [learner])
+        return learner
+    }
+
+    /// The learner's saved profile, or nil when none is stored or the stored data is invalid.
+    public func profile(for id: String) -> LearnerProfile? {
+        guard let data = try? Data(contentsOf: directory(for: id).appendingPathComponent("profile.json")) else {
+            return nil
+        }
+        return LearnerProfile.decode(data)
+    }
+
+    public func saveProfile(_ profile: LearnerProfile, for id: String) throws {
+        var list = try all()
+        guard let index = list.firstIndex(where: { $0.id == id }) else { throw StudyError.unknownLearner }
+        try writeProfile(profile, for: id)
+        list[index] = Learner(id: id, name: profile.name)
+        try writeList(list)
+    }
+
+    public func remove(_ id: String) throws {
+        let list = try all()
+        guard list.contains(where: { $0.id == id }) else { throw StudyError.unknownLearner }
+        // Update the list first, so a failed file deletion never leaves a profile that cannot be listed.
+        try writeList(list.filter { $0.id != id })
+        try? FileManager.default.removeItem(at: directory(for: id))
+        for key in [Self.divisionKey(id), Self.myTopicsKey(id)] { defaults.removeObject(forKey: key) }
+    }
+
+    public func databasePath(_ id: String, topic: Topic) -> String {
+        directory(for: id).appendingPathComponent(topic.databaseName).path
+    }
+
+    private func legacyDatabaseFiles() -> [String] {
+        let names = (try? FileManager.default.contentsOfDirectory(atPath: folder.path)) ?? []
+        return names.filter { $0.hasSuffix(".sqlite") || $0.hasSuffix(".sqlite-wal") || $0.hasSuffix(".sqlite-shm") }
+    }
+
+    private func directory(for id: String) -> URL {
+        folder.appendingPathComponent("learners", isDirectory: true).appendingPathComponent(id, isDirectory: true)
+    }
+
+    private func makeDirectory(for id: String) throws {
+        let url = directory(for: id)
+        try FileManager.default.createDirectory(at: url, withIntermediateDirectories: true)
+        #if os(iOS)
+        try FileManager.default.setAttributes([.protectionKey: FileProtectionType.complete], ofItemAtPath: url.path)
+        #endif
+    }
+
+    private func writeProfile(_ profile: LearnerProfile, for id: String) throws {
+        try makeDirectory(for: id)
+        try profile.encoded().write(to: directory(for: id).appendingPathComponent("profile.json"), options: .atomic)
+    }
+
+    private func writeList(_ list: [Learner]) throws {
+        try JSONEncoder().encode(list).write(to: folder.appendingPathComponent("learners.json"), options: .atomic)
+    }
+}
+
 @MainActor
 public final class StudyAPI {
     private let preferences: UserDefaults
@@ -57,11 +192,17 @@ public final class StudyAPI {
     public var requiresUnlock: Bool { preferences.bool(forKey: key) }
 
     #if canImport(LocalAuthentication)
-    public convenience init(topic: Topic = .thermodynamics) {
+    /// Opens one event's database for one profile. Other profiles' files are never opened.
+    public convenience init(topic: Topic = .thermodynamics, learner: Learner) {
+        let path = LearnerRegistry.appDefault().databasePath(learner.id, topic: topic)
         self.init(preferences: .standard, authenticate: { reason in
-            let context = LAContext()
-            return try await context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: reason)
-        }, openStore: { try await Task.detached { try Database.open(topic: topic) }.value })
+            try await Self.authenticateDeviceOwner(reason)
+        }, openStore: { try await Task.detached { try Database(path: path, topic: topic) }.value })
+    }
+
+    /// Asks for the device owner's passcode or biometrics. Used by app lock, profile deletion and progress reset.
+    public static func authenticateDeviceOwner(_ reason: String) async throws -> Bool {
+        try await LAContext().evaluatePolicy(.deviceOwnerAuthentication, localizedReason: reason)
     }
     #endif
 
@@ -76,6 +217,14 @@ public final class StudyAPI {
     package static func testing(_ preferences: UserDefaults, store: Database,
                                 authenticate: @escaping (String) async throws -> Bool) -> StudyAPI {
         StudyAPI(preferences: preferences, authenticate: authenticate, openStore: { store })
+    }
+
+    package static func testing(_ preferences: UserDefaults, registry: LearnerRegistry, learner: Learner,
+                                topic: Topic = .thermodynamics,
+                                authenticate: @escaping (String) async throws -> Bool) -> StudyAPI {
+        let path = registry.databasePath(learner.id, topic: topic)
+        return StudyAPI(preferences: preferences, authenticate: authenticate,
+                        openStore: { try Database.testing(path, topic: topic) })
     }
     #endif
 
@@ -145,7 +294,7 @@ public final class StudyAPI {
         }
         let ticket = generation
         if case .reset = action {
-            try await verify("Confirm deletion of all your HeatLab progress.")
+            try await verify("Confirm deletion of this profile’s HeatLab progress.")
         }
         var result = try await store.study(action, expectedDay: day)
         guard generation == ticket else { throw StudyError.locked }

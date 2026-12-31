@@ -118,13 +118,21 @@ private struct MyRow: Identifiable {
 }
 
 struct Topics: View {
+    let favorites: [String]
     let open: (Topic) -> Void
-    @AppStorage("HeatLab.division") private var division = "B"
-    @AppStorage("HeatLab.myTopics") private var savedIDs = ""
+    @AppStorage private var division: String
+    @AppStorage private var savedIDs: String
     @ObservedObject private var colors = TopicColors.shared
     @Environment(\.colorScheme) private var scheme
     @State private var choosingTopics = false
     @State private var search = ""
+
+    init(learnerID: String, favorites: [String], open: @escaping (Topic) -> Void) {
+        self.favorites = favorites
+        self.open = open
+        _division = AppStorage(wrappedValue: "B", LearnerRegistry.divisionKey(learnerID))
+        _savedIDs = AppStorage(wrappedValue: "", LearnerRegistry.myTopicsKey(learnerID))
+    }
 
     private var selectedIDs: Set<String> {
         Set(savedIDs.split(separator: ",").map(String.init))
@@ -191,7 +199,6 @@ struct Topics: View {
 
     /// My topics with the learner's favorites first, in the order they were chosen.
     private var myTopics: some View {
-        let favorites = LearnerProfile.load()?.favorites ?? []
         let ids = selectedIDs.union(favorites.map { Topic.event($0).id })
         let all = Event.groups.flatMap { group in group.events.map { MyRow(icon: group.icon, event: $0) } }
         let pinned = favorites.compactMap { name in all.first { $0.event.name == name } }

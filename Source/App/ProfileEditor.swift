@@ -173,18 +173,61 @@ struct ProfileEditor: View {
 
     private func save() {
         do {
-            let profile = try draft.get()
-            try profile.save()
-            // Topics browses the division saved in the profile, and favorites join My topics.
-            let defaults = UserDefaults.standard
-            defaults.set(profile.division, forKey: "HeatLab.division")
-            let existing = Set((defaults.string(forKey: "HeatLab.myTopics") ?? "").split(separator: ",").map(String.init))
-            let merged = existing.union(profile.favorites.map { Topic.event($0).id })
-            defaults.set(merged.sorted().joined(separator: ","), forKey: "HeatLab.myTopics")
-            onSave(profile)
+            onSave(try draft.get())
             dismiss()
         } catch {
             failed = true
         }
+    }
+}
+
+/// Lists the profiles on this device. Choosing one signs in to it. Each profile's progress is separate from the others.
+struct ProfilePicker: View {
+    let learners: [Learner]
+    let busy: Bool
+    let message: String
+    let onSignIn: (Learner) -> Void
+    let onCreate: () -> Void
+    let onDelete: (Learner) -> Void
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                Text("Who is studying?").font(.largeTitle.bold())
+                Text("Each profile keeps its own lessons, cards, scores, notes and topic choices.")
+                    .foregroundStyle(.secondary)
+                if !message.isEmpty {
+                    Text(message).font(.footnote).foregroundStyle(.red)
+                }
+                ForEach(learners) { learner in
+                    HStack(spacing: 12) {
+                        Button { onSignIn(learner) } label: {
+                            Label(learner.name, systemImage: "person.crop.circle.fill")
+                                .font(.title3.weight(.semibold))
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                        .buttonStyle(.plain)
+                        .disabled(busy)
+                        Button(role: .destructive) { onDelete(learner) } label: {
+                            Image(systemName: "trash")
+                        }
+                        .accessibilityLabel("Delete \(learner.name)")
+                        .disabled(busy)
+                    }
+                    .panel()
+                }
+                Button(action: onCreate) {
+                    Label("Create profile", systemImage: "person.crop.circle.badge.plus")
+                        .frame(maxWidth: .infinity)
+                }
+                .primaryAction()
+                .disabled(busy)
+            }
+            .frame(maxWidth: 680)
+            .padding()
+            .frame(maxWidth: .infinity)
+        }
+        .background(Color(uiColor: .systemGroupedBackground))
+        .navigationTitle("Profiles")
     }
 }

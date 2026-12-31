@@ -1,4 +1,5 @@
 import SwiftUI
+import LocalAuthentication
 import UserNotifications
 import Security
 
@@ -27,34 +28,179 @@ struct HeatLabApp: App {
     }
 }
 
-/// Each topic has its own store, so the study view is rebuilt when the topic changes.
+/// Which profile sheet is open: a new profile, or the signed-in profile's details.
+private enum ProfileEdit: Identifiable {
+    case new, edit
+    var id: Self { self }
+}
+
+/// Each profile has its own study data, and each event has its own store. The study view is rebuilt when the topic or profile changes.
 @MainActor
 private struct AppRoot: View {
     @EnvironmentObject private var router: ReminderRouter
-    @State private var showingTopics = false
+    @AppStorage("HeatLab.lastLearnerID") private var lastLearnerID = ""
+    private let registry = LearnerRegistry.appDefault()
+    @State private var learners: [Learner] = []
+    @State private var learner: Learner?
+    @State private var profile: LearnerProfile?
     @State private var topic: Topic?
+    @State private var showingTopics = false
+    @State private var showingProfiles = false
+    @State private var editing: ProfileEdit?
+    @State private var deleting: Learner?
+    @State private var message = ""
+    @State private var busy = false
 
     var body: some View {
-        if let topic {
-            StudyHome(topic: topic) { self.topic = nil }.id(topic.id)
-        } else {
-            NavigationStack {
-                TitlePage { showingTopics = true }
-                    .navigationDestination(isPresented: $showingTopics) {
-                        Topics { self.topic = $0 }
-                    }
+        Group {
+            if let topic, let learner {
+                StudyHome(topic: topic, learner: learner, profile: profile,
+                          saveProfile: { save($0, mode: .edit) }, switchProfile: switchProfile) {
+                    self.topic = nil
+                }
+                .id(topic.id + "/" + learner.id)
+            } else {
+                NavigationStack {
+                    TitlePage(profile: profile, hasProfiles: !learners.isEmpty, message: message, explore: explore,
+                              switchProfile: { showingProfiles = true },
+                              editProfile: { editing = .edit },
+                              createProfile: { editing = .new })
+                        .navigationDestination(isPresented: $showingTopics) {
+                            if let learner {
+                                Topics(learnerID: learner.id, favorites: profile?.favorites ?? []) { self.topic = $0 }
+                            }
+                        }
+                        .navigationDestination(isPresented: $showingProfiles) {
+                            ProfilePicker(learners: learners, busy: busy, message: message,
+                                          onSignIn: signIn,
+                                          onCreate: { editing = .new },
+                                          onDelete: { deleting = $0 })
+                        }
+                }
+                .onChange(of: router.openPractice, initial: true) { _, requested in
+                    if requested { explore() }
+                }
             }
-            .onChange(of: router.openPractice, initial: true) { _, requested in
-                if requested { showingTopics = true }
+        }
+        .onAppear(perform: reloadLearners)
+        .sheet(item: $editing) { mode in
+            ProfileEditor(profile: mode == .edit ? profile : nil) { save($0, mode: mode) }
+        }
+        .confirmationDialog("Delete this profile?", isPresented: Binding(
+            get: { deleting != nil }, set: { if !$0 { deleting = nil } }), titleVisibility: .visible) {
+            Button("Delete profile and progress", role: .destructive) {
+                if let deleting { delete(deleting) }
+            }
+            Button("Keep profile", role: .cancel) { deleting = nil }
+        } message: {
+            Text("\(deleting?.name ?? "This profile")’s progress on this device will be removed.")
+        }
+    }
+
+    private func reloadLearners() {
+        learners = (try? registry.all()) ?? []
+    }
+
+    /// Explore topics: go straight in when a profile is signed in, resume the last profile used here, or choose one.
+    private func explore() {
+        if learner != nil {
+            showingTopics = true
+        } else if let last = learners.first(where: { $0.id == lastLearnerID }) {
+            signIn(last)
+        } else {
+            showingProfiles = true
+        }
+    }
+
+    private func signIn(_ selected: Learner) {
+        // Topics browses the division saved in the profile.
+        if let loaded = registry.profile(for: selected.id) {
+            UserDefaults.standard.set(loaded.division, forKey: LearnerRegistry.divisionKey(selected.id))
+        }
+        learner = selected
+        profile = registry.profile(for: selected.id)
+        lastLearnerID = selected.id
+        message = ""
+        showingProfiles = false
+        showingTopics = true
+    }
+
+    private func switchProfile() {
+        topic = nil
+        learner = nil
+        profile = nil
+        showingTopics = false
+        reloadLearners()
+        showingProfiles = true
+    }
+
+    private func save(_ saved: LearnerProfile, mode: ProfileEdit) {
+        do {
+            let target: Learner
+            if mode == .edit, let learner {
+                try registry.saveProfile(saved, for: learner.id)
+                target = learner
+            } else {
+                target = try registry.create(saved)
+            }
+            apply(saved, to: target)
+            reloadLearners()
+            message = ""
+            if mode == .new {
+                signIn(target)
+            } else {
+                self.learner = learners.first { $0.id == target.id }
+                profile = saved
+            }
+        } catch {
+            message = "Couldn’t save the profile. Try again."
+        }
+    }
+
+    /// Division and My topics belong to one profile, so they are stored under its ID. Favorites join My topics.
+    private func apply(_ saved: LearnerProfile, to target: Learner) {
+        let defaults = UserDefaults.standard
+        defaults.set(saved.division, forKey: LearnerRegistry.divisionKey(target.id))
+        let key = LearnerRegistry.myTopicsKey(target.id)
+        let existing = Set((defaults.string(forKey: key) ?? "").split(separator: ",").map(String.init))
+        let merged = existing.union(saved.favorites.map { Topic.event($0).id })
+        defaults.set(merged.sorted().joined(separator: ","), forKey: key)
+    }
+
+    /// Deleting a profile removes its progress, so the device owner must confirm it.
+    private func delete(_ target: Learner) {
+        deleting = nil
+        guard !busy else { return }
+        busy = true
+        Task {
+            defer { busy = false }
+            do {
+                let reason = "Confirm deletion of the \(target.name) profile and its progress."
+                guard try await StudyAPI.authenticateDeviceOwner(reason) else { return }
+                try registry.remove(target.id)
+                if lastLearnerID == target.id { lastLearnerID = "" }
+                if learner?.id == target.id { switchProfile() }
+                reloadLearners()
+                message = ""
+            } catch let error as LAError where error.code == .userCancel || error.code == .systemCancel || error.code == .appCancel {
+                message = ""
+            } catch StudyError.cancelled {
+                message = ""
+            } catch {
+                message = "Couldn’t delete the profile. Try again."
             }
         }
     }
 }
 
 private struct TitlePage: View {
-    let enter: () -> Void
-    @State private var profile = LearnerProfile.load()
-    @State private var editingProfile = false
+    let profile: LearnerProfile?
+    let hasProfiles: Bool
+    let message: String
+    let explore: () -> Void
+    let switchProfile: () -> Void
+    let editProfile: () -> Void
+    let createProfile: () -> Void
     private let amber = Color(red: 1, green: 0.68, blue: 0.32)
     private let navy = Color(red: 0.035, green: 0.07, blue: 0.16)
 
@@ -70,7 +216,7 @@ private struct TitlePage: View {
                         .frame(maxWidth: 400)
                         .padding(.bottom, 20)
                     Spacer(minLength: 12)
-                    Button(action: enter) {
+                    Button(action: explore) {
                         HStack(spacing: 12) {
                             Text("Explore topics")
                             Image(systemName: "arrow.right").accessibilityHidden(true)
@@ -83,7 +229,13 @@ private struct TitlePage: View {
                     }
                     .buttonStyle(.plain)
                     .frame(maxWidth: 400)
-                    .padding(.bottom, 28)
+                    if !message.isEmpty {
+                        Text(message).font(.footnote).foregroundStyle(amber).padding(.top, 10)
+                    }
+                    Text("Profiles stay on this device. Each keeps its own lessons, cards, scores and notes.")
+                        .font(.footnote).foregroundStyle(Color(red: 0.76, green: 0.84, blue: 0.96))
+                        .multilineTextAlignment(.center).frame(maxWidth: 400).padding(.top, 14)
+                        .padding(.bottom, 28)
                 }
                 .padding(.horizontal, 28)
                 .frame(maxWidth: .infinity, minHeight: page.size.height)
@@ -99,12 +251,9 @@ private struct TitlePage: View {
         .navigationTitle("HeatLab")
         .toolbar(.hidden, for: .navigationBar)
         .toolbarColorScheme(.dark, for: .navigationBar)
-        .sheet(isPresented: $editingProfile) {
-            ProfileEditor(profile: profile) { profile = $0 }
-        }
     }
 
-    /// Shows a greeting once a profile exists. Creating one is optional, so existing installations are unchanged.
+    /// The signed-in profile's greeting, or the way to choose or create one. Each profile keeps its own progress.
     @ViewBuilder private var profileCard: some View {
         if let profile {
             VStack(spacing: 6) {
@@ -116,15 +265,27 @@ private struct TitlePage: View {
                 Text("Grade \(profile.grade)")
                     .font(.subheadline)
                     .foregroundStyle(Color(red: 0.76, green: 0.84, blue: 0.96))
-                Button("Edit profile") { editingProfile = true }
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(amber)
-                    .padding(.top, 4)
+                HStack(spacing: 24) {
+                    Button("Edit profile", action: editProfile)
+                    Button("Switch profile", action: switchProfile)
+                }
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(amber)
+                .padding(.top, 4)
             }
             .frame(maxWidth: .infinity)
-            .accessibilityElement(children: .combine)
+        } else if hasProfiles {
+            Button(action: switchProfile) {
+                Label("Choose profile", systemImage: "person.2.fill")
+                    .font(.headline)
+                    .foregroundStyle(amber)
+                    .padding(.vertical, 14)
+                    .frame(maxWidth: .infinity)
+                    .overlay(Capsule().stroke(amber, lineWidth: 1.5))
+            }
+            .buttonStyle(.plain)
         } else {
-            Button { editingProfile = true } label: {
+            Button(action: createProfile) {
                 Label("Create profile", systemImage: "person.crop.circle.badge.plus")
                     .font(.headline)
                     .foregroundStyle(amber)
@@ -207,6 +368,10 @@ private struct StudyHome: View {
     @Environment(\.colorScheme) private var scheme
     @Environment(\.dynamicTypeSize) private var size
     let topic: Topic
+    let learner: Learner
+    let profile: LearnerProfile?
+    let saveProfile: (LearnerProfile) -> Void
+    let switchProfile: () -> Void
     let showTopics: () -> Void
     @ObservedObject private var colors = TopicColors.shared
     @State private var page = Page.today
@@ -237,14 +402,19 @@ private struct StudyHome: View {
     @State private var cloudTicket = UUID()
     @State private var practicePath: [TestPage] = []
     @State private var weeklySlot = 0
-    @AppStorage("HeatLab.division") private var division = "B"
-    @State private var profile = LearnerProfile.load()
+    @AppStorage private var division: String
     @State private var editingProfile = false
 
-    init(topic: Topic, showTopics: @escaping () -> Void) {
+    init(topic: Topic, learner: Learner, profile: LearnerProfile?, saveProfile: @escaping (LearnerProfile) -> Void,
+         switchProfile: @escaping () -> Void, showTopics: @escaping () -> Void) {
         self.topic = topic
+        self.learner = learner
+        self.profile = profile
+        self.saveProfile = saveProfile
+        self.switchProfile = switchProfile
         self.showTopics = showTopics
-        _api = State(initialValue: StudyAPI(topic: topic))
+        _api = State(initialValue: StudyAPI(topic: topic, learner: learner))
+        _division = AppStorage(wrappedValue: "B", LearnerRegistry.divisionKey(learner.id))
     }
 
     private var swatch: Swatch { colors.swatch(for: topic) }
@@ -283,6 +453,7 @@ private struct StudyHome: View {
             protected = api.requiresUnlock
             if !protected && !ready { send(.load) }
         }
+        .onDisappear { api.lock() }
         .onChange(of: router.openPractice, initial: true) { _, requested in
             if requested && ready && !busy { showPractice() }
         }
@@ -362,7 +533,7 @@ private struct StudyHome: View {
             EventNotes(api: api, event: topic.title)
         }
         .sheet(isPresented: $editingProfile) {
-            ProfileEditor(profile: profile) { profile = $0 }
+            ProfileEditor(profile: profile) { saveProfile($0) }
         }
         .environment(\.topicSwatch, swatch)
     }
@@ -907,6 +1078,11 @@ private struct StudyHome: View {
                 if let profile {
                     Text("Progress for \(profile.name)").font(.title3.bold())
                 }
+                Button("Switch profile") {
+                    cancelCloudGeneration()
+                    switchProfile()
+                }
+                .buttonStyle(.bordered)
                 Label("Topic color", systemImage: "paintpalette").font(.headline)
                 Text("Used for \(topic.title) across the app.").font(.footnote).foregroundStyle(.secondary)
                 SwatchMenu(selected: swatch) { colors.set($0, for: topic) } content: {

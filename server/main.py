@@ -2,10 +2,30 @@
 import hmac
 import json
 import os
+import threading
+from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.request import Request, urlopen
 from urllib.parse import quote
 from urllib.error import HTTPError, URLError
+
+# Upper bound on provider generations per UTC day. Counted before each provider call, so failed
+# attempts also count. The counter lives in memory and restarts with the process.
+DAILY_LIMIT = int(os.environ.get("GATEWAY_DAILY_LIMIT", "20"))
+_usage = {"day": "", "count": 0}
+_usage_lock = threading.Lock()
+
+
+def reserve_generation():
+    today = datetime.now(timezone.utc).date().isoformat()
+    with _usage_lock:
+        if _usage["day"] != today:
+            _usage["day"], _usage["count"] = today, 0
+        if _usage["count"] >= DAILY_LIMIT:
+            return False
+        _usage["count"] += 1
+        return True
+
 
 QUESTION = {
     "type": "object", "additionalProperties": False,
@@ -76,7 +96,7 @@ def generate_openai(payload):
     }).encode(), headers={"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"})
     with urlopen(request, timeout=60) as response:
         result = json.load(response)
-    if result.get("status") != "completed":
+    if not isinstance(result, dict) or result.get("status") != "completed":
         raise ValueError("Incomplete generation")
     parts = [part["text"] for item in result.get("output", []) if item.get("type") == "message"
              for part in item.get("content", []) if part.get("type") == "output_text"]
@@ -118,6 +138,7 @@ class Handler(BaseHTTPRequestHandler):
         data = json.dumps(value).encode()
         self.send_response(status)
         self.send_header("Content-Type", "application/json")
+        self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", str(len(data)))
         self.end_headers()
         self.wfile.write(data)
@@ -127,6 +148,9 @@ class Handler(BaseHTTPRequestHandler):
         return hmac.compare_digest(self.headers.get("Authorization", "").encode(), expected.encode())
 
     def do_GET(self):
+        # Render probes the process independently of the tutor's provider check.
+        if self.path == "/healthz":
+            return self.reply(200, {"status": "ok"})
         if self.path != "/health":
             return self.reply(404, {"error": "Unknown route"})
         if not self.authorized():
@@ -160,26 +184,32 @@ class Handler(BaseHTTPRequestHandler):
             payload = json.loads(self.rfile.read(size))
             topics = payload["topics"]
             practice = payload["practiceTopics"]
-            if not 1 <= len(topics) <= 2 or len(practice) not in (1, 3):
+            if not isinstance(topics, list) or not 1 <= len(topics) <= 2:
+                raise ValueError("Invalid request")
+            if not isinstance(practice, list) or len(practice) not in (1, 3):
                 raise ValueError("Invalid request")
             ids = {topic["id"] for topic in topics}
-            if payload["lessonID"] not in ids or practice[0] not in ids or any(topic != payload["lessonID"] for topic in practice[1:]):
+            if not all(isinstance(topic_id, str) and topic_id.strip() for topic_id in ids):
+                raise ValueError("Invalid topic ID")
+            if len(ids) != len(topics) or payload["lessonID"] not in ids or practice[0] not in ids or any(topic != payload["lessonID"] for topic in practice[1:]):
                 raise ValueError("Invalid topic")
-            if any(topic["difficulty"] not in (1, 2, 3) for topic in topics):
+            if any(type(topic["difficulty"]) is not int or topic["difficulty"] not in (1, 2, 3) for topic in topics):
                 raise ValueError("Invalid difficulty")
             # Older app builds omit subject and only ever generated Thermodynamics.
             payload.setdefault("subject", "Thermodynamics")
             if not isinstance(payload["subject"], str) or not 1 <= len(payload["subject"]) <= 80:
                 raise ValueError("Invalid subject")
-        except (ValueError, TypeError, KeyError, IndexError):
+        except (ValueError, TypeError, KeyError, IndexError, RecursionError):
             return self.reply(400, {"error": "Invalid study request"})
+        if not reserve_generation():
+            return self.reply(429, {"error": "Daily generation limit reached"})
         try:
             return self.reply(200, generate(payload))
         except HTTPError as error:
             if error.code in (402, 429):
                 return self.reply(429, {"error": "AI provider usage limited"})
             return self.reply(502, {"error": "Generation unavailable"})
-        except (URLError, OSError, ValueError, KeyError, TypeError, IndexError, AttributeError):
+        except (URLError, OSError, ValueError, KeyError, TypeError, IndexError, AttributeError, RecursionError):
             return self.reply(502, {"error": "Generation unavailable"})
 
 

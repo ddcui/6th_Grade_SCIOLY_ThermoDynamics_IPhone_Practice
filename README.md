@@ -18,11 +18,13 @@ Each new local study date gets a different lesson from the previous assignment. 
 
 Today counts six tasks. Finish the lesson and submit an answer to each of the five daily questions. A first submission counts even when incorrect. Retries, browsing, flashcards and quick checks add no extra credit. The Progress tab tracks first-attempt accuracy and unique units finished across days.
 
-## Learner profile
+## Learner profiles
 
-The title page has a **Create profile** button. The learner enters a name of 1 to 30 characters, chooses a grade from 4 to 12 (6 by default) and picks an avatar from eight symbols. After saving, the title page shows the avatar with a greeting, and Today opens with a time-of-day greeting such as "Good morning, Maya." Progress begins with "Progress for Maya". The profile button on Today and Progress opens the same editor, and **Edit profile** on the title page does too.
+A device can hold several profiles. Each profile has its own lessons, cards, scores, notes, mistake notebook, weekly tests and topic choices. The title page shows the signed-in profile with a greeting, its avatar and grade. **Create profile** adds one. **Choose profile** lists the profiles on the device. **Switch profile** returns to that list from the title page or from Progress. **Explore topics** signs in to the profile used last, or asks which one to use.
 
-The profile also holds the competition division (B or C), an optional competition day, a daily study goal of 10 to 60 minutes in steps of 5, an optional team name, and up to five favorite events. Today shows the countdown, the goal beside the tasks done, and the favorites. Favorites appear first in My topics. Saving the profile sets the division Topics browses to the profile's division. Creating a profile is optional. The profile is stored only on this device, separate from study progress, and is not sent to the AI tutor or added to notes. Resetting an event's progress does not remove it. See [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md) for scope and decisions.
+A profile holds a name of 1 to 30 characters, a grade from 4 to 12 (6 by default), an avatar chosen from eight symbols, the competition division (B or C), an optional competition day, a daily study goal of 10 to 60 minutes in steps of 5, an optional team name, and up to five favorite events. Today shows the countdown, the goal beside the tasks done, and the favorites. Favorites appear first in My topics. Saving the profile sets the division Topics browses to the profile's division and adds the favorites to My topics. **Edit profile** on the title page, or the profile button on Today and Progress, changes these settings.
+
+Profiles are stored only on this device. The name is not sent to the AI tutor or added to notes. Each profile’s progress is kept in its own folder, so switching profiles never shows another profile’s results. Division and My topics are saved per profile too. Topic colors are shared by the device. Resetting an event’s progress does not remove it. Deleting a profile removes its progress and requires device authentication. Installs from before profiles keep their progress: on first launch it moves into a profile named after the saved profile, or “Main profile”. See [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md) for scope and decisions.
 
 ## Random tests
 
@@ -37,6 +39,8 @@ Open an event and tap **Notes** on Today or Learn. Tap **New note**, type a titl
 Search titles and text within the event. The most recently edited note appears first. Share sends a plain text copy through the iPhone share sheet. Swipe a note left and confirm to delete it. Resetting an event’s study progress also deletes its notes. Notes use the same app lock as progress and stay out of cloud study requests.
 
 ## Check the interface
+
+- Create two profiles with different grades and divisions. Study in one, switch to the other from Progress, and confirm its progress and My topics are separate. Turn on app lock, switch back, and confirm that authentication is required. Delete the second profile and confirm the first still opens.
 
 - In airplane mode, create a note with a formula and a bold word. Undo and redo an edit. Tap Done and reopen the app. Check the formatting, search by a word in the body, share a text copy, then switch events and verify the first event’s note is absent.
 
@@ -66,14 +70,18 @@ From the repository root with Swift 5.9 or newer and Python 3, run
     python3 docs/test_schema.py
     python3 -B -m unittest discover -s server
 
-Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app uses Application Support/HeatLab/study.sqlite inside its container. A single actor serializes access. On first launch the schema transaction creates version 1, then applies migrations through version 6 for saved daily lessons, personalized content, weekly tests, five-question assignments and event notes. A saved three-question day keeps its original questions and scores. The next new study date gets five. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
+Package.swift builds the shared storage code and a command-line check. It uses a disposable database. The iPhone app keeps one folder per profile inside its container, at Application Support/HeatLab/learners/<profile-id>/, with one SQLite file per event and the profile list in Application Support/HeatLab/learners.json. A single actor serializes access. On first launch the schema transaction creates version 1, then applies migrations through version 6 for saved daily lessons, personalized content, weekly tests, five-question assignments and event notes. A saved three-question day keeps its original questions and scores. The next new study date gets five. Existing progress and question IDs are preserved. Subsequent launches reject unknown versions. Add numbered upgrade migrations before changing the deployed schema.
 
 ## Local backend
 
-The iPhone calls [StudyAPI](Source/Storage/StudyAPI.swift) directly. One learner uses one device. There is no HTTP listener, remote account or sync. All study operations return a refreshed Study snapshot.
+The iPhone calls [StudyAPI](Source/Storage/StudyAPI.swift) directly. A device can hold several profiles, and each StudyAPI instance opens one profile’s store for one event. There is no HTTP listener, remote account or sync. All study operations return a refreshed Study snapshot.
 
 | API | Behavior |
 |---|---|
+| StudyAPI(topic:learner:) | Open one event’s store for one profile. Other profiles’ files are never opened. |
+| LearnerRegistry.create(profile) | Add a profile with its own folder. Names are trimmed. Details are checked by LearnerProfile. |
+| LearnerRegistry.saveProfile(profile, for:) | Save a profile’s details and update its name in the list. |
+| LearnerRegistry.remove(id) | Delete a profile’s folder, list entry and per-profile settings. The app requires device authentication first. |
 | start() | Authenticate when app lock is on, open storage and load today’s set. |
 | perform(.load, day:) | Refresh the current local date, questions, due cards, notebook and scores. |
 | perform(.finish, day:) | Record the first completion of the day’s assigned lesson. |
@@ -107,14 +115,24 @@ The bundled curriculum works immediately. To enable personalized generation, dep
 - `HEATLAB_TOKEN` — a long random access token for your family’s gateway.
 - `OPENAI_MODEL` — optional OpenAI-only model override, defaults to `gpt-6.3-astra`.
 - `PORT` — optional HTTP port behind the host’s HTTPS proxy, defaults to 8080.
+- `GATEWAY_DAILY_LIMIT` — optional cap on AI generations per UTC day, defaults to 20. The count is kept in memory, so a restart resets it.
 
 On iPhone open **Progress → Cloud AI tutor**, enter the deployed HTTPS endpoint (the base URL or the URL ending in `/daily`) and gateway access token once, then tap **Save cloud connection**. After that, opening Thermodynamics loads personalized daily material automatically. **Check connection** checks the gateway token and requests the Free.ai model list or the configured OpenAI model. Generate a daily lesson to verify provider credentials and generation end to end. The iPhone Keychain stores the gateway token (`HEATLAB_TOKEN`). Keep the provider key exclusively on the server. Requests contain the selected curriculum text, example prompts, and aggregate scores for relevant concepts. No student name or full answer history is required.
 
 Opening Thermodynamics for the first time each study day requests one age-appropriate lesson and one daily practice question and two optional questions about the lesson, adapted to the student's level. The finished lesson and practice progress are saved locally. While a request is running, Today and daily lesson/practice show progress, with an option to use the offline plan. If the cloud service is unavailable, HeatLab shows the connection error and uses the bundled curriculum. The student can retry a failed generation before starting the day’s study. The gateway checks response structure and the app verifies topic, difficulty, uniqueness of choices, and answer bounds. Generated explanations and scientific answers may still need review.
 
+### Deploy on Render
+
+1. Push the branch containing [render.yaml](render.yaml) to your Git provider. In the Render dashboard, choose **New → Blueprint**, connect the repository and select that branch.
+2. Review the free Docker web service and enter `OPENAI_API_KEY` and `HEATLAB_TOKEN` when prompted. Generate a separate token with `openssl rand -hex 32` and save it for the iPhone. Apply the Blueprint. Render supplies `PORT`.
+3. Open `https://<your-service>.onrender.com/healthz` using the assigned hostname. A running gateway returns `{"status": "ok"}` without contacting OpenAI. An unauthenticated request to `/health` should return HTTP 401.
+4. Save the base HTTPS URL and `HEATLAB_TOKEN` in **Progress → Cloud AI tutor** and tap **Check connection**. If needed, set `OPENAI_MODEL` in Render to a structured-output model available to your account. Open Thermodynamics on a fresh study day to verify generation.
+
+The first request after [Render spins down a free instance](https://render.com/docs/free#spinning-down-on-idle) can take about a minute. The app allows 90 seconds for a connection check and 135 seconds for generation. You can choose offline study while waiting.
+
 ### Deploy the gateway as a Docker container
 
-The repository has no Render Blueprint. Build [server/Dockerfile](server/Dockerfile) as a container on any host that provides HTTPS and secret environment variables, such as a Render Docker web service.
+The repository includes [render.yaml](render.yaml), a Render Blueprint for the gateway (see [Deploy on Render](#deploy-on-render)). To use another host, build [server/Dockerfile](server/Dockerfile) as a container on any host that provides HTTPS and secret environment variables.
 
 1. Set `HEATLAB_TOKEN` to a separate random value, for example the output of `openssl rand -hex 32`, and save it for the iPhone. Set `FREE_AI_API_KEY` or `OPENAI_API_KEY`. The gateway refuses to start without a provider key.
 2. Start the container. It runs `python main.py` and listens on `PORT` (default 8080). Put it behind the host's HTTPS proxy.
@@ -223,10 +241,10 @@ Status as of 2026-12-31. Phases 0, 1 and 2 are built: an optional name (1–30 c
 
 **Principles**
 
-1. **One learner per device.** Profiles stay on the device until a sync decision is made. No accounts yet.
+1. **Profiles stay on the device.** Several profiles can share a device, each with its own progress. Nothing syncs until a sync decision is made. No accounts yet.
 2. **Collect the minimum.** The learner is a child. Do not add birthdays, photos, contact details, or school identifiers without a privacy review.
 3. **Keep the name local.** The name is never sent to the cloud gateway or the OpenAI API. It appears only in on-screen text, and shared text only when the learner chooses to share it.
-4. **Keep progress safe.** New profile fields live in `UserDefaults` like Phase 0. Any change to per-event stores needs a numbered migration and an upgrade check, as AGENTS.md requires.
+4. **Keep progress safe.** Profile details live in each profile’s `profile.json`, and division and My topics live in `UserDefaults` under the profile ID. Any change to per-event stores needs a numbered migration and an upgrade check, as AGENTS.md requires.
 5. **Offline first.** Every profile feature works without the network.
 
 **Phase 1 — Show who is studying (done 2026-12-30)**
@@ -280,7 +298,7 @@ Goal: the profile changes what the learner studies, and the app says the name in
 
 **Done when:** the gateway request has no name, the reminder setting defaults to off, and generated content is checked against the grade range.
 
-**Phase 4 — Multiple profiles on one device**
+**Phase 4 — Multiple profiles on one device (done 2026-12-31)**
 
 Goal: a family or a team can share a device, with separate progress for each learner.
 

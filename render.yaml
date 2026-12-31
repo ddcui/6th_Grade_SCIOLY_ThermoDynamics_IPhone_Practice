@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: heatlab-gateway
+    runtime: docker
+    rootDir: server
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: HEATLAB_TOKEN
+        sync: false

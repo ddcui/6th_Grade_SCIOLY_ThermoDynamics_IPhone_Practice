@@ -2,11 +2,11 @@
 
 ## Problem
 
-HeatLab has no record of who is studying. The title page and study screens are generic, and the app cannot greet the learner or show the grade the practice targets. The app is for one learner per device, so the profile is a single device-level record.
+HeatLab has no record of who is studying. The title page and study screens are generic, and the app cannot greet the learner or show the grade the practice targets. Several learners can share a device, so each profile is its own record with its own progress.
 
 ## Release scope
 
-1. **Create.** A learner can create a profile with a name and a grade. The title page shows a **Create profile** button until a profile exists. Creating a profile is optional, so existing installations keep working without one.
+1. **Create.** A learner can create a profile with a name and a grade. The title page shows **Create profile** until a profile exists, and **Choose profile** when others exist. Studying needs a signed-in profile. Existing installations move their progress into a profile on first launch.
 2. **Edit.** The profile opens from the title page. The learner can change the name and grade at any time. Changes apply at once and survive relaunch.
 3. **Greeting.** When a profile exists, the title page shows the learner's name and grade in place of the create button.
 4. **Validation.** The name is trimmed and must contain 1 to 30 characters. The grade must be from 4 to 12, with 6 as the default. **Save** stays disabled until the input is valid, and a short hint explains the rule.
@@ -14,7 +14,7 @@ HeatLab has no record of who is studying. The title page and study screens are g
 
 ## Out of scope
 
-- Multiple profiles, accounts, sign-in or sync across devices
+- Accounts, passwords or sync across devices
 - Photos, birthdays, school names or contact details. Avatars are a fixed set of symbols, added in phase 1 of the roadmap in the README work log.
 - Deleting a profile. Progress is kept per event, so a profile can be replaced by editing it.
 - Moving the existing Division choice into the profile. It stays a device setting.

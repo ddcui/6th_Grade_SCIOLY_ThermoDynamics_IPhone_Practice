@@ -72,7 +72,8 @@ public struct CloudStudyClient: Sendable {
     }
 
     public func generate(_ content: DailyRequest, token: String) async throws -> GeneratedDaily {
-        var request = URLRequest(url: endpoint, timeoutInterval: 75)
+        // Allow a free Render instance to wake before the gateway's 60-second generation window.
+        var request = URLRequest(url: endpoint, timeoutInterval: 135)
         request.httpMethod = "POST"
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
@@ -87,10 +88,12 @@ public struct CloudStudyClient: Sendable {
 
     public func checkConnection(token: String) async throws {
         let url = endpoint.deletingLastPathComponent().appendingPathComponent("health")
-        var request = URLRequest(url: url, timeoutInterval: 20)
+        var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 90)
         request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
-        let (_, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await URLSession.shared.data(for: request)
         try Self.check(response)
+        guard let health = try? JSONDecoder().decode([String: String].self, from: data),
+              health["status"] == "ready" else { throw CloudStudyError.unavailable }
     }
 
     private static func check(_ response: URLResponse) throws {

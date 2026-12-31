@@ -10,18 +10,6 @@ public actor Database {
     private let topic: Topic
     private var catalogImported = false
 
-    static func open(topic: Topic = .thermodynamics) throws -> Database {
-        let base = try FileManager.default.url(for: .applicationSupportDirectory,
-            in: .userDomainMask, appropriateFor: nil, create: true)
-        let folder = base.appendingPathComponent("HeatLab", isDirectory: true)
-        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        #if os(iOS)
-        try FileManager.default.setAttributes([.protectionKey: FileProtectionType.complete],
-                                              ofItemAtPath: folder.path)
-        #endif
-        return try Database(path: folder.appendingPathComponent(topic.databaseName).path, topic: topic)
-    }
-
     #if SWIFT_PACKAGE
     package static func testing(_ path: String, topic: Topic = .thermodynamics) throws -> Database {
         try Database(path: path, topic: topic)

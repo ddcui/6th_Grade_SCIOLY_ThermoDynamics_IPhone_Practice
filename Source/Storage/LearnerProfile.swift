@@ -80,14 +80,19 @@ public struct LearnerProfile: Codable, Equatable, Sendable {
                       favorites: values.decodeIfPresent([String].self, forKey: .favorites) ?? [])
     }
 
-    /// Returns the saved profile, or nil when none exists or the stored value is invalid.
-    public static func load(from defaults: UserDefaults = .standard) -> LearnerProfile? {
-        guard let data = defaults.data(forKey: key) else { return nil }
-        return try? JSONDecoder().decode(LearnerProfile.self, from: data)
+    /// Returns the profile stored in `data`, or nil when the data is missing or invalid.
+    public static func decode(_ data: Data) -> LearnerProfile? {
+        try? JSONDecoder().decode(LearnerProfile.self, from: data)
     }
 
-    public func save(to defaults: UserDefaults = .standard) throws {
-        defaults.set(try JSONEncoder().encode(self), forKey: Self.key)
+    public func encoded() throws -> Data {
+        try JSONEncoder().encode(self)
+    }
+
+    /// The profile saved in UserDefaults before each learner had a folder. Used only to move it
+    /// into the first learner's folder.
+    public static func legacy(from defaults: UserDefaults) -> LearnerProfile? {
+        defaults.data(forKey: key).flatMap(decode)
     }
 
     /// Time-of-day greeting for the learner's name: morning before noon, afternoon before 5 p.m., evening after.

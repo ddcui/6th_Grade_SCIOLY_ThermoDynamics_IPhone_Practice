@@ -31,16 +31,16 @@ struct StorageChecks {
         let suite = "HeatLab.checks.profile.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
-        precondition(LearnerProfile.load(from: defaults) == nil)
+        precondition(LearnerProfile.legacy(from: defaults) == nil)
 
         let saved = try LearnerProfile(name: "  Maya  ", grade: 6)
         precondition(saved.name == "Maya" && saved.grade == 6)
-        try saved.save(to: defaults)
-        precondition(LearnerProfile.load(from: defaults) == saved)
+        defaults.set(try saved.encoded(), forKey: LearnerProfile.key)
+        precondition(LearnerProfile.legacy(from: defaults) == saved)
 
         let edited = try LearnerProfile(name: "Maya Chen", grade: 7)
-        try edited.save(to: defaults)
-        precondition(LearnerProfile.load(from: defaults) == edited)
+        defaults.set(try edited.encoded(), forKey: LearnerProfile.key)
+        precondition(LearnerProfile.legacy(from: defaults) == edited)
 
         func rejects(_ name: String, _ grade: Int, _ expected: ProfileError) {
             do {
@@ -63,18 +63,18 @@ struct StorageChecks {
         // Invalid stored data is treated as no profile instead of reaching the interface.
         for stored in [#"{"name":"  ","grade":6}"#, #"{"name":"Maya","grade":2}"#, #"{"name":"Maya"}"#, "not json"] {
             defaults.set(Data(stored.utf8), forKey: LearnerProfile.key)
-            precondition(LearnerProfile.load(from: defaults) == nil)
+            precondition(LearnerProfile.legacy(from: defaults) == nil)
         }
 
         // Avatars: a chosen symbol round-trips, profiles saved before avatars get the default,
         // and an unknown symbol falls back to the default instead of failing.
         let flask = try LearnerProfile(name: "Maya", grade: 6, avatar: "flask.fill")
-        try flask.save(to: defaults)
-        precondition(LearnerProfile.load(from: defaults)?.avatar == "flask.fill")
+        defaults.set(try flask.encoded(), forKey: LearnerProfile.key)
+        precondition(LearnerProfile.legacy(from: defaults)?.avatar == "flask.fill")
         defaults.set(Data(#"{"name":"Maya","grade":6}"#.utf8), forKey: LearnerProfile.key)
-        precondition(LearnerProfile.load(from: defaults)?.avatar == LearnerProfile.defaultAvatar)
+        precondition(LearnerProfile.legacy(from: defaults)?.avatar == LearnerProfile.defaultAvatar)
         defaults.set(Data(#"{"name":"Maya","grade":6,"avatar":"unknown.symbol"}"#.utf8), forKey: LearnerProfile.key)
-        precondition(LearnerProfile.load(from: defaults)?.avatar == LearnerProfile.defaultAvatar)
+        precondition(LearnerProfile.legacy(from: defaults)?.avatar == LearnerProfile.defaultAvatar)
         let unknown = try LearnerProfile(name: "Maya", grade: 6, avatar: "nope")
         precondition(unknown.avatar == LearnerProfile.defaultAvatar)
 
@@ -98,7 +98,7 @@ struct StorageChecks {
 
         // Profiles saved before phase 2 load with the defaults for the new fields.
         defaults.set(Data(#"{"name":"Maya","grade":6,"avatar":"atom"}"#.utf8), forKey: LearnerProfile.key)
-        let older = LearnerProfile.load(from: defaults)
+        let older = LearnerProfile.legacy(from: defaults)
         precondition(older?.division == "B" && older?.goalMinutes == 20)
         precondition(older?.favorites == [] && older?.teamName == nil && older?.competitionDate == nil)
 
@@ -106,8 +106,8 @@ struct StorageChecks {
         let date = calendar.date(from: DateComponents(year: 2027, month: 1, day: 10))!
         let full = try LearnerProfile(name: "Maya", grade: 7, avatar: "star.fill", division: "C", goalMinutes: 45,
                                       competitionDate: date, teamName: "  Bluebirds  ", favorites: ["Botany", "Astronomy"])
-        try full.save(to: defaults)
-        precondition(LearnerProfile.load(from: defaults) == full)
+        defaults.set(try full.encoded(), forKey: LearnerProfile.key)
+        precondition(LearnerProfile.legacy(from: defaults) == full)
         precondition(full.teamName == "Bluebirds" && full.division == "C" && full.goalMinutes == 45)
 
         func rejects(_ expected: ProfileError, _ make: () throws -> LearnerProfile) {
@@ -143,13 +143,111 @@ struct StorageChecks {
 
         // A stored goal outside the allowed steps is treated as no profile.
         defaults.set(Data(#"{"name":"Maya","grade":6,"goalMinutes":12}"#.utf8), forKey: LearnerProfile.key)
-        precondition(LearnerProfile.load(from: defaults) == nil)
+        precondition(LearnerProfile.legacy(from: defaults) == nil)
         print("Passed profile division, study goal, team name, favorites and competition countdown checks.")
+    }
+
+    @MainActor
+    static func checkProfiles() async throws {
+        let suite = UUID().uuidString
+        let preferences = UserDefaults(suiteName: suite)!
+        let folder = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        defer {
+            preferences.removePersistentDomain(forName: suite)
+            try? FileManager.default.removeItem(at: folder)
+        }
+        let registry = LearnerRegistry(folder: folder, defaults: preferences)
+        let empty = try registry.all()
+        precondition(empty.isEmpty)
+
+        // Profiles are created with their details, listed in order, and edited without changing their ID.
+        let ada = try registry.create(try LearnerProfile(name: "  Ada  ", grade: 6, division: "C", favorites: ["Botany"]))
+        let ben = try registry.create(try LearnerProfile(name: "Ben", grade: 7))
+        let listed = try registry.all()
+        precondition(ada.name == "Ada" && listed == [ada, ben])
+        precondition(registry.profile(for: ada.id)?.division == "C" && registry.profile(for: ben.id)?.grade == 7)
+        let edited = try LearnerProfile(name: "Ada Lovelace", grade: 7, division: "C", favorites: ["Botany"])
+        try registry.saveProfile(edited, for: ada.id)
+        let renamed = try registry.all().first { $0.id == ada.id }
+        precondition(renamed?.name == "Ada Lovelace")
+        precondition(registry.profile(for: ada.id) == edited)
+        do {
+            try registry.saveProfile(edited, for: "missing")
+            fatalError("Unknown profile edit accepted")
+        } catch StudyError.unknownLearner {}
+
+        // Sign-in isolation: each profile opens its own study file, so Ben starts empty while Ada keeps progress.
+        let adaAPI = StudyAPI.testing(preferences, registry: registry, learner: ada) { _ in true }
+        let benAPI = StudyAPI.testing(preferences, registry: registry, learner: ben) { _ in true }
+        let adaFirst = try await adaAPI.start()
+        _ = try await adaAPI.perform(.finish, day: adaFirst.day)
+        precondition(registry.databasePath(ada.id, topic: .thermodynamics) != registry.databasePath(ben.id, topic: .thermodynamics))
+        let benFirst = try await benAPI.start()
+        precondition(!benFirst.completed && benFirst.total == 0)
+        let adaAgain = try await StudyAPI.testing(preferences, registry: registry, learner: ada) { _ in true }.start()
+        precondition(adaAgain.completed && adaAgain.day == adaFirst.day)
+
+        // Lock resume: with app lock on, a profile needs authentication before its progress loads, and resumes after it.
+        let denied = StudyAPI.testing(preferences, registry: registry, learner: ada) { _ in false }
+        try await adaAPI.setAppLock(true)
+        do {
+            _ = try await denied.start()
+            fatalError("Unauthenticated profile opened")
+        } catch StudyError.cancelled {}
+        adaAPI.lock()
+        let resumed = try await adaAPI.start()
+        precondition(resumed.completed && adaAPI.requiresUnlock)
+        try await adaAPI.setAppLock(false)
+
+        // Deleting a profile removes it from the list and deletes its files and settings.
+        let benPath = registry.databasePath(ben.id, topic: .thermodynamics)
+        _ = try await benAPI.perform(.finish, day: benFirst.day)
+        preferences.set("C", forKey: LearnerRegistry.divisionKey(ben.id))
+        try registry.remove(ben.id)
+        let remaining = try registry.all()
+        precondition(remaining.map(\.id) == [ada.id] && !FileManager.default.fileExists(atPath: benPath))
+        precondition(preferences.string(forKey: LearnerRegistry.divisionKey(ben.id)) == nil)
+        do {
+            try registry.remove(ben.id)
+            fatalError("Removed a profile twice")
+        } catch StudyError.unknownLearner {}
+
+        // Installs from before profiles keep their progress, profile, division and My topics as the first profile.
+        let legacySuite = UUID().uuidString
+        let legacyDefaults = UserDefaults(suiteName: legacySuite)!
+        let legacy = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        try FileManager.default.createDirectory(at: legacy, withIntermediateDirectories: true)
+        defer {
+            legacyDefaults.removePersistentDomain(forName: legacySuite)
+            try? FileManager.default.removeItem(at: legacy)
+        }
+        do {
+            let oldStore = try Database.testing(legacy.appendingPathComponent("study.sqlite").path)
+            _ = try await oldStore.study(.finish)
+        }
+        FileManager.default.createFile(atPath: legacy.appendingPathComponent("heredity.sqlite").path, contents: nil)
+        legacyDefaults.set(try LearnerProfile(name: "Maya", grade: 6, division: "C").encoded(), forKey: LearnerProfile.key)
+        legacyDefaults.set("C", forKey: "HeatLab.division")
+        legacyDefaults.set("heredity", forKey: "HeatLab.myTopics")
+        let migratedRegistry = LearnerRegistry(folder: legacy, defaults: legacyDefaults)
+        let migrated = try migratedRegistry.all()
+        precondition(migrated.count == 1 && migrated[0].name == "Maya")
+        precondition(migratedRegistry.profile(for: migrated[0].id)?.division == "C")
+        precondition(legacyDefaults.string(forKey: LearnerRegistry.divisionKey(migrated[0].id)) == "C")
+        precondition(legacyDefaults.string(forKey: LearnerRegistry.myTopicsKey(migrated[0].id)) == "heredity")
+        precondition(legacyDefaults.data(forKey: LearnerProfile.key) == nil && legacyDefaults.string(forKey: "HeatLab.division") == nil)
+        precondition(!FileManager.default.fileExists(atPath: legacy.appendingPathComponent("study.sqlite").path))
+        precondition(FileManager.default.fileExists(atPath: migratedRegistry.databasePath(migrated[0].id, topic: .thermodynamics)))
+        precondition(FileManager.default.fileExists(atPath: legacy.appendingPathComponent("learners/\(migrated[0].id)/heredity.sqlite").path))
+        let moved = try await Database.testing(migratedRegistry.databasePath(migrated[0].id, topic: .thermodynamics)).study(.load)
+        precondition(moved.completed)
+        print("Passed profile creation, validation, sign-in isolation, lock resume, deletion and legacy migration checks.")
     }
 
     static func main() async throws {
         try checkLearnerProfile()
         try checkProfileSettings()
+        try await checkProfiles()
         let path = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).path
         defer { try? FileManager.default.removeItem(atPath: path) }
         do {

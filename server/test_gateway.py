@@ -42,6 +42,7 @@ class GatewayTests(unittest.TestCase):
         self.handler.headers = {"Authorization": "Bearer family", "Content-Length": str(len(body))}
         self.handler.rfile = io.BytesIO(body)
         self.handler.reply = lambda status, data: (status, data)
+        main._usage.update(day="", count=0)
 
     def test_daily(self):
         self.urlopen.return_value = completion(DAILY)
@@ -78,6 +79,25 @@ class GatewayTests(unittest.TestCase):
         self.urlopen.return_value = completion(dict(DAILY, questions=DAILY["questions"] + [repeated] * 2))
         with self.assertRaises(ValueError):
             main.generate(dict(PAYLOAD, practiceTopics=["heat"] * 3))
+
+    def test_daily_generation_limit(self):
+        with patch.object(main, "DAILY_LIMIT", 1):
+            self.urlopen.return_value = completion(DAILY)
+            self.assertEqual(self.handler.do_POST()[0], 200)
+            self.handler.rfile = io.BytesIO(json.dumps(PAYLOAD).encode())
+            self.assertEqual(self.handler.do_POST(), (429, {"error": "Daily generation limit reached"}))
+            self.assertEqual(self.urlopen.call_count, 1)
+            # Requests rejected by validation do not use up the day's allowance.
+            main._usage.update(day="", count=0)
+            body = json.dumps(dict(PAYLOAD, practiceTopics="heat")).encode()
+            self.handler.headers["Content-Length"] = str(len(body))
+            self.handler.rfile = io.BytesIO(body)
+            self.assertEqual(self.handler.do_POST()[0], 400)
+            self.assertEqual(main._usage["count"], 0)
+
+    def test_probe(self):
+        self.handler.path = "/healthz"
+        self.assertEqual(self.handler.do_GET(), (200, {"status": "ok"}))
 
     def test_health(self):
         self.handler.path = "/health"
