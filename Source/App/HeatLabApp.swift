@@ -196,6 +196,9 @@ private enum Page: String, CaseIterable {
     }
 }
 
+/// The Practice tab's test pages. Each opens as its own page in the topic's study program.
+private enum TestPage: Hashable { case daily, random, weekly }
+
 @MainActor
 private struct StudyHome: View {
     @Environment(\.scenePhase) private var phase
@@ -230,8 +233,7 @@ private struct StudyHome: View {
     @State private var offlineDay = ""
     @State private var cloudTask: Task<Void, Never>?
     @State private var cloudTicket = UUID()
-    @State private var showRandomTest = false
-    @State private var showWeekly = false
+    @State private var practicePath: [TestPage] = []
     @State private var weeklySlot = 0
     @AppStorage("HeatLab.division") private var division = "B"
 
@@ -284,7 +286,7 @@ private struct StudyHome: View {
             if value == .background && api.requiresUnlock {
                 cancelCloudGeneration()
                 showNotes = false
-                showRandomTest = false
+                practicePath = []
                 api.lock()
                 ready = false
                 protected = true
@@ -303,14 +305,14 @@ private struct StudyHome: View {
     private var studyTabs: some View {
         TabView(selection: $page) {
             ForEach(Page.allCases, id: \.self) { tab in
-                NavigationStack {
+                NavigationStack(path: testPath(for: tab)) {
                     ScrollView {
                         VStack(alignment: .leading, spacing: 18) {
                             switch tab {
                             case .today: dashboard
                             case .learn: if cloudWorking { cloudPreparation } else { learning }
                             case .cards: flashcards
-                            case .practice: if showWeekly { weeklyPractice } else if cloudWorking { cloudPreparation } else { practice }
+                            case .practice: testsHub
                             case .stats: progress
                             case .mistakes: mistakeNotebook
                             }
@@ -319,6 +321,7 @@ private struct StudyHome: View {
                         .frame(maxWidth: .infinity)
                     }
                     .background { TopicWash() }
+                    .navigationDestination(for: TestPage.self) { testPage($0) }
                     .navigationTitle(tab.rawValue)
                     .toolbar {
                         if tab == .today || tab == .learn {
@@ -343,9 +346,6 @@ private struct StudyHome: View {
                 .tag(tab)
             }
         }
-        .fullScreenCover(isPresented: $showRandomTest) {
-            RandomTestPage(study: data)
-        }
         .fullScreenCover(isPresented: $showNotes) {
             EventNotes(api: api, event: topic.title)
         }
@@ -353,11 +353,21 @@ private struct StudyHome: View {
     }
 
     private func showPractice() {
-        page = .practice
-        showWeekly = false
         retry = false
         slot = data.problems.firstIndex { data.responses[$0] == nil } ?? 0
+        openTest(.daily)
         router.openPractice = false
+    }
+
+    /// Only the Practice tab pushes test pages; the other tabs keep an empty path.
+    private func testPath(for tab: Page) -> Binding<[TestPage]> {
+        tab == .practice ? $practicePath : .constant([])
+    }
+
+    /// Opens a test page on the Practice tab. Passing nil returns to the Practice tests list.
+    private func openTest(_ test: TestPage?) {
+        practicePath = test.map { [$0] } ?? []
+        page = .practice
     }
 
     private func changeLock() {
@@ -396,7 +406,7 @@ private struct StudyHome: View {
                         retry = false
                         revealed = false
                         slot = 0
-                        showWeekly = false
+                        practicePath = []
                         weeklySlot = 0
                         cancelCloudGeneration()
                         attemptedCloudDay = ""
@@ -569,10 +579,9 @@ private struct StudyHome: View {
             Text(data.finishedSteps == data.dailySteps ? "Daily study complete!" : "Finish the lesson and answer all \(data.problems.count) daily questions.").font(.subheadline).foregroundStyle(.secondary)
             if !data.extraProblems.isEmpty {
                 Button {
-                    showWeekly = false
                     retry = false
                     slot = data.problems.count + (data.extraProblems.firstIndex { data.extraResponses[$0] == nil } ?? 0)
-                    page = .practice
+                    openTest(.daily)
                 } label: {
                     Label("Extra practice • \(data.extraResponses.count) of \(data.extraProblems.count) answered", systemImage: "plus.circle")
                 }.buttonStyle(.bordered)
@@ -591,12 +600,8 @@ private struct StudyHome: View {
                 tile(.practice, "\(data.responses.count) of \(data.problems.count) answered")
                 tile(.stats, "\(data.completedLessons) units completed")
             }
-            randomTestButton
-            Button {
-                showWeekly = true
-                weeklySlot = 0
-                page = .practice
-            } label: {
+            testRow(.random, "shuffle", "Random test", "Choose how many questions to draw from \(topic.title).")
+            Button { openTest(.weekly) } label: {
                 HStack(spacing: 14) {
                     Image(systemName: "flag.checkered").font(.title).foregroundStyle(accent)
                     VStack(alignment: .leading, spacing: 4) {
@@ -611,7 +616,7 @@ private struct StudyHome: View {
     }
 
     private func tile(_ destination: Page, _ subtitle: String) -> some View {
-        Button { if destination == .practice { showWeekly = false }; page = destination } label: {
+        Button { if destination == .practice { openTest(nil) } else { page = destination } } label: {
             HStack {
                 Image(systemName: destination.icon).foregroundStyle(accent)
                     .frame(width: 42, height: 42).background(accent.opacity(0.12), in: Circle())
@@ -698,7 +703,7 @@ private struct StudyHome: View {
             }
         } else {
             Label("Review complete", systemImage: "checkmark.seal.fill").font(.title2.bold())
-            Button("Go to daily practice") { showWeekly = false; page = .practice }.primaryAction()
+            Button("Go to daily practice") { openTest(.daily) }.primaryAction()
         }
         Text("Browse all cards").font(.headline)
         ForEach(data.cardCatalog) { card in
@@ -708,14 +713,23 @@ private struct StudyHome: View {
         }
     }
 
-    private var randomTestButton: some View {
-        Button { showRandomTest = true } label: {
+    /// The Practice tab's list of tests. Each test opens on its own page.
+    private var testsHub: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            testRow(.daily, "pencil.line", "Daily test", "\(data.responses.count) of \(data.problems.count) answered today")
+            testRow(.random, "shuffle", "Random test", "Choose how many questions to draw from \(topic.title).")
+            testRow(.weekly, "flag.checkered", "Weekly test",
+                    data.weekly?.submitted == true ? "View this week’s results" : "Test your competition skills")
+        }
+    }
+
+    private func testRow(_ test: TestPage, _ icon: String, _ title: String, _ subtitle: String) -> some View {
+        Button { openTest(test) } label: {
             HStack(spacing: 14) {
-                Image(systemName: "shuffle").font(.title).foregroundStyle(accent)
+                Image(systemName: icon).font(.title).foregroundStyle(accent)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("Random test").font(.headline)
-                    Text("Choose how many questions to draw from \(topic.title).")
-                        .font(.subheadline).foregroundStyle(.secondary)
+                    Text(title).font(.headline)
+                    Text(subtitle).font(.subheadline).foregroundStyle(.secondary)
                 }
                 Spacer()
                 Image(systemName: "chevron.right").foregroundStyle(.secondary)
@@ -723,19 +737,36 @@ private struct StudyHome: View {
         }.buttonStyle(.plain)
     }
 
+    /// Each test page is pushed onto the Practice tab.
+    @ViewBuilder private func testPage(_ test: TestPage) -> some View {
+        switch test {
+        case .random:
+            RandomTestPage(study: data)
+        case .daily, .weekly:
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
+                    if test == .weekly { weeklyPractice }
+                    else if cloudWorking { cloudPreparation }
+                    else { practice }
+                }
+                .frame(maxWidth: 680).padding()
+                .frame(maxWidth: .infinity)
+            }
+            .background { TopicWash() }
+            .navigationTitle(test == .weekly ? "Weekly test" : "Daily test")
+            .navigationBarTitleDisplayMode(.inline)
+            .onAppear { if test == .weekly { weeklySlot = 0 } }
+        }
+    }
+
     @ViewBuilder private var practice: some View {
-        randomTestButton
         let allProblems = data.problems + data.extraProblems
         if allProblems.indices.contains(slot), let item = data.problemCatalog[allProblems[slot]] {
             let i = item.id
             let extra = slot >= data.problems.count
             let history = extra ? (data.extraResponses[i].map { [$0] } ?? []) : (data.responses[i] ?? [])
             let answered = !history.isEmpty && !retry
-            HStack {
-                Text("Daily lab • \(data.responses.count)/\(data.problems.count)").font(.headline)
-                Spacer()
-                Button("Weekly test") { showWeekly = true; weeklySlot = 0 }.font(.subheadline)
-            }
+            Text("Daily lab • \(data.responses.count)/\(data.problems.count)").font(.headline)
             ProgressView(value: Double(data.responses.count), total: Double(data.problems.count))
             Picker("Problem", selection: Binding(get: { slot }, set: { slot = $0; retry = false })) {
                 ForEach(allProblems.indices, id: \.self) { n in
@@ -787,7 +818,6 @@ private struct StudyHome: View {
     }
 
     @ViewBuilder private var weeklyPractice: some View {
-        Button { showWeekly = false } label: { Label("Daily practice", systemImage: "chevron.left") }
         Text("Weekly challenge").font(.largeTitle.bold())
         if let test = data.weekly {
             if test.submitted {
@@ -946,45 +976,45 @@ private struct RandomTestPage: View {
     @State private var confirmEnd = false
 
     var body: some View {
-        NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 18) {
-                    if let test {
-                        if let score = test.score {
-                            results(test, score: score)
-                        } else {
-                            question(test)
-                        }
-                    } else if study.problemCatalog.isEmpty {
-                        ContentUnavailableView("No questions available", systemImage: "questionmark.folder")
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                if let test {
+                    if let score = test.score {
+                        results(test, score: score)
                     } else {
-                        setup
+                        question(test)
                     }
-                }
-                .frame(maxWidth: 680, alignment: .leading).padding()
-                .frame(maxWidth: .infinity)
-            }
-            .id(index)
-            .id(test?.score)
-            .background { TopicWash() }
-            .navigationTitle("Random test")
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
-                    Button("Close") {
-                        if let test, test.score == nil {
-                            confirmEnd = true
-                        } else {
-                            dismiss()
-                        }
-                    }
+                } else if study.problemCatalog.isEmpty {
+                    ContentUnavailableView("No questions available", systemImage: "questionmark.folder")
+                } else {
+                    setup
                 }
             }
-            .confirmationDialog("Discard this test and your answers?", isPresented: $confirmEnd,
-                                titleVisibility: .visible) {
-                Button("Discard test", role: .destructive) { dismiss() }
-                Button("Keep working", role: .cancel) {}
+            .frame(maxWidth: 680, alignment: .leading).padding()
+            .frame(maxWidth: .infinity)
+        }
+        .id(index)
+        .id(test?.score)
+        .background { TopicWash() }
+        .navigationTitle("Random test")
+        .navigationBarTitleDisplayMode(.inline)
+        // An unfinished test leaves only through Close, so the discard prompt cannot be skipped.
+        .navigationBarBackButtonHidden(test != nil && test?.score == nil)
+        .toolbar {
+            ToolbarItem(placement: .cancellationAction) {
+                Button("Close") {
+                    if let test, test.score == nil {
+                        confirmEnd = true
+                    } else {
+                        dismiss()
+                    }
+                }
             }
+        }
+        .confirmationDialog("Discard this test and your answers?", isPresented: $confirmEnd,
+                            titleVisibility: .visible) {
+            Button("Discard test", role: .destructive) { dismiss() }
+            Button("Keep working", role: .cancel) {}
         }
     }
 

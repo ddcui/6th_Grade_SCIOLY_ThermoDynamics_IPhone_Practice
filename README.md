@@ -198,3 +198,11 @@ Tapping a topic opens its study program at once. The quick check, with the quest
 **Verification.** The iOS app typechecks against the iOS Simulator SDK. `swift run StorageChecks` passed, `python3 docs/test_schema.py` passed, and `git diff --check` was clean. The menu and the new topic tap flow were not checked interactively in the Simulator, so they need a visual check in light and dark mode.
 
 Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+
+### 2026-12-30 — Test pages for each topic
+
+The Practice tab lists three tests for each topic: **Daily test**, **Random test** and **Weekly test**. Each opens on its own page instead of sharing the Practice tab. Random test is now a pushed page rather than a full-screen cover, and an unfinished test can only be closed through **Close**, which asks before discarding answers. Today's Random test, Weekly test and Extra practice buttons open the matching page. Reminders still open the Daily test.
+
+**Verification.** The iOS app typechecks against the iOS Simulator SDK. `swift run StorageChecks` passed, and `git diff --check` was clean for the changed Swift file. The three pages, the back navigation and the discard prompt were not checked in the Simulator, so they need a manual walkthrough on a simulator or device.
+
+Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
