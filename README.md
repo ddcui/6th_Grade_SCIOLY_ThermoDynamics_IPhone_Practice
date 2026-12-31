@@ -20,7 +20,9 @@ Today counts six tasks. Finish the lesson and submit an answer to each of the fi
 
 ## Learner profile
 
-The title page has a **Create profile** button. The learner enters a name of 1 to 30 characters, chooses a grade from 4 to 12 (6 by default) and picks an avatar from eight symbols. After saving, the title page shows the avatar with a greeting, and Today opens with a time-of-day greeting such as "Good morning, Maya." Progress begins with "Progress for Maya". The profile button on Today and Progress opens the same editor, and **Edit profile** on the title page does too. Creating a profile is optional. The profile is stored only on this device, separate from study progress, and is not sent to the AI tutor or added to notes. Resetting an event's progress does not remove it. See [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md) for scope and decisions.
+The title page has a **Create profile** button. The learner enters a name of 1 to 30 characters, chooses a grade from 4 to 12 (6 by default) and picks an avatar from eight symbols. After saving, the title page shows the avatar with a greeting, and Today opens with a time-of-day greeting such as "Good morning, Maya." Progress begins with "Progress for Maya". The profile button on Today and Progress opens the same editor, and **Edit profile** on the title page does too.
+
+The profile also holds the competition division (B or C), an optional competition day, a daily study goal of 10 to 60 minutes in steps of 5, an optional team name, and up to five favorite events. Today shows the countdown, the goal beside the tasks done, and the favorites. Favorites appear first in My topics. Saving the profile sets the division Topics browses to the profile's division. Creating a profile is optional. The profile is stored only on this device, separate from study progress, and is not sent to the AI tutor or added to notes. Resetting an event's progress does not remove it. See [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md) for scope and decisions.
 
 ## Random tests
 
@@ -217,7 +219,7 @@ Open **Color** in the study toolbar or **Topic color** on Progress to preview al
 
 The roadmap moved here from `docs/PROFILE_ROADMAP.md`. The scope is in [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md).
 
-Status as of 2026-12-30. Phases 0 and 1 are built: an optional name (1–30 characters) and grade (4–12, default 6), shown as a greeting on the title page and editable there. See [PROFILE_SCOPE.md](PROFILE_SCOPE.md).
+Status as of 2026-12-31. Phases 0, 1 and 2 are built: an optional name (1–30 characters) and grade (4–12, default 6), shown as a greeting on the title page and editable there. See [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md).
 
 **Principles**
 
@@ -241,7 +243,7 @@ Goal: the learner sees their name and profile in everyday screens, not only on t
 
 **Done when:** the name appears on Today and Progress, editing updates both at once, and the existing profile checks still pass.
 
-**Phase 2 — Competition profile**
+**Phase 2 — Competition profile (done 2026-12-31)**
 
 Goal: the profile reflects the learner's competition goals, so Today reflects them too.
 
@@ -325,3 +327,17 @@ Phase 1 of the profile roadmap is built.
 **Choices.** The avatar uses the amber title color on the title page and the topic color on study screens, so it is not stored per topic. The avatar is a fixed symbol set, not a photo, so no permission is needed. The name is still not sent to the cloud, and it appears only in on-screen text.
 
 **Verification.** `swift run StorageChecks` passed with new checks for avatar round-trip, the default avatar for older profiles, unknown avatars falling back to the default, and the greeting at each time of day. `python3 docs/test_schema.py` passed, and `git diff --check` was clean. The iOS app built for the Simulator. A seeded profile showed the avatar and greeting on the title page after reinstalling the build. Creating and editing the profile through the sheet, and the Today and Progress headings, were not exercised by tapping because the Simulator cannot be driven from the command line here.
+
+### 2026-12-31 — Profile phase 2: competition profile
+
+Phase 2 of the profile roadmap is built.
+
+- **Division** moved into the profile. Topics still remembers the division you browse, and saving the profile sets it to the profile's division.
+- **Competition day** is optional. Today shows "N days until your competition", "Competition is today." on the day, and nothing after it.
+- **Daily goal** is 10 to 60 minutes in steps of 5, defaulting to 20. The app can't time sessions, so Today shows the goal beside the tasks done (for example "Daily goal 20 minutes · 3 of 6 tasks done"). Progress counts finished tasks, as the roadmap decided.
+- **Favorites** are up to five events. They appear first in My topics, and saving adds them to My topics if they weren't already there.
+- **Team name** is optional, up to 30 characters, and appears only in the profile editor. It is not in notifications or shared text.
+
+**Decisions.** The goal is a target, not a timer. Favorites are added to My topics rather than becoming a separate list, so My topics stays the one place that lists study events. Profiles saved before phase 2 load with the defaults: division B, a 20-minute goal, no date, no team and no favorites.
+
+**Verification.** `swift run StorageChecks` passed, including the new checks for older profiles loading with defaults, division, goal, team name and favorite limits, duplicate favorites, the countdown on the day, before and after it, and an out-of-step goal loading as no profile. `python3 docs/test_schema.py` passed, and `git diff --check` was clean. The iOS app built for the Simulator. The Today and Topics screens and the editor's new sections were not checked on a simulator, because the Simulator can't be driven past the title page from the command line here.

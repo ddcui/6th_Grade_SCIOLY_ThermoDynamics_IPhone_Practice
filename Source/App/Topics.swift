@@ -110,6 +110,13 @@ struct Event: Identifiable {
     ]
 }
 
+/// One row in My topics: an event with the icon of its group.
+private struct MyRow: Identifiable {
+    let icon: String
+    let event: Event
+    var id: String { event.id }
+}
+
 struct Topics: View {
     let open: (Topic) -> Void
     @AppStorage("HeatLab.division") private var division = "B"
@@ -182,22 +189,29 @@ struct Topics: View {
         }
     }
 
+    /// My topics with the learner's favorites first, in the order they were chosen.
     private var myTopics: some View {
-        let ids = selectedIDs
+        let favorites = LearnerProfile.load()?.favorites ?? []
+        let ids = selectedIDs.union(favorites.map { Topic.event($0).id })
+        let all = Event.groups.flatMap { group in group.events.map { MyRow(icon: group.icon, event: $0) } }
+        let pinned = favorites.compactMap { name in all.first { $0.event.name == name } }
+        let rest = all.filter { ids.contains($0.event.topic.id) && !favorites.contains($0.event.name) }
         return Section {
-            ForEach(Event.groups, id: \.title) { group in
-                ForEach(group.events.filter { ids.contains($0.topic.id) }) { event in
-                    Button { open(event.topic) } label: {
-                        HStack(spacing: 12) {
-                            badge(group.icon, event.topic)
-                            Text(event.name).font(.headline)
+            ForEach(pinned + rest) { row in
+                Button { open(row.event.topic) } label: {
+                    HStack(spacing: 12) {
+                        badge(row.icon, row.event.topic)
+                        Text(row.event.name).font(.headline)
+                        if favorites.contains(row.event.name) {
+                            Image(systemName: "star.fill").font(.caption).foregroundStyle(.secondary)
+                                .accessibilityLabel("Favorite")
                         }
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.vertical, 4)
-                        .contentShape(Rectangle())
                     }
-                    .listRowBackground(rowTint(event.topic))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.vertical, 4)
+                    .contentShape(Rectangle())
                 }
+                .listRowBackground(rowTint(row.event.topic))
             }
             Button { choosingTopics = true } label: {
                 Label(ids.isEmpty ? "Choose topics" : "Edit topics", systemImage: "checklist")

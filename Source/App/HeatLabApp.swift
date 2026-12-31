@@ -574,6 +574,20 @@ private struct StudyHome: View {
                             Text("Grade \(profile.grade)")
                                 .font(.subheadline)
                                 .foregroundStyle(.white.opacity(0.8))
+                            if let days = profile.daysUntilCompetition(from: Date()), days >= 0 {
+                                Text(days == 0 ? "Competition is today." : "\(days) \(days == 1 ? "day" : "days") until your competition.")
+                                    .font(.subheadline.weight(.semibold))
+                                    .foregroundStyle(.white)
+                                    .padding(.top, 4)
+                            }
+                            Text("Daily goal \(profile.goalMinutes) minutes · \(data.finishedSteps) of \(data.dailySteps) tasks done")
+                                .font(.footnote)
+                                .foregroundStyle(.white.opacity(0.8))
+                            if !profile.favorites.isEmpty {
+                                Text("Favorites: " + profile.favorites.joined(separator: " · "))
+                                    .font(.footnote)
+                                    .foregroundStyle(.white.opacity(0.8))
+                            }
                         }
                     }
                 }

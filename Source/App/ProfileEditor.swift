@@ -16,50 +16,77 @@ struct ProfileAvatar: View {
     }
 }
 
-/// Creates or edits the learner's name, grade and avatar. Changes are saved only on this device.
+/// Creates or edits the learner's profile. Changes are saved only on this device.
 struct ProfileEditor: View {
     let onSave: (LearnerProfile) -> Void
     @Environment(\.dismiss) private var dismiss
     @State private var name: String
     @State private var grade: Int
     @State private var avatar: String
+    @State private var division: String
+    @State private var goal: Int
+    @State private var hasDate: Bool
+    @State private var date: Date
+    @State private var team: String
+    @State private var favorites: [String]
     @State private var failed = false
 
     private static let avatarNames: [String: String] = [
         "atom": "Atom", "flask.fill": "Flask", "leaf.fill": "Leaf", "bolt.fill": "Bolt",
         "globe.americas.fill": "Globe", "sun.max.fill": "Sun", "moon.stars.fill": "Moon", "star.fill": "Star",
     ]
+    private static let events = Event.groups.flatMap(\.events).sorted { $0.name < $1.name }
 
     init(profile: LearnerProfile?, onSave: @escaping (LearnerProfile) -> Void) {
         self.onSave = onSave
         _name = State(initialValue: profile?.name ?? "")
         _grade = State(initialValue: profile?.grade ?? LearnerProfile.defaultGrade)
         _avatar = State(initialValue: profile?.avatar ?? LearnerProfile.defaultAvatar)
+        _division = State(initialValue: profile?.division ?? LearnerProfile.defaultDivision)
+        _goal = State(initialValue: profile?.goalMinutes ?? LearnerProfile.defaultGoal)
+        _hasDate = State(initialValue: profile?.competitionDate != nil)
+        _date = State(initialValue: profile?.competitionDate
+                      ?? Calendar.current.date(byAdding: .day, value: 30, to: Date()) ?? Date())
+        _team = State(initialValue: profile?.teamName ?? "")
+        _favorites = State(initialValue: profile?.favorites ?? [])
+    }
+
+    private var draft: Result<LearnerProfile, Error> {
+        Result {
+            try LearnerProfile(name: name, grade: grade, avatar: avatar, division: division, goalMinutes: goal,
+                               competitionDate: hasDate ? date : nil, teamName: team, favorites: favorites)
+        }
     }
 
     private var validation: ProfileError? {
-        do {
-            _ = try LearnerProfile(name: name, grade: grade, avatar: avatar)
-            return nil
-        } catch let error as ProfileError {
-            return error
-        } catch {
-            return .emptyName
-        }
+        if case let .failure(error) = draft { return error as? ProfileError ?? .emptyName }
+        return nil
     }
 
     private var hint: String? {
         switch validation {
         case .emptyName?: "Enter a name."
-        case .nameTooLong?: "Use \(LearnerProfile.nameLimit) characters or fewer."
-        case .gradeOutOfRange?, nil: nil
+        case .nameTooLong?: "Use \(LearnerProfile.nameLimit) characters or fewer for the name."
+        case .teamNameTooLong?: "Use \(LearnerProfile.teamNameLimit) characters or fewer for the team name."
+        case .tooManyFavorites?: "Choose up to \(LearnerProfile.favoriteLimit) favorite events."
+        case .gradeOutOfRange?, .invalidDivision?, .goalOutOfRange?, nil: nil
+        }
+    }
+
+    private func isFavorite(_ event: Event) -> Bool { favorites.contains(event.name) }
+
+    private func toggleFavorite(_ event: Event) {
+        if let index = favorites.firstIndex(of: event.name) {
+            favorites.remove(at: index)
+        } else if favorites.count < LearnerProfile.favoriteLimit {
+            favorites.append(event.name)
         }
     }
 
     var body: some View {
         NavigationStack {
             Form {
-                Section {
+                Section("Learner") {
                     TextField("Name", text: $name)
                         .textContentType(.givenName)
                         .submitLabel(.done)
@@ -67,6 +94,8 @@ struct ProfileEditor: View {
                     Picker("Grade", selection: $grade) {
                         ForEach(Array(LearnerProfile.grades), id: \.self) { Text("Grade \($0)").tag($0) }
                     }
+                    TextField("Team name (optional)", text: $team)
+                        .submitLabel(.done)
                 }
                 Section("Avatar") {
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible()), count: 4), spacing: 12) {
@@ -85,6 +114,39 @@ struct ProfileEditor: View {
                         }
                     }
                     .padding(.vertical, 4)
+                }
+                Section {
+                    Picker("Division", selection: $division) {
+                        Text("B · Middle school").tag("B")
+                        Text("C · High school").tag("C")
+                    }
+                    Picker("Daily goal", selection: $goal) {
+                        ForEach(LearnerProfile.goals, id: \.self) { Text("\($0) minutes").tag($0) }
+                    }
+                    Toggle("Competition date", isOn: $hasDate)
+                    if hasDate {
+                        DatePicker("Competition day", selection: $date, displayedComponents: .date)
+                    }
+                } header: {
+                    Text("Competition")
+                } footer: {
+                    Text("The goal is a target for the day. HeatLab counts finished tasks, not time spent.")
+                }
+                Section {
+                    ForEach(Self.events) { event in
+                        Toggle(isOn: Binding(get: { isFavorite(event) }, set: { _ in toggleFavorite(event) })) {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(event.name)
+                                Text(event.division.map { "Division \($0)" } ?? "Divisions B and C")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                        }
+                        .disabled(!isFavorite(event) && favorites.count >= LearnerProfile.favoriteLimit)
+                    }
+                } header: {
+                    Text("Favorite events (\(favorites.count) of \(LearnerProfile.favoriteLimit))")
+                } footer: {
+                    Text("Favorites appear first in My topics and are added to it.")
                 }
                 Section {
                     Text("Stored only on this device. It is not sent to the AI tutor or added to your notes.")
@@ -111,8 +173,14 @@ struct ProfileEditor: View {
 
     private func save() {
         do {
-            let profile = try LearnerProfile(name: name, grade: grade, avatar: avatar)
+            let profile = try draft.get()
             try profile.save()
+            // Topics browses the division saved in the profile, and favorites join My topics.
+            let defaults = UserDefaults.standard
+            defaults.set(profile.division, forKey: "HeatLab.division")
+            let existing = Set((defaults.string(forKey: "HeatLab.myTopics") ?? "").split(separator: ",").map(String.init))
+            let merged = existing.union(profile.favorites.map { Topic.event($0).id })
+            defaults.set(merged.sorted().joined(separator: ","), forKey: "HeatLab.myTopics")
             onSave(profile)
             dismiss()
         } catch {

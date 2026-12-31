@@ -91,8 +91,65 @@ struct StorageChecks {
         print("Passed learner profile validation, persistence, edit, avatar, greeting and invalid stored data checks.")
     }
 
+    static func checkProfileSettings() throws {
+        let suite = "HeatLab.checks.settings.\(UUID().uuidString)"
+        let defaults = UserDefaults(suiteName: suite)!
+        defer { defaults.removePersistentDomain(forName: suite) }
+
+        // Profiles saved before phase 2 load with the defaults for the new fields.
+        defaults.set(Data(#"{"name":"Maya","grade":6,"avatar":"atom"}"#.utf8), forKey: LearnerProfile.key)
+        let older = LearnerProfile.load(from: defaults)
+        precondition(older?.division == "B" && older?.goalMinutes == 20)
+        precondition(older?.favorites == [] && older?.teamName == nil && older?.competitionDate == nil)
+
+        let calendar = Calendar.current
+        let date = calendar.date(from: DateComponents(year: 2027, month: 1, day: 10))!
+        let full = try LearnerProfile(name: "Maya", grade: 7, avatar: "star.fill", division: "C", goalMinutes: 45,
+                                      competitionDate: date, teamName: "  Bluebirds  ", favorites: ["Botany", "Astronomy"])
+        try full.save(to: defaults)
+        precondition(LearnerProfile.load(from: defaults) == full)
+        precondition(full.teamName == "Bluebirds" && full.division == "C" && full.goalMinutes == 45)
+
+        func rejects(_ expected: ProfileError, _ make: () throws -> LearnerProfile) {
+            do {
+                _ = try make()
+                preconditionFailure("Accepted a value that should be rejected: \(expected).")
+            } catch {
+                precondition((error as? ProfileError) == expected)
+            }
+        }
+        rejects(.invalidDivision) { try LearnerProfile(name: "Maya", grade: 6, division: "A") }
+        rejects(.goalOutOfRange) { try LearnerProfile(name: "Maya", grade: 6, goalMinutes: 12) }
+        rejects(.goalOutOfRange) { try LearnerProfile(name: "Maya", grade: 6, goalMinutes: 65) }
+        rejects(.teamNameTooLong) { try LearnerProfile(name: "Maya", grade: 6, teamName: String(repeating: "t", count: 31)) }
+        rejects(.tooManyFavorites) {
+            try LearnerProfile(name: "Maya", grade: 6, favorites: ["A", "B", "C", "D", "E", "F"])
+        }
+        precondition(try! LearnerProfile(name: "Maya", grade: 6, goalMinutes: 10).goalMinutes == 10)
+        precondition(try! LearnerProfile(name: "Maya", grade: 6, goalMinutes: 60).goalMinutes == 60)
+        precondition(try! LearnerProfile(name: "Maya", grade: 6, teamName: "   ").teamName == nil)
+        precondition(try! LearnerProfile(name: "Maya", grade: 6, teamName: String(repeating: "t", count: 30)).teamName?.count == 30)
+        let five = try LearnerProfile(name: "Maya", grade: 6, favorites: ["A", "B", "C", "D", "E"])
+        precondition(five.favorites.count == 5)
+        let deduped = try LearnerProfile(name: "Maya", grade: 6, favorites: ["Botany", "Botany", " ", "Astronomy"])
+        precondition(deduped.favorites == ["Botany", "Astronomy"])
+
+        // Days until the competition: zero on the day, negative after it, nil when unset.
+        let now = calendar.date(from: DateComponents(year: 2026, month: 12, day: 31, hour: 18))!
+        precondition(full.daysUntilCompetition(from: now, calendar: calendar) == 10)
+        precondition(full.daysUntilCompetition(from: date.addingTimeInterval(3_600), calendar: calendar) == 0)
+        precondition(full.daysUntilCompetition(from: calendar.date(byAdding: .day, value: 2, to: date)!, calendar: calendar) == -2)
+        precondition(older?.daysUntilCompetition(from: now, calendar: calendar) == nil)
+
+        // A stored goal outside the allowed steps is treated as no profile.
+        defaults.set(Data(#"{"name":"Maya","grade":6,"goalMinutes":12}"#.utf8), forKey: LearnerProfile.key)
+        precondition(LearnerProfile.load(from: defaults) == nil)
+        print("Passed profile division, study goal, team name, favorites and competition countdown checks.")
+    }
+
     static func main() async throws {
         try checkLearnerProfile()
+        try checkProfileSettings()
         let path = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).path
         defer { try? FileManager.default.removeItem(atPath: path) }
         do {
