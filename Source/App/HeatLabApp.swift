@@ -108,6 +108,8 @@ private struct TitlePage: View {
     @ViewBuilder private var profileCard: some View {
         if let profile {
             VStack(spacing: 6) {
+                ProfileAvatar(symbol: profile.avatar, tint: amber, size: 56)
+                    .padding(.bottom, 4)
                 Text("Hi, \(profile.name)")
                     .font(.title3.weight(.semibold))
                     .multilineTextAlignment(.center)
@@ -236,6 +238,8 @@ private struct StudyHome: View {
     @State private var practicePath: [TestPage] = []
     @State private var weeklySlot = 0
     @AppStorage("HeatLab.division") private var division = "B"
+    @State private var profile = LearnerProfile.load()
+    @State private var editingProfile = false
 
     init(topic: Topic, showTopics: @escaping () -> Void) {
         self.topic = topic
@@ -330,6 +334,14 @@ private struct StudyHome: View {
                                     .labelStyle(.titleAndIcon)
                             }
                         }
+                        if tab == .today || tab == .stats {
+                            ToolbarItem(placement: .topBarLeading) {
+                                Button { editingProfile = true } label: {
+                                    Label(profile == nil ? "Create profile" : "Edit profile", systemImage: "person.crop.circle")
+                                }
+                                .labelStyle(.iconOnly)
+                            }
+                        }
                         ToolbarItem(placement: .topBarLeading) {
                             Button("Topics", systemImage: "square.grid.2x2", action: showTopics)
                                 .labelStyle(.titleAndIcon)
@@ -348,6 +360,9 @@ private struct StudyHome: View {
         }
         .fullScreenCover(isPresented: $showNotes) {
             EventNotes(api: api, event: topic.title)
+        }
+        .sheet(isPresented: $editingProfile) {
+            ProfileEditor(profile: profile) { profile = $0 }
         }
         .environment(\.topicSwatch, swatch)
     }
@@ -549,6 +564,19 @@ private struct StudyHome: View {
                 QuickCheckCard(event: event, division: division)
             }
             VStack(alignment: .leading, spacing: 16) {
+                if let profile {
+                    HStack(spacing: 12) {
+                        ProfileAvatar(symbol: profile.avatar, tint: accent)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("\(profile.greeting(at: Date())), \(profile.name).")
+                                .font(.title3.weight(.bold))
+                                .foregroundStyle(.white)
+                            Text("Grade \(profile.grade)")
+                                .font(.subheadline)
+                                .foregroundStyle(.white.opacity(0.8))
+                        }
+                    }
+                }
                 HStack {
                     Label(topic.title, systemImage: "flame.fill").font(.headline.weight(.heavy)).foregroundStyle(.white)
                     Spacer()
@@ -862,6 +890,9 @@ private struct StudyHome: View {
     private var progress: some View {
         Group {
             VStack(alignment: .leading, spacing: 12) {
+                if let profile {
+                    Text("Progress for \(profile.name)").font(.title3.bold())
+                }
                 Label("Topic color", systemImage: "paintpalette").font(.headline)
                 Text("Used for \(topic.title) across the app.").font(.footnote).foregroundStyle(.secondary)
                 SwatchMenu(selected: swatch) { colors.set($0, for: topic) } content: {

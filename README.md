@@ -20,7 +20,7 @@ Today counts six tasks. Finish the lesson and submit an answer to each of the fi
 
 ## Learner profile
 
-The title page has a **Create profile** button. The learner enters a name of 1 to 30 characters and chooses a grade from 4 to 12, with 6 as the default. After saving, the title page greets them with their name and grade, and **Edit profile** changes either value. Creating a profile is optional. The profile is stored only on this device, separate from study progress, and is not sent to the AI tutor or added to notes. Resetting an event's progress does not remove it. See [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md) for scope and decisions.
+The title page has a **Create profile** button. The learner enters a name of 1 to 30 characters, chooses a grade from 4 to 12 (6 by default) and picks an avatar from eight symbols. After saving, the title page shows the avatar with a greeting, and Today opens with a time-of-day greeting such as "Good morning, Maya." Progress begins with "Progress for Maya". The profile button on Today and Progress opens the same editor, and **Edit profile** on the title page does too. Creating a profile is optional. The profile is stored only on this device, separate from study progress, and is not sent to the AI tutor or added to notes. Resetting an event's progress does not remove it. See [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md) for scope and decisions.
 
 ## Random tests
 
@@ -212,3 +212,116 @@ Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
 Open **Color** in the study toolbar or **Topic color** on Progress to preview all 32 colors. Each name has a colored dot beside it. A checkmark inside the dot identifies the current choice.
 
 **Verification.** On an iPhone 17e simulator, selecting a new color changed the page tint and moved the checkmark in both menus. Screenshots showed light mode even after switching the simulator to dark mode, so dark-mode previews still need a visual check. The simulator build, storage checks, schema tests, topic checks and `git diff --check` passed.
+
+### 2026-12-30 — Learner profile roadmap
+
+The roadmap moved here from `docs/PROFILE_ROADMAP.md`. The scope is in [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md).
+
+Status as of 2026-12-30. Phases 0 and 1 are built: an optional name (1–30 characters) and grade (4–12, default 6), shown as a greeting on the title page and editable there. See [PROFILE_SCOPE.md](PROFILE_SCOPE.md).
+
+**Principles**
+
+1. **One learner per device.** Profiles stay on the device until a sync decision is made. No accounts yet.
+2. **Collect the minimum.** The learner is a child. Do not add birthdays, photos, contact details, or school identifiers without a privacy review.
+3. **Keep the name local.** The name is never sent to the cloud gateway or the OpenAI API. It appears only in on-screen text, and shared text only when the learner chooses to share it.
+4. **Keep progress safe.** New profile fields live in `UserDefaults` like Phase 0. Any change to per-event stores needs a numbered migration and an upgrade check, as AGENTS.md requires.
+5. **Offline first.** Every profile feature works without the network.
+
+**Phase 1 — Show who is studying (done 2026-12-30)**
+
+Goal: the learner sees their name and profile in everyday screens, not only on the title page.
+
+| Feature | Where | Notes |
+|---|---|---|
+| Personal greeting | Today, top of the screen | "Good morning, Maya." Uses the time of day. Falls back to no greeting if there is no profile. |
+| Name on Progress | Progress header | "Maya's progress for Thermodynamics." |
+| Edit from anywhere | Today and Progress toolbars | Reuses `ProfileEditor`. The title page remains the first-run entry point. |
+| Avatar | Title page, Today | One of a fixed set of SF Symbols or emoji, tinted with one of the 32 topic swatches. No photo upload. Saved as one string. |
+| Profile check | `StorageChecks` | Avatar IDs must come from the fixed set. Unknown values load as the default. |
+
+**Done when:** the name appears on Today and Progress, editing updates both at once, and the existing profile checks still pass.
+
+**Phase 2 — Competition profile**
+
+Goal: the profile reflects the learner's competition goals, so Today reflects them too.
+
+| Feature | Stored as | Why |
+|---|---|---|
+| Division (B or C) | Move `HeatLab.division` into the profile | One place for the learner's setup. Division still defaults to B. |
+| Favorite events | List of event names, up to 5 | Pinned to the top of **My topics** and shown on Today. |
+| Daily study goal | Minutes, 10 to 60 in steps of 5 | Matches the 20-minute sample session in CONTEXT.md. Today shows progress toward it, based on completed steps rather than time spent. |
+| Competition date (optional) | A date | Today shows a countdown, for example "41 days until your competition." |
+| Team name (optional) | Free text, 30 characters | Shown only in the profile. Not in notifications or shared text. |
+
+**Decisions needed:**
+- Should the study goal count completed tasks or time spent? Time needs an active-session timer, which adds complexity. This roadmap assumes tasks.
+- Does the team name belong in the profile at all? It is optional and can be left out.
+
+**Done when:** division and favorites reflect in Topics and Today, the goal and countdown show on Today, and no existing progress is touched.
+
+**Phase 3 — Personalization**
+
+Goal: the profile changes what the learner studies, and the app says the name in reminders.
+
+| Feature | Dependency | Notes |
+|---|---|---|
+| Grade-aware content | Gateway change | Send the grade only, never the name, in the generation request. Lessons and questions adjust reading level. Requires updating `server/main.py` and its tests. |
+| Self-rated confidence per event | A new table or a profile field | The learner rates each event 1 to 3 at setup. Confidence sets the starting difficulty for adaptive practice, and performance data takes over after a few answers. |
+| Name in reminders | `Reminders.swift` | "Maya, your daily lesson is ready." Off by default, because lock-screen notifications can be seen by others. |
+| Name on results | Random test and weekly results | "Maya scored 8 of 10." Shown on screen only. |
+
+**Decisions needed:**
+- Is the name in reminders on by default or opt-in? This roadmap assumes opt-in.
+- Should confidence ratings be editable at any time, or only at setup?
+
+**Risks:** Grade-aware content changes what the cloud generates. Check accuracy and reading level for each grade before release, as AGENTS.md requires for curriculum changes.
+
+**Done when:** the gateway request has no name, the reminder setting defaults to off, and generated content is checked against the grade range.
+
+**Phase 4 — Multiple profiles on one device**
+
+Goal: a family or a team can share a device, with separate progress for each learner.
+
+- Each profile gets its own folder of event stores, for example `Application Support/HeatLab/<profile-id>/`.
+- Existing installs migrate to a "default" profile that keeps the current files in place, so nothing moves for current learners.
+- A profile picker appears on the title page. Switching profiles locks the app and reloads the study state.
+- Reset and app lock apply only to the active profile.
+
+**Decision needed:** whether each profile gets its own app lock setting. This roadmap assumes yes, because a sibling might need to be locked out of another's progress.
+
+**Risk:** this is the largest change in the roadmap. It touches the storage paths, the migrations, the reminder scheduling, and the lock state. It should not start until Phases 1 and 2 are in use.
+
+**Phase 5 — Sync and family features (deferred)**
+
+Cross-device sync, a parent view, and parental controls need accounts, a server, and a privacy review for a child's data. Do not start until the learner is using the app on a device they might replace, and the family has said they want it. Confirm the questions in PLAN.md first: whether progress must survive device replacement, and the family's oldest supported iPhone version.
+
+**Summary**
+
+| Phase | Adds | Depends on | Size |
+|---|---|---|---|
+| 0 (done) | Name, grade, title-page greeting | — | Small |
+| 1 | Greeting on Today, name on Progress, avatar, edit anywhere | Phase 0 | Small |
+| 2 | Division, favorites, study goal, competition countdown, team name | Phase 1 | Medium |
+| 3 | Grade-aware content, confidence ratings, name in reminders and results | Phase 2, gateway change | Medium–large |
+| 4 | Multiple profiles on one device | Phases 1–2 in use | Large |
+| 5 | Sync, accounts, parent view | Privacy review, server | Large, deferred |
+
+**Open questions for the family**
+
+1. Should the study goal count tasks completed or minutes spent?
+2. Should the name appear in reminder notifications, and is it on by default?
+3. Will more than one child use the same device? That decides whether Phase 4 is needed soon.
+4. Is a team name useful, or should it be left out?
+
+### 2026-12-30 — Profile phase 1: greeting, avatar and edit everywhere
+
+Phase 1 of the profile roadmap is built.
+
+- **Avatar.** The learner picks one of eight symbols: atom, flask, leaf, bolt, globe, sun, moon or star. The title page shows it in amber. Today shows it in the topic's color. Profiles saved before avatars load with the atom.
+- **Greeting on Today.** Today opens with "Good morning, Maya." (morning before noon, afternoon before 5 p.m., evening after), the avatar and the grade.
+- **Name on Progress.** Progress opens with "Progress for Maya". The heading avoids a possessive, which reads awkwardly for names ending in s.
+- **Edit from anywhere.** A profile button on the Today and Progress toolbars opens the same editor as the title page. Saving updates the greeting and the heading at once.
+
+**Choices.** The avatar uses the amber title color on the title page and the topic color on study screens, so it is not stored per topic. The avatar is a fixed symbol set, not a photo, so no permission is needed. The name is still not sent to the cloud, and it appears only in on-screen text.
+
+**Verification.** `swift run StorageChecks` passed with new checks for avatar round-trip, the default avatar for older profiles, unknown avatars falling back to the default, and the greeting at each time of day. `python3 docs/test_schema.py` passed, and `git diff --check` was clean. The iOS app built for the Simulator. A seeded profile showed the avatar and greeting on the title page after reinstalling the build. Creating and editing the profile through the sheet, and the Today and Progress headings, were not exercised by tapping because the Simulator cannot be driven from the command line here.

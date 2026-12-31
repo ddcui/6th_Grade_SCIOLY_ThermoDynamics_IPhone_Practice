@@ -15,7 +15,7 @@ HeatLab has no record of who is studying. The title page and study screens are g
 ## Out of scope
 
 - Multiple profiles, accounts, sign-in or sync across devices
-- Photos, avatars, birthdays, school names or contact details
+- Photos, birthdays, school names or contact details. Avatars are a fixed set of symbols, added in phase 1 of the roadmap in the README work log.
 - Deleting a profile. Progress is kept per event, so a profile can be replaced by editing it.
 - Moving the existing Division choice into the profile. It stays a device setting.
 - Personalizing lessons or cloud prompts by grade. That needs a separate content decision.

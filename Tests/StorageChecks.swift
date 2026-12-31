@@ -65,7 +65,30 @@ struct StorageChecks {
             defaults.set(Data(stored.utf8), forKey: LearnerProfile.key)
             precondition(LearnerProfile.load(from: defaults) == nil)
         }
-        print("Passed learner profile validation, persistence, edit and invalid stored data checks.")
+
+        // Avatars: a chosen symbol round-trips, profiles saved before avatars get the default,
+        // and an unknown symbol falls back to the default instead of failing.
+        let flask = try LearnerProfile(name: "Maya", grade: 6, avatar: "flask.fill")
+        try flask.save(to: defaults)
+        precondition(LearnerProfile.load(from: defaults)?.avatar == "flask.fill")
+        defaults.set(Data(#"{"name":"Maya","grade":6}"#.utf8), forKey: LearnerProfile.key)
+        precondition(LearnerProfile.load(from: defaults)?.avatar == LearnerProfile.defaultAvatar)
+        defaults.set(Data(#"{"name":"Maya","grade":6,"avatar":"unknown.symbol"}"#.utf8), forKey: LearnerProfile.key)
+        precondition(LearnerProfile.load(from: defaults)?.avatar == LearnerProfile.defaultAvatar)
+        let unknown = try LearnerProfile(name: "Maya", grade: 6, avatar: "nope")
+        precondition(unknown.avatar == LearnerProfile.defaultAvatar)
+
+        // Greeting follows the time of day.
+        let calendar = Calendar(identifier: .gregorian)
+        let greeted = try LearnerProfile(name: "Maya", grade: 6)
+        func greeting(hour: Int) -> String {
+            greeted.greeting(at: calendar.date(from: DateComponents(year: 2026, month: 12, day: 30, hour: hour))!,
+                             calendar: calendar)
+        }
+        precondition(greeting(hour: 5) == "Good morning" && greeting(hour: 11) == "Good morning")
+        precondition(greeting(hour: 12) == "Good afternoon" && greeting(hour: 16) == "Good afternoon")
+        precondition(greeting(hour: 17) == "Good evening" && greeting(hour: 2) == "Good evening")
+        print("Passed learner profile validation, persistence, edit, avatar, greeting and invalid stored data checks.")
     }
 
     static func main() async throws {
