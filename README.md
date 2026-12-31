@@ -190,3 +190,11 @@ Students can now choose from 32 colors, up from eight, on each event’s **Quick
 The learner can create an optional profile with a name of 1 to 30 characters and a grade from 4 to 12, defaulting to 6. The title page shows **Create profile** until one exists, then greets the learner by name and grade with an **Edit profile** button. The profile is stored in `UserDefaults` under `HeatLab.profile`, like the other device settings, so no SQLite migration was needed and existing progress is unchanged. Stored data that fails validation loads as no profile. Scope and acceptance criteria are in [PROFILE_SCOPE.md](docs/PROFILE_SCOPE.md). Code: [LearnerProfile.swift](Source/Storage/LearnerProfile.swift) and [ProfileEditor.swift](Source/App/ProfileEditor.swift).
 
 **Verification.** `swift run StorageChecks` passed, including the new profile checks for trimming, name and grade limits, edit persistence and invalid stored data. `python3 docs/test_schema.py` passed, and `git diff --check` was clean. The iOS app built for the Simulator. After launch, the title page showed the Create profile button. Creating, editing and cancelling the profile form were not exercised interactively in this session.
+
+### 2026-12-30 — Topic navigation and color menu
+
+Tapping a topic opens its study program at once. The quick check, with the question, lesson, answer reveal and official resources, is the first card on Today. The topic color is a drop-down **Color** menu in the study toolbar, and on Progress it is a drop-down showing the current color. The separate quick-check page and the grid picker are removed. The choice is still saved on the device.
+
+**Verification.** The iOS app typechecks against the iOS Simulator SDK. `swift run StorageChecks` passed, `python3 docs/test_schema.py` passed, and `git diff --check` was clean. The menu and the new topic tap flow were not checked interactively in the Simulator, so they need a visual check in light and dark mode.
+
+Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
