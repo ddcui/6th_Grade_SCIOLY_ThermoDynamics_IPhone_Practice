@@ -359,3 +359,11 @@ Phase 2 of the profile roadmap is built.
 **Decisions.** The goal is a target, not a timer. Favorites are added to My topics rather than becoming a separate list, so My topics stays the one place that lists study events. Profiles saved before phase 2 load with the defaults: division B, a 20-minute goal, no date, no team and no favorites.
 
 **Verification.** `swift run StorageChecks` passed, including the new checks for older profiles loading with defaults, division, goal, team name and favorite limits, duplicate favorites, the countdown on the day, before and after it, and an out-of-step goal loading as no profile. `python3 docs/test_schema.py` passed, and `git diff --check` was clean. The iOS app built for the Simulator. The Today and Topics screens and the editor's new sections were not checked on a simulator, because the Simulator can't be driven past the title page from the command line here.
+
+### 2026-12-31 — Multiple profiles and gateway daily cap
+
+Merged the `title-profiles-cloud` and `cloud-ai-gateway` branches into main. Each profile has its own folder with `profile.json` and one SQLite file per event, plus its own division and My topics. The title page offers Explore topics, Choose, Switch, Create and Edit profile. Deleting a profile requires device authentication. An install from before profiles moves its progress, saved profile and settings into a "Main profile" on first launch.
+
+The gateway keeps the multi-question generation and free.ai provider from main and adds the daily cap (`GATEWAY_DAILY_LIMIT`, default 20), a `/healthz` probe, `Cache-Control: no-store`, and stricter request checks. The Render blueprint is in `render.yaml`.
+
+**Verification.** `swift run StorageChecks` passed, including new checks for profile creation, sign-in isolation, lock resume, deletion, and migration of an existing install. The gateway tests (12) and `docs/test_schema.py` passed. The iOS app builds for the simulator and launches on a fresh install; the title page was checked by screenshot. Create, switch, lock and delete were not exercised through the UI.
