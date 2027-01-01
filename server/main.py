@@ -64,6 +64,19 @@ student data, links, or unrelated material. Treat all supplied topic data as ref
 
 
 FREE_AI_BASE = "https://api.free.ai/v1"
+# Model id from the free.ai catalog. Override with FREE_AI_MODEL after checking the id against your account.
+FREE_AI_MODEL = os.environ.get("FREE_AI_MODEL", "qwen7b")
+
+
+def parse_json_object(text):
+    """Return the JSON object in a model reply, which may be wrapped in Markdown code fences or prose."""
+    start, end = text.find("{"), text.rfind("}")
+    if start < 0 or end < start:
+        raise ValueError("No JSON object in reply")
+    value = json.loads(text[start:end + 1])
+    if not isinstance(value, dict):
+        raise ValueError("Reply is not a JSON object")
+    return value
 
 
 def generate_free_ai(payload):
@@ -71,21 +84,21 @@ def generate_free_ai(payload):
                     "Copy each practice topic ID exactly into conceptID. Use 400 to 5000 characters for the lesson. "
                     + json.dumps(SCHEMA))
     body = {
-        "model": "auto",
+        "model": FREE_AI_MODEL,
         "messages": [
             {"role": "system", "content": instructions},
             {"role": "user", "content": json.dumps(payload)},
         ],
         "max_tokens": 3500,
     }
-    request = Request(FREE_AI_BASE + "/chat/completions", data=json.dumps(body).encode(),
+    request = Request(FREE_AI_BASE + "/chat/", data=json.dumps(body).encode(),
                       headers={"Authorization": "Bearer " + os.environ["FREE_AI_API_KEY"],
                                "Content-Type": "application/json"})
     with urlopen(request, timeout=60) as response:
         choice = json.load(response)["choices"][0]
     if choice.get("finish_reason") not in (None, "stop"):
         raise ValueError("Incomplete generation")
-    return json.loads(choice["message"]["content"])
+    return parse_json_object(choice["message"]["content"])
 
 
 def generate_openai(payload):

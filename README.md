@@ -110,7 +110,8 @@ Extra practice adds two optional questions in Today and Practice. After finishin
 
 The bundled curriculum works immediately. To enable personalized generation, deploy the [gateway](server/main.py) behind HTTPS with token authentication (the [Dockerfile](server/Dockerfile) is in the `server` directory). Set these environment variables using the host's secret settings.
 
-- `FREE_AI_API_KEY` — set this gateway secret to your [Free.ai API key](https://free.ai/account/?tab=api). HeatLab uses the [Chat Completions API](https://free.ai/api/) with the `auto` model. Free.ai takes priority when both provider keys are set. If the daily allowance runs out, HeatLab uses offline study.
+- `FREE_AI_API_KEY` — set this gateway secret to your [Free.ai API key](https://free.ai/account/?tab=api). The gateway sends requests to `POST https://api.free.ai/v1/chat/` with the model in `FREE_AI_MODEL`. Free.ai takes priority when both provider keys are set. If the daily allowance runs out, HeatLab uses offline study. Free.ai does not document a JSON mode, so the gateway reads the JSON object from the reply and then applies the same content checks as for OpenAI.
+- `FREE_AI_MODEL` — optional free.ai model id, defaults to `qwen7b`. Check the id against your account at [free.ai/models](https://free.ai/models/) before relying on it.
 - `OPENAI_API_KEY` — optional alternative for OpenAI with API billing enabled. Set only when using OpenAI.
 - `HEATLAB_TOKEN` — a long random access token for your family’s gateway.
 - `OPENAI_MODEL` — optional OpenAI-only model override, defaults to `gpt-6.3-astra`.
@@ -432,3 +433,9 @@ All 170 PDFs opened and rendered at thumbnail size across 2,166 pages. CoreGraph
 All 33 imported question IDs were unique and their correct answer positions matched the local keys. The other 88 questions are present in the downloads. The USC Anatomy test cover says 2025 and its key says 2026. HeatLab uses the key’s year.
 
 **Repository checks.** The schema checks passed. The topic validator flagged all 33 imported source labels, 12 questions with three or five choices, and the fifth answer position in Anatomy and Physiology. The validator expects HeatLab attribution, exactly four choices and four distinct correct answer positions.
+
+### 2026-12-31 — Cloud AI: free.ai provider
+
+The gateway called free.ai at `/v1/chat/completions` with the model `auto`. Neither is documented by free.ai, so those requests were likely failing. Requests now go to `POST https://api.free.ai/v1/chat/` with the model in `FREE_AI_MODEL`, which defaults to `qwen7b`, a model id named in free.ai's docs. Free.ai has no documented JSON mode, so the gateway reads the JSON object from the reply even when it is wrapped in code fences or prose. The content checks for lessons and questions are unchanged. The plan is in [CLOUD_AI_PLAN.md](docs/CLOUD_AI_PLAN.md).
+
+**Verification.** Gateway tests (15) pass, including the new endpoint, model, and reply-parsing cases. `swift run StorageChecks` and `docs/test_schema.py` pass. No live call was made, because no free.ai key was available here. Still unverified: the `qwen7b` id on a real account, whether free.ai's `/v1/models` exists for `/health`, and the quality of free.ai output.

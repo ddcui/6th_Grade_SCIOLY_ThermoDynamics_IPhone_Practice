@@ -48,11 +48,27 @@ class GatewayTests(unittest.TestCase):
         self.urlopen.return_value = completion(DAILY)
         self.assertEqual(self.handler.do_POST(), (200, DAILY))
         request = self.urlopen.call_args.args[0]
-        self.assertEqual(request.full_url, "https://api.free.ai/v1/chat/completions")
+        self.assertEqual(request.full_url, "https://api.free.ai/v1/chat/")
         self.assertEqual(request.get_header("Authorization"), "Bearer provider")
         body = json.loads(request.data)
-        self.assertEqual(body["model"], "auto")
+        self.assertEqual(body["model"], main.FREE_AI_MODEL)
         self.assertEqual(json.loads(body["messages"][1]["content"]), PAYLOAD)
+
+    def raw_completion(self, text):
+        return io.BytesIO(json.dumps({"choices": [{"message": {"content": text}, "finish_reason": "stop"}]}).encode())
+
+    def test_fenced_and_prose_wrapped_replies(self):
+        wrapped = "Here is the lesson:\n```json\n" + json.dumps(DAILY) + "\n```\nHope this helps."
+        self.urlopen.return_value = self.raw_completion(wrapped)
+        self.assertEqual(self.handler.do_POST(), (200, DAILY))
+
+    def test_reply_without_json_is_rejected(self):
+        self.urlopen.return_value = self.raw_completion("I cannot help with that.")
+        self.assertEqual(self.handler.do_POST()[0], 502)
+
+    def test_reply_that_is_not_an_object_is_rejected(self):
+        self.urlopen.return_value = self.raw_completion("[1, 2, 3]")
+        self.assertEqual(self.handler.do_POST()[0], 502)
 
     def test_extra_practice(self):
         payload = dict(PAYLOAD, practiceTopics=["heat"] * 3)
