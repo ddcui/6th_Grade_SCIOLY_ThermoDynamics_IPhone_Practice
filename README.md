@@ -389,3 +389,9 @@ Switching profiles took a trip to the Progress tab, and the picker showed only n
 Each of the 32 events has its own artwork: an SF Symbol on a gradient in the topic's color. The topic list, My topics and the picker show the artwork, and each event’s Today page opens with a banner showing its symbol, name and division. The app uses the rounded system font, except the HEAT wordmark and notes text follow the same rounded design. Symbols were chosen from the system set, so no image assets were added and no photos are used.
 
 **Verification.** The iOS app builds for the simulator and `swift run StorageChecks` passes. Screens were not reviewed in the simulator after this change.
+
+### 2026-12-31 — Rounded text across the app
+
+Text used the default system font, which looked plain. Body text across the app now uses SF Rounded. The app root sets `fontDesign(.rounded)`, so SwiftUI text follows it, and the notes editor uses the rounded body font too. The wordmark keeps its condensed heavy "HEAT" and serif italic "Lab", and the monospaced subtitle is unchanged.
+
+**Verification.** The iOS app built for the Simulator, and the title page was captured after the change. The rounded design applies to SwiftUI text. The wordmark was checked after it briefly picked up the rounded design by mistake. Study screens, the notes editor and the change in body text were not checked in the Simulator, because it can't be driven past the title page from the command line here.
