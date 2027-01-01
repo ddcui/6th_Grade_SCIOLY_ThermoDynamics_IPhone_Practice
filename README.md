@@ -444,3 +444,11 @@ All 33 imported question IDs were unique and their correct answer positions matc
 The gateway called free.ai at `/v1/chat/completions` with the model `auto`. Neither is documented by free.ai, so those requests were likely failing. Requests now go to `POST https://api.free.ai/v1/chat/` with the model in `FREE_AI_MODEL`, which defaults to `qwen7b`, a model id named in free.ai's docs. Free.ai has no documented JSON mode, so the gateway reads the JSON object from the reply even when it is wrapped in code fences or prose. The content checks for lessons and questions are unchanged. The plan is in [CLOUD_AI_PLAN.md](docs/CLOUD_AI_PLAN.md).
 
 **Verification.** Gateway tests (15) pass, including the new endpoint, model, and reply-parsing cases. `swift run StorageChecks` and `docs/test_schema.py` pass. No live call was made, because no free.ai key was available here. Still unverified: the `qwen7b` id on a real account, whether free.ai's `/v1/models` exists for `/health`, and the quality of free.ai output.
+
+### 2026-12-31 — Random tests by question source
+
+Commit `5555bc5` adds **Real SciOly questions** and **AI-generated questions** to Today and Practice. The competition bank includes sourced adaptations and shows attribution during review. It excludes original questions inspired by past tests. The AI bank uses saved Cloud AI questions and can request three more at a time for the current session. Bundled questions labeled only HeatLab have no verified AI attribution.
+
+**Verified.** Storage checks across 32 events, both schema tests, 15 simulated gateway tests and the iOS Simulator build passed. HeatLab launched on the iPhone 17e simulator. The screen walkthrough and live AI request are pending.
+
+**Resume here.** Open Thermodynamics from Today and Practice. Start a Real SciOly test, change an answer, submit and expand a result to check its source. Check an event without past questions. Try saved AI questions offline, then generate a batch with a configured gateway. Check retry after a connection failure and confirm that closing the test clears the batch and preserves daily progress.
