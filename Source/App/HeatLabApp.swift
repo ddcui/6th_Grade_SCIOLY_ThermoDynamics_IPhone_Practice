@@ -41,6 +41,7 @@ private struct AppRoot: View {
     @AppStorage("HeatLab.lastLearnerID") private var lastLearnerID = ""
     private let registry = LearnerRegistry.appDefault()
     @State private var learners: [Learner] = []
+    @State private var summaries: [LearnerSummary] = []
     @State private var learner: Learner?
     @State private var profile: LearnerProfile?
     @State private var topic: Topic?
@@ -55,7 +56,8 @@ private struct AppRoot: View {
         Group {
             if let topic, let learner {
                 StudyHome(topic: topic, learner: learner, profile: profile,
-                          saveProfile: { save($0, mode: .edit) }, switchProfile: switchProfile) {
+                          saveProfile: { save($0, mode: .edit) }, switchProfile: switchProfile,
+                          profiles: summaries, quickSwitch: quickSwitch) {
                     self.topic = nil
                 }
                 .id(topic.id + "/" + learner.id)
@@ -71,7 +73,7 @@ private struct AppRoot: View {
                             }
                         }
                         .navigationDestination(isPresented: $showingProfiles) {
-                            ProfilePicker(learners: learners, busy: busy, message: message,
+                            ProfilePicker(summaries: summaries, currentID: learner?.id, busy: busy, message: message,
                                           onSignIn: signIn,
                                           onCreate: { editing = .new },
                                           onDelete: { deleting = $0 })
@@ -97,8 +99,10 @@ private struct AppRoot: View {
         }
     }
 
+    /// Profiles most recently used first, with the details shown in the picker and profile menu.
     private func reloadLearners() {
-        learners = (try? registry.all()) ?? []
+        learners = registry.ordered((try? registry.all()) ?? [])
+        summaries = learners.map { LearnerSummary(learner: $0, profile: registry.profile(for: $0.id)) }
     }
 
     /// Explore topics: go straight in when a profile is signed in, resume the last profile used here, or choose one.
@@ -113,6 +117,18 @@ private struct AppRoot: View {
     }
 
     private func signIn(_ selected: Learner) {
+        enter(selected)
+        showingProfiles = false
+        showingTopics = true
+    }
+
+    /// Switches profiles from a study screen. The open event stays open, and the study view reloads for the new profile.
+    private func quickSwitch(_ selected: Learner) {
+        guard selected.id != learner?.id else { return }
+        enter(selected)
+    }
+
+    private func enter(_ selected: Learner) {
         // Topics browses the division saved in the profile.
         if let loaded = registry.profile(for: selected.id) {
             UserDefaults.standard.set(loaded.division, forKey: LearnerRegistry.divisionKey(selected.id))
@@ -120,9 +136,9 @@ private struct AppRoot: View {
         learner = selected
         profile = registry.profile(for: selected.id)
         lastLearnerID = selected.id
+        registry.recordSignIn(selected.id)
         message = ""
-        showingProfiles = false
-        showingTopics = true
+        reloadLearners()
     }
 
     private func switchProfile() {
@@ -372,6 +388,8 @@ private struct StudyHome: View {
     let profile: LearnerProfile?
     let saveProfile: (LearnerProfile) -> Void
     let switchProfile: () -> Void
+    let profiles: [LearnerSummary]
+    let quickSwitch: (Learner) -> Void
     let showTopics: () -> Void
     @ObservedObject private var colors = TopicColors.shared
     @State private var page = Page.today
@@ -406,15 +424,47 @@ private struct StudyHome: View {
     @State private var editingProfile = false
 
     init(topic: Topic, learner: Learner, profile: LearnerProfile?, saveProfile: @escaping (LearnerProfile) -> Void,
-         switchProfile: @escaping () -> Void, showTopics: @escaping () -> Void) {
+         switchProfile: @escaping () -> Void, profiles: [LearnerSummary], quickSwitch: @escaping (Learner) -> Void,
+         showTopics: @escaping () -> Void) {
         self.topic = topic
         self.learner = learner
         self.profile = profile
         self.saveProfile = saveProfile
         self.switchProfile = switchProfile
+        self.profiles = profiles
+        self.quickSwitch = quickSwitch
         self.showTopics = showTopics
         _api = State(initialValue: StudyAPI(topic: topic, learner: learner))
         _division = AppStorage(wrappedValue: "B", LearnerRegistry.divisionKey(learner.id))
+    }
+
+    /// Edit this profile, switch to another without leaving the event, or manage all profiles.
+    private var profileMenu: some View {
+        Menu {
+            Button { editingProfile = true } label: { Label("Edit profile", systemImage: "pencil") }
+            let others = profiles.filter { $0.learner.id != learner.id }
+            if !others.isEmpty {
+                Section("Switch to") {
+                    ForEach(others) { other in
+                        Button {
+                            cancelCloudGeneration()
+                            quickSwitch(other.learner)
+                        } label: {
+                            Label(other.learner.name, systemImage: other.profile?.avatar ?? LearnerProfile.defaultAvatar)
+                        }
+                    }
+                }
+            }
+            Button {
+                cancelCloudGeneration()
+                switchProfile()
+            } label: {
+                Label("Manage profiles", systemImage: "person.2")
+            }
+        } label: {
+            Label("Profile: \(profile?.name ?? learner.name)", systemImage: profile?.avatar ?? LearnerProfile.defaultAvatar)
+                .labelStyle(.iconOnly)
+        }
     }
 
     private var swatch: Swatch { colors.swatch(for: topic) }
@@ -505,13 +555,8 @@ private struct StudyHome: View {
                                     .labelStyle(.titleAndIcon)
                             }
                         }
-                        if tab == .today || tab == .stats {
-                            ToolbarItem(placement: .topBarLeading) {
-                                Button { editingProfile = true } label: {
-                                    Label(profile == nil ? "Create profile" : "Edit profile", systemImage: "person.crop.circle")
-                                }
-                                .labelStyle(.iconOnly)
-                            }
+                        ToolbarItem(placement: .topBarLeading) {
+                            profileMenu
                         }
                         ToolbarItem(placement: .topBarLeading) {
                             Button("Topics", systemImage: "square.grid.2x2", action: showTopics)

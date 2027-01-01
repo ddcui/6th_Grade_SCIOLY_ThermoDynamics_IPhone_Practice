@@ -244,7 +244,43 @@ struct StorageChecks {
         print("Passed profile creation, validation, sign-in isolation, lock resume, deletion and legacy migration checks.")
     }
 
+    static func checkRecentLearners() throws {
+        let suite = "HeatLab.checks.recent.\(UUID().uuidString)"
+        let defaults = UserDefaults(suiteName: suite)!
+        let folder = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        defer {
+            defaults.removePersistentDomain(forName: suite)
+            try? FileManager.default.removeItem(at: folder)
+        }
+        let registry = LearnerRegistry(folder: folder, defaults: defaults)
+        var made: [Learner] = []
+        for name in ["Ana", "Ben", "Cy", "Dee", "Eli", "Fay"] {
+            made.append(try registry.create(try LearnerProfile(name: name, grade: 6)))
+        }
+        // Without sign-ins the list keeps its own order.
+        precondition(registry.ordered(made).map(\.id) == made.map(\.id))
+
+        // The most recent sign-in comes first, and only the five most recent are kept.
+        registry.recordSignIn(made[2].id)
+        registry.recordSignIn(made[0].id)
+        precondition(registry.ordered(made).map(\.name) == ["Ana", "Cy", "Ben", "Dee", "Eli", "Fay"])
+        for learner in made.dropFirst(3) { registry.recordSignIn(learner.id) }
+        precondition(registry.recentIDs() == [made[5], made[4], made[3], made[0], made[2]].map(\.id))
+        // A sixth sign-in pushes out the least recent one.
+        registry.recordSignIn(made[1].id)
+        precondition(registry.recentIDs().count == LearnerRegistry.recentLimit)
+        precondition(registry.recentIDs().first == made[1].id)
+        precondition(!registry.recentIDs().contains(made[2].id))
+        precondition(registry.ordered(made).first?.id == made[1].id)
+
+        // Deleting a profile removes it from the recent list.
+        try registry.remove(made[5].id)
+        precondition(!registry.recentIDs().contains(made[5].id))
+        print("Passed recent profile ordering, the five-profile recent limit and forgetting deleted profiles.")
+    }
+
     static func main() async throws {
+        try checkRecentLearners()
         try checkLearnerProfile()
         try checkProfileSettings()
         try await checkProfiles()

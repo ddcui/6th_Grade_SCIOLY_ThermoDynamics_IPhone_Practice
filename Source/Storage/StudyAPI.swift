@@ -145,6 +145,7 @@ public struct LearnerRegistry {
         try writeList(list.filter { $0.id != id })
         try? FileManager.default.removeItem(at: directory(for: id))
         for key in [Self.divisionKey(id), Self.myTopicsKey(id)] { defaults.removeObject(forKey: key) }
+        forgetRecent(id)
     }
 
     public func databasePath(_ id: String, topic: Topic) -> String {
@@ -309,5 +310,35 @@ public final class StudyAPI {
         result.cards.append(contentsOf: again)
         self.current = result
         return result
+    }
+}
+
+/// Recent sign-ins, most recent first. The picker and quick switch list recently used profiles first.
+extension LearnerRegistry {
+    static let recentKey = "HeatLab.recentLearners"
+    public static let recentLimit = 5
+
+    public func recentIDs() -> [String] {
+        defaults.stringArray(forKey: Self.recentKey) ?? []
+    }
+
+    public func recordSignIn(_ id: String) {
+        var ids = recentIDs().filter { $0 != id }
+        ids.insert(id, at: 0)
+        defaults.set(Array(ids.prefix(Self.recentLimit)), forKey: Self.recentKey)
+    }
+
+    public func forgetRecent(_ id: String) {
+        defaults.set(recentIDs().filter { $0 != id }, forKey: Self.recentKey)
+    }
+
+    /// Most recently used first. Profiles never signed in keep their list order after the recent ones.
+    public func ordered(_ learners: [Learner]) -> [Learner] {
+        let ranks = Dictionary(recentIDs().enumerated().map { ($0.element, $0.offset) }, uniquingKeysWith: { first, _ in first })
+        return learners.enumerated().sorted { lhs, rhs in
+            let left = ranks[lhs.element.id] ?? Int.max
+            let right = ranks[rhs.element.id] ?? Int.max
+            return left == right ? lhs.offset < rhs.offset : left < right
+        }.map(\.element)
     }
 }

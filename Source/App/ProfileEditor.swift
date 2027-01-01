@@ -182,13 +182,27 @@ struct ProfileEditor: View {
 }
 
 /// Lists the profiles on this device. Choosing one signs in to it. Each profile's progress is separate from the others.
+/// A profile for pickers: the learner, plus its saved details when they can be read.
+struct LearnerSummary: Identifiable {
+    let learner: Learner
+    let profile: LearnerProfile?
+    var id: String { learner.id }
+}
+
 struct ProfilePicker: View {
-    let learners: [Learner]
+    let summaries: [LearnerSummary]
+    let currentID: String?
     let busy: Bool
     let message: String
     let onSignIn: (Learner) -> Void
     let onCreate: () -> Void
     let onDelete: (Learner) -> Void
+    private let amber = Color(red: 1, green: 0.68, blue: 0.32)
+
+    private func details(_ profile: LearnerProfile?) -> String {
+        guard let profile else { return "Details unavailable" }
+        return "Grade \(profile.grade) · Division \(profile.division)"
+    }
 
     var body: some View {
         ScrollView {
@@ -199,19 +213,44 @@ struct ProfilePicker: View {
                 if !message.isEmpty {
                     Text(message).font(.footnote).foregroundStyle(.red)
                 }
-                ForEach(learners) { learner in
+                ForEach(summaries) { summary in
+                    let current = summary.learner.id == currentID
                     HStack(spacing: 12) {
-                        Button { onSignIn(learner) } label: {
-                            Label(learner.name, systemImage: "person.crop.circle.fill")
-                                .font(.title3.weight(.semibold))
-                                .frame(maxWidth: .infinity, alignment: .leading)
+                        Button { onSignIn(summary.learner) } label: {
+                            HStack(spacing: 14) {
+                                ProfileAvatar(symbol: summary.profile?.avatar ?? LearnerProfile.defaultAvatar,
+                                              tint: amber, size: 48)
+                                VStack(alignment: .leading, spacing: 4) {
+                                    HStack(spacing: 8) {
+                                        Text(summary.learner.name).font(.title3.weight(.semibold))
+                                        if current {
+                                            Text("Signed in")
+                                                .font(.caption.weight(.semibold))
+                                                .padding(.horizontal, 8)
+                                                .padding(.vertical, 2)
+                                                .background(Color.accentColor.opacity(0.15), in: Capsule())
+                                        }
+                                    }
+                                    Text(details(summary.profile))
+                                        .font(.subheadline).foregroundStyle(.secondary)
+                                }
+                                Spacer(minLength: 8)
+                                if current {
+                                    Image(systemName: "checkmark.circle.fill")
+                                        .foregroundStyle(Color.accentColor)
+                                        .accessibilityHidden(true)
+                                }
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .contentShape(Rectangle())
                         }
                         .buttonStyle(.plain)
                         .disabled(busy)
-                        Button(role: .destructive) { onDelete(learner) } label: {
+                        .accessibilityLabel("\(summary.learner.name), \(details(summary.profile))\(current ? ", signed in" : "")")
+                        Button(role: .destructive) { onDelete(summary.learner) } label: {
                             Image(systemName: "trash")
                         }
-                        .accessibilityLabel("Delete \(learner.name)")
+                        .accessibilityLabel("Delete \(summary.learner.name)")
                         .disabled(busy)
                     }
                     .panel()

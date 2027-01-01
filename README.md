@@ -367,3 +367,19 @@ Merged the `title-profiles-cloud` and `cloud-ai-gateway` branches into main. Eac
 The gateway keeps the multi-question generation and free.ai provider from main and adds the daily cap (`GATEWAY_DAILY_LIMIT`, default 20), a `/healthz` probe, `Cache-Control: no-store`, and stricter request checks. The Render blueprint is in `render.yaml`.
 
 **Verification.** `swift run StorageChecks` passed, including new checks for profile creation, sign-in isolation, lock resume, deletion, and migration of an existing install. The gateway tests (12) and `docs/test_schema.py` passed. The iOS app builds for the simulator and launches on a fresh install; the title page was checked by screenshot. Create, switch, lock and delete were not exercised through the UI.
+
+### 2026-12-31 — Profile switching roadmap
+
+Switching profiles took a trip to the Progress tab, and the picker showed only names. The roadmap for making switching quicker:
+
+**Phase A — Quick switch from study screens (done 2026-12-31).** The profile button on every study tab is a menu. It has Edit profile, the other profiles under **Switch to**, and **Manage profiles**. Switching keeps the open event, and the study view reloads for the new profile, so an app lock on that profile is asked for at once.
+
+**Phase B — Richer picker (done 2026-12-31).** Each row shows the avatar, grade and division, and the signed-in profile is marked **Signed in** with a checkmark. Profiles sort by most recent sign-in, the five most recent are remembered in `HeatLab.recentLearners`, and deleting a profile forgets it.
+
+**Phase C — Return to the last event (planned).** Explore topics opens the event the profile studied last, not the Topics list. Store the last event per profile in its folder. Switching profiles then lands on that profile's own event.
+
+**Phase D — Skip the picker for one profile (planned).** With one profile, Explore topics signs straight in and the title page hides Choose profile. Create another profile from Progress or the profile menu.
+
+**Decisions.** Switching does not ask for device authentication, because no progress is removed. Deleting still does. The most recent list holds five profiles, which covers a family or a team sharing one device.
+
+**Verification.** `swift run StorageChecks` passed with new checks for recent-profile ordering, the five-profile limit and forgetting a deleted profile. `git diff --check` was clean and the iOS app built for the Simulator. Seeded profiles loaded on launch, and the title page showed Choose profile. Tapping into the profile menu and the picker was not exercised, because the Simulator can't be driven past the title page from the command line here.
