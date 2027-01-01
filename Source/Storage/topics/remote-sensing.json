@@ -176,6 +176,33 @@
             "explanation": "Snow has high reflectance in visible wavelengths.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-1",
+            "prompt": "If there is an extended pacific jet stream and anomalously low pressure in the Eastern Pacific, what phase of ENSO is occurring?",
+            "choices": [
+              "La Niña",
+              "El Niño",
+              "Neutral"
+            ],
+            "correctIndex": 1,
+            "explanation": "An extended Pacific jet stream with low pressure in the eastern Pacific is the pattern of El Niño, when the usual trade winds weaken.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-25",
+            "prompt": "What is the most recent satellite in the JASON mission?",
+            "choices": [
+              "TOPEX/Poseidon",
+              "JASON-3",
+              "Sentinel-6 Michael Freilich",
+              "Sentinel-6B"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sentinel-6B is the newest satellite in the Jason series of ocean altimetry missions.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -337,6 +364,34 @@
             "explanation": "Healthy vegetation reflects strongly in near-infrared.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-6",
+            "prompt": "Thomas Midgley Jr. has been described as a “one-man environmental disaster” because in addition to leaded gasoline, he invented which substance while developing refrigerants?",
+            "choices": [
+              "The first CFC",
+              "The first HFC",
+              "The first HCFC",
+              "The first VOC"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thomas Midgley Jr. developed the first chlorofluorocarbon (CFC) while searching for refrigerants, and CFCs later damaged the ozone layer.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-26",
+            "prompt": "What year was CALIPSO launched?",
+            "choices": [
+              "2004",
+              "2005",
+              "2006",
+              "2007"
+            ],
+            "correctIndex": 2,
+            "explanation": "CALIPSO, a lidar satellite that measures clouds and aerosols, launched in 2006.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -498,6 +553,34 @@
             "explanation": "Scattered light lowers the contrast between features.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-12",
+            "prompt": "Which of the following would not be a positive feedback loop?",
+            "choices": [
+              "A warmer earth melts more ice, revealing bare land",
+              "A warmer earth heats the ocean, decreasing its ability to dissolve CO2",
+              "A warmer earth encourages more silicate rocks to react with CO2",
+              "A warmer earth heats water, increasing its tendency to evaporate"
+            ],
+            "correctIndex": 2,
+            "explanation": "Silicate rock weathering pulls CO₂ out of the air, which cools the planet. Because it slows warming, it is a negative feedback, not a positive one.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-27",
+            "prompt": "In what year did OCO fail to launch?",
+            "choices": [
+              "2006",
+              "2009",
+              "2011",
+              "2014"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Orbiting Carbon Observatory (OCO) failed to reach orbit when its rocket fairing did not separate in 2009.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       }
@@ -680,6 +763,34 @@
             "explanation": "Phenology tracks events such as leaf-out and flowering.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-13",
+            "prompt": "In what location would you expect to find the most intense anthropogenic eutrophication?",
+            "choices": [
+              "A lake nearby a factory discharging sulfur and nitrogen into the waters",
+              "The outflow of a river that passes through agricultural farms",
+              "A region of the ocean undergoing upwelling near the coast",
+              "A warm, tropical section of the ocean that rivers frequently pass through"
+            ],
+            "correctIndex": 1,
+            "explanation": "Farm fertilizer runoff carries extra nitrogen and phosphorus into rivers. Where a river carries that runoff out to the sea, algae bloom and oxygen is lost.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-29",
+            "prompt": "From where was OCO-3 launched?",
+            "choices": [
+              "Vandenburg Air Force Base, CA",
+              "Cape Canaveral, FL",
+              "Mojave Air and Space Port, CA",
+              "Pacific Spaceport Complex, AK"
+            ],
+            "correctIndex": 1,
+            "explanation": "OCO-3 was launched from Cape Canaveral, Florida, and attached to the International Space Station.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -841,6 +952,34 @@
             "explanation": "Water absorbs most near-infrared light.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-14",
+            "prompt": "Which ocean region, a victim of eutrophication, is a famous ‘dead zone’?",
+            "choices": [
+              "North Pacific Gyre",
+              "Mediterranean Sea",
+              "Arabian Sea",
+              "Gulf Coast"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Gulf of Mexico has a large dead zone each summer. Fertilizer runoff from the Mississippi River feeds algae that use up the oxygen.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-31",
+            "prompt": "What was Planck’s key breakthrough in modeling blackbody radiation?",
+            "choices": [
+              "He set a minimum energy for his standing waves",
+              "He developed calculus techniques to transform his equations to a solvable form",
+              "He indexed standing waves by frequency instead of wavelength",
+              "Applying contemporary results from quantum mechanics to blackbody radiation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Planck solved the blackbody problem by assuming energy comes in minimum packets. Setting a minimum energy for his standing waves started quantum physics.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -1002,6 +1141,34 @@
             "explanation": "Standard false-color infrared displays healthy plants in red.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-15",
+            "prompt": "What is the radiative forcing associated with one carbon dioxide doubling? TB #4",
+            "choices": [
+              "3.71 W m-2",
+              "4.12 W m-2",
+              "6.74 W m-2",
+              "7.78 W m-2"
+            ],
+            "correctIndex": 0,
+            "explanation": "Scientists estimate that doubling CO₂ in the air adds about 3.71 watts per square meter of radiative forcing.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-33",
+            "prompt": "Which of the following subregions of UV penetrates the ozone layer in greatest quantity?",
+            "choices": [
+              "UV-a",
+              "UV-b",
+              "UV-c",
+              "None pierce the ozone layer."
+            ],
+            "correctIndex": 0,
+            "explanation": "UV-A is the longest UV wavelength, so more of it passes through the ozone layer than UV-B or UV-C.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       }
@@ -1184,6 +1351,34 @@
             "explanation": "Animals emit body heat that stands out from cooler surroundings.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-17",
+            "prompt": "What is the Ozone Depletion Potential of trichlorofluoromethane (CFC-11)?",
+            "choices": [
+              "0.1",
+              "0.3",
+              "1.0",
+              "23.1"
+            ],
+            "correctIndex": 2,
+            "explanation": "CFC-11 has an ozone depletion potential of 1.0, which is the reference value that other ozone-depleting gases are compared against.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-34",
+            "prompt": "Which of the following is NOT a part of the GPM Constellation: TB #1",
+            "choices": [
+              "Suomi NPP",
+              "GCOM-W1",
+              "Megha Tropiques",
+              "Aqua"
+            ],
+            "correctIndex": 3,
+            "explanation": "Aqua is part of the A-train, not the GPM constellation. GPM's partner satellites include Suomi NPP, GCOM-W1 and Megha-Tropiques.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -1345,6 +1540,34 @@
             "explanation": "Common Earth-observing thermal bands cover about 8 to 14 micrometers.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-18",
+            "prompt": "Which of the following effects of climate change is least responsible for global sea level rise?",
+            "choices": [
+              "Melting of Greenland Ice Sheet",
+              "Thermal expansion of water",
+              "Increased precipitation",
+              "Melting of sea ice"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sea ice already floats on the ocean, so melting it adds almost no water to the sea. Melting land ice and warmer water expanding add water to the ocean.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-38",
+            "prompt": "Which type of scattering is an inelastic version of Rayleigh scattering?",
+            "choices": [
+              "Mie",
+              "Raman",
+              "Compton",
+              "Broullin"
+            ],
+            "correctIndex": 1,
+            "explanation": "Raman scattering is an inelastic form of scattering, where the light changes energy. Rayleigh scattering keeps the same energy.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -1506,6 +1729,33 @@
             "explanation": "Thermal infrared radiometers measure emitted infrared energy from space.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-19",
+            "prompt": "If climate change causes a certain region to become drier and warmer, which type of photosynthesis will likely be the most advantageous for a plant to have?",
+            "choices": [
+              "C3",
+              "C4",
+              "CAM"
+            ],
+            "correctIndex": 2,
+            "explanation": "CAM plants open their stomata at night to save water, so they handle hot, dry conditions best.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-39",
+            "prompt": "What is the Rayleigh-Jeans law’s dependence on temperature? TB #3",
+            "choices": [
+              "Inverse fourth power",
+              "Inverse square",
+              "Square",
+              "Proportional"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Rayleigh-Jeans law says blackbody radiation grows in proportion to temperature at long wavelengths.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       }
@@ -1688,6 +1938,34 @@
             "explanation": "Maps help identify what features in an image represent.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-20",
+            "prompt": "Which of the following correctly describes a greenhouse gas?",
+            "choices": [
+              "Transmits a large percentage of shortwave radiation but not longwave radiation",
+              "Transmits a large percentage of longwave radiation but not shortwave radiation",
+              "Transmits a large percentage of both longwave radiation and shortwave radiation",
+              "Does not transmit a large percentage of either longwave radiation or shortwave"
+            ],
+            "correctIndex": 0,
+            "explanation": "A greenhouse gas lets sunlight's shortwave energy pass through to warm the surface, but it absorbs the longwave infrared that the surface radiates back.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "remote-sensing-uc25-40",
+            "prompt": "Which of the following is not considered a trace gas?",
+            "choices": [
+              "CO2",
+              "N2O",
+              "Argon",
+              "H2"
+            ],
+            "correctIndex": 2,
+            "explanation": "Argon makes up about 0.9% of the air, which is far more than a trace. CO₂, N₂O and H₂ are present in much smaller amounts.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -1849,6 +2127,20 @@
             "explanation": "Revisit time is the interval between passes over one place.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-23",
+            "prompt": "What is the name A-train short for?",
+            "choices": [
+              "Afternoon train",
+              "Atmospheric Observing train",
+              "Altimetry train",
+              "Aqua train"
+            ],
+            "correctIndex": 0,
+            "explanation": "A-train is short for Afternoon Train, because its satellites cross the equator in the early afternoon.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -2010,6 +2302,20 @@
             "explanation": "Data products, such as land-cover maps, are processed from raw measurements.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-uc25-24",
+            "prompt": "What type of orbit do the A-train satellites follow?",
+            "choices": [
+              "Geosynchronous",
+              "Sun-synchronous",
+              "Transitional Orbit",
+              "High Earth Orbit"
+            ],
+            "correctIndex": 1,
+            "explanation": "A-train satellites use a sun-synchronous orbit, so they pass over each spot at about the same local time each day.",
+            "difficulty": 2,
+            "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
           }
         ]
       }

@@ -395,3 +395,15 @@ Each of the 32 events has its own artwork: an SF Symbol on a gradient in the top
 Text used the default system font, which looked plain. Body text across the app now uses SF Rounded. The app root sets `fontDesign(.rounded)`, so SwiftUI text follows it, and the notes editor uses the rounded body font too. The wordmark keeps its condensed heavy "HEAT" and serif italic "Lab", and the monospaced subtitle is unchanged.
 
 **Verification.** The iOS app built for the Simulator, and the title page was captured after the change. The rounded design applies to SwiftUI text. The wordmark was checked after it briefly picked up the rounded design by mistake. Study screens, the notes editor and the change in body text were not checked in the Simulator, because it can't be driven past the title page from the command line here.
+
+### 2026-12-31 — Keyed competition questions for Remote Sensing and Anatomy and Physiology
+
+The Google Drive test folders were downloaded to `~/Downloads`: UChicago 2025 Division C tests with keys, USC 2026 Division C tests and keys, RSOI 2026 and MVSO 2025 folders, and a Division B folder. Most Division B files are tests without keys. Many Division C tests mark the correct answer only visually, and many questions depend on an image, so only questions that are self-contained and keyed in text were used.
+
+Remote Sensing gained 22 questions from the 2025 UChicago Invitational test and key. Anatomy and Physiology gained 11 from the 2026 USC Invitational Division C test and key. Each question keeps the official key's answer and has a short explanation written for this app. The catalogs now have 158 Remote Sensing questions and 47 Anatomy and Physiology questions.
+
+Not used: a Remote Sensing question about the South Pole ozone hole was left out because the keyed answer (late summer) does not match the usual September to October peak. Other keyed questions were left out because the correct answer was disputed or depended on a date that may change.
+
+Still open: most other events have keyed tests in these folders, but their answer letters are not in the extracted text, or their questions need images. Those events still have 36 questions each.
+
+**Verification.** `swift run StorageChecks` passed on the committed tree with the new JSON, and `docs/test_schema.py` passed. A count harness loaded the catalogs through the storage layer: Remote Sensing shows 158 and Anatomy and Physiology shows 47, and the other events are unchanged. The iPhone app was not rebuilt or reviewed in the Simulator, because the Simulator was not run for this change.

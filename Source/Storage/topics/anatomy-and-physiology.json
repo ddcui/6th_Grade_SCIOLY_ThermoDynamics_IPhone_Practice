@@ -50,6 +50,21 @@
             "explanation": "Multiply the beats by the volume per beat: 150 × 0.07 L = 10.5 L per minute.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-2",
+            "prompt": "Which neurotransmitter do motor neurons release at the neuromuscular junctions?",
+            "choices": [
+              "Dopamine",
+              "GABA",
+              "Acetylcholine",
+              "Glutamate",
+              "Norepinephrine"
+            ],
+            "correctIndex": 2,
+            "explanation": "Motor neurons release acetylcholine at the neuromuscular junction, which signals a muscle fiber to contract.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -99,6 +114,21 @@
             "explanation": "140 ÷ 70 = 2, so the heart beats twice as fast while running.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-9",
+            "prompt": "Amyotrophic lateral sclerosis (ALS) involves progressive degeneration of:",
+            "choices": [
+              "Upper and lower motor",
+              "The myelin sheath",
+              "Purkinje cells",
+              "The substantia nigra pas",
+              "Hippocampal pyramidal cells"
+            ],
+            "correctIndex": 0,
+            "explanation": "ALS destroys both upper motor neurons in the brain and lower motor neurons in the spinal cord.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -148,6 +178,21 @@
             "explanation": "Pulmonary arteries carry blood from the heart to the lungs. Pulmonary veins carry oxygen-rich blood back to the heart.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-11",
+            "prompt": "Which sensory tract carries proprioception, vibration stimuli, and discriminative fine touch information from the lower body to the brain?",
+            "choices": [
+              "Cuneate fasciculus",
+              "Gracile fasciculus",
+              "Lateral spinothalamic tract",
+              "Anterior spinothalamic tract",
+              "Corticospinal tract"
+            ],
+            "correctIndex": 1,
+            "explanation": "The gracile fasciculus carries proprioception, vibration and fine touch from the lower body to the brain.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       }
@@ -204,6 +249,21 @@
             "explanation": "Cells release carbon dioxide during respiration, and the blood carries it to the lungs to be exhaled.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-12",
+            "prompt": "Which receptor is slow-adapting and responds to pressure?",
+            "choices": [
+              "Pacinian corpuscle",
+              "Meissner corpuscle",
+              "Ruffini ending",
+              "Free nerve ending",
+              "Nociceptor"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ruffini endings are slow-adapting receptors that respond to sustained pressure and stretch.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -253,6 +313,21 @@
             "explanation": "16 × 0.5 L = 8 L per minute. Over 10 minutes that is 80 L.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-13",
+            "prompt": "Which region of the brainstem is most responsible for pain modulation?",
+            "choices": [
+              "Pontine nuclei",
+              "Inferior olives",
+              "Red nucleus",
+              "Periaqueductal gray",
+              "Tectum"
+            ],
+            "correctIndex": 3,
+            "explanation": "The periaqueductal gray in the midbrain is the main relay that controls pain modulation.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -302,6 +377,21 @@
             "explanation": "Air is about 78 percent nitrogen and about 21 percent oxygen.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-17",
+            "prompt": "Which glial cell is most responsible for maintaining the blood–brain barrier?",
+            "choices": [
+              "Astrocytes",
+              "Oligodendrocytes",
+              "Schwann cells",
+              "Satellite cells",
+              "Microglia"
+            ],
+            "correctIndex": 0,
+            "explanation": "Astrocytes help form the blood–brain barrier by wrapping blood vessels and controlling what passes through.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       }
@@ -358,6 +448,21 @@
             "explanation": "Sprinting increases energy use, so muscles need more oxygen and must clear more carbon dioxide.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-18",
+            "prompt": "Which ion directly triggers synaptic vesicle fusion at the presynaptic terminal, resulting in neurotransmitter release?",
+            "choices": [
+              "Na⁺",
+              "K⁺",
+              "Cl⁻",
+              "Mg²⁺",
+              "Ca²⁺"
+            ],
+            "correctIndex": 4,
+            "explanation": "Calcium ions trigger the release of neurotransmitter from synaptic vesicles at the presynaptic terminal.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -407,6 +512,21 @@
             "explanation": "30 cm − 20 cm = 10 cm.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-22",
+            "prompt": "Parasympathetic ganglia are usually located:",
+            "choices": [
+              "Near or within their target",
+              "In the sympathetic chain",
+              "Alongside the vertebral column",
+              "Within dorsal root ganglia",
+              "In cranial sensory ganglia"
+            ],
+            "correctIndex": 0,
+            "explanation": "Parasympathetic ganglia sit near or inside the organs they control, unlike sympathetic ganglia, which line the spinal cord.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -456,6 +576,20 @@
             "explanation": "120 × 0.08 L = 9.6 L per minute.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-38",
+            "prompt": "What class of neurons are primarily specialized for the special senses pathways?",
+            "choices": [
+              "Unipolar",
+              "Pseudounipolar",
+              "Bipolar",
+              "Multipolar"
+            ],
+            "correctIndex": 2,
+            "explanation": "Bipolar neurons carry special senses signals, such as sight and smell, with one axon on each side of the cell body.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       }
@@ -512,6 +646,21 @@
             "explanation": "A large surface area lets more nutrients pass into the blood in a given time.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-64",
+            "prompt": "Hypersecretion of what hormone potentially exacerbates bone-degeneration disorders such as osteoporosis?",
+            "choices": [
+              "Antidiuretic Hormone",
+              "Calcitonin",
+              "Parathyroid Hormone",
+              "Mineralocorticoids",
+              "Estrogen"
+            ],
+            "correctIndex": 2,
+            "explanation": "Too much parathyroid hormone pulls calcium out of bones, which can worsen osteoporosis.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       },
@@ -561,6 +710,21 @@
             "explanation": "Digestion breaks long starch chains into smaller sugars that the body can absorb.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "anatomy-and-physiology-usc26-72",
+            "prompt": "What is the direct function of the hormone released by the kidneys when low blood oxygen levels are detected?",
+            "choices": [
+              "Increasing alveolar production",
+              "Decreasing urine production",
+              "Increasing hydrogen ion",
+              "Increasing red blood cell",
+              "Promoting osteoblast function"
+            ],
+            "correctIndex": 3,
+            "explanation": "When oxygen is low, the kidneys release erythropoietin, which tells the bone marrow to make more red blood cells.",
+            "difficulty": 2,
+            "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
           }
         ]
       },
