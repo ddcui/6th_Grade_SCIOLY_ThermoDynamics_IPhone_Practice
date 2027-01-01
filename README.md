@@ -28,9 +28,14 @@ Profiles are stored only on this device. The name is not sent to the AI tutor or
 
 ## Random tests
 
-From Today or Practice, tap **Random test**. Choose a length from one to the number of questions in the current event, then tap **Start test**. Each test draws questions without replacement. Use Previous and Next to change answers. On the last question, **Go to unanswered** finds skipped questions. Submit once all questions have answers, then expand any result to review the solution.
+From Today or Practice, choose a question bank under **Random test**.
 
-The test works offline. Closing it clears the session. Scores stay separate from daily progress and weekly challenges.
+- **Real SciOly questions** draws from past tests, including questions adapted for multiple choice. Expand an answer after submitting to see its source. Thermodynamics has 304 questions, Remote Sensing has 22 and Anatomy and Physiology has 11. Other events show an availability message. The 32 original questions inspired by past tests stay outside both random banks.
+- **AI-generated questions** draws from saved Cloud AI questions for the event. Connect the Cloud AI tutor in Progress to generate three more at a time. Each batch uses the event curriculum and topic performance through the daily gateway. New questions stay available until the test page closes. Daily assignments and scores are independent.
+
+Choose a length from one to the number of questions in that bank, then tap **Start test**. Each test draws questions without replacement. Use Previous and Next to change answers. On the last question, **Go to unanswered** finds skipped questions. Submit once all questions have answers, then expand any result to review the solution.
+
+Past questions and saved AI questions work offline. Generating new questions requires a connection. Closing the test clears the session. Scores stay separate from daily progress and weekly challenges.
 
 ## Event notes
 

@@ -27,6 +27,12 @@ enum TopicChecks {
             let db = try Database.testing(path, topic: topic)
             let study = try await db.study(.load)
             checkLessons(study.lessons)
+            let pastCount = ["remote-sensing": 22, "anatomy-and-physiology": 11][slug] ?? 0
+            precondition(study.randomQuestions(from: .competition).count == pastCount)
+            precondition(study.randomQuestions(from: .ai).isEmpty)
+            precondition((study.randomTest(count: 1, from: .competition) != nil) == (pastCount > 0))
+            precondition(study.randomTestRequest?.subject == study.subject)
+            precondition(study.randomTest(count: pastCount + 1, from: .competition) == nil)
             precondition(study.lessons.count >= 4, "\(slug): needs at least four units")
             precondition(Set(study.problems).count == 5 && study.cards.count >= 3, "\(slug): needs a daily set")
             precondition(study.problemCatalog.count >= 30, "\(slug): needs at least 30 problems")

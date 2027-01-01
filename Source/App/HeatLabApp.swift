@@ -377,7 +377,7 @@ private enum Page: String, CaseIterable {
 }
 
 /// The Practice tab's test pages. Each opens as its own page in the topic's study program.
-private enum TestPage: Hashable { case daily, random, weekly }
+private enum TestPage: Hashable { case daily, random(RandomTestSource), weekly }
 
 @MainActor
 private struct StudyHome: View {
@@ -860,7 +860,7 @@ private struct StudyHome: View {
                 tile(.practice, "\(data.responses.count) of \(data.problems.count) answered")
                 tile(.stats, "\(data.completedLessons) units completed")
             }
-            testRow(.random, "shuffle", "Random test", "Choose how many questions to draw from \(topic.title).")
+            randomTests
             Button { openTest(.weekly) } label: {
                 HStack(spacing: 14) {
                     Image(systemName: "flag.checkered").font(.title).foregroundStyle(accent)
@@ -977,9 +977,22 @@ private struct StudyHome: View {
     private var testsHub: some View {
         VStack(alignment: .leading, spacing: 14) {
             testRow(.daily, "pencil.line", "Daily test", "\(data.responses.count) of \(data.problems.count) answered today")
-            testRow(.random, "shuffle", "Random test", "Choose how many questions to draw from \(topic.title).")
+            randomTests
             testRow(.weekly, "flag.checkered", "Weekly test",
                     data.weekly?.submitted == true ? "View this week’s results" : "Test your competition skills")
+        }
+    }
+
+    private var randomTests: some View {
+        let pastCount = data.randomQuestions(from: .competition).count
+        return VStack(alignment: .leading, spacing: 10) {
+            Label("Random test", systemImage: "shuffle").font(.headline)
+            testRow(.random(.competition), "trophy", "Real SciOly questions",
+                    pastCount == 0 ? "No past tests available for this event yet" :
+                        "\(pastCount) past competition questions, including adaptations")
+                .disabled(pastCount == 0)
+            testRow(.random(.ai), "sparkles", "AI-generated questions",
+                    "Shuffle saved AI questions or generate more")
         }
     }
 
@@ -1000,8 +1013,8 @@ private struct StudyHome: View {
     /// Each test page is pushed onto the Practice tab.
     @ViewBuilder private func testPage(_ test: TestPage) -> some View {
         switch test {
-        case .random:
-            RandomTestPage(study: data)
+        case .random(let source):
+            RandomTestPage(study: data, source: source, endpoint: cloudEndpoint, token: cloudToken)
         case .daily, .weekly:
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
@@ -1238,7 +1251,12 @@ private struct StudyHome: View {
 private struct RandomTestPage: View {
     @Environment(\.dismiss) private var dismiss
     let study: Study
-    @State private var count = 10
+    let source: RandomTestSource
+    let endpoint, token: String
+    @State private var generated: [Problem] = []
+    @State private var generating = false
+    @State private var generationError: String?
+    @State private var selectedCount: Int?
     @State private var test: RandomTest?
     @State private var index = 0
     @State private var confirmEnd = false
@@ -1252,10 +1270,16 @@ private struct RandomTestPage: View {
                     } else {
                         question(test)
                     }
-                } else if study.problemCatalog.isEmpty {
-                    ContentUnavailableView("No questions available", systemImage: "questionmark.folder")
                 } else {
-                    setup
+                    let pool = study.randomQuestions(from: source) + generated
+                    if source == .ai {
+                        aiOptions
+                    }
+                    if !pool.isEmpty {
+                        setup(pool: pool)
+                    } else if source == .ai && !generating {
+                        Text("No saved AI questions for \(study.subject) yet.").foregroundStyle(.secondary)
+                    }
                 }
             }
             .frame(maxWidth: 680, alignment: .leading).padding()
@@ -1264,7 +1288,7 @@ private struct RandomTestPage: View {
         .id(index)
         .id(test?.score)
         .background { TopicWash() }
-        .navigationTitle("Random test")
+        .navigationTitle(source == .competition ? "Real SciOly questions" : "AI-generated questions")
         .navigationBarTitleDisplayMode(.inline)
         // An unfinished test leaves only through Close, so the discard prompt cannot be skipped.
         .navigationBarBackButtonHidden(test != nil && test?.score == nil)
@@ -1286,12 +1310,47 @@ private struct RandomTestPage: View {
         }
     }
 
-    private var setup: some View {
-        let available = study.problemCatalog.count
+    @ViewBuilder private var aiOptions: some View {
+        if endpoint.isEmpty || token.isEmpty {
+            Text("Connect the Cloud AI tutor in Progress to generate new questions.").foregroundStyle(.secondary)
+        } else {
+            VStack(alignment: .leading, spacing: 10) {
+                if generating {
+                    ProgressView("Writing questions for \(study.subject)…")
+                } else {
+                    Button("Generate 3 AI questions") {
+                        generationError = nil
+                        generating = true
+                    }.buttonStyle(.borderedProminent)
+                }
+                Text("New questions are available until you close this page.").font(.footnote)
+                if let generationError {
+                    Label(generationError, systemImage: "exclamationmark.triangle")
+                }
+            }
+            .task(id: generating) {
+                guard generating else { return }
+                defer { generating = false }
+                do {
+                    guard let request = study.randomTestRequest else { throw CloudStudyError.invalidContent }
+                    let batch = try await CloudStudyClient(endpoint: endpoint).generate(request, token: token)
+                    try Task.checkCancellation()
+                    let questions = try study.practiceQuestions(batch, for: request, excluding: generated)
+                    generated.append(contentsOf: questions)
+                } catch {
+                    if !Task.isCancelled { generationError = error.localizedDescription }
+                }
+            }
+        }
+    }
+
+    private func setup(pool: [Problem]) -> some View {
+        let available = pool.count
+        let count = min(selectedCount ?? 10, available)
         return VStack(alignment: .leading, spacing: 18) {
             Label(study.subject, systemImage: "shuffle").font(.title2.bold())
             Text("\(available) questions available").foregroundStyle(.secondary)
-            Picker("Number of questions", selection: $count) {
+            Picker("Number of questions", selection: Binding(get: { count }, set: { selectedCount = $0 })) {
                 ForEach(1...available, id: \.self) { number in
                     Text("\(number)").tag(number)
                 }
@@ -1299,10 +1358,9 @@ private struct RandomTestPage: View {
             Text("Questions are drawn at random without repeats. Submit to see your score and explanations. Closing the test clears your results.")
                 .foregroundStyle(.secondary)
             Button("Start test") {
-                test = study.randomTest(count: count)
-            }.primaryAction()
+                test = RandomTest.draw(count: count, from: pool)
+            }.primaryAction().disabled(generating)
         }
-        .onAppear { count = min(count, available) }
     }
 
     @ViewBuilder private func question(_ session: RandomTest) -> some View {
@@ -1361,6 +1419,9 @@ private struct AnswerReview: View {
             Text("Your answer: \(response.map { problem.choices[$0] } ?? "—")")
             Text("Correct: \(problem.choices[problem.answer])").bold()
             Text(problem.why)
+            if problem.randomTestSource == .competition {
+                Text(problem.source).font(.footnote).foregroundStyle(.secondary)
+            }
         } label: {
             Label {
                 Text(problem.question)

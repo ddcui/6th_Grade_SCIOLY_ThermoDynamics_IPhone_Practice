@@ -59,6 +59,28 @@ public struct Problem: Sendable, Identifiable {
     public let why: String
     public let difficulty: Int
     public let source: String
+
+    static func promptKey(_ prompt: String) -> String {
+        prompt.split(whereSeparator: \.isWhitespace).joined(separator: " ").lowercased()
+    }
+
+    // These stable catalog IDs trace back to a test or key. The sample-scio
+    // originals only take inspiration from past tests and have no test item.
+    var randomTestSource: RandomTestSource? {
+        if Self.testPrefixes.contains(where: id.hasPrefix) { return .competition }
+        if source == "Cloud AI" { return .ai }
+        return nil
+    }
+
+    private static let testPrefixes = [
+        "wb-", "sample-local-", "sample-boyceville2018-", "sample-invite-",
+        "sample-cobra2019-", "sample-belleville2019-",
+        "remote-sensing-uc25-", "anatomy-and-physiology-usc26-"
+    ]
+}
+
+public enum RandomTestSource: Sendable, Hashable {
+    case competition, ai
 }
 
 public struct Study: Sendable {
@@ -91,7 +113,18 @@ public struct Study: Sendable {
     public var generationRequest: DailyRequest? {
         guard generatedLesson == nil, !dailyFinished, responses.isEmpty,
               let last = problems.last.flatMap({ problemCatalog[$0] }) else { return nil }
-        let relevant = Set([lessonID, last.conceptID])
+        return request(lesson: lessonID, practice: [last.conceptID, lessonID, lessonID])
+    }
+
+    // Random practice can request a batch even after today's assignment has started.
+    public var randomTestRequest: DailyRequest? {
+        guard let lesson = lessons.randomElement() else { return nil }
+        let review = lessons.randomElement() ?? lesson
+        return request(lesson: lesson.id, practice: [review.id, lesson.id, lesson.id])
+    }
+
+    private func request(lesson: String, practice: [String]) -> DailyRequest {
+        let relevant = Set(practice)
         let topics = lessons.filter { relevant.contains($0.id) }.map { topic in
             AdaptiveTopic(id: topic.id, title: topic.title, lesson: topic.text,
                           correct: topic.correct, total: topic.total, difficulty: topic.difficulty,
@@ -102,11 +135,34 @@ public struct Study: Sendable {
                                 return a.source != "HeatLab" && b.source == "HeatLab"
                             }.prefix(5).map(\.question))
         }
-        return DailyRequest(day: day, subject: subject, lessonID: lessonID, topics: topics, practiceTopics: [last.conceptID, lessonID, lessonID])
+        return DailyRequest(day: day, subject: subject, lessonID: lesson, topics: topics, practiceTopics: practice)
     }
-    public func randomTest(count: Int) -> RandomTest? {
-        guard count > 0, count <= problemCatalog.count else { return nil }
-        return RandomTest(questions: Array(problemCatalog.values.shuffled().prefix(count)))
+
+    public func practiceQuestions(_ batch: GeneratedDaily, for request: DailyRequest,
+                                  excluding previous: [Problem]) throws -> [Problem] {
+        try batch.validate(for: request)
+        var prompts = Set(problemCatalog.values.map { Problem.promptKey($0.question) })
+        prompts.formUnion(previous.map { Problem.promptKey($0.question) })
+        return try batch.questions.map { item in
+            guard let card = cardCatalog.first(where: { $0.conceptID == item.conceptID }),
+                  prompts.insert(Problem.promptKey(item.prompt)).inserted else { throw CloudStudyError.invalidContent }
+            return Problem(id: "ai-" + UUID().uuidString, cardID: card.id, conceptID: item.conceptID,
+                           question: item.prompt, choices: item.choices, answer: item.correctIndex,
+                           why: item.explanation, difficulty: item.difficulty, source: "Cloud AI")
+        }
+    }
+
+    public func randomQuestions(from source: RandomTestSource) -> [Problem] {
+        let pool = problemCatalog.values.filter { $0.randomTestSource == source }
+        guard source == .ai else { return pool }
+        // Separate daily generations can save the same question under different IDs.
+        var seen = Set<String>()
+        return pool.filter { seen.insert(Problem.promptKey($0.question)).inserted }
+    }
+
+    public func randomTest(count: Int, from source: RandomTestSource? = nil) -> RandomTest? {
+        let pool = source.map { randomQuestions(from: $0) } ?? Array(problemCatalog.values)
+        return RandomTest.draw(count: count, from: pool)
     }
 
     public init() {}
@@ -118,8 +174,9 @@ public struct RandomTest: Sendable {
     public private(set) var responses: [String: Int] = [:]
     public private(set) var score: Int?
 
-    fileprivate init(questions: [Problem]) {
-        self.questions = questions
+    public static func draw(count: Int, from pool: [Problem]) -> RandomTest? {
+        guard count > 0, count <= pool.count else { return nil }
+        return RandomTest(questions: Array(pool.shuffled().prefix(count)))
     }
 
     public mutating func answer(at index: Int, choice: Int) {

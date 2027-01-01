@@ -5,6 +5,15 @@ import UserNotifications
 @main
 struct StorageChecks {
     static func checkRandomTest(_ study: Study) {
+        let competition = study.randomQuestions(from: .competition)
+        let ai = study.randomQuestions(from: .ai)
+        precondition(competition.count == 304 && ai.isEmpty)
+        precondition(competition.allSatisfy { $0.source != "HeatLab" && !$0.source.contains("inspired") })
+        precondition(study.randomTest(count: 1, from: .ai) == nil)
+        precondition(study.randomTest(count: 0, from: .competition) == nil)
+        precondition(study.randomTest(count: competition.count + 1, from: .competition) == nil)
+        let session = study.randomTest(count: competition.count, from: .competition)!
+        precondition(Set(session.questions.map(\.id)) == Set(competition.map(\.id)))
         let count = study.problemCatalog.count
         precondition(study.randomTest(count: 0) == nil)
         precondition(study.randomTest(count: count + 1) == nil)
@@ -501,9 +510,26 @@ struct StorageChecks {
                 fatalError("Invalid generation accepted")
             } catch CloudStudyError.invalidContent {}
         }
+        let batch = try initial.practiceQuestions(generated, for: request, excluding: [])
+        precondition(batch.count == 3 && batch.allSatisfy { $0.source == "Cloud AI" })
+        var practice = RandomTest.draw(count: 3, from: batch)!
+        for (index, item) in practice.questions.enumerated() {
+            practice.answer(at: index, choice: item.answer)
+        }
+        practice.submit()
+        precondition(practice.score == 3)
+        do {
+            _ = try initial.practiceQuestions(generated, for: request, excluding: batch)
+            fatalError("Duplicate AI batch accepted")
+        } catch CloudStudyError.invalidContent {}
         let installed = try await db.study(.installDaily(request,generated))
+        precondition(installed.generationRequest == nil && installed.randomTestRequest?.practiceTopics.count == 3)
         precondition(installed.generatedLesson == generated.lesson && installed.problems.dropLast() == initial.problems.dropLast())
         precondition(installed.problemCatalog[installed.problems.last!]?.source == "Cloud AI")
+        let aiIDs = Set(installed.randomQuestions(from: .ai).map(\.id))
+        precondition(aiIDs == Set(installed.extraProblems + [installed.problems.last!]))
+        precondition(Set(installed.randomTest(count: 3, from: .ai)!.questions.map(\.id)) == aiIDs)
+        precondition(installed.randomQuestions(from: .competition).count == initial.randomQuestions(from: .competition).count)
         precondition(installed.extraProblems.count == 2 && installed.dailySteps == 6)
         let firstExtra = installed.extraProblems[0]
         let answered = try await db.study(.answerExtra(firstExtra, 0))
