@@ -21,6 +21,44 @@ struct Event: Identifiable {
 
     var topic: Topic { Topic.event(name) }
 
+    /// The event's artwork: one SF Symbol per event, so each topic is easy to tell apart.
+    var symbol: String { Event.symbols[name] ?? "questionmark.circle" }
+
+    static let symbols: [String: String] = [
+        "Anatomy and Physiology": "heart.fill",
+        "Botany": "leaf.fill",
+        "Designer Genes": "staroflife.fill",
+        "Disease Detectives": "cross.case.fill",
+        "Heredity": "figure.2.and.child.holdinghands",
+        "Water Quality": "drop.fill",
+        "Astronomy": "moon.stars.fill",
+        "Dynamic Planet": "globe.europe.africa.fill",
+        "Meteorology": "cloud.bolt.rain.fill",
+        "Remote Sensing": "antenna.radiowaves.left.and.right",
+        "Rocks and Minerals": "mountain.2.fill",
+        "Solar System": "sun.horizon.fill",
+        "Chemistry Lab": "testtube.2",
+        "Circuit Lab": "bolt.horizontal.fill",
+        "Crime Busters": "magnifyingglass",
+        "Food Science": "fork.knife",
+        "Forensics": "touchid",
+        "Hovercraft": "wind",
+        "Protein Modeling": "point.3.connected.trianglepath.dotted",
+        "Thermodynamics": "thermometer.medium",
+        "Boomilever": "building.2.fill",
+        "Elastic Launched Glider": "airplane",
+        "Electric Vehicle": "car.fill",
+        "Mission Possible": "flag.fill",
+        "Roller Coaster": "tram.fill",
+        "Scrambler": "gearshape.2.fill",
+        "Wright Stuff": "paperplane.fill",
+        "Codebusters": "lock.shield.fill",
+        "Engineering CAD": "ruler.fill",
+        "Experimental Design": "flask.fill",
+        "Ping-Pong Parachute": "umbrella.fill",
+        "Write It Do It": "pencil.and.list.clipboard",
+    ]
+
     func resources(in division: String) -> URL {
         let slug = name.lowercased().replacingOccurrences(of: " ", with: "-")
         let suffix = ["Scrambler", "Chemistry Lab"].contains(name) ? "-0" : ""
@@ -152,14 +190,9 @@ struct Topics: View {
         }
     }
 
-    /// Colored square with the event's icon, so each topic is recognizable at a glance.
-    private func badge(_ icon: String, _ topic: Topic) -> some View {
-        Image(systemName: icon)
-            .font(.subheadline.weight(.bold))
-            .foregroundStyle(.white)
-            .frame(width: 34, height: 34)
-            .background(colors.swatch(for: topic).tint(scheme), in: RoundedRectangle(cornerRadius: 10))
-            .accessibilityHidden(true)
+    /// The event's artwork in its topic color, so each topic is recognizable at a glance.
+    private func badge(_ icon: String, _ topic: Topic, size: CGFloat = 44) -> some View {
+        EventArtwork(symbol: icon, swatch: colors.swatch(for: topic), size: size)
     }
 
     /// Row background in the topic's color, so each event stands out in the list.
@@ -175,7 +208,7 @@ struct Topics: View {
                         ForEach(group.events) { event in
                             Toggle(isOn: selection(for: event.topic)) {
                                 HStack(spacing: 12) {
-                                    badge(group.icon, event.topic)
+                                    badge(event.symbol, event.topic)
                                     VStack(alignment: .leading, spacing: 2) {
                                         Text(event.name)
                                         Text(event.division.map { "Division \($0)" } ?? "Divisions B and C")
@@ -200,14 +233,14 @@ struct Topics: View {
     /// My topics with the learner's favorites first, in the order they were chosen.
     private var myTopics: some View {
         let ids = selectedIDs.union(favorites.map { Topic.event($0).id })
-        let all = Event.groups.flatMap { group in group.events.map { MyRow(icon: group.icon, event: $0) } }
+        let all = Event.groups.flatMap { group in group.events.map { MyRow(icon: $0.symbol, event: $0) } }
         let pinned = favorites.compactMap { name in all.first { $0.event.name == name } }
         let rest = all.filter { ids.contains($0.event.topic.id) && !favorites.contains($0.event.name) }
         return Section {
             ForEach(pinned + rest) { row in
                 Button { open(row.event.topic) } label: {
                     HStack(spacing: 12) {
-                        badge(row.icon, row.event.topic)
+                        badge(row.icon, row.event.topic, size: 48)
                         Text(row.event.name).font(.headline)
                         if favorites.contains(row.event.name) {
                             Image(systemName: "star.fill").font(.caption).foregroundStyle(.secondary)
@@ -258,11 +291,11 @@ struct Topics: View {
                         ForEach(events) { event in
                             Button { open(event.topic) } label: {
                                 HStack(spacing: 12) {
-                                    badge(group.icon, event.topic)
+                                    badge(event.symbol, event.topic, size: 52)
                                     Text(event.name).font(.headline)
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading)
-                                .padding(.vertical, 2)
+                                .padding(.vertical, 4)
                                 .contentShape(Rectangle())
                             }
                             .listRowBackground(rowTint(event.topic))
@@ -307,5 +340,56 @@ struct QuickCheckCard: View {
             }
         }
         .panel()
+    }
+}
+
+/// An event's artwork: its symbol on a gradient in the topic's color.
+struct EventArtwork: View {
+    let symbol: String
+    let swatch: Swatch
+    var size: CGFloat = 44
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        ZStack {
+            RoundedRectangle(cornerRadius: size * 0.28, style: .continuous)
+                .fill(LinearGradient(colors: [swatch.tint(scheme), swatch.deep],
+                                     startPoint: .topLeading, endPoint: .bottomTrailing))
+            Image(systemName: symbol)
+                .font(.system(size: size * 0.46, weight: .semibold))
+                .foregroundStyle(.white)
+                .shadow(color: .black.opacity(0.18), radius: 2, y: 1)
+        }
+        .frame(width: size, height: size)
+        .accessibilityHidden(true)
+    }
+}
+
+/// Banner at the top of an event's study program: its artwork, name and division in the topic's color.
+struct EventHero: View {
+    let event: Event
+    let swatch: Swatch
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        HStack(spacing: 18) {
+            Image(systemName: event.symbol)
+                .font(.system(size: 42, weight: .semibold))
+                .foregroundStyle(.white)
+                .frame(width: 84, height: 84)
+                .background(.white.opacity(0.18), in: Circle())
+            VStack(alignment: .leading, spacing: 6) {
+                Text(event.name).font(.title2.bold()).foregroundStyle(.white)
+                Text(event.division.map { "Division \($0)" } ?? "Divisions B and C")
+                    .font(.subheadline.weight(.semibold)).foregroundStyle(.white.opacity(0.85))
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(22)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(LinearGradient(colors: [swatch.tint(scheme), swatch.deep],
+                                   startPoint: .topLeading, endPoint: .bottomTrailing),
+                    in: RoundedRectangle(cornerRadius: 26, style: .continuous))
+        .accessibilityElement(children: .combine)
     }
 }

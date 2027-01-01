@@ -252,7 +252,9 @@ private struct NoteTextView: UIViewRepresentable {
         view.allowsEditingTextAttributes = true
         view.adjustsFontForContentSizeCategory = true
         view.textContainer.lineFragmentPadding = 0
-        let font = UIFont.preferredFont(forTextStyle: .body)
+        // Rounded body text matches the rest of the app. Bold and italic keep that design.
+        let bodyFont = UIFont.preferredFont(forTextStyle: .body)
+        let font = bodyFont.fontDescriptor.withDesign(.rounded).map { UIFont(descriptor: $0, size: 0) } ?? bodyFont
         let base: [NSAttributedString.Key: Any] = [.font: font, .foregroundColor: UIColor.label]
         let content = NSMutableAttributedString(string: note.text, attributes: base)
         for style in note.styles where Range(style.range, in: note.text) != nil {

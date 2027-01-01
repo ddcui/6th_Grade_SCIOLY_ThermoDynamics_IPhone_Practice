@@ -24,7 +24,7 @@ final class ReminderRouter: NSObject, UIApplicationDelegate, UNUserNotificationC
 struct HeatLabApp: App {
     @UIApplicationDelegateAdaptor(ReminderRouter.self) private var router
     var body: some Scene {
-        WindowGroup { AppRoot().environmentObject(router) }
+        WindowGroup { AppRoot().environmentObject(router).fontDesign(.rounded) }
     }
 }
 
@@ -316,6 +316,7 @@ private struct TitlePage: View {
     private var wordmark: some View {
         let heat = Text("HEAT")
             .font(.system(size: 78, weight: .black).width(.condensed))
+            .fontDesign(.default)
             .tracking(-2)
         let lab = Text("Lab")
             .font(.system(size: 82, weight: .bold, design: .serif).italic())
@@ -777,6 +778,7 @@ private struct StudyHome: View {
     private var dashboard: some View {
         Group {
             if let event = Event.named(topic) {
+                EventHero(event: event, swatch: swatch)
                 QuickCheckCard(event: event, division: division)
             }
             VStack(alignment: .leading, spacing: 16) {

@@ -383,3 +383,9 @@ Switching profiles took a trip to the Progress tab, and the picker showed only n
 **Decisions.** Switching does not ask for device authentication, because no progress is removed. Deleting still does. The most recent list holds five profiles, which covers a family or a team sharing one device.
 
 **Verification.** `swift run StorageChecks` passed with new checks for recent-profile ordering, the five-profile limit and forgetting a deleted profile. `git diff --check` was clean and the iOS app built for the Simulator. Seeded profiles loaded on launch, and the title page showed Choose profile. Tapping into the profile menu and the picker was not exercised, because the Simulator can't be driven past the title page from the command line here.
+
+### 2026-12-31 — Event artwork and visual refresh
+
+Each of the 32 events has its own artwork: an SF Symbol on a gradient in the topic's color. The topic list, My topics and the picker show the artwork, and each event’s Today page opens with a banner showing its symbol, name and division. The app uses the rounded system font, except the HEAT wordmark and notes text follow the same rounded design. Symbols were chosen from the system set, so no image assets were added and no photos are used.
+
+**Verification.** The iOS app builds for the simulator and `swift run StorageChecks` passes. Screens were not reviewed in the simulator after this change.
