@@ -407,3 +407,28 @@ Not used: a Remote Sensing question about the South Pole ozone hole was left out
 Still open: most other events have keyed tests in these folders, but their answer letters are not in the extracted text, or their questions need images. Those events still have 36 questions each.
 
 **Verification.** `swift run StorageChecks` passed on the committed tree with the new JSON, and `docs/test_schema.py` passed. A count harness loaded the catalogs through the storage layer: Remote Sensing shows 158 and Anatomy and Physiology shows 47, and the other events are unchanged. The iPhone app was not rebuilt or reviewed in the Simulator, because the Simulator was not run for this change.
+
+### 2026-12-31 — Downloaded competition test audit
+
+The five local folders contained 240 files, including tests, keys, answer sheets and supporting material. The audit excluded Finder metadata.
+
+| Folder in Downloads | Files |
+| --- | ---: |
+| Division B website tests | 22 |
+| `Division C` (MVSO) | 39 |
+| `Division C-2` (RSOI) | 47 |
+| `Division C-3` (USC) | 57 |
+| `Division C-4` (UChicago) | 75 |
+
+All 170 PDFs opened and rendered at thumbnail size across 2,166 pages. CoreGraphics issued a PDF warning during rendering. All 64 Word files and both PowerPoint files passed ZIP integrity and XML parsing checks. The remaining files were three images and one text note. A scan of PDF tests and station packets found 57 files with consecutive numbered labels starting at 1. Some tests restart numbering by station or use images. OCR failed on the USC Designer Genes test because Vision could not create a pixel buffer. The original Drive inventories were unavailable for comparison, so completeness across all five downloads remains unverified.
+
+**Question coverage in the two tests used for the last import**
+
+| Division C test | Questions present in both test and key | In HeatLab | Outside HeatLab |
+| --- | --- | ---: | ---: |
+| UChicago Remote Sensing | 40 multiple-choice and 6 free-response | 22 | 18 multiple-choice and 6 free-response |
+| USC Anatomy and Physiology | 75 multiple-choice | 11 | 64 multiple-choice |
+
+All 33 imported question IDs were unique and their correct answer positions matched the local keys. The other 88 questions are present in the downloads. The USC Anatomy test cover says 2025 and its key says 2026. HeatLab uses the key’s year.
+
+**Repository checks.** The schema checks passed. The topic validator flagged all 33 imported source labels, 12 questions with three or five choices, and the fifth answer position in Anatomy and Physiology. The validator expects HeatLab attribution, exactly four choices and four distinct correct answer positions.
