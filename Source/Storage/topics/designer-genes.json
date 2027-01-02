@@ -2,7 +2,7 @@
   {
     "id": "designer-genes-u1",
     "title": "DNA and genes",
-    "lesson": "DNA is a long molecule that carries instructions for living things. A gene is a segment of DNA. Cells read genes to make RNA, and many RNA molecules are used to build proteins. Proteins do most of the work in cells and help determine a trait, such as eye color or leaf shape.\n\nWorked example\nThink of a cell making a pigment. One gene provides instructions for a protein that helps make the pigment. If a cell uses more of those instructions, it may produce more of that protein even though its DNA sequence stays the same.\n\nSummary\nGenes are sections of DNA. Which genes a cell uses helps determine what it can do.",
+    "lesson": "DNA is the long molecule that stores genetic information. It has a double helix shape, like a twisted ladder. The sides are made of sugar and phosphate, and the rungs are pairs of bases. There are four bases: adenine (A), thymine (T), guanine (G) and cytosine (C). A always pairs with T, and G always pairs with C. Because of this rule, each strand is a copy of the other.\n\nA gene is a section of DNA that holds the instructions for one protein or functional RNA. The order of bases in a gene is read in groups of three, called codons. Each codon specifies one amino acid, and the chain of amino acids folds into a protein. Proteins do most of the work in cells, from building structures to speeding up reactions.\n\nYour cells contain about 20,000 protein-coding genes spread across 46 chromosomes. Most of your DNA is organized in a way that controls when and where genes are turned on.\n\nWorked example\nA short DNA strand reads ATGC on one side. The matching strand reads TACG. Each base is paired with its partner: A with T, T with A, G with C and C with G. If you know one strand, you can always work out the other.\n\nSummary\nDNA is a double helix built from four bases that pair A with T and G with C. Genes are sections of DNA that code for proteins.",
     "cards": [
       {
         "id": "designer-genes-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "designer-genes-u2",
     "title": "Alleles and inheritance",
-    "lesson": "Each gene can exist in different versions called alleles. You inherit one allele from each parent. An allele that shows its trait when only one copy is present is dominant. A recessive allele shows its trait only when two copies are present. A Punnett square shows the possible genotypes of offspring.\n\nWorked example\nIn a simple pea model, T gives tall plants when paired with either T or t. A short plant must have tt. A tall plant could have TT or Tt, so height alone leaves two possibilities.\n\nSummary\nAn offspring inherits one allele from each parent for this gene. A dominant trait can hide a recessive allele.",
+    "lesson": "Every organism inherits two copies of most genes, one from each parent. A version of a gene is called an allele. When the two alleles are the same, the individual is homozygous. When they differ, the individual is heterozygous. The genotype is the pair of alleles, and the phenotype is the trait you can observe.\n\nAlleles can be dominant or recessive. A dominant allele shows its trait even when only one copy is present. A recessive allele shows its trait only when both copies are recessive. Designers of genetic puzzles often use capital letters for dominant alleles and lowercase letters for recessive ones.\n\nInheritance follows patterns that can be predicted. When two heterozygous parents, Dd, are crossed, the offspring have a 1 in 4 chance of dd, a 2 in 4 chance of Dd and a 1 in 4 chance of DD. The dominant trait appears in 3 out of 4 offspring on average, but the exact count in a small family may vary.\n\nWorked example\nBrown eyes (B) are dominant over blue eyes (b). Two parents both have brown eyes, but each carries a blue allele. Each parent is Bb. The chance that their child has blue eyes is 1 in 4, or 25%, because the child must receive b from both parents.\n\nSummary\nEach person has two alleles per gene. Dominant alleles mask recessive ones in heterozygotes, and offspring genotypes follow predictable ratios.",
     "cards": [
       {
         "id": "designer-genes-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "designer-genes-u3",
     "title": "Mutations and variation",
-    "lesson": "A mutation is a change in DNA. Some mutations have no effect, some change a protein, and a few are helpful. Variation in a population comes from mutation, reshuffled alleles during reproduction and environment. Natural selection favors traits that help organisms survive and reproduce in their environment.\n\nWorked example\nA DNA change in a leaf cell may affect a patch of that leaf. A change in a cell that produces pollen could reach a seed. The location of a change helps tell whether future offspring can inherit it.\n\nSummary\nMutations introduce variation. Their effects depend on what changes and which cells carry the change.",
+    "lesson": "A mutation is a change in the DNA sequence. Mutations can happen when DNA is copied during cell division, or when it is damaged by radiation or chemicals. Some mutations change a single base, which is called a point mutation. Others add or delete bases, which can shift the reading frame and change every codon after the mutation.\n\nThe effect of a mutation depends on where it occurs. A change in a codon may leave the same amino acid in place, because several codons code for the same amino acid. This is called a silent mutation. A change that alters one amino acid can change a protein's shape, and a change that creates an early stop codon can make the protein much shorter.\n\nMutations are the source of new alleles. Most mutations are neutral or harmful, but some help an organism survive in a specific environment. Over many generations, helpful mutations can become more common in a population. This is one way genetic variation appears and changes over time.\n\nWorked example\nA sequence reads AAG GCT TAA. The third codon TAA is a stop codon. If a point mutation changes the first base of the middle codon GCT to ACT, the codon now specifies a different amino acid, which may or may not change how the protein works. The stop codon is unaffected in this example.\n\nSummary\nMutations change DNA sequences. Their effects range from none to serious, depending on which codon changes and what amino acid results.",
     "cards": [
       {
         "id": "designer-genes-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "designer-genes-u4",
     "title": "Reading and using genetic information",
-    "lesson": "Scientists use DNA to study relationships between organisms, identify species and diagnose some diseases. Genetic tests compare sequences. Because many traits depend on several genes and on the environment, simple one-gene predictions are often only part of the story.\n\nWorked example\nTwo DNA samples have the same sequence except for one base. First mark the difference at the matching position. Then ask whether it changes a protein or how much is made. A sequence difference alone cannot tell you the effect.\n\nSummary\nCompare matching positions and distinguish a change in DNA from its possible effects on a trait.",
+    "lesson": "Genetic information is used in many areas of life. Doctors use genetic tests to look for disease-causing alleles. Farmers and breeders select plants and animals that carry helpful traits. Forensic scientists compare DNA from samples to identify people. Each use requires careful interpretation of the results, because a single test rarely tells the whole story.\n\nGenetic testing has limits. A test may show that someone carries a variant, but that does not always mean they will develop a condition. Many traits depend on several genes and on the environment, so the result is a probability, not a certainty.\n\nEthical questions arise when genetic information is used. Who should have access to a person's genetic data? How should results be shared with family members? Responsible scientists explain what a result means, what it does not mean and how the information will be stored.\n\nWorked example\nA couple has a genetic test that shows both carry one recessive allele for a condition. The test predicts that each child has a 1 in 4 chance of having the condition. Counselors explain that the chance is the same for each pregnancy, that the condition may vary in severity, and that the couple can make informed choices.\n\nSummary\nGenetic information helps doctors, breeders and investigators, but interpretation needs care. A result usually gives a probability, and ethical rules protect the person's privacy.",
     "cards": [
       {
         "id": "designer-genes-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "3 × 1,200 = 3,600 base pairs.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "designer-genes-u5",
+    "title": "Protein synthesis basics",
+    "lesson": "A gene is a set of instructions, but the instructions must be carried out before they matter. In transcription, an enzyme reads one strand of a gene and builds a matching strand of messenger RNA, or mRNA. RNA is similar to DNA, but it uses uracil (U) instead of thymine (T). The mRNA leaves the nucleus and carries the message to the ribosome, a cell structure that builds proteins.\n\nIn translation, the ribosome reads the mRNA three bases at a time. Each codon is matched to a transfer RNA (tRNA) that carries the correct amino acid. The ribosome links amino acids one after another into a chain. The chain folds into a working protein.\n\nThe genetic code is nearly universal. The codon AUG signals the start of a protein and codes for methionine. Three codons, UAA, UAG and UGA, are stop signals. Because the code is shared by almost all living things, scientists can move genes between species and expect them to produce similar proteins.\n\nWorked example\nAn mRNA reads AUG UUU GGC UAA. The ribosome starts at AUG, which codes for methionine. UUU codes for phenylalanine and GGC codes for glycine. UAA is a stop signal, so the chain ends. The protein is three amino acids long: methionine, phenylalanine and glycine.\n\nSummary\nTranscription copies a gene into mRNA. Translation reads mRNA codons to build a protein, starting at AUG and ending at a stop codon.",
+    "cards": [
+      {
+        "id": "designer-genes-u5-c1",
+        "front": "What is the job of mRNA?",
+        "back": "It carries a copy of the gene's message from the nucleus to the ribosome, where the protein is built.",
+        "problems": [
+          {
+            "id": "designer-genes-u5-c1-p1",
+            "prompt": "Where does transcription take place in a eukaryotic cell?",
+            "choices": [
+              "In the ribosome",
+              "In the nucleus",
+              "In the cell membrane",
+              "In the mitochondria only"
+            ],
+            "correctIndex": 1,
+            "explanation": "In eukaryotes, DNA stays in the nucleus, where it is transcribed into mRNA.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u5-c1-p2",
+            "prompt": "Which base appears in RNA but not in DNA?",
+            "choices": [
+              "Adenine",
+              "Uracil",
+              "Cytosine",
+              "Guanine"
+            ],
+            "correctIndex": 1,
+            "explanation": "RNA uses uracil (U) where DNA uses thymine (T).",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u5-c1-p3",
+            "prompt": "A DNA template strand reads TAC. What is the mRNA codon made from it?",
+            "choices": [
+              "TAC",
+              "AUG",
+              "UAC",
+              "ATG"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each template base pairs with an RNA base: T pairs with A, A pairs with U, and C pairs with G. TAC therefore gives AUG.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u5-c2",
+        "front": "What signals the start and end of a protein?",
+        "back": "AUG starts translation and codes for methionine. UAA, UAG and UGA are stop codons that end the chain.",
+        "problems": [
+          {
+            "id": "designer-genes-u5-c2-p1",
+            "prompt": "Which codon is the usual start signal for translation?",
+            "choices": [
+              "UAA",
+              "AUG",
+              "UGA",
+              "GGC"
+            ],
+            "correctIndex": 1,
+            "explanation": "AUG is the start codon, and it also codes for methionine.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u5-c2-p2",
+            "prompt": "A mRNA reads AUG UCA UAG. How many amino acids are made?",
+            "choices": [
+              "One",
+              "Two",
+              "Three",
+              "Zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "AUG codes for methionine and UCA codes for serine. UAG is a stop codon, so two amino acids are made.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u5-c2-p3",
+            "prompt": "Why can scientists move a gene from one species to another and still get a similar protein?",
+            "choices": [
+              "Every species uses a different code",
+              "The genetic code is nearly universal",
+              "Genes never change",
+              "Proteins are made outside the cell"
+            ],
+            "correctIndex": 1,
+            "explanation": "Almost all organisms use the same codon table, so the same sequence usually gives the same amino acids.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "designer-genes-u6",
+    "title": "Reading mutations and their effects",
+    "lesson": "A mutation can change what a gene does, but the effect depends on how the DNA is read. Because codons are read in groups of three, the position of a change matters. A change in the third base of a codon is often silent, because many amino acids are coded by more than one codon. A change in the first or second base is more likely to change the amino acid.\n\nInsertions and deletions are especially important. Adding or removing one or two bases shifts the reading frame, so every codon after the change is read differently. This is called a frameshift mutation. A frameshift can create a stop codon early, which ends the protein prematurely. If the change is three bases long, the frame stays the same, and only one or a few amino acids change.\n\nTo analyze a mutation, write the original sequence, compare it with the mutated sequence, and find the codon that changed. Then look up the amino acid for each codon and decide whether the change is silent, a missense change that swaps one amino acid, or a nonsense change that creates a stop.\n\nWorked example\nThe original codons read GAA AAG CGA. A mutation deletes the second A in GAA. The new sequence reads GAA AGC GA. The reading frame shifts, so AGC and the rest of the protein are read differently. Checking the new codons can reveal a stop signal, which would make the protein shorter.\n\nSummary\nMutations act through codons. Substitutions may change one amino acid or none, while frameshifts change every codon after the change.",
+    "cards": [
+      {
+        "id": "designer-genes-u6-c1",
+        "front": "What is a frameshift mutation?",
+        "back": "An insertion or deletion that is not a multiple of three bases. It changes how every codon after the mutation is read.",
+        "problems": [
+          {
+            "id": "designer-genes-u6-c1-p1",
+            "prompt": "A single base is deleted from the middle of a gene. What type of mutation is this?",
+            "choices": [
+              "A silent mutation",
+              "A frameshift mutation",
+              "A point mutation that changes nothing",
+              "A stop-codon mutation only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Deleting one base shifts the reading frame, which is a frameshift mutation.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u6-c1-p2",
+            "prompt": "Why is a three-base insertion often less severe than a one-base insertion?",
+            "choices": [
+              "It is always silent",
+              "The reading frame stays the same, so only a few amino acids change",
+              "It makes the gene longer and better",
+              "It cannot change the protein"
+            ],
+            "correctIndex": 1,
+            "explanation": "Adding three bases adds one codon, so the rest of the sequence stays in frame.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u6-c1-p3",
+            "prompt": "A mutation changes the third base of a codon and the amino acid stays the same. What is this called?",
+            "choices": [
+              "Frameshift",
+              "Silent mutation",
+              "Nonsense mutation",
+              "Deletion"
+            ],
+            "correctIndex": 1,
+            "explanation": "A silent mutation changes the DNA but not the amino acid, often because the genetic code has redundancy.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "designer-genes-u6-c2",
+        "front": "What is a nonsense mutation?",
+        "back": "A change that creates an early stop codon, which ends the protein sooner than normal.",
+        "problems": [
+          {
+            "id": "designer-genes-u6-c2-p1",
+            "prompt": "Which codon would cause a protein to stop early?",
+            "choices": [
+              "AUG",
+              "UUU",
+              "UAA",
+              "GGC"
+            ],
+            "correctIndex": 2,
+            "explanation": "UAA is a stop codon. Creating it early ends translation before the protein is complete.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u6-c2-p2",
+            "prompt": "A codon GAA changes to GAG. Both code for glutamate. Which type of mutation is this?",
+            "choices": [
+              "Nonsense",
+              "Frameshift",
+              "Silent",
+              "Insertion"
+            ],
+            "correctIndex": 2,
+            "explanation": "GAA and GAG both code for glutamate, so the amino acid does not change and the mutation is silent.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "designer-genes-u6-c2-p3",
+            "prompt": "A codon UGG (tryptophan) changes to UGA. What is the likely result?",
+            "choices": [
+              "No change",
+              "A different amino acid only",
+              "An early stop, making a shorter protein",
+              "Extra amino acids added"
+            ],
+            "correctIndex": 2,
+            "explanation": "UGA is a stop codon, so the change creates a nonsense mutation and shortens the protein.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

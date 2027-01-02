@@ -2,7 +2,7 @@
   {
     "id": "scrambler-u1",
     "title": "Inertia and motion",
-    "lesson": "Inertia is an object’s tendency to keep its motion. A moving passenger keeps moving when a cart stops suddenly, until a force such as a seat belt or a wall acts on them. Newton’s first law describes this: an object keeps its velocity unless a net force changes it.\n\nWorked example\nA cart stops while a loose foam block on it slides forward. The cart experiences a stopping force first. The block keeps moving until friction or another contact changes its velocity.\n\nSummary\nInertia keeps an object moving at constant velocity unless a net force acts on it.",
+    "lesson": "Inertia is the tendency of an object to keep doing what it is already doing. A resting object stays at rest, and a moving object keeps moving in a straight line at the same speed, unless a net force acts on it. Inertia depends on mass. A heavy object has more inertia than a light one, so it is harder to start, stop or turn.\n\nNewton's first law describes this idea. An object's motion changes only when an unbalanced force acts on it. On a smooth, level floor, a rolling cart keeps rolling after you stop pushing, because friction is small. On a rough floor, friction removes energy from the cart more quickly, so it stops sooner.\n\nPassengers in a moving vehicle also have inertia. When a car brakes suddenly, your body keeps moving forward until your seat belt or the seat pushes you to a stop. This is why seat belts are important.\n\nWorked example\nA 2 kg cart rolls at 3 m/s on a smooth track. No force acts on it, so it keeps moving at 3 m/s. If a 6 N friction force acts on the cart, it decelerates at 6 ÷ 2 = 3 m/s² and stops after 1 second. The cart's inertia is the same, but an unbalanced force changes its motion.\n\nSummary\nInertia keeps an object's motion constant unless a net force acts. More mass means more inertia, and friction is a force that changes motion.",
     "cards": [
       {
         "id": "scrambler-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "scrambler-u2",
     "title": "Momentum and impulse",
-    "lesson": "Momentum is mass times velocity. Impulse is the force times the time it acts, and it equals the change in momentum. When a cart stops over a longer time, the average force is smaller for the same change in momentum. This is why cushions and seat belts help.\n\nWorked example\nA cart has 2 kg·m/s of momentum before stopping. A 0.1 s stop needs an average force of 20 N. Stretch the stop to 0.4 s and the same momentum change needs only 5 N on average.\n\nSummary\nImpulse equals change in momentum. More stopping time lowers the average force for a given momentum change.",
+    "lesson": "Momentum is the product of mass and velocity, written p = mv. It is a vector, so direction matters. A heavy truck moving slowly can have the same momentum as a light car moving quickly, because momentum depends on both mass and speed.\n\nImpulse is the change in momentum caused by a force acting over time. Impulse equals force times time, and it also equals the change in momentum. A longer time for the same change in momentum means a smaller force. This is why airbags and crumple zones reduce injuries: they increase the time over which a passenger stops.\n\nIn a collision, momentum is conserved if no external force acts. The total momentum before the collision equals the total momentum after. This principle helps predict how objects will move after they hit each other.\n\nWorked example\nA 0.5 kg cart moving at 4 m/s hits a bumper and stops in 0.2 seconds. Its change in momentum is 0.5 × 4 = 2 kg·m/s. The average force is 2 ÷ 0.2 = 10 newtons. If the bumper stopped the cart over 0.4 seconds instead, the average force would be only 5 newtons.\n\nSummary\nMomentum equals mass times velocity. Impulse equals force times time and changes momentum, so extending the stopping time reduces the force.",
     "cards": [
       {
         "id": "scrambler-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "scrambler-u3",
     "title": "Acceleration and forces",
-    "lesson": "Newton’s second law says acceleration equals net force divided by mass. A larger net force makes a bigger acceleration, and a larger mass makes a smaller acceleration for the same force. Each cart on the track responds to the net forces acting on it.\n\nWorked example\nA 0.5 kg cart experiences a net forward force of 1 N. Divide force by mass to find an acceleration of 2 m/s². A 1 kg cart under the same net force gains speed half as quickly.\n\nSummary\nUse the sum of the forces in F = ma. For a fixed net force a larger mass gives less acceleration.",
+    "lesson": "Acceleration is the rate at which velocity changes. It is measured in meters per second squared. Newton's second law links force, mass and acceleration: F = ma. A larger force produces a larger acceleration, and a larger mass produces a smaller acceleration for the same force.\n\nNet force is the combined force after all forces are added. Two pushes of 5 N in the same direction give a net force of 10 N. Two pushes of 5 N in opposite directions give a net force of zero, so the object does not accelerate.\n\nFriction reduces acceleration. If a 2 kg cart is pushed with 10 N and friction resists with 4 N, the net force is 6 N. The acceleration is 6 ÷ 2 = 3 m/s². Reducing friction increases the acceleration for the same push.\n\nWorked example\nA toy car of mass 0.8 kg is pushed with a force of 2.4 N. Its acceleration is 2.4 ÷ 0.8 = 3 m/s². After 2 seconds, its speed is 3 × 2 = 6 m/s, assuming it started from rest and friction was negligible.\n\nSummary\nAcceleration equals net force divided by mass. Friction and other opposing forces reduce the net force, and the change in velocity over time gives acceleration.",
     "cards": [
       {
         "id": "scrambler-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "scrambler-u4",
     "title": "Safe and fair testing",
-    "lesson": "Testing a cart or ride model should be safe and fair. Keep the cart speed low, use protective equipment, and change only one variable at a time. Measure the stopping time and distance, repeat each trial, and record the results with units.\n\nWorked example\nA team tests two bumpers with the same cart. If the cart hits one bumper faster, the extra momentum can change the result. Measure speed just before contact and compare trials with matching speeds.\n\nSummary\nControl the approach speed and cart mass to compare stopping designs fairly.",
+    "lesson": "A fair test changes one variable at a time and keeps the rest the same. For a cart test, the variables include the push force, the mass of the cart, the surface and the starting point. If you change the cart and the surface together, you cannot tell which change caused the result.\n\nSafety matters when testing moving objects. Clear the test area, wear eye protection if parts might fly, and keep hands and feet away from moving wheels. Use a stop barrier or a soft mat to catch the cart, and release it slowly rather than throwing it.\n\nRepeat each trial to check consistency. Record the distance, time or speed for each run, and calculate the average and range. A design with a consistent result is more reliable than one with a single high reading.\n\nWorked example\nA student tests the stopping distance of a cart on two surfaces. Each surface is tested five times from the same release point. The carpet results average 0.8 m with a range of 0.1 m, and the tile results average 2.4 m with a range of 0.2 m. The student concludes that the tile surface allows the cart to travel farther because it has less friction.\n\nSummary\nChange one variable at a time, keep the test area safe and repeat each trial. Report averages and ranges so results can be compared fairly.",
     "cards": [
       {
         "id": "scrambler-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "Uncertainty shows how much the measured times can vary.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrambler-u5",
+    "title": "Friction and stopping distance",
+    "lesson": "Friction is the force that resists sliding between two surfaces. It acts opposite to the direction of motion, so it slows a moving object. The size of friction depends on the surfaces and on how hard they press together. Rough surfaces create more friction than smooth ones, and a heavier object pressed onto a surface has more friction than a lighter one.\n\nStopping distance depends on the speed and the braking force. A cart that rolls with high speed needs a longer distance to stop if the friction is the same. Kinetic energy is ½mv², so doubling the speed increases the energy by four times. The friction must do four times as much work to stop the cart, which usually means a longer stopping distance.\n\nWork is force times distance. If friction is the force that stops the cart, the work done by friction equals the cart's kinetic energy. For a cart with friction force f, stopping distance d satisfies f × d = ½mv².\n\nWorked example\nA 2 kg cart moves at 3 m/s and friction is 6 N. The kinetic energy is ½ × 2 × 9 = 9 J. The stopping distance is found from 6 × d = 9, so d = 1.5 m. If the speed doubles to 6 m/s, the kinetic energy becomes 36 J, and the stopping distance becomes 6 m.\n\nSummary\nFriction slows objects, and its size depends on the surfaces and the load. Stopping distance grows with the square of speed because kinetic energy grows with speed squared.",
+    "cards": [
+      {
+        "id": "scrambler-u5-c1",
+        "front": "What direction does friction act on a moving object?",
+        "back": "Opposite to the direction of motion, which slows the object.",
+        "problems": [
+          {
+            "id": "scrambler-u5-c1-p1",
+            "prompt": "A cart moves to the right across a table. Which way does friction act on it?",
+            "choices": [
+              "To the right",
+              "To the left",
+              "Up",
+              "Down only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Friction always opposes the motion, so it points to the left and slows the cart.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u5-c1-p2",
+            "prompt": "Which surface gives more friction for the same cart?",
+            "choices": [
+              "A smooth glass table",
+              "A rough carpet",
+              "An icy pond",
+              "A polished floor"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rough surfaces create more friction because their bumps catch and resist motion.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u5-c1-p3",
+            "prompt": "Two carts of the same shape sit on the same surface. One is heavier. Which has more friction?",
+            "choices": [
+              "The lighter cart",
+              "The heavier cart",
+              "They have equal friction",
+              "Neither has friction"
+            ],
+            "correctIndex": 1,
+            "explanation": "A heavier cart presses harder on the surface, which increases the friction force.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u5-c2",
+        "front": "Why does doubling speed more than double the stopping distance?",
+        "back": "Kinetic energy depends on the square of speed, so doubling speed makes the energy four times larger for the same braking force.",
+        "problems": [
+          {
+            "id": "scrambler-u5-c2-p1",
+            "prompt": "A cart at 2 m/s has kinetic energy 4 J. What is its kinetic energy at 4 m/s, with the same mass?",
+            "choices": [
+              "8 J",
+              "12 J",
+              "16 J",
+              "32 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Kinetic energy is proportional to speed squared, so doubling speed makes it four times larger: 4 × 4 = 16 J.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u5-c2-p2",
+            "prompt": "If friction is constant, a cart that carries four times the kinetic energy will stop in what relation to the original distance?",
+            "choices": [
+              "One-quarter the distance",
+              "The same distance",
+              "Four times the distance",
+              "Twice the distance"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stopping distance is energy divided by friction force, so four times the energy means four times the distance.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u5-c2-p3",
+            "prompt": "A cart moving at 3 m/s stops in 1.5 m. What stopping distance would you expect at 6 m/s with the same friction?",
+            "choices": [
+              "3 m",
+              "6 m",
+              "9 m",
+              "12 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Doubling speed gives four times the energy, so the stopping distance is 4 × 1.5 = 6 m.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrambler-u6",
+    "title": "Net force and changes in motion",
+    "lesson": "A net force is the total of all forces acting on an object, taking direction into account. Forces in the same direction add together, and forces in opposite directions subtract. If the net force is zero, the object's velocity does not change. If the net force is not zero, the object accelerates in the direction of the net force.\n\nNewton's second law connects net force with acceleration: F_net = ma. To find the acceleration of a cart, add all the forces, then divide by mass. A pushing force of 12 N and a friction force of 4 N acting opposite give a net force of 8 N. For a 4 kg cart, the acceleration is 2 m/s².\n\nDirection can be assigned with positive and negative signs. Take rightward as positive and leftward as negative. A push of +9 N and friction of −3 N gives a net force of +6 N, so the cart speeds up to the right.\n\nWorked example\nA cart has a mass of 3 kg. It is pushed to the right with 15 N, and friction pushes to the left with 6 N. The net force is 15 − 6 = 9 N to the right. The acceleration is 9 ÷ 3 = 3 m/s² to the right. If the push stops, friction alone gives a negative net force, and the cart slows down.\n\nSummary\nFind the net force by adding forces with their directions. Acceleration equals net force divided by mass, and zero net force means no change in velocity.",
+    "cards": [
+      {
+        "id": "scrambler-u6-c1",
+        "front": "What is a net force?",
+        "back": "The combined effect of all forces on an object, taking direction into account.",
+        "problems": [
+          {
+            "id": "scrambler-u6-c1-p1",
+            "prompt": "Two forces of 5 N act on a cart in opposite directions. What is the net force?",
+            "choices": [
+              "0 N",
+              "5 N",
+              "10 N",
+              "25 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "Equal forces in opposite directions cancel, so the net force is zero.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u6-c1-p2",
+            "prompt": "A push of 8 N to the right and friction of 3 N to the left act on a cart. What is the net force?",
+            "choices": [
+              "5 N right",
+              "11 N right",
+              "5 N left",
+              "11 N left"
+            ],
+            "correctIndex": 0,
+            "explanation": "Subtract the opposing force: 8 − 3 = 5 N to the right.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u6-c1-p3",
+            "prompt": "An object moves at constant velocity. What can be said about the net force?",
+            "choices": [
+              "It is large",
+              "It is zero",
+              "It is increasing",
+              "It is negative only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Constant velocity means no acceleration, so the net force must be zero.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "scrambler-u6-c2",
+        "front": "How do you find acceleration from net force?",
+        "back": "Divide the net force by mass: a = F_net ÷ m.",
+        "problems": [
+          {
+            "id": "scrambler-u6-c2-p1",
+            "prompt": "A net force of 12 N acts on a 4 kg cart. What is the acceleration?",
+            "choices": [
+              "3 m/s²",
+              "8 m/s²",
+              "48 m/s²",
+              "0.33 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "Acceleration equals 12 ÷ 4 = 3 m/s².",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u6-c2-p2",
+            "prompt": "The net force doubles while the mass stays the same. What happens to the acceleration?",
+            "choices": [
+              "It halves",
+              "It stays the same",
+              "It doubles",
+              "It becomes zero"
+            ],
+            "correctIndex": 2,
+            "explanation": "Acceleration is directly proportional to net force for a fixed mass.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "scrambler-u6-c2-p3",
+            "prompt": "A 3 kg cart is pushed right with 15 N and friction is 6 N left. After the push stops, friction alone acts. Which statement is correct?",
+            "choices": [
+              "The cart speeds up to the right",
+              "The cart slows down",
+              "The cart keeps its speed",
+              "The cart moves left at constant speed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without the push, friction is the only force. It acts opposite the motion, so the cart slows down.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

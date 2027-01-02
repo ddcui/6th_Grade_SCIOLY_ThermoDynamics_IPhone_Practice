@@ -2,7 +2,7 @@
   {
     "id": "botany-u1",
     "title": "Photosynthesis",
-    "lesson": "Plants make their own food. Leaves capture light energy with chlorophyll, and chloroplasts use that energy to combine carbon dioxide and water into glucose, a sugar. Oxygen is released as a byproduct. Glucose gives the plant energy and building material for growth.\n\nWorked example\nCover part of a green leaf with an opaque strip while the rest receives light. After earlier starch reserves are used up, the lit area can build more starch. The two areas share a water supply, making light the main difference.\n\nSummary\nPhotosynthesis uses light energy to make sugars from water and carbon dioxide. Plants can store some of that sugar as starch.",
+    "lesson": "Plants are producers. They make their own food from light, water and carbon dioxide. Their leaves contain chlorophyll, a green pigment inside tiny structures called chloroplasts. Chlorophyll absorbs mostly red and blue light and reflects green light, which is why leaves look green.\n\nDuring photosynthesis, the plant uses light energy to join carbon dioxide and water into glucose, a sugar. The overall reaction is 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Oxygen is released as a byproduct. The glucose is used right away for energy, turned into starch for storage, or combined into cellulose to build cell walls.\n\nPlants need all three inputs. Without light, photosynthesis stops, even when water and carbon dioxide are present. Without water, the plant cannot make sugar and will wilt.\n\nWorked example\nCover part of a green leaf with black paper for several days, then test the leaf for starch with iodine. The uncovered part turns blue-black, because it made starch from light-driven photosynthesis. The covered part stays yellow-brown, which shows that light was needed.\n\nSummary\nPhotosynthesis uses light energy to make glucose from carbon dioxide and water, releasing oxygen. Chlorophyll absorbs the light that drives it.",
     "cards": [
       {
         "id": "botany-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "botany-u2",
     "title": "Leaves and gas exchange",
-    "lesson": "Stomata are tiny pores, mostly on the underside of leaves. Two guard cells open and close each pore. Open stomata let in carbon dioxide for photosynthesis, but water vapor also escapes. This water loss, called transpiration, helps pull water up from the roots.\n\nWorked example\nOn a dry afternoon a plant closes many tiny pores called stomata. Less water vapor escapes, but less carbon dioxide enters too. Even in bright sunlight the plant may make sugar more slowly.\n\nSummary\nStomata control a tradeoff between saving water and taking in carbon dioxide.",
+    "lesson": "Leaves are built for gas exchange. Most leaves have tiny pores called stomata, usually on the underside. Each stoma is surrounded by two guard cells that open and close it. When the stoma is open, carbon dioxide enters the leaf for photosynthesis, and oxygen and water vapor leave.\n\nGases move by diffusion, from high concentration to low concentration. During the day, carbon dioxide inside the leaf is used up quickly, so its concentration is lower inside than outside, and carbon dioxide flows in. Oxygen made by photosynthesis builds up inside and diffuses out.\n\nOpening the stomata also lets water escape. This loss of water vapor is called transpiration. Plants must balance the need for carbon dioxide against the risk of drying out. On hot, dry days, many plants partly close their stomata to save water.\n\nWorked example\nA desert plant keeps its stomata closed during the hottest part of the day. It may lose very little water, but it also takes in less carbon dioxide. Many desert plants open their stomata at night, when water loss is lower, and store the carbon dioxide for photosynthesis the next day.\n\nSummary\nStomata let carbon dioxide in and oxygen out. Opening them also lets water vapor escape, so plants balance gas exchange against water loss.",
     "cards": [
       {
         "id": "botany-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "botany-u3",
     "title": "Roots, water and nutrients",
-    "lesson": "Roots anchor a plant and absorb water and minerals from the soil. Root hairs give roots a large surface area. Xylem tubes carry water and minerals upward from roots to leaves. Phloem tubes carry sugar made in the leaves to the rest of the plant.\n\nWorked example\nPicture a glass of water with a celery stalk in it. As water evaporates from leaves, it draws a connected column of water up narrow xylem tubes. A dye dissolved in the water traces that route along the stalk.\n\nSummary\nRoots absorb water and minerals. Water moving up the xylem replaces water lost from leaves.",
+    "lesson": "Roots anchor a plant and absorb water and minerals from the soil. Most water enters through root hairs, which are tiny extensions of root cells. Root hairs greatly increase the surface area in contact with soil water, so more water can enter quickly.\n\nWater moves through the plant in xylem, a set of tubes that carries water and dissolved minerals upward from the roots to the leaves. Water is pulled upward by transpiration at the leaves and by cohesion, the attraction between water molecules, which keeps the column together. Sugar made in the leaves travels through phloem, a different tissue that moves food to growing parts and roots.\n\nPlants need minerals for growth. Nitrogen is part of proteins and chlorophyll. Phosphorus helps make DNA and energy molecules. Potassium helps regulate the opening of stomata. Minerals are usually absorbed as dissolved ions, so a plant in very dry soil may struggle even if minerals are present.\n\nWorked example\nA plant is placed in soil with enough minerals but little water. Its leaves turn yellow and its growth slows. Water is the limiting factor, because without it the roots cannot carry minerals upward. Adding water alone can restore growth.\n\nSummary\nRoots absorb water and minerals through root hairs. Xylem carries water up, and phloem carries sugar to the growing parts.",
     "cards": [
       {
         "id": "botany-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "botany-u4",
     "title": "Flowers, seeds and germination",
-    "lesson": "Flowering plants make seeds. In pollination, pollen moves from an anther to a stigma, often carried by insects or wind. After fertilization, the ovule becomes a seed and the ovary grows into a fruit. A seed germinates when it has water, a suitable temperature and oxygen.\n\nWorked example\nTwo batches of the same seeds have warmth and moisture. One sits under deep water and sprouts poorly. Water fills spaces that would usually hold air, so the seeds may lack oxygen to release energy from stored food.\n\nSummary\nPollination can lead to fertilization and seed formation. Germinating seeds need suitable conditions to use their reserves.",
+    "lesson": "Seeds contain an embryo and a food supply. Germination begins when a seed takes in water, which activates enzymes that break down stored starch into sugar. The embryo uses that sugar for energy. The first root, called the radicle, usually emerges before the shoot.\n\nMost seeds need three conditions to germinate: water, oxygen and a suitable temperature. Some also need light or a period of cold. Without water, the embryo stays dormant. Without oxygen, the embryo cannot release enough energy through respiration.\n\nOnce the seedling has green leaves, it makes its own sugar through photosynthesis. Before that point, it relies on the food stored inside the seed. Scientists measure germination as the percent of seeds that sprout within a set time.\n\nWorked example\nTen bean seeds are placed on damp paper towels in a warm, dark place, and ten more are placed on dry paper towels. After four days, most of the damp seeds have sprouted, but none of the dry seeds have. Water is necessary for germination in this experiment.\n\nSummary\nGermination starts when a seed takes in water and activates enzymes that release stored food. Seeds also need oxygen and a suitable temperature.",
     "cards": [
       {
         "id": "botany-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "120 ÷ 40 = 3 new plants.",
             "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "botany-u5",
+    "title": "Transport inside plants",
+    "lesson": "Plants move water, minerals and sugar over long distances, sometimes many meters from roots to leaves. They do this with two transport tissues. Xylem carries water and minerals upward. Phloem carries sugars and other food in both directions, from the leaves where they are made to the roots, stems and fruit where they are used or stored.\n\nWater rises in xylem for several reasons. Transpiration at the leaves pulls water upward like a straw. Cohesion keeps water molecules together in a continuous column, and adhesion helps them stick to the walls of the tubes. Together these forces can lift water more than 100 meters in tall trees.\n\nPhloem moves sugar by pressure. Sugar is loaded into phloem tubes at a source, such as a leaf. Water then enters the phloem by osmosis, raising the pressure. The sugar moves toward a sink, such as a root or a growing fruit, where it is unloaded and water leaves.\n\nWorked example\nA leaf on a sunny day loses water through its stomata, and the xylem supplies more water from the stem. In the phloem, sugar made in the leaf moves down to the roots, which store it as starch. In winter, the same sugar may move the other way to support new buds.\n\nSummary\nXylem moves water up by transpiration and cohesion. Phloem moves sugars from sources to sinks using pressure.",
+    "cards": [
+      {
+        "id": "botany-u5-c1",
+        "front": "What is the difference between xylem and phloem?",
+        "back": "Xylem carries water and minerals upward from the roots. Phloem carries sugars and food to other parts of the plant.",
+        "problems": [
+          {
+            "id": "botany-u5-c1-p1",
+            "prompt": "Which tissue carries water and minerals from the roots to the leaves?",
+            "choices": [
+              "Phloem",
+              "Xylem",
+              "Cortex",
+              "Epidermis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Xylem is the tissue that carries water and dissolved minerals upward.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u5-c1-p2",
+            "prompt": "Which tissue moves sugar from a leaf down to the roots?",
+            "choices": [
+              "Xylem",
+              "Phloem",
+              "Root hairs",
+              "Stomata"
+            ],
+            "correctIndex": 1,
+            "explanation": "Phloem moves sugars and other food made in leaves to the rest of the plant.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u5-c1-p3",
+            "prompt": "Why can sugar move in phloem in either direction?",
+            "choices": [
+              "Phloem is always empty",
+              "Sugar moves from sources to sinks, which can be above or below the leaves",
+              "Sugar floats",
+              "Phloem has no walls"
+            ],
+            "correctIndex": 1,
+            "explanation": "A source is where sugar is made or stored, and a sink is where it is used or stored. The direction depends on which part needs it.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u5-c2",
+        "front": "How does transpiration help lift water in xylem?",
+        "back": "Water evaporates from the leaves, which pulls a continuous column of water upward through the xylem by cohesion.",
+        "problems": [
+          {
+            "id": "botany-u5-c2-p1",
+            "prompt": "What pulls water up through a tall tree?",
+            "choices": [
+              "The roots pushing alone",
+              "Transpiration at the leaves pulling the water column",
+              "Sunlight heating the trunk",
+              "Phloem pumping water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water evaporating from leaves creates tension that pulls water upward from the roots.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u5-c2-p2",
+            "prompt": "What property keeps water molecules together as a column in xylem?",
+            "choices": [
+              "Cohesion",
+              "Radiation",
+              "Fermentation",
+              "Digestion"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cohesion is the attraction between water molecules, which keeps the column from breaking apart.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u5-c2-p3",
+            "prompt": "On a very humid day, transpiration slows. What is the likely effect on water movement in xylem?",
+            "choices": [
+              "It speeds up",
+              "It slows down",
+              "It reverses into phloem",
+              "It stops completely in every plant"
+            ],
+            "correctIndex": 1,
+            "explanation": "Less evaporation from leaves means less pull on the water column, so water moves upward more slowly.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "botany-u6",
+    "title": "Plant responses to light and gravity",
+    "lesson": "Plants cannot run from danger, so they respond to their surroundings by growing in particular directions. A growth response that bends a plant toward or away from a stimulus is called a tropism. Two common tropisms are phototropism, which responds to light, and gravitropism, which responds to gravity.\n\nPlant hormones called auxins control these responses. When light hits one side of a stem, auxin moves toward the shaded side. The shaded cells grow longer, so the stem bends toward the light. Roots respond in the opposite way. Auxin collects on the lower side of a sideways root, which slows growth there, so the root bends downward.\n\nThese responses help plants survive. Stems grow toward light so that leaves receive more sunlight for photosynthesis. Roots grow down so that they can anchor the plant and reach water.\n\nWorked example\nA seedling on a windowsill bends toward the window. Auxin builds up on the shaded side of the stem, and those cells elongate faster. If the pot is turned, the seedling bends again until it points toward the light. If a plant lies on its side, its roots turn down and its stems turn up, even in the dark.\n\nSummary\nTropisms are growth responses to stimuli. Auxin controls stems bending toward light, and roots bending toward gravity.",
+    "cards": [
+      {
+        "id": "botany-u6-c1",
+        "front": "What is a tropism?",
+        "back": "A growth response that bends a plant toward or away from a stimulus such as light or gravity.",
+        "problems": [
+          {
+            "id": "botany-u6-c1-p1",
+            "prompt": "What is a tropism?",
+            "choices": [
+              "A plant's food",
+              "A growth response that bends a plant toward or away from a stimulus",
+              "A type of seed",
+              "A measure of water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tropisms are directional growth responses, so the plant grows toward or away from the stimulus.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u6-c1-p2",
+            "prompt": "A stem grows toward a window. Which tropism is this?",
+            "choices": [
+              "Gravitropism",
+              "Phototropism",
+              "Hydrotropism",
+              "Thermotropism"
+            ],
+            "correctIndex": 1,
+            "explanation": "Phototropism is growth toward light, and the window is the light source.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u6-c1-p3",
+            "prompt": "Why does a stem bend toward light?",
+            "choices": [
+              "Auxin builds up on the lit side and slows growth there",
+              "Auxin builds up on the shaded side and makes those cells grow longer",
+              "Light makes cells shrink",
+              "Water pulls the stem"
+            ],
+            "correctIndex": 1,
+            "explanation": "Auxin moves to the shaded side, where cells elongate more, so the stem bends toward the light.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "botany-u6-c2",
+        "front": "Why do roots grow downward?",
+        "back": "Gravitropism. Auxin collects on the lower side of a root, slowing growth there, so the root bends down toward the pull of gravity.",
+        "problems": [
+          {
+            "id": "botany-u6-c2-p1",
+            "prompt": "Which response lets roots reach downward into soil?",
+            "choices": [
+              "Phototropism",
+              "Gravitropism",
+              "Transpiration",
+              "Germination"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gravitropism is the response to gravity, which guides roots downward.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u6-c2-p2",
+            "prompt": "A plant is laid on its side in the dark. What happens to its stem?",
+            "choices": [
+              "It bends toward the ground",
+              "It bends upward against gravity",
+              "It stops growing",
+              "It grows sideways forever"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stems are negatively gravitropic, so they grow upward even without light.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "botany-u6-c2-p3",
+            "prompt": "Which statement best explains why roots and stems respond differently?",
+            "choices": [
+              "Roots have no cells",
+              "Auxin has opposite effects in roots and stems, so each part bends in the useful direction",
+              "Stems have no auxin",
+              "Roots only respond to light"
+            ],
+            "correctIndex": 1,
+            "explanation": "Auxin slows root growth on its high side and speeds stem growth there, which sends roots down and stems up.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

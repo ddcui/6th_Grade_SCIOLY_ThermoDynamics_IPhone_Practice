@@ -2,7 +2,7 @@
   {
     "id": "crime-busters-u1",
     "title": "Evidence and observation",
-    "lesson": "Crime scene investigators collect evidence carefully and record what they observe. Physical evidence can include fibers, fingerprints and paint chips. Careful records, photographs and sketches keep the evidence reliable. Samples must be handled without contamination so that results can be trusted.\n\nWorked example\nA white powder forms bubbles when mixed with a test liquid. Write down the bubbles first. A gas-producing reaction is one possible explanation, but trapped air could also escape. Compare with a control before choosing an explanation.\n\nSummary\nAn observation describes what you detect. An inference explains it and needs evidence.",
+    "lesson": "Forensic scientists begin every case by looking carefully. Evidence is anything found at a scene that may help answer questions about what happened. Examples include a footprint, a broken window, a cup, a hair or a drop of liquid. Good investigators observe before they touch. They take notes, make sketches and photograph the scene from several angles before anything is moved.\n\nObservations should be described in objective language. Instead of writing \"a big red stain,\" an investigator records \"a red stain about 10 centimeters across, on the carpet, 40 centimeters from the door.\" Precise descriptions allow other people to understand the scene without visiting it.\n\nEvidence must be protected from contamination. Investigators wear gloves and avoid breathing on or near items. Each piece of evidence is placed in a clean container and labeled with the time, place and collector's name.\n\nWorked example\nA detective finds a muddy shoe print near a back door. The report says \"partial shoe print, 26 cm long, tread with a zigzag pattern, found 1 m from the door at 9:15 p.m.\" This description is specific and measurable, so another investigator can compare it with a suspect's shoe later without being confused by the detective's impressions.\n\nSummary\nObserve the scene carefully and record objective, measurable details. Protect evidence from contamination and label it completely.",
     "cards": [
       {
         "id": "crime-busters-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "crime-busters-u2",
     "title": "Chromatography",
-    "lesson": "Chromatography separates a mixture. In paper chromatography, a liquid carries the mixture’s parts up a strip of paper. Parts that stick less to the paper travel farther. A pattern of colored bands forms, and the pattern can be compared with known samples.\n\nWorked example\nA solvent moves 8 cm up paper while a spot moves 6 cm from the same starting line. Its travel ratio is 6 ÷ 8 = 0.75. Compare that ratio with reference spots run on the same paper in the same solvent.\n\nSummary\nA mixture can separate into spots as its ingredients travel at different rates. Measure each distance from the starting line.",
+    "lesson": "Chromatography separates the parts of a mixture so they can be identified. In paper chromatography, a small dot of ink is placed near the bottom of a strip of paper. The bottom edge is placed in a solvent, such as water, which climbs up the paper by capillary action. As it moves, it carries the dyes with it. Each dye moves at a different speed, so the colors separate into bands.\n\nThe pattern of bands is a fingerprint of the mixture. Two inks that produce the same bands at the same distances are likely the same ink. Investigators compare an unknown sample with a known sample run side by side on the same paper.\n\nDistance is measured from the starting line. The retention factor, or Rf, equals the distance a spot travels divided by the distance the solvent travels. Rf values are useful because they stay the same under the same conditions.\n\nWorked example\nA black ink sample and a suspect's pen are both spotted on the same strip. The solvent front travels 8.0 cm. The black ink splits into a blue band at 5.6 cm and a red band at 3.2 cm. The suspect's pen makes the same two bands at the same distances. Their Rf values are 0.70 and 0.40, which suggests the inks match.\n\nSummary\nChromatography separates a mixture by how far each part travels with a solvent. Matching band patterns and Rf values link unknown and known samples.",
     "cards": [
       {
         "id": "crime-busters-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "crime-busters-u3",
     "title": "Fingerprints and fibers",
-    "lesson": "Fingerprints form from ridges on the skin, and their patterns are different for each person. Fibers from clothing and fabric can be compared under a microscope. Investigators examine pattern, color and structure, and they remember that a match is a strong clue, not proof on its own.\n\nWorked example\nTwo blue threads look alike from across a room. Under magnification one has smooth strands and the other has twisted, uneven strands. The extra detail helps distinguish samples that color alone grouped together.\n\nSummary\nCompare several visible features. A shared feature can narrow the possible sources while leaving several candidates.",
+    "lesson": "Fingerprints are one of the most useful kinds of evidence because no two people have identical ridge patterns on their fingertips, even identical twins. Ridges form loops, whorls and arches. Investigators look for minutiae, which are points where ridges end or split. A match is based on the pattern and the position of these details.\n\nFingerprints are often invisible. Latent prints are left by oils and sweat, and they are developed with powders that stick to the oily residue. Fine powders are brushed gently, and the print is photographed and lifted with clear tape.\n\nFibers also connect people and places. A fiber from a sweater may stick to a car seat, or a fiber from a car seat may stick to a sweater. Investigators compare color, thickness, shape and fiber type under a microscope. A match supports a link between two places, but it is weaker evidence than a fingerprint because many people wear similar clothes.\n\nWorked example\nA latent print is found on a window frame. Investigators find 12 matching minutiae points with a suspect's fingerprint, all in the same arrangement. Twelve matching points in the same arrangement strongly support a common source, but the report should state the exact count and the method used rather than just saying \"it matches.\"\n\nSummary\nFingerprint ridge patterns are unique, and latent prints can be developed with powder. Fibers can link people or places, but their matches are weaker than fingerprints.",
     "cards": [
       {
         "id": "crime-busters-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "crime-busters-u4",
     "title": "Making fair comparisons",
-    "lesson": "Forensic science depends on fair comparisons. Investigators test known and unknown samples under the same conditions, record every step, and check their results. A fair test changes only what is being compared, so that any difference can be explained.\n\nWorked example\nTwo inks spread by different amounts, but one drop was twice as large. Retest equal drops on the same paper for equal times. If the difference persists, drop size is a less likely explanation.\n\nSummary\nMatch the test conditions and change only the sample. Repeat the comparison to check consistency.",
+    "lesson": "Good investigations depend on fair comparisons. A control is a sample or test that is handled in the same way as the evidence but is known to be clean or to give a known result. Controls tell the investigator whether a test is working and whether contamination has occurred.\n\nA fair comparison also changes one thing at a time. If two samples are tested with two different solvents, a difference in their bands may come from the solvent instead of the ink. Keep the solvent, the paper, the time and the temperature the same, and compare only the samples.\n\nSample size matters too. One small test can be misleading. Repeating a test several times and comparing the average results makes a conclusion more reliable. Investigators also record any differences they notice, because unexpected results can reveal contamination or a mistake.\n\nWorked example\nA suspect's pen is tested against an unknown ink. Along with the two samples, the investigator runs a blank strip that has only solvent, and a known control ink. The control shows the expected bands, so the test is working. The blank shows no spots, so the solvent is clean. Only then is the unknown ink compared with the suspect's pen.\n\nSummary\nUse controls, change one variable at a time, and repeat tests. A fair comparison makes the result trustworthy.",
     "cards": [
       {
         "id": "crime-busters-u4-c1",
@@ -608,6 +608,216 @@
             ],
             "correctIndex": 3,
             "explanation": "Matching patterns suggest shared dyes, but do not prove the same source.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crime-busters-u5",
+    "title": "Impressions and tire tracks",
+    "lesson": "Impressions are marks left when one object presses into another. Shoe prints in dust, tire tracks in mud and tool marks on a door frame are all impressions. They are valuable because they can show the size, shape and wear of an object, and sometimes its exact pattern. Investigators look for impressions in soft soil, snow, sand and dust on smooth surfaces.\n\nPhotographing an impression correctly is essential. Place a ruler beside the mark so the size is known, and keep the camera directly above it to avoid distortion. Take a second photo at an angle with side lighting, which makes faint details stand out as shadows. Always photograph before casting or lifting the impression.\n\nA cast preserves a three-dimensional impression. Investigators pour a material such as dental stone into the mark and let it harden. The cast is removed and labeled, then compared with known shoes or tires. Comparing a cast with a suspect's shoe means looking at the pattern, the wear and any nicks or cuts on the sole.\n\nWorked example\nA tire track in mud is 22 cm wide and shows a zigzag tread with a missing block near the edge. An investigator photographs it with a ruler and then pours a cast. Later, a suspect's vehicle is found with a tire of the same width and the same tread with the same missing block. These matching details make the comparison stronger than the pattern alone.\n\nSummary\nPhotograph impressions with a scale and lighting, then cast them if needed. Compare size, tread pattern and individual wear or damage.",
+    "cards": [
+      {
+        "id": "crime-busters-u5-c1",
+        "front": "Why is a ruler placed beside an impression?",
+        "back": "It shows the true size of the mark, so investigators can compare it with shoes or tires later.",
+        "problems": [
+          {
+            "id": "crime-busters-u5-c1-p1",
+            "prompt": "What is the main purpose of a scale such as a ruler in an impression photo?",
+            "choices": [
+              "To make the photo look professional",
+              "To show the true size of the mark",
+              "To block light",
+              "To hide the evidence"
+            ],
+            "correctIndex": 1,
+            "explanation": "A scale in the photo lets investigators measure the impression and compare it with real objects.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u5-c1-p2",
+            "prompt": "Why is side lighting useful when photographing a shoe print in dust?",
+            "choices": [
+              "It makes the print bigger",
+              "Shadows make faint details easier to see",
+              "It removes the need for a scale",
+              "It changes the print's shape"
+            ],
+            "correctIndex": 1,
+            "explanation": "Light at an angle creates shadows inside the impression, which reveals texture and pattern.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u5-c1-p3",
+            "prompt": "A photo is taken at a slant instead of directly above the mark. Why might this be a problem?",
+            "choices": [
+              "The photo will be in color",
+              "Distortion can change the apparent size and shape",
+              "The mark disappears",
+              "The scale becomes invisible"
+            ],
+            "correctIndex": 1,
+            "explanation": "Angled photos distort dimensions, which can lead to a wrong size comparison.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u5-c2",
+        "front": "What is a cast of an impression?",
+        "back": "A three-dimensional copy made by pouring a hardening material into the mark, preserving its shape for comparison.",
+        "problems": [
+          {
+            "id": "crime-busters-u5-c2-p1",
+            "prompt": "Why is an impression photographed before it is cast?",
+            "choices": [
+              "Casting makes the evidence disappear",
+              "The photo records the original mark before the casting process",
+              "Photos cannot show shoes",
+              "Casts cannot be labeled"
+            ],
+            "correctIndex": 1,
+            "explanation": "Photos record the original state of the impression, which is important if the cast is damaged or questioned.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u5-c2-p2",
+            "prompt": "When comparing a cast with a shoe, which details are most useful?",
+            "choices": [
+              "The color of the shoe laces",
+              "The tread pattern and any cuts or wear marks",
+              "The shoe's brand name only",
+              "The shoe's smell"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tread pattern and individual wear marks are repeatable details that can link a shoe to a print.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u5-c2-p3",
+            "prompt": "Two tire tracks have the same width and tread pattern. Which additional detail would make the match stronger?",
+            "choices": [
+              "The same car color",
+              "The same missing block or damage in the same location",
+              "The same weather",
+              "The same driver's name"
+            ],
+            "correctIndex": 1,
+            "explanation": "Individual damage or wear in the same position is much harder to repeat by chance than a shared tread design.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crime-busters-u6",
+    "title": "Documenting and preserving a scene",
+    "lesson": "A crime scene must be documented before anything is moved. Documentation means recording what is present and where it is. Investigators make a written log, a sketch and a set of photos. The sketch shows the room's size and the positions of objects using measurements from two fixed points, such as two walls. This method lets anyone find an item later at the same place.\n\nChain of custody is a written record of who handled each item, when and why. Every transfer of evidence is logged with a signature. If the chain is broken, a court may question whether the item is the same one that was collected. Evidence bags and boxes are sealed, labeled and stored in a secure location.\n\nPreservation means keeping evidence from changing. Wet items may need to dry in a safe place away from heat. Biological items are refrigerated or frozen. Each type of evidence needs its own container, so that one item does not contaminate another.\n\nWorked example\nA knife is found on a kitchen floor. The investigator photographs it, measures its distance from two walls, draws it on the sketch, and then places it in a paper bag. Paper is used instead of plastic, because plastic traps moisture. The bag is sealed, labeled with the time and location, and signed when it moves from the scene to the lab.\n\nSummary\nDocument the scene with notes, sketches and photos before moving anything. Keep a chain of custody and preserve each item in the right container.",
+    "cards": [
+      {
+        "id": "crime-busters-u6-c1",
+        "front": "What is a chain of custody?",
+        "back": "A written record of who handled a piece of evidence, when, and why, from collection to court.",
+        "problems": [
+          {
+            "id": "crime-busters-u6-c1-p1",
+            "prompt": "What does chain of custody record?",
+            "choices": [
+              "The color of the evidence",
+              "Each person who handled the evidence, with dates and reasons",
+              "Only the final test result",
+              "The weather at the scene"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chain of custody tracks every transfer so the evidence can be shown to be unchanged.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u6-c1-p2",
+            "prompt": "Why does a break in the chain of custody matter?",
+            "choices": [
+              "It makes evidence heavier",
+              "A court may doubt that the evidence is the same item collected",
+              "It speeds up testing",
+              "It removes fingerprints"
+            ],
+            "correctIndex": 1,
+            "explanation": "If the record has gaps, the evidence may be questioned because no one can prove it was not changed or mixed up.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u6-c1-p3",
+            "prompt": "Which step would best keep a chain of custody intact when evidence moves to a lab?",
+            "choices": [
+              "Moving it without a record",
+              "Sealing it, labeling it and signing each transfer",
+              "Opening the bag to check",
+              "Leaving it on the scene"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sealing, labeling and signing each transfer keeps the record complete and shows the evidence has not been altered.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "crime-busters-u6-c2",
+        "front": "Why use paper bags for wet evidence?",
+        "back": "Plastic traps moisture, which can spoil or change the evidence. Paper lets it dry and breathe.",
+        "problems": [
+          {
+            "id": "crime-busters-u6-c2-p1",
+            "prompt": "What is the main problem with sealing wet evidence in plastic?",
+            "choices": [
+              "Plastic is too heavy",
+              "Trapped moisture can damage or change the evidence",
+              "Plastic makes it invisible",
+              "Plastic is too cold"
+            ],
+            "correctIndex": 1,
+            "explanation": "Moisture can encourage mold and chemical change, so wet items are often packaged in paper.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u6-c2-p2",
+            "prompt": "Why are biological samples often refrigerated?",
+            "choices": [
+              "To make them heavier",
+              "To slow decay and changes that could ruin the evidence",
+              "To change their color",
+              "To remove fingerprints"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cold slows bacteria and chemical breakdown, which helps keep biological evidence usable for testing.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "crime-busters-u6-c2-p3",
+            "prompt": "A knife and a wet cloth are found together. Why should they be packaged separately?",
+            "choices": [
+              "To prevent contamination between items",
+              "Because knives must be heated",
+              "Because cloth is illegal to store",
+              "To make the evidence look bigger"
+            ],
+            "correctIndex": 0,
+            "explanation": "Separate containers keep one item from transferring material or moisture to another.",
             "difficulty": 2,
             "source": "HeatLab"
           }

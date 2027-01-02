@@ -2,7 +2,7 @@
   {
     "id": "rocks-and-minerals-u1",
     "title": "What is a mineral?",
-    "lesson": "A mineral is a naturally occurring solid with a set chemical makeup and an orderly internal arrangement of atoms. Rocks are made of one or more minerals. Geologists identify minerals by properties such as hardness, luster, streak, cleavage and density.\n\nWorked example\nQuartz in granite and quartz in sandstone can have the same crystal structure even though the rocks formed in different ways. A single grain can be a mineral while the whole rock contains several kinds of grains.\n\nSummary\nA mineral has a characteristic composition and ordered internal structure. A rock can contain several minerals.",
+    "lesson": "A mineral is a naturally occurring solid with a definite chemical makeup and an orderly internal arrangement of atoms. Quartz, for example, is made of silicon and oxygen, and its atoms form a repeating pattern that gives it a consistent shape. Minerals form when melted rock cools, when water evaporates and leaves dissolved material behind, or when heat and pressure rearrange existing minerals.\n\nMost minerals have a crystal structure, which means their atoms are arranged in a regular, repeating pattern. That pattern can show up as flat faces on a crystal, though many minerals form crowded together and show no clear faces. Because the arrangement is the same for every sample of the same mineral, scientists can identify minerals by testing their properties.\n\nMinerals are not living things, and they are not mixtures. A rock, by contrast, is a solid made of one or more minerals, or sometimes other materials such as glass or organic matter. A granite rock, for example, contains several minerals, including quartz, feldspar and mica.\n\nWorked example\nA shiny, gold-colored crystal is found in a stream. It has cube-shaped faces and is very hard. Its color alone is not enough, since iron pyrite can look similar. Scientists check hardness, streak and other properties before deciding which mineral it is, because one feature rarely identifies a mineral.\n\nSummary\nA mineral is a solid with a fixed chemical makeup and an orderly atomic arrangement. Rocks are made of minerals, and identification depends on several properties together.",
     "cards": [
       {
         "id": "rocks-and-minerals-u1-c1",
@@ -506,7 +506,7 @@
   {
     "id": "rocks-and-minerals-u2",
     "title": "Cleavage, luster and density",
-    "lesson": "Cleavage is how a mineral breaks along flat surfaces that follow its atomic structure. Luster describes how the surface reflects light, such as metallic or glassy. Density compares mass to volume. Each property helps identify a mineral when combined with other tests.\n\nWorked example\nAn irregular mineral has a mass of 24 g and displaces 8 mL of water. Its density is 3 g/cm³ because 1 mL equals 1 cm³. Compare that result with the shine and any repeated flat break surfaces.\n\nSummary\nCombine density, luster and cleavage to narrow an identification. Each property supplies a different clue.",
+    "lesson": "Cleavage is the way a mineral breaks along flat surfaces that follow its atomic structure. Mica splits into thin, flat sheets, and calcite breaks into small rhombs. Fracture is the opposite: minerals such as quartz break with curved or jagged surfaces, because they have no weak planes in their structure.\n\nLuster describes how a mineral reflects light. A metallic luster looks like polished metal, as in pyrite. A glassy luster looks like glass, as in quartz. Other lusters include pearly, silky and dull. Luster is easy to see, but it can change with weathering or the surface's smoothness.\n\nDensity is the mass of a mineral divided by its volume. Many minerals have a density between 2 and 3 grams per cubic centimeter, but heavy minerals such as galena can be much denser. To find the density of an irregular sample, measure its mass with a balance and its volume by water displacement.\n\nWorked example\nA mineral sample has a mass of 52 grams. When lowered into a graduated cylinder, the water level rises by 20 milliliters. The density is 52 ÷ 20 = 2.6 grams per cubic centimeter. Because 1 milliliter equals 1 cubic centimeter, this density falls in the range of many common minerals such as feldspar.\n\nSummary\nCleavage shows flat breaks, fracture shows irregular breaks, luster describes light reflection, and density equals mass divided by volume.",
     "cards": [
       {
         "id": "rocks-and-minerals-u2-c1",
@@ -1010,7 +1010,7 @@
   {
     "id": "rocks-and-minerals-u3",
     "title": "Common minerals in rocks",
-    "lesson": "Many rocks are mostly made of a few common minerals. Quartz is hard and common in sand and granite. Feldspar is common in many igneous rocks. Calcite makes up limestone and marble. Knowing common minerals helps you predict what a rock is made of.\n\nWorked example\nA coarse rock has glassy gray grains, pale blocky grains and thin dark flakes. These could be quartz, feldspar and mica. Check whether the dark grains split into sheets to test the mica identification.\n\nSummary\nLook at individual grains in a rock. Their shapes and break patterns help identify the minerals present.",
+    "lesson": "Most of Earth's crust is made of a small number of common minerals. Feldspar is the most abundant mineral in the crust, and quartz is among the most common, found in sand, granite and many sandstones. Mica, such as biotite and muscovite, forms flat, shiny flakes. Calcite is the main mineral in limestone and marble.\n\nRocks can be identified by the minerals they contain. Granite contains visible crystals of quartz, feldspar and mica, which shows it cooled slowly underground. Basalt is dark and fine-grained, with mostly feldspar and pyroxene, which shows it cooled quickly at the surface.\n\nGrain size tells about cooling. Large crystals form when magma cools slowly, while tiny crystals form when lava cools quickly. Geologists use this clue to decide where and how a rock formed.\n\nWorked example\nA rock shows large, visible crystals of pink feldspar, clear quartz and black mica. Because the crystals are large, the rock probably cooled slowly deep underground, which fits granite. A dark, fine-grained rock with no large crystals likely cooled quickly at the surface, as basalt does.\n\nSummary\nFeldspar and quartz are common in the crust, and rock type depends on the minerals and crystal size. Large crystals suggest slow cooling.",
     "cards": [
       {
         "id": "rocks-and-minerals-u3-c1",
@@ -1514,7 +1514,7 @@
   {
     "id": "rocks-and-minerals-u4",
     "title": "Using minerals",
-    "lesson": "People use minerals for building, electronics, jewelry and farming. Mining must be managed carefully because it affects land and water. Recycling and wise use reduce the need for new mining. Understanding a mineral’s properties helps choose the right use for it.\n\nWorked example\nA pencil leaves a dark line because tiny layers of graphite slide off onto paper. Strong bonds hold each sheet together while weaker attractions between sheets let them separate easily.\n\nSummary\nA mineral’s structure helps explain its properties. Match those properties to what a product needs to do.",
+    "lesson": "People use minerals in countless ways. Quartz is used to make glass and electronic parts, gypsum is used in drywall, and graphite is used in pencils. Copper and iron are smelted from ore minerals, and salt is used for food and for de-icing roads.\n\nMining must be planned carefully. Geologists locate deposits with mapping and testing, and engineers design mines to protect workers and the land. After mining, land is often restored with plants and drainage control to reduce erosion and water pollution.\n\nRecycling reduces the need for new mining. Metals such as aluminum and copper can be melted and reused many times with less energy than making new metal from ore. Recycling also reduces waste and keeps valuable materials in use.\n\nWorked example\nA city collects 1 ton of aluminum cans. Recycling this metal saves the energy and mining needed to make new aluminum from ore. The same metal can be reused repeatedly, so the recycled material keeps its value while reducing waste and environmental impact.\n\nSummary\nMinerals are used in glass, building materials, electronics, metals and food. Careful mining and recycling reduce environmental impact.",
     "cards": [
       {
         "id": "rocks-and-minerals-u4-c1",
@@ -2008,6 +2008,265 @@
             ],
             "correctIndex": 1,
             "explanation": "Identification charts match test results with known minerals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rocks-and-minerals-u5",
+    "title": "Rock types and how they form",
+    "lesson": "Rocks are grouped into three main types based on how they form. Igneous rocks form when molten material cools and hardens. If the cooling happens deep underground, the crystals grow large, as in granite. If the cooling happens at the surface, the crystals are small, as in basalt. Volcanic glass, such as obsidian, cools so fast that no crystals form.\n\nSedimentary rocks form from pieces of other rocks, shells, plant material or minerals that settle in layers. Over time, layers are buried, pressed and cemented together. Sandstone forms from sand grains cemented by minerals, and limestone often forms from the shells of tiny sea animals.\n\nMetamorphic rocks form when heat, pressure or chemical fluids change an existing rock without melting it. Limestone can change into marble, and shale can change into slate. Metamorphic rocks often show layering or bands of minerals that formed under pressure.\n\nWorked example\nA rock has tiny crystals and a glassy look, and it formed at the surface from lava that cooled quickly. It is an igneous rock such as basalt or obsidian. A rock with sand grains that are cemented together and show layers formed from sediment, which makes it sedimentary, such as sandstone.\n\nSummary\nIgneous rocks cool from molten material, sedimentary rocks form by compaction and cementation, and metamorphic rocks form when heat and pressure change existing rock.",
+    "cards": [
+      {
+        "id": "rocks-and-minerals-u5-c1",
+        "front": "How do igneous rocks form?",
+        "back": "When molten rock, magma or lava, cools and hardens. Slow cooling forms large crystals, and fast cooling forms small crystals.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u5-c1-p1",
+            "prompt": "Which rock is most likely to have large crystals?",
+            "choices": [
+              "Basalt that cooled on the surface",
+              "Granite that cooled slowly underground",
+              "Obsidian",
+              "Sandstone"
+            ],
+            "correctIndex": 1,
+            "explanation": "Slow cooling underground gives crystals time to grow large, as in granite.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u5-c1-p2",
+            "prompt": "Why does obsidian have no visible crystals?",
+            "choices": [
+              "It never cooled",
+              "It cooled so quickly that crystals did not form",
+              "It is made of sand",
+              "It has too much pressure"
+            ],
+            "correctIndex": 1,
+            "explanation": "Obsidian is volcanic glass, which cools so fast that the atoms do not arrange into crystals.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u5-c1-p3",
+            "prompt": "A fine-grained dark rock formed from lava at the surface. What does its texture suggest?",
+            "choices": [
+              "Slow cooling underground",
+              "Fast cooling at the surface",
+              "Metamorphism",
+              "Sediment burial"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fine grains indicate quick cooling, which happens when lava reaches the surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u5-c2",
+        "front": "How do sedimentary rocks form?",
+        "back": "Sediments settle in layers, and over time they are buried, pressed and cemented together into rock.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u5-c2-p1",
+            "prompt": "Which process turns loose sand into sandstone?",
+            "choices": [
+              "Cooling of magma",
+              "Compaction and cementation",
+              "Heating to melting",
+              "Evaporation of gas"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sand grains are pressed together and bonded by minerals that cement them into rock.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u5-c2-p2",
+            "prompt": "Limestone often forms from what material?",
+            "choices": [
+              "Shells and skeletons of sea animals",
+              "Volcanic ash only",
+              "Melted granite",
+              "Metal ore"
+            ],
+            "correctIndex": 0,
+            "explanation": "Many limestones form from the accumulated shells and skeletons of marine organisms.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u5-c2-p3",
+            "prompt": "Why do sedimentary rocks often show layers?",
+            "choices": [
+              "They were made from one huge crystal",
+              "Sediment settles in successive layers over time",
+              "Metal was poured into them",
+              "They cooled from lava"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sediments settle one layer at a time, creating the stacked layering seen in sedimentary rock.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u5-c3",
+        "front": "How do metamorphic rocks form?",
+        "back": "Existing rock changes when heat, pressure or fluids alter its minerals without melting it.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u5-c3-p1",
+            "prompt": "Limestone changes into marble under heat and pressure. What type of rock is marble?",
+            "choices": [
+              "Igneous",
+              "Sedimentary",
+              "Metamorphic",
+              "Organic"
+            ],
+            "correctIndex": 2,
+            "explanation": "Marble is metamorphic because it formed by changing limestone without melting it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u5-c3-p2",
+            "prompt": "Why do metamorphic rocks often show bands or layers of minerals?",
+            "choices": [
+              "They were poured in layers",
+              "Pressure and heat can align minerals into bands",
+              "They are always sedimentary",
+              "They contain glass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pressure can line up minerals, creating banding that is typical of metamorphic rock.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u5-c3-p3",
+            "prompt": "A rock has been changed by heat and pressure but did not melt. Which statement is most accurate?",
+            "choices": [
+              "It must be igneous",
+              "It is metamorphic",
+              "It is a mineral, not a rock",
+              "It formed from water only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Changed rock without melting is metamorphic, which is the definition of this type.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rocks-and-minerals-u6",
+    "title": "Hardness and identification tests",
+    "lesson": "Hardness measures how well a mineral resists being scratched. Geologists use the Mohs hardness scale, which ranks ten reference minerals from 1 to 10. Talc is 1, the softest, and diamond is 10, the hardest. A mineral can be scratched by any mineral of higher hardness, and it can scratch any mineral of lower hardness.\n\nSimple tools make useful hardness tests. A fingernail has a hardness of about 2.5, a copper coin about 3, and a steel knife blade about 5.5. If a mineral scratches a copper coin but is not scratched by a knife blade, its hardness is between about 3 and 5.5.\n\nStreak is the color of a mineral's powder. To test it, rub the mineral across the back of an unglazed white tile. Streak can be more reliable than surface color, because it is the same for most samples of a mineral. For example, hematite can look silver or black, but its streak is reddish brown.\n\nWorked example\nA mineral is scratched by a copper coin but does not scratch the coin itself. Its hardness is less than the coin's hardness of about 3, so it is soft. When the mineral is rubbed across a white tile, it leaves a reddish-brown streak. These two clues help narrow the identification.\n\nSummary\nHardness is tested by scratching with minerals and tools of known hardness. Streak on a white tile reveals powder color, which can identify minerals more reliably than surface color.",
+    "cards": [
+      {
+        "id": "rocks-and-minerals-u6-c1",
+        "front": "What does the Mohs hardness scale measure?",
+        "back": "How well a mineral resists scratching, ranked from 1 (talc, softest) to 10 (diamond, hardest).",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u6-c1-p1",
+            "prompt": "Which mineral is the hardest on the Mohs scale?",
+            "choices": [
+              "Talc",
+              "Quartz",
+              "Diamond",
+              "Calcite"
+            ],
+            "correctIndex": 2,
+            "explanation": "Diamond is 10 on the Mohs scale, the hardest of the reference minerals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u6-c1-p2",
+            "prompt": "A mineral scratches a copper coin (about 3) but is scratched by a steel knife blade (about 5.5). What is its approximate hardness?",
+            "choices": [
+              "Less than 3",
+              "Between 3 and 5.5",
+              "Higher than 6",
+              "Exactly 10"
+            ],
+            "correctIndex": 1,
+            "explanation": "Scratching the copper means it is harder than about 3. Being scratched by steel means it is softer than about 5.5, so it lies between those values.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u6-c1-p3",
+            "prompt": "A mineral is scratched by a fingernail (about 2.5). What is its approximate hardness?",
+            "choices": [
+              "Below 2.5",
+              "Between 2.5 and 3",
+              "Above 6",
+              "Exactly 10"
+            ],
+            "correctIndex": 0,
+            "explanation": "If a fingernail can scratch it, the mineral is softer than about 2.5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "rocks-and-minerals-u6-c2",
+        "front": "What is a streak test?",
+        "back": "Rubbing a mineral across an unglazed white tile to see the color of its powder, which is often more reliable than surface color.",
+        "problems": [
+          {
+            "id": "rocks-and-minerals-u6-c2-p1",
+            "prompt": "Why is streak often more reliable than surface color?",
+            "choices": [
+              "Surface color never changes",
+              "Streak is the same for most samples of a mineral",
+              "Streak is always silver",
+              "Streak shows hardness"
+            ],
+            "correctIndex": 1,
+            "explanation": "Surface colors can vary because of impurities, but the powder color is often consistent for a given mineral.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u6-c2-p2",
+            "prompt": "Hematite can look silver or black, but its streak is reddish brown. What does this show?",
+            "choices": [
+              "Surface color is the only clue needed",
+              "Streak can reveal a clue that surface color hides",
+              "Hematite has no streak",
+              "All minerals have the same streak"
+            ],
+            "correctIndex": 1,
+            "explanation": "Streak gives a consistent color that helps identify a mineral when surface colors vary.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "rocks-and-minerals-u6-c2-p3",
+            "prompt": "Why is an unglazed white tile used for a streak test?",
+            "choices": [
+              "It makes the mineral harder",
+              "Its white color lets the powder color show clearly",
+              "It cools the mineral",
+              "It scratches the mineral"
+            ],
+            "correctIndex": 1,
+            "explanation": "A white surface shows the true color of the powder, which is the point of the test.",
             "difficulty": 1,
             "source": "HeatLab"
           }

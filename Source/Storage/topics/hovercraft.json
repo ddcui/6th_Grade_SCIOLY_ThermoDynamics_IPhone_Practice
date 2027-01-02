@@ -2,7 +2,7 @@
   {
     "id": "hovercraft-u1",
     "title": "Air cushions and lift",
-    "lesson": "A hovercraft floats on a cushion of air. A fan pushes air downward under the craft, and the pressure under it rises above the outside air pressure. That higher pressure pushes up and supports the craft’s weight. Less of the craft touches the floor, so friction is much smaller.\n\nWorked example\nA craft weighs 12 N and its cushion covers 0.3 m². To support it evenly, the air underneath needs an extra 12 ÷ 0.3 = 40 Pa above room pressure. A leak can lower that pressure and let the base touch down.\n\nSummary\nThe pressure difference across the base times its area gives the upward cushion force.",
+    "lesson": "A hovercraft floats on a cushion of air. A fan or blower pushes air downward into a space under the craft. The air has nowhere to go except out around the edges, so the pressure under the craft rises and lifts it. Because the craft rests on air instead of the surface, friction is much lower than for a wheeled vehicle.\n\nLift depends on the pressure difference and the area over which it acts. Pressure is force divided by area. If a craft has 0.2 square meters of skirt area and the pressure inside is 100 pascals above the outside air, the lift force is 100 × 0.2 = 20 newtons. A larger area or a higher pressure gives more lift.\n\nWeight must be matched by lift for the craft to hover. If the craft is heavier than the lift, it sinks. Keeping the mass low and the skirt sealed helps the craft rise with less air flow.\n\nWorked example\nA hovercraft weighs 5 newtons. Its skirt area is 0.05 square meters. To hover, the air pressure under it must produce at least 5 newtons of lift. The pressure needed is 5 ÷ 0.05 = 100 pascals above the outside air. If the fan only produces 60 pascals, the craft will stay on the ground.\n\nSummary\nHovercraft lift comes from air pressure pushing up over a skirt area. Lift must equal or exceed weight, and pressure times area gives the lift force.",
     "cards": [
       {
         "id": "hovercraft-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "hovercraft-u2",
     "title": "Balance and stability",
-    "lesson": "A hovercraft must be balanced to float evenly. The cushion should spread the craft’s weight over its base. If the cushion leaks or the weight shifts, the craft can tilt. Designers place the fan and the skirt carefully to keep the craft stable.\n\nWorked example\nA battery sits 4 cm left of center and the craft tilts left. Moving the battery toward the middle shortens the lever arm of its weight. The smaller turning effect helps the skirt sit more evenly.\n\nSummary\nPlace heavy components so the center of mass sits over the support area. Check for uneven air leakage if the craft tilts.",
+    "lesson": "Friction is the force that resists sliding between two surfaces. A hovercraft reduces friction by lifting off the surface. The thin layer of air between the craft and the floor acts almost like a lubricant, so the craft moves with little resistance.\n\nA craft still meets drag from the air and from the water or floor it passes over. Drag increases with speed, and it depends on the shape of the craft. A smooth, streamlined front reduces drag, while a flat, blunt front creates more.\n\nThrust pushes the craft forward. Many hovercraft use a separate fan or propeller that pushes air backward, and the reaction pushes the craft forward. Newton's third law states that for every action force there is an equal and opposite reaction force.\n\nWorked example\nA hovercraft has a thrust of 2 newtons and a drag force of 0.5 newtons at steady speed. The net force is 2 − 0.5 = 1.5 newtons forward. Because the craft is still accelerating, its speed is rising. Once thrust equals drag, the net force is zero and the craft moves at a constant speed.\n\nSummary\nLifting the craft removes most friction. Thrust pushes the craft forward, and drag resists motion. A steady speed occurs when thrust equals drag.",
     "cards": [
       {
         "id": "hovercraft-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "hovercraft-u3",
     "title": "Motion and forces",
-    "lesson": "A hovercraft moves when its propeller or fan pushes air backward, which pushes the craft forward. Newton’s third law says every action has an equal and opposite reaction. Forces that are balanced keep motion steady, while unbalanced forces change speed or direction.\n\nWorked example\nA fan pushes forward with 3 N while drag pushes back with 1 N. The net forward force is 2 N. As speed rises, drag can grow to 3 N. The craft then continues at constant speed on a level path.\n\nSummary\nA net force changes velocity. Balanced forces allow steady motion.",
+    "lesson": "Stability keeps a hovercraft level. The center of mass should sit near the middle of the skirt so the lift is spread evenly. If the center of mass is too high, the craft may tip over. If the lift is uneven, one side may sink and the craft may tilt.\n\nBalance can be tested by placing small weights in different spots and watching how the craft tilts. A stable design returns to level after a small push. Moving a heavy battery lower or closer to the center often improves stability.\n\nSkirts and air channels influence balance. A skirt that is sealed evenly around the craft lets the pressure spread equally. A hole or tear in the skirt lets air escape and lowers the pressure on that side.\n\nWorked example\nA hovercraft tilts to the left when it hovers. The battery is on the left side. Moving the battery to the center balances the craft, and it now hovers level. The test shows that the center of mass location controls the tilt.\n\nSummary\nKeep the center of mass low and central. Spread lift evenly with a sealed skirt so the craft stays level and recovers from small disturbances.",
     "cards": [
       {
         "id": "hovercraft-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "hovercraft-u4",
     "title": "Testing a hovercraft design",
-    "lesson": "Engineers test designs with fair comparisons. They change one variable at a time, such as fan speed or skirt size, and measure how far or how fast the craft goes. Repeated trials show whether a change truly helps.\n\nWorked example\nA craft drifts 8 cm right on every run. Turn the test course around and repeat. If the drift follows the same side of the room, a slope or draft could explain it. If it follows the craft, examine its alignment.\n\nSummary\nUse repeated runs and a change in direction to distinguish a design problem from an effect of the room.",
+    "lesson": "A hovercraft design challenge usually asks for speed, distance, load or accuracy. Begin with a clear goal, such as traveling 3 meters in the shortest time. List the variables that can change, such as fan power, skirt size and mass, and choose which one to test first.\n\nTesting should be repeated and recorded. Time each run with the same starting method and record the result. Compare the average time and the range, and change only one feature between tests. This lets you see which change improved the craft.\n\nRecord failures as well as successes. If the craft tips or loses lift, note the conditions. These notes help you decide what to change and show reviewers that the design was tested thoroughly.\n\nWorked example\nA challenge hovercraft takes 9.0 seconds to cross 3 m on three runs, 8.6, 9.1 and 8.9 seconds. The student lightens the skirt and tests again, getting times of 7.8, 8.0 and 7.9 seconds. The average time falls from about 9.0 to 7.9 seconds, and the range stays small, which suggests the change truly improved performance.\n\nSummary\nSet a clear goal, test one variable at a time, repeat each run and record both successes and failures. Compare averages and ranges to judge improvement.",
     "cards": [
       {
         "id": "hovercraft-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "Speed = distance ÷ time = 12 m ÷ 8 s = 1.5 m/s.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hovercraft-u5",
+    "title": "Air pressure and skirt design",
+    "lesson": "A hovercraft skirt is the flexible border that traps air under the craft. A good skirt seals the edge of the craft to the surface while still letting a small amount of air escape. This escape is what creates the cushion. If the skirt is too tight, the air cannot flow and the craft sticks. If it is too loose, the air escapes too quickly and lift drops.\n\nPressure is force per unit area. Inside the cushion, the pressure is higher than the air around the craft. The difference between the two pressures is called the gauge pressure. A fan must supply enough pressure to lift the weight of the craft over the skirt area.\n\nSkirt shape also matters. A wide, flat skirt covers more area and spreads the lift, which helps stability. A narrow skirt uses less area, so it needs more pressure for the same lift. Designers choose a skirt that balances lift, air flow and stability.\n\nWorked example\nA craft weighs 4 newtons and has a skirt area of 0.04 square meters. The pressure needed is 4 ÷ 0.04 = 100 pascals. If the skirt is widened to 0.08 square meters, the pressure needed falls to 4 ÷ 0.08 = 50 pascals. The wider skirt gives the same lift with half the pressure.\n\nSummary\nThe skirt traps air and sets the cushion pressure. Lift equals pressure times area, so a wider skirt lowers the pressure needed for the same lift.",
+    "cards": [
+      {
+        "id": "hovercraft-u5-c1",
+        "front": "What is the job of a hovercraft skirt?",
+        "back": "It traps air under the craft so pressure builds, while letting a small amount of air escape to form the cushion.",
+        "problems": [
+          {
+            "id": "hovercraft-u5-c1-p1",
+            "prompt": "What happens if a skirt is sealed so tightly that no air escapes?",
+            "choices": [
+              "The craft lifts higher",
+              "Air cannot flow, so the craft may stick to the surface",
+              "The fan stops working",
+              "The craft floats on water"
+            ],
+            "correctIndex": 1,
+            "explanation": "A cushion needs a controlled air escape. Without it, the craft does not float well and may stick.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u5-c1-p2",
+            "prompt": "What happens to lift if the skirt is very loose and air escapes quickly?",
+            "choices": [
+              "Lift increases",
+              "Lift drops because pressure cannot build up",
+              "Lift stays the same",
+              "Lift doubles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fast escape keeps the pressure low, which reduces the lift the craft can achieve.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u5-c1-p3",
+            "prompt": "Why is air allowed to escape from a hovercraft skirt?",
+            "choices": [
+              "To make noise",
+              "To keep a cushion of air flowing under the craft",
+              "To cool the fan",
+              "To reduce weight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Controlled escape keeps the air moving, forming the cushion that lifts the craft.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u5-c2",
+        "front": "How does skirt area affect the pressure needed for lift?",
+        "back": "Pressure equals weight divided by area. A larger skirt area needs less pressure for the same lift.",
+        "problems": [
+          {
+            "id": "hovercraft-u5-c2-p1",
+            "prompt": "A craft weighs 6 N and the skirt area is 0.03 m². What pressure is needed to lift it?",
+            "choices": [
+              "0.005 Pa",
+              "18 Pa",
+              "200 Pa",
+              "3 Pa"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pressure equals weight divided by area: 6 ÷ 0.03 = 200 pascals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u5-c2-p2",
+            "prompt": "The skirt area is doubled while the weight stays the same. What happens to the pressure needed?",
+            "choices": [
+              "It doubles",
+              "It halves",
+              "It stays the same",
+              "It becomes zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pressure is weight divided by area, so doubling the area halves the pressure needed.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u5-c2-p3",
+            "prompt": "A wide skirt and a narrow skirt both lift the same craft. Which statement is true?",
+            "choices": [
+              "The wide skirt needs more pressure",
+              "The narrow skirt needs more pressure",
+              "Both need the same pressure",
+              "Neither needs pressure"
+            ],
+            "correctIndex": 1,
+            "explanation": "The narrow skirt covers less area, so it needs a higher pressure to produce the same total lift.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hovercraft-u6",
+    "title": "Measuring speed and efficiency",
+    "lesson": "Speed is a common measure of hovercraft performance, and it is calculated as distance divided by time. To measure it fairly, mark the start and finish lines, start timing when the craft crosses the start line, and stop when it crosses the finish line. A longer course gives more time for measuring, which reduces timing error.\n\nEfficiency compares what you get out with what you put in. For a hovercraft, the output might be distance traveled, and the input might be battery energy. A design that travels farther on the same battery is more efficient. Energy equals power times time, so a fan that uses less power for the same lift saves energy.\n\nCompare designs on the same course and with the same battery. If one test starts with a fresh battery and the next with a weak one, the results cannot be compared. Record the battery state and the surface conditions for each run.\n\nWorked example\nTwo hovercraft each travel 4 m. Craft A takes 8 seconds and uses 2 watts of power. Craft B takes 10 seconds and uses 1 watt. Craft A's speed is 0.5 m/s and Craft B's speed is 0.4 m/s. Craft A is faster, but Craft B uses less energy: the energy used is 2 × 8 = 16 J for A and 1 × 10 = 10 J for B.\n\nSummary\nSpeed equals distance divided by time. Efficiency compares distance with energy used, so compare designs on the same course with the same battery and surface.",
+    "cards": [
+      {
+        "id": "hovercraft-u6-c1",
+        "front": "How do you calculate the speed of a hovercraft?",
+        "back": "Speed equals distance divided by time.",
+        "problems": [
+          {
+            "id": "hovercraft-u6-c1-p1",
+            "prompt": "A hovercraft travels 6 m in 3 seconds. What is its speed?",
+            "choices": [
+              "2 m/s",
+              "3 m/s",
+              "18 m/s",
+              "0.5 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Speed equals distance divided by time: 6 ÷ 3 = 2 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u6-c1-p2",
+            "prompt": "Why is a longer course useful for timing?",
+            "choices": [
+              "It makes the craft heavier",
+              "It gives more time for measurement, reducing timing error",
+              "It removes the need for a finish line",
+              "It increases friction"
+            ],
+            "correctIndex": 1,
+            "explanation": "Longer times are less affected by a small reaction-time error at the start or finish.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u6-c1-p3",
+            "prompt": "Two runs are timed at 4.0 and 5.0 seconds on a 4 m course. Which run was faster?",
+            "choices": [
+              "The 5.0 second run",
+              "The 4.0 second run",
+              "They are the same",
+              "Neither"
+            ],
+            "correctIndex": 1,
+            "explanation": "Faster means less time for the same distance. The 4.0 second run was faster.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "hovercraft-u6-c2",
+        "front": "What does efficiency mean for a hovercraft?",
+        "back": "How much distance or useful work is achieved for a given amount of energy used.",
+        "problems": [
+          {
+            "id": "hovercraft-u6-c2-p1",
+            "prompt": "Which design is more efficient on the same battery?",
+            "choices": [
+              "The one that travels farther",
+              "The one that is painted",
+              "The one that is heavier",
+              "The one with more noise"
+            ],
+            "correctIndex": 0,
+            "explanation": "If both use the same energy, the craft that travels farther gets more useful work from the battery.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u6-c2-p2",
+            "prompt": "Energy equals power times time. A fan uses 3 W for 4 s. How much energy is used?",
+            "choices": [
+              "7 J",
+              "12 J",
+              "0.75 J",
+              "34 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy is 3 × 4 = 12 joules.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "hovercraft-u6-c2-p3",
+            "prompt": "Craft A is faster than Craft B but uses more energy for the same course. What is the best comparison to decide which is more efficient?",
+            "choices": [
+              "Only speed",
+              "Distance per unit of energy used",
+              "Color of the skirt",
+              "Number of fans"
+            ],
+            "correctIndex": 1,
+            "explanation": "Efficiency compares the result with the energy used, so distance per energy is the fair comparison.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

@@ -2,7 +2,7 @@
   {
     "id": "write-it-do-it-u1",
     "title": "Precise instructions",
-    "lesson": "Clear instructions help another person do exactly what you intend. Precise instructions name a starting point, a direction and a distance. Vague words such as near or over there leave too much room for guessing. In Write It Do It, a partner follows only the written words, so precision decides success.\n\nWorked example\nRead “put the disk on the left.” A partner across the table sees a different left. Try “face the arrow toward you and place the disk 2 cm left of the arrow’s tip.” Both builders now share a viewpoint and a starting point.\n\nSummary\nDefine the viewpoint first. Name the object, reference point, direction and distance.",
+    "lesson": "A good set of instructions lets someone else repeat a task exactly, without asking questions. In Write It/Do It, one person writes instructions and another person follows them to build or draw something. If the instructions are vague, the result will be different from what the writer intended. Precise instructions name the object, the location, the direction and the amount.\n\nUse exact words. Instead of writing \"put the block near the edge,\" write \"place the block 2 centimeters from the left edge of the paper, with its long side parallel to the bottom edge.\" Avoid words that depend on the reader's opinion, such as \"a little,\" \"about there\" or \"somewhat.\" Replace them with measurements or clear references.\n\nName each part consistently. If a piece is called \"the red bar\" in one step, call it \"the red bar\" in every step. Changing the name can make the reader think they are building a different part.\n\nWorked example\nA vague instruction says, \"Cut a piece of string and tie it to the cup.\" A precise version says, \"Cut a string 30 centimeters long. Tie one end to the handle of the red cup, 2 centimeters below the rim, with a single knot.\" The second version gives the length, the part, the position and the method.\n\nSummary\nPrecise instructions use exact measurements, clear references and consistent names. A reader should be able to follow them without guessing.",
     "cards": [
       {
         "id": "write-it-do-it-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "write-it-do-it-u2",
     "title": "Measuring with units",
-    "lesson": "Distances and sizes in instructions should use units. A centimeter is about the width of a fingernail. A meter is a little longer than a big step. Converting between units, such as 100 cm to 1 m, keeps instructions consistent across a team.\n\nWorked example\nA plan gives a gap of 0.04 m but your ruler shows centimeters. Multiply by 100 cm per meter to get 4 cm. Check that the gap fits on a ruler 30 cm long.\n\nSummary\nWrite a unit beside each size or distance. Convert to the tool’s units before placing a part.",
+    "lesson": "Measurements are only meaningful when they include units. A length of 12 is unclear, but 12 centimeters is specific. Common units include meters, centimeters, millimeters, grams, kilograms, seconds and degrees Celsius. Always check the unit before you measure, and write it with the number.\n\nThe metric system uses prefixes to show size. Kilo means 1000, centi means one-hundredth and milli means one-thousandth. A kilometer is 1000 meters, a centimeter is 0.01 meters and a millimeter is 0.001 meters. Converting between these units is a common step in science.\n\nChoose a unit that fits the task. A pencil is measured in centimeters, and a table is measured in meters. Using millimeters for a table would give very large numbers that are hard to read. Using kilometers for a pencil would give numbers too small to be useful.\n\nWorked example\nA ribbon is measured as 2.5 meters long. To write the length in centimeters, multiply by 100: 2.5 × 100 = 250 centimeters. Both numbers describe the same ribbon. The instruction should use the unit that a reader will find easiest to measure with.\n\nSummary\nAlways write units with measurements. Use the metric prefixes to convert between sizes, and choose units that are practical for the task.",
     "cards": [
       {
         "id": "write-it-do-it-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "write-it-do-it-u3",
     "title": "Sequencing steps",
-    "lesson": "Instructions often have several steps. Numbering the steps and putting them in order helps the listener follow along. Each step should be complete, and the order should match the way the task will be done.\n\nWorked example\nAn instruction says to slide a bead onto a string after tying both ends together. A builder would have to undo a knot. Move the bead step before the final knot so each step is possible when the reader reaches it.\n\nSummary\nCheck which actions depend on earlier steps. Walk through the sequence using only what the reader knows so far.",
+    "lesson": "Sequencing means putting steps in the correct order. Many tasks fail because one step happens before a step it depends on. For example, glue must be dry before a piece is moved. A numbered list makes order clear, and each step should describe one action.\n\nSome steps can be done at the same time, while others must wait. Write independent steps in any order, but write dependent steps in the order they must happen. Words such as \"first,\" \"then,\" \"after\" and \"when\" signal order, while \"at the same time\" signals that two actions happen together.\n\nTest the sequence by reading it as a reader would. Picture each step and ask what material is needed and what result should appear. If a step refers to something not yet created, move that step later or add the missing step.\n\nWorked example\nA set of instructions has three steps: \"Tape the flag to the stick,\" \"Glue the stick to the base,\" and \"Let the glue dry.\" The glue must dry before the base is used, so the order is wrong. The corrected sequence is: glue the stick to the base, let the glue dry, then tape the flag to the stick.\n\nSummary\nNumber each step and keep one action per step. Put dependent steps in the order they must happen, and test the sequence by imagining a reader following it.",
     "cards": [
       {
         "id": "write-it-do-it-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "write-it-do-it-u4",
     "title": "Communicating results",
-    "lesson": "Scientists and engineers must communicate clearly. A good description states what was done, what was measured and what happened. Precise language helps others repeat the work and understand the results.\n\nWorked example\nTwo partners build different towers from the same directions. Compare the towers from the base up. If the first difference is the orientation of the second block, revise that step and ask another reader to test it.\n\nSummary\nFind the first point where the results differ. Improve the wording there and test the revised directions with a fresh reader.",
+    "lesson": "Communicating results means sharing what you observed in a clear, organized way. A results section should include a table of measurements, a short description of what the data show and any important notes about the procedure. Readers should be able to check your work from what you wrote.\n\nTables make data easy to compare. Put the independent variable in the first column, the measurements in the next columns and give each column a heading with units. Keep rows in a logical order, such as smallest to largest.\n\nGraphs show patterns. A line graph is good for changes over time, and a bar graph is good for comparing groups. Label both axes, include units, and give the graph a title that describes what it shows.\n\nWorked example\nA student measures how long it takes a ball to roll down four ramp heights. The table lists height in centimeters and time in seconds, with three trials per height. The average time for each height is recorded, and a short sentence explains that the time decreases as height increases. The graph shows a clear downward pattern.\n\nSummary\nCommunicate results with a clear table, a graph with labeled axes and a brief description of the pattern. Make sure the data can be checked.",
     "cards": [
       {
         "id": "write-it-do-it-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "(9.8 + 10.2 + 10.0) ÷ 3 = 10.0 cm.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "write-it-do-it-u5",
+    "title": "Diagrams, labels and keys",
+    "lesson": "A diagram can explain a procedure faster than words alone. A good diagram shows the parts of an object, their positions and any measurements that matter. Draw the diagram first in pencil, check that it matches the real object, and then add labels. Keep lines simple and spaced so the reader can follow them.\n\nLabels name each part of a diagram. Place labels close to the part they describe, and use a straight leader line to connect the label to the part. Keep label text short. A label such as \"spring,\" \"axle\" or \"base plate\" is clearer than a full sentence.\n\nA key, or legend, explains symbols and colors. If a dashed line means a hidden edge, or a blue arrow shows airflow, the key must state it. Place the key near the diagram so the reader does not need to search for it.\n\nWorked example\nA diagram of a paper cup telephone shows two cups, a string and a knot. Labels point to the cup bottom, the string and the knot. A key explains that the dotted line marks the string's path through the cup. A reader can now set up the telephone from the diagram and the labels without needing extra explanation.\n\nSummary\nDraw diagrams carefully, label the parts clearly with short, close labels and add a key for any symbols or colors.",
+    "cards": [
+      {
+        "id": "write-it-do-it-u5-c1",
+        "front": "What is the purpose of a label on a diagram?",
+        "back": "To name a specific part of the diagram so the reader can identify it without guessing.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u5-c1-p1",
+            "prompt": "Why should labels be placed close to the part they describe?",
+            "choices": [
+              "So the diagram looks bigger",
+              "So the reader can match each label to its part quickly",
+              "So labels are harder to read",
+              "So the diagram uses less paper"
+            ],
+            "correctIndex": 1,
+            "explanation": "Close labels connected by leader lines reduce confusion about which part each label names.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u5-c1-p2",
+            "prompt": "Which label is clearest for a diagram of a catapult?",
+            "choices": [
+              "The part that you push down when you want the arm to move",
+              "Arm",
+              "Something here",
+              "Stuff"
+            ],
+            "correctIndex": 1,
+            "explanation": "A short, specific name such as arm identifies the part directly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u5-c1-p3",
+            "prompt": "A diagram shows a dashed line. Why is a key useful here?",
+            "choices": [
+              "It makes the dashes longer",
+              "It tells the reader what the dashed line means",
+              "It removes the need for labels",
+              "It shows the scale only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A key explains the meaning of symbols, such as dashed lines for hidden edges or paths.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u5-c2",
+        "front": "What is a key in a diagram?",
+        "back": "A legend that explains each symbol, color or line style used in the diagram.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u5-c2-p1",
+            "prompt": "Where should the key be placed?",
+            "choices": [
+              "On a separate page far away",
+              "Near the diagram, so the reader can find it easily",
+              "Inside one of the labels",
+              "Under the paper"
+            ],
+            "correctIndex": 1,
+            "explanation": "A nearby key saves the reader from searching for what symbols mean.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u5-c2-p2",
+            "prompt": "A blue arrow in a diagram shows airflow, but the key is missing. What is the problem?",
+            "choices": [
+              "The arrow is too small",
+              "The reader cannot tell what the blue arrow means",
+              "Arrows are not allowed",
+              "Blue is the wrong color for air"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without a key, the meaning of the symbol is unclear, so the diagram is incomplete.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u5-c2-p3",
+            "prompt": "Two diagrams use the same red symbol for different things. What should the writer do?",
+            "choices": [
+              "Nothing, because readers will guess",
+              "Use a different symbol for each meaning and explain them in a key",
+              "Make the symbols bigger",
+              "Remove the symbols"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each symbol should have one meaning, and the key should explain it clearly.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "write-it-do-it-u6",
+    "title": "Checking instructions by following them",
+    "lesson": "The best test of written instructions is to follow them exactly. A writer can read a sentence and understand it because they already know what they meant. A reader who knows nothing about the task may get stuck or guess. A trial run with a partner shows where the instructions need more detail.\n\nDuring the check, the tester should follow only the written words. If the tester must ask a question, the answer should be added to the instructions. Notes should record each question, where it happened and what was added to fix it.\n\nCheck the materials list too. Every item used in the steps should appear in the list, and every item in the list should appear in a step. A missing item can stop a whole procedure, and an extra item can confuse a reader.\n\nWorked example\nA tester follows instructions to build a tower and gets stuck at the step that says \"add more support.\" The tester asks how many supports to add and what they should be made of. The writer revises the step to say \"add two popsicle sticks, each 10 centimeters long, on each side of the tower.\" The next tester completes the build without questions.\n\nSummary\nTest instructions by having someone follow them exactly. Record every question, improve the wording and confirm that the materials list matches the steps.",
+    "cards": [
+      {
+        "id": "write-it-do-it-u6-c1",
+        "front": "Why test written instructions with a reader?",
+        "back": "A writer knows what they meant, so they may miss gaps that a new reader will notice.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u6-c1-p1",
+            "prompt": "Why is a writer often unable to spot gaps in their own instructions?",
+            "choices": [
+              "They do not know the task",
+              "They already know the meaning, so missing details are invisible to them",
+              "Instructions never have gaps",
+              "Writers cannot read"
+            ],
+            "correctIndex": 1,
+            "explanation": "The writer fills in gaps automatically from memory, so a new reader is a better test.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u6-c1-p2",
+            "prompt": "A tester asks, 'How long should the tape be?' What should the writer do?",
+            "choices": [
+              "Ignore the question",
+              "Add the length to the instructions",
+              "Remove the tape step",
+              "Ask the tester to guess"
+            ],
+            "correctIndex": 1,
+            "explanation": "A question during testing reveals missing information, which should be added to the instructions.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u6-c1-p3",
+            "prompt": "Which statement describes a good test of instructions?",
+            "choices": [
+              "The writer reads them aloud only",
+              "A tester follows only the written words and records any questions",
+              "The tester uses their own ideas to fill gaps",
+              "The tester skips the hard steps"
+            ],
+            "correctIndex": 1,
+            "explanation": "Testing with only the written words reveals the gaps a reader would face.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "write-it-do-it-u6-c2",
+        "front": "Why should the materials list match the steps?",
+        "back": "Every item used in a step must be listed, and every listed item must appear in a step, so the procedure can be completed.",
+        "problems": [
+          {
+            "id": "write-it-do-it-u6-c2-p1",
+            "prompt": "A step uses a ruler, but the materials list does not include one. What is the likely result?",
+            "choices": [
+              "The reader may stop or improvise, and the task may fail",
+              "The ruler appears automatically",
+              "The step is faster",
+              "Nothing changes"
+            ],
+            "correctIndex": 0,
+            "explanation": "A missing item can stop the whole procedure, so the list must include every item used.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u6-c2-p2",
+            "prompt": "The materials list includes scissors, but no step uses them. What should the writer do?",
+            "choices": [
+              "Leave it, since extra items never matter",
+              "Remove the scissors or add a step that uses them",
+              "Add more scissors",
+              "Change the scissors to tape"
+            ],
+            "correctIndex": 1,
+            "explanation": "An unused item can confuse readers, so it should be removed or included in a step.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "write-it-do-it-u6-c2-p3",
+            "prompt": "A tester has to search for an item that the instructions call 'the small box.' What is the best fix?",
+            "choices": [
+              "Nothing, because testers can search",
+              "Name the item consistently, such as 'the 10 cm cardboard box,' and list it",
+              "Use a different name each time",
+              "Remove the item"
+            ],
+            "correctIndex": 1,
+            "explanation": "Specific, consistent names with a listed item prevent searching and confusion.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

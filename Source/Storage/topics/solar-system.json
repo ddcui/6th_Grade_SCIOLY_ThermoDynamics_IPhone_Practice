@@ -2,7 +2,7 @@
   {
     "id": "solar-system-u1",
     "title": "The Sun and planets",
-    "lesson": "The solar system has one star, the Sun, eight planets, and many moons, asteroids and comets. Gravity holds the planets in orbit. Inner planets are small and rocky, and outer planets are large and made mostly of gas and ice. Planets farther from the Sun take longer to orbit it.\n\nWorked example\nImagine shrinking the Sun to a ball about 1 m across. Earth would be roughly 9 mm across and about 107 m away. Even on this scale there is room for a long walk between neighbors.\n\nSummary\nThe Sun contains most of the solar system’s mass. Planet sizes and the distances between them need very different amounts of space on a scale model.",
+    "lesson": "The Sun is a star at the center of our solar system. It contains more than 99 percent of the solar system's mass, and its gravity holds the planets, moons and other objects in orbit. The Sun is a ball of hot plasma, and its core is hot enough for nuclear fusion, where hydrogen nuclei join to make helium and release energy.\n\nThe planets form two main groups. The four inner planets, Mercury, Venus, Earth and Mars, are small and rocky. The four outer planets, Jupiter, Saturn, Uranus and Neptune, are much larger. Jupiter and Saturn are gas giants mostly made of hydrogen and helium. Uranus and Neptune are ice giants, with more water, ammonia and methane ices in their interiors.\n\nPlanets differ in temperature as well as size. Mercury is closest to the Sun and has the largest daily temperature swings. Venus has a thick carbon dioxide atmosphere that traps heat, making it the hottest planet. Earth's distance from the Sun and its atmosphere keep liquid water possible on its surface.\n\nWorked example\nEarth is about 150 million kilometers from the Sun, and Jupiter is about 780 million kilometers away. Jupiter is roughly five times farther from the Sun than Earth, which explains why its orbit takes about 12 Earth years and why it receives far less sunlight per square meter.\n\nSummary\nThe Sun holds almost all the mass of the solar system. Inner planets are small and rocky, while outer planets are gas or ice giants.",
     "cards": [
       {
         "id": "solar-system-u1-c1",
@@ -506,7 +506,7 @@
   {
     "id": "solar-system-u2",
     "title": "Orbits and gravity",
-    "lesson": "Planets move in ellipses around the Sun, with the Sun at one focus. Gravity pulls planets toward the Sun, and their sideways motion keeps them orbiting. Kepler’s third law says the square of a planet’s orbital period grows with the cube of its average distance from the Sun.\n\nWorked example\nPicture an object moving sideways above a planet. Gravity bends its path downward. At the right speed the surface curves away as fast as the object falls, so it keeps circling the planet.\n\nSummary\nAn orbit combines forward motion with a continuous inward pull from gravity.",
+    "lesson": "Planets orbit the Sun because of gravity. Gravity pulls each planet toward the Sun, while the planet's forward motion keeps it moving around the Sun instead of falling in. Johannes Kepler described the paths mathematically in the early 1600s. His first law says that planets move in ellipses, with the Sun at one focus. His second law says that a planet sweeps out equal areas in equal times, so it moves faster when it is closer to the Sun.\n\nKepler's third law connects orbit size and period. The square of the orbital period in years equals the cube of the average distance in astronomical units. One astronomical unit, or AU, is the average distance from Earth to the Sun, about 150 million kilometers.\n\nGravity also affects the shape of orbits. A more stretched ellipse means that the distance from the Sun changes more during each orbit. Comets have very stretched orbits, which is why they spend most of their time far away and swing in close to the Sun only briefly.\n\nWorked example\nMars is about 1.52 AU from the Sun. Using Kepler's third law, the period squared is 1.52³ ≈ 3.51, so the period is √3.51 ≈ 1.87 Earth years, about 684 days. The real value, 687 days, is very close. Mars takes almost two Earth years to complete one orbit.\n\nSummary\nGravity holds planets in orbit, and orbits are ellipses. Kepler's third law connects the period and the average distance, measured in astronomical units.",
     "cards": [
       {
         "id": "solar-system-u2-c1",
@@ -1010,7 +1010,7 @@
   {
     "id": "solar-system-u3",
     "title": "Moons and comets",
-    "lesson": "Moons orbit planets, and most formed with their planets or were captured by gravity. Comets are icy bodies that release gas and dust when they approach the Sun, forming tails. Asteroids and comets are small leftovers from the formation of the solar system.\n\nWorked example\nA comet near the Sun develops a tail as ice releases gas and dust. Its ion tail points away from the Sun under the influence of the solar wind. As the comet heads outward that tail can lead the comet.\n\nSummary\nMoons orbit other bodies such as planets. A comet orbits the Sun and can develop tails as its ice warms.",
+    "lesson": "Moons are natural satellites that orbit planets. Earth has one large moon. Jupiter and Saturn have dozens, and some of their moons are larger than the planet Mercury. Some moons, such as Europa and Enceladus, have subsurface oceans beneath icy shells. Scientists study these oceans because they may contain the conditions needed for life.\n\nComets are icy bodies that orbit the Sun in very stretched paths. When a comet moves close to the Sun, the heat releases gas and dust, which forms a glowing coma and often a long tail that points away from the Sun. Most comets are small, but their tails can stretch for millions of kilometers.\n\nAsteroids are rocky objects, most of which orbit in the asteroid belt between Mars and Jupiter. Asteroids are leftover building blocks that did not join to form a planet. Meteors are the bright streaks of light when a small piece of debris burns up in Earth's atmosphere.\n\nWorked example\nA comet that passes within 1 AU of the Sun shows a tail that can be millions of kilometers long. The tail always points away from the Sun because the solar wind and light push the gas and dust outward, even though the comet itself is moving around the Sun.\n\nSummary\nMoons orbit planets, and some may hide oceans. Comets have tails created by heat near the Sun, and asteroids are leftover rocky debris.",
     "cards": [
       {
         "id": "solar-system-u3-c1",
@@ -1514,7 +1514,7 @@
   {
     "id": "solar-system-u4",
     "title": "Exploring the solar system",
-    "lesson": "Spacecraft explore the solar system with cameras, spectrometers and other sensors. Missions are planned around launch windows and the travel times of planets. Scientists compare data across missions to learn how planets formed and whether they could support life.\n\nWorked example\nA probe is 300 million km away. A radio signal travels about 300,000 km each second. Division gives 1,000 seconds each way, so a reply takes over 33 minutes even with instant processing. A rover needs to handle some decisions locally.\n\nSummary\nMission planners match instruments to the question and allow time for signals to travel both ways.",
+    "lesson": "Exploration of the solar system uses spacecraft, telescopes and robots. Flyby missions pass close to a target and take photos, while orbiters stay in orbit for long periods to study the surface and atmosphere. Landers and rovers touch down and collect samples or run experiments on the ground.\n\nSpace travel requires careful planning. Engineers calculate launch windows when planets are in favorable positions, and they use gravity assists, where a spacecraft passes near a planet to gain speed. The trip to Mars can take several months, depending on the launch window and path.\n\nCommunication takes time because radio signals travel at the speed of light. A signal from Mars can take between about 4 and 20 minutes one way, depending on the distance between the planets. Missions must be designed so that spacecraft can carry out tasks with little direct control from Earth.\n\nWorked example\nA signal travels 225 million kilometers from Mars to Earth. At 300,000 kilometers per second, it takes 225,000,000 ÷ 300,000 = 750 seconds, or 12.5 minutes. Operators send commands and wait that long for the response, so a rover must handle many small decisions on its own.\n\nSummary\nSpacecraft include flybys, orbiters, landers and rovers. Gravity assists save fuel, and radio delays mean missions must operate with a high degree of independence.",
     "cards": [
       {
         "id": "solar-system-u4-c1",
@@ -2008,6 +2008,216 @@
             ],
             "correctIndex": 1,
             "explanation": "Countries share costs, data and skills.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solar-system-u5",
+    "title": "Scale and distances",
+    "lesson": "The solar system is so large that astronomers use special units. The astronomical unit, or AU, is the average distance from Earth to the Sun, about 150 million kilometers. It makes it easy to compare planets. Mercury is about 0.4 AU from the Sun, Earth is 1 AU, and Neptune is about 30 AU away.\n\nScale models help people picture distances. If the Sun were a basketball about 24 centimeters across, Earth would be about the size of a grain of sand and roughly 9 meters away. Distances in a scale model show how empty most of space is, and how far apart the planets really are.\n\nLight takes time to cross the solar system. Light from the Sun reaches Earth in about 8 minutes, but it takes about 4 hours to reach Neptune. Because distances are so great, spacecraft can take years to reach the outer planets, even at high speed.\n\nWorked example\nJupiter is about 5.2 AU from the Sun. Light covers 1 AU in about 500 seconds, so sunlight takes about 5.2 × 500 = 2,600 seconds, or about 43 minutes, to reach Jupiter. A spacecraft traveling 50,000 kilometers per hour would need about 150,000,000 × 5.2 ÷ 50,000 ≈ 15,600 hours, or nearly two years, to reach Jupiter.\n\nSummary\nThe astronomical unit is the Earth-Sun distance, and it simplifies planetary distances. Light and spacecraft take measurable time to cross the solar system.",
+    "cards": [
+      {
+        "id": "solar-system-u5-c1",
+        "front": "What is an astronomical unit?",
+        "back": "The average distance from Earth to the Sun, about 150 million kilometers.",
+        "problems": [
+          {
+            "id": "solar-system-u5-c1-p1",
+            "prompt": "Approximately how far is 1 astronomical unit?",
+            "choices": [
+              "15,000 km",
+              "150,000 km",
+              "150 million km",
+              "150 billion km"
+            ],
+            "correctIndex": 2,
+            "explanation": "One AU is about 150 million kilometers, the average Earth-Sun distance.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u5-c1-p2",
+            "prompt": "Neptune is about 30 AU from the Sun. About how far is that in kilometers?",
+            "choices": [
+              "4.5 million km",
+              "45 million km",
+              "4.5 billion km",
+              "450 billion km"
+            ],
+            "correctIndex": 2,
+            "explanation": "30 × 150 million km = 4.5 billion km.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u5-c1-p3",
+            "prompt": "Mercury is 0.4 AU from the Sun. Which statement is correct?",
+            "choices": [
+              "It is farther than Earth",
+              "It is closer to the Sun than Earth",
+              "It is exactly as far as Earth",
+              "It orbits Jupiter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Since 0.4 AU is less than 1 AU, Mercury is closer to the Sun than Earth.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u5-c2",
+        "front": "How long does sunlight take to reach Earth?",
+        "back": "About 8 minutes, because light travels about 300,000 km per second over roughly 150 million km.",
+        "problems": [
+          {
+            "id": "solar-system-u5-c2-p1",
+            "prompt": "About how long does sunlight take to reach Earth?",
+            "choices": [
+              "8 seconds",
+              "8 minutes",
+              "8 hours",
+              "8 days"
+            ],
+            "correctIndex": 1,
+            "explanation": "150,000,000 km ÷ 300,000 km/s ≈ 500 s, which is about 8 minutes.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u5-c2-p2",
+            "prompt": "A signal from a spacecraft takes 20 minutes to reach Earth. About how far is the spacecraft?",
+            "choices": [
+              "About 90 million km",
+              "About 360 million km",
+              "About 360 billion km",
+              "About 36 million km"
+            ],
+            "correctIndex": 1,
+            "explanation": "20 minutes is 1200 seconds, and 1200 × 300,000 km ≈ 360 million km.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u5-c2-p3",
+            "prompt": "Why do missions to the outer solar system need careful planning?",
+            "choices": [
+              "Light is too fast to use",
+              "Distances are huge, so travel and communication take a long time",
+              "Planets move only at night",
+              "The Sun turns off"
+            ],
+            "correctIndex": 1,
+            "explanation": "Vast distances mean long travel times and long signal delays, so missions need advance planning and autonomy.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solar-system-u6",
+    "title": "Comparing planets",
+    "lesson": "Planets can be compared by size, mass, distance and the length of their year. Size is usually given as diameter. Earth's diameter is about 12,700 kilometers, while Jupiter's is about 143,000 kilometers, more than 11 times larger. Mass shows how much matter a planet contains, and gravity at the surface depends on both mass and size.\n\nSurface gravity is the pull you would feel standing on a planet. Earth's surface gravity is 9.8 meters per second squared. Mars has about 38 percent of Earth's surface gravity, so a 60 kilogram person would weigh about 23 kilograms there. Jupiter's gravity is about 2.5 times stronger than Earth's.\n\nThe length of a year also varies with distance. A planet closer to the Sun orbits faster and has a shorter year. Mercury's year lasts about 88 Earth days. Neptune's year lasts about 165 Earth years. A year on each planet depends on its distance from the Sun and the pull of the Sun's gravity.\n\nWorked example\nA 60 kilogram student weighs 60 × 9.8 = 588 newtons on Earth. On Mars, with gravity about 3.7 meters per second squared, the weight is 60 × 3.7 = 222 newtons. The weight is less because the gravity is weaker, even though the mass is the same.\n\nSummary\nPlanets are compared by diameter, mass, gravity and orbital period. Surface gravity changes weight, and distance from the Sun sets the length of a year.",
+    "cards": [
+      {
+        "id": "solar-system-u6-c1",
+        "front": "What is surface gravity?",
+        "back": "The gravitational pull at a planet's surface, which determines how much you weigh there.",
+        "problems": [
+          {
+            "id": "solar-system-u6-c1-p1",
+            "prompt": "Why would a person weigh less on Mars than on Earth?",
+            "choices": [
+              "Their mass is smaller on Mars",
+              "Mars has weaker surface gravity",
+              "Mars has no air",
+              "Mars is closer to the Sun"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mass stays the same, but weaker gravity on Mars reduces the weight force.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u6-c1-p2",
+            "prompt": "A 50 kg person weighs about 490 N on Earth. What would they weigh on a planet with gravity 2 times Earth's?",
+            "choices": [
+              "245 N",
+              "490 N",
+              "980 N",
+              "1960 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Weight is mass times gravity: 50 × 19.6 = 980 N.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u6-c1-p3",
+            "prompt": "A planet has about 38 percent of Earth's gravity. A 60 kg person would weigh about what?",
+            "choices": [
+              "23 N",
+              "60 N",
+              "223 N",
+              "588 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mars gravity is about 3.7 m/s². Weight is 60 × 3.7 ≈ 222 N.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "solar-system-u6-c2",
+        "front": "Why do planets far from the Sun have longer years?",
+        "back": "Farther planets move more slowly in their orbits, so they take longer to complete one orbit.",
+        "problems": [
+          {
+            "id": "solar-system-u6-c2-p1",
+            "prompt": "Which planet has the shortest year?",
+            "choices": [
+              "Mercury",
+              "Earth",
+              "Jupiter",
+              "Neptune"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mercury is closest to the Sun, so it orbits fastest and has the shortest year, about 88 days.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u6-c2-p2",
+            "prompt": "Neptune is much farther from the Sun than Earth. What is the approximate length of its year?",
+            "choices": [
+              "1 Earth year",
+              "About 12 Earth years",
+              "About 165 Earth years",
+              "About 1,000 Earth years"
+            ],
+            "correctIndex": 2,
+            "explanation": "Neptune's orbit is about 30 AU, and its year is about 165 Earth years.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "solar-system-u6-c2-p3",
+            "prompt": "Jupiter's diameter is about 11 times Earth's. About how many Earths could fit across Jupiter?",
+            "choices": [
+              "About 2",
+              "About 11",
+              "About 110",
+              "About 1,100"
+            ],
+            "correctIndex": 1,
+            "explanation": "Diameter comparison is direct: about 11 Earth diameters would fit across Jupiter.",
             "difficulty": 1,
             "source": "HeatLab"
           }

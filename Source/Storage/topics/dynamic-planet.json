@@ -2,7 +2,7 @@
   {
     "id": "dynamic-planet-u1",
     "title": "Inside Earth",
-    "lesson": "Earth has layers: a thin crust, a thick mantle, and a core of metal. The crust and the top of the mantle form rigid tectonic plates that float on the softer, hot mantle below. Heat from Earth’s interior drives slow movement of the mantle, which moves the plates.\n\nWorked example\nSome earthquake waves pass through solid rock but cannot cross liquids. Instruments on the far side of Earth miss these direct waves. Their absence along predictable paths helped scientists identify a liquid outer core.\n\nSummary\nSeismic waves reveal hidden layers because different materials change how waves travel.",
+    "lesson": "Earth has layers, like an egg with a thin shell. The outermost layer is the crust, which is the solid rock we stand on. It is thin under the oceans, about 5 to 10 kilometers, and thicker under the continents, about 30 to 50 kilometers. Below the crust is the mantle, a layer about 2,900 kilometers thick. The mantle is mostly solid rock, but it is so hot that it flows very slowly over millions of years.\n\nAt the center is the core. The outer core is liquid iron and nickel, and the inner core is solid metal, even hotter than the surface of the Sun. Earth's heat comes from leftover energy from its formation and from the decay of radioactive elements. This heat drives the slow movement of the mantle.\n\nScientists learn about the interior from seismic waves, vibrations made by earthquakes. Some waves travel through solids and liquids, while others travel only through solids. By timing where waves arrive and where they are missing, scientists map the layers without drilling more than a few kilometers.\n\nWorked example\nAn earthquake sends a wave through Earth and it arrives at a station on the opposite side. A shadow zone, where a certain wave is never recorded, shows that the wave was bent by the liquid outer core. This evidence tells scientists the outer core is liquid even though no one has reached it.\n\nSummary\nEarth has a crust, mantle, outer core and inner core. Seismic waves reveal these layers, and heat from the interior drives movement.",
     "cards": [
       {
         "id": "dynamic-planet-u1-c1",
@@ -506,7 +506,7 @@
   {
     "id": "dynamic-planet-u2",
     "title": "Plate boundaries",
-    "lesson": "Plates meet at three main types of boundaries. At divergent boundaries, plates move apart and new crust forms. At convergent boundaries, plates collide, and one may sink beneath the other. At transform boundaries, plates slide past each other, often causing earthquakes.\n\nWorked example\nPicture two ocean plates moving apart. Hot rock rises beneath the gap and some melts as pressure drops. Melt cools into new crust, so the youngest seafloor lies near the spreading ridge.\n\nSummary\nAt divergent boundaries plates separate, at convergent boundaries they meet, and at transform boundaries they slide past each other.",
+    "lesson": "Earth's crust is broken into large pieces called tectonic plates. The plates float on the hotter, softer upper mantle and move a few centimeters per year, about as fast as fingernails grow. Where plates meet, the boundary is where most earthquakes, volcanoes and mountain ranges form.\n\nThere are three main types of plate boundary. At a divergent boundary, plates move apart, and magma rises to form new crust, as at the Mid-Atlantic Ridge. At a convergent boundary, plates collide. One plate may slide under another in a subduction zone, causing volcanoes and deep earthquakes. Where two continental plates meet, their collision can push up tall mountains, like the Himalayas. At a transform boundary, plates slide past each other horizontally, which causes earthquakes, as along the San Andreas Fault.\n\nScientists measure plate motion with GPS. Repeated measurements over several years show how far a site moves each year.\n\nWorked example\nA GPS station on one plate is measured at 2 cm north of a reference point in 2024 and 6 cm north in 2027. The movement is 4 cm over 3 years, or about 1.3 cm per year. This speed is typical for plates and shows why boundaries change slowly.\n\nSummary\nTectonic plates move slowly over the mantle. Divergent, convergent and transform boundaries create ridges, mountains, volcanoes and earthquakes.",
     "cards": [
       {
         "id": "dynamic-planet-u2-c1",
@@ -1010,7 +1010,7 @@
   {
     "id": "dynamic-planet-u3",
     "title": "Earthquakes and volcanoes",
-    "lesson": "Earthquakes happen when rock breaks and releases energy as seismic waves. Most earthquakes occur at plate boundaries. Volcanoes form where magma reaches the surface, often at plate boundaries and above hot spots in the mantle. Scientists use seismometers to record earthquakes and track changes.\n\nWorked example\nA fault can stay stuck while rock on either side slowly bends. When the fault slips, stored energy travels outward as waves. This explains how years of slow motion can lead to seconds of shaking.\n\nSummary\nEarthquakes release stored energy through sudden slip. Volcanoes form where magma reaches the surface.",
+    "lesson": "An earthquake happens when rock along a fault suddenly slips. Rocks under stress store energy like a stretched rubber band. When the stress exceeds the strength of the rock, the fault slips, and the stored energy releases as seismic waves. The point underground where the slip starts is the focus, and the point directly above it on the surface is the epicenter.\n\nSeismologists measure earthquakes with instruments called seismometers. The time difference between the fastest P-waves and the slower S-waves tells how far away the quake was. The size of the shaking is recorded on the Richter or moment magnitude scale, where each whole number increase means about 32 times more energy released.\n\nVolcanoes form when magma rises through the crust and erupts at the surface. Magma is molten rock below ground, and lava is the same material once it reaches the surface. Some eruptions are gentle flows, while others are explosive because gas is trapped in thick, sticky magma.\n\nWorked example\nA seismograph records the P-wave arriving 20 seconds before the S-wave. Using a rule of thumb that the gap in seconds times about 8 kilometers gives the distance, the quake was roughly 160 kilometers away. Three stations with different gaps can locate the epicenter where the distance circles cross.\n\nSummary\nEarthquakes release stored stress along faults. Volcanoes erupt when magma reaches the surface, and explosive eruptions occur when gas-rich magma is thick.",
     "cards": [
       {
         "id": "dynamic-planet-u3-c1",
@@ -1514,7 +1514,7 @@
   {
     "id": "dynamic-planet-u4",
     "title": "Rock cycle",
-    "lesson": "Rocks change over time in the rock cycle. Magma cools to form igneous rock. Weathering and erosion break rocks into sediment, which is pressed and cemented into sedimentary rock. Heat and pressure change rocks into metamorphic rock. Melting can start the cycle again.\n\nWorked example\nFollow a grain weathered from granite. A river deposits it with other grains. Burial and cement can turn the sediment into sandstone. Later heat and pressure can turn that sandstone into quartzite while it stays solid.\n\nSummary\nIdentify the process that changed the rock. Sediment can become rock through cementation and existing rock can change under heat and pressure.",
+    "lesson": "Rocks change through the rock cycle. Igneous rock forms when magma or lava cools and hardens. Sedimentary rock forms when sediments such as sand and mud are pressed and cemented together. Metamorphic rock forms when heat or pressure changes an existing rock without melting it, such as marble formed from limestone.\n\nAny rock can be changed into another kind. Weathering and erosion break a rock into sediment, which is then buried and cemented into sedimentary rock. Burial deep in the crust can heat rock until it becomes metamorphic. If that rock melts, the magma can cool to form igneous rock again.\n\nThe rock cycle runs over very long times. Some rocks may stay unchanged for millions of years before they are uplifted and exposed, and then the cycle begins again.\n\nWorked example\nA granite rock is exposed at the surface and weathers into sand. The sand is carried to a lake and buried under new layers. Over millions of years, the sand is pressed and cemented into sandstone. If that sandstone is buried deeper and heated, it may become quartzite, which is metamorphic.\n\nSummary\nIgneous rock cools from magma, sedimentary rock forms from compacted sediment, and metamorphic rock forms from heat and pressure. Each type can be changed into the others.",
     "cards": [
       {
         "id": "dynamic-planet-u4-c1",
@@ -2009,6 +2009,216 @@
             "correctIndex": 2,
             "explanation": "Limestone is made mainly of calcite, calcium carbonate.",
             "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dynamic-planet-u5",
+    "title": "Weathering and erosion",
+    "lesson": "Weathering is the breakdown of rock at or near Earth's surface. Erosion is the movement of the broken pieces by wind, water, ice or gravity. Together they shape landscapes, from river valleys to desert arches. Weathering can be mechanical, which breaks rock into smaller pieces without changing its chemistry, or chemical, which changes the minerals in the rock.\n\nMechanical weathering includes freeze-thaw cycles. Water enters cracks in rock, freezes and expands by about 9 percent. Each cycle widens the crack a little more. Plant roots also split rock as they grow, and rock can crack when pressure is released as overlying material erodes away.\n\nChemical weathering changes the minerals. Rainwater is slightly acidic because it absorbs carbon dioxide, and this acid slowly dissolves limestone. Oxygen reacts with iron in rock to form rust, which weakens the rock and turns it reddish brown.\n\nWorked example\nLimestone in a cave is dissolved slowly by slightly acidic water. Over thousands of years, the dissolved material forms caves and passages. Granite on a mountain top cracks through freeze-thaw cycles and falls in sharp blocks. The two types of weathering shape the same region in different ways.\n\nSummary\nMechanical weathering breaks rock into pieces, and chemical weathering changes its minerals. Erosion carries the pieces away.",
+    "cards": [
+      {
+        "id": "dynamic-planet-u5-c1",
+        "front": "What is the difference between weathering and erosion?",
+        "back": "Weathering breaks rock down in place. Erosion moves the broken material to a new location.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u5-c1-p1",
+            "prompt": "Which process moves broken rock pieces by a river?",
+            "choices": [
+              "Weathering",
+              "Erosion",
+              "Metamorphism",
+              "Melting"
+            ],
+            "correctIndex": 1,
+            "explanation": "Erosion is the transport of material by wind, water, ice or gravity.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u5-c1-p2",
+            "prompt": "A rock splits into smaller pieces without changing its minerals. What type of weathering is this?",
+            "choices": [
+              "Chemical weathering",
+              "Mechanical weathering",
+              "Erosion",
+              "Deposition"
+            ],
+            "correctIndex": 1,
+            "explanation": "Breaking rock into smaller pieces without changing its chemistry is mechanical weathering.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u5-c1-p3",
+            "prompt": "Which statement about erosion is true?",
+            "choices": [
+              "It always happens inside rock",
+              "It moves weathered material to a new place",
+              "It creates igneous rock",
+              "It only happens in deserts"
+            ],
+            "correctIndex": 1,
+            "explanation": "Erosion transports sediment away from where it was weathered.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u5-c2",
+        "front": "How does freeze-thaw weathering work?",
+        "back": "Water enters cracks, freezes and expands, then widens the crack. Repeated cycles break the rock apart.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u5-c2-p1",
+            "prompt": "Why does freezing water break rock?",
+            "choices": [
+              "Ice is heavier than water",
+              "Water expands by about 9 percent when it freezes",
+              "Ice dissolves minerals",
+              "Cold makes rock soft"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water expands when it freezes, and this pressure widens cracks in the rock.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u5-c2-p2",
+            "prompt": "Which environment is most likely to have strong freeze-thaw weathering?",
+            "choices": [
+              "A hot desert with no water",
+              "A mountain where temperatures often cross 0 degrees Celsius",
+              "A tropical rainforest with constant heat",
+              "The deep ocean floor"
+            ],
+            "correctIndex": 1,
+            "explanation": "Freeze-thaw cycles need water in cracks and temperatures that repeatedly cross the freezing point.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u5-c2-p3",
+            "prompt": "Why does rust weaken rock?",
+            "choices": [
+              "Rust adds weight",
+              "Oxygen reacts with iron and changes the rock's minerals",
+              "Rust freezes water",
+              "Rust is a mineral that dissolves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Oxidation is a chemical weathering process that changes iron-bearing minerals and makes the rock weaker.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dynamic-planet-u6",
+    "title": "Geologic time and fossils",
+    "lesson": "Earth is about 4.6 billion years old, and the rock record holds clues to how it has changed. Geologists use the principle of superposition, which says that in an undisturbed layer sequence the oldest layers are at the bottom. They also use the principle of cross-cutting relationships. A fault or dike that cuts through rock layers must be younger than the layers it cuts.\n\nFossils are remains or traces of ancient life, such as bones, shells, footprints and leaves. Index fossils are especially useful. They belong to species that lived for a short time across a wide area, so finding the same index fossil in two places suggests the rock layers formed at about the same time.\n\nRadiometric dating measures the age of some rocks by the decay of radioactive elements. For example, uranium decays to lead, and the ratio of the two tells the time since the rock formed. Dating works best on igneous rocks, which crystallize from magma and contain the right elements.\n\nWorked example\nA fossil shell is found in a layer that sits above a layer containing a different fossil. By superposition, the upper layer is younger. If an index fossil from a known time range is found in the lower layer, the age of that layer is narrowed further, and the shell can be dated relative to it.\n\nSummary\nSuperposition and cross-cutting relationships give the relative order of rocks. Index fossils and radiometric dating help assign rocks to specific times.",
+    "cards": [
+      {
+        "id": "dynamic-planet-u6-c1",
+        "front": "What is the principle of superposition?",
+        "back": "In an undisturbed sequence of rock layers, the oldest layers are at the bottom and the youngest are at the top.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u6-c1-p1",
+            "prompt": "In an undisturbed rock layer sequence, which layer is the oldest?",
+            "choices": [
+              "The top layer",
+              "The bottom layer",
+              "The middle layer",
+              "The layer with the most fossils"
+            ],
+            "correctIndex": 1,
+            "explanation": "Superposition states that the lowest layers formed first and are oldest.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u6-c1-p2",
+            "prompt": "A dike cuts across three rock layers. Which statement is correct?",
+            "choices": [
+              "The dike is older than all three layers",
+              "The dike is younger than the layers it cuts",
+              "The dike and layers are the same age",
+              "The dike has no age"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cross-cutting relationships show that the feature that cuts through rock is younger than the rock it cuts.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u6-c1-p3",
+            "prompt": "A fault cuts across a layer sequence. Which principle helps decide whether the fault is older or younger than the layers?",
+            "choices": [
+              "Superposition only",
+              "Cross-cutting relationships",
+              "Radioactive decay only",
+              "Seismic waves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cross-cutting relationships tell you the relative age of a fault compared with the rock it cuts.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "dynamic-planet-u6-c2",
+        "front": "Why are index fossils useful?",
+        "back": "They come from species that lived briefly over a wide area, so matching them helps date and correlate rock layers.",
+        "problems": [
+          {
+            "id": "dynamic-planet-u6-c2-p1",
+            "prompt": "What makes a good index fossil?",
+            "choices": [
+              "A species that lived for a very long time in one small place",
+              "A species that lived for a short time across a wide area",
+              "Any fossil found in soil",
+              "A fossil made only of plant material"
+            ],
+            "correctIndex": 1,
+            "explanation": "Short life span and wide spread make an index fossil useful for matching rock layers in different places.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u6-c2-p2",
+            "prompt": "Two rock layers on different continents both contain the same index fossil. What can you conclude?",
+            "choices": [
+              "The layers formed at about the same time",
+              "The layers are different ages by exactly a million years",
+              "The layers have no fossils",
+              "The layers formed in the ocean only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Because the species lived only briefly, finding it in both layers suggests they formed at about the same time.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "dynamic-planet-u6-c2-p3",
+            "prompt": "Radiometric dating is usually done on which rock type, and why?",
+            "choices": [
+              "Sedimentary rock, because it has many layers",
+              "Igneous rock, because it crystallizes from magma with usable elements",
+              "Metamorphic rock, because it has no minerals",
+              "Soil, because it is loose"
+            ],
+            "correctIndex": 1,
+            "explanation": "Igneous rocks form from magma that contains parent and daughter isotopes, which makes them suitable for radiometric dating.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

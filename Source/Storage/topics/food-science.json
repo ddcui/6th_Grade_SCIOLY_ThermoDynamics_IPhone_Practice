@@ -2,7 +2,7 @@
   {
     "id": "food-science-u1",
     "title": "Yeast and fermentation",
-    "lesson": "Yeast is a living fungus. When it has sugar, water and warmth, it ferments the sugar and releases carbon dioxide gas and alcohol. In bread, the gas bubbles are trapped in the stretchy dough, which makes it rise. Yeast works best at warm temperatures, and very hot temperatures can kill it.\n\nWorked example\nTwo identical dough samples contain yeast. One rises and develops many small pockets. As yeast breaks down sugars, carbon dioxide collects in the dough. The trapped gas expands the dough even though the amount of flour stays the same.\n\nSummary\nFermentation by yeast produces carbon dioxide and ethanol. Trapped gas helps dough rise.",
+    "lesson": "Yeast are tiny single-celled fungi. They are living organisms that eat sugar and produce carbon dioxide and alcohol through fermentation. When yeast is mixed with flour, sugar and warm water, it makes bread dough rise, because the carbon dioxide gas forms bubbles that get trapped in the dough's stretchy network.\n\nFermentation is a process in which microbes break down sugars without using oxygen. In bread, yeast converts glucose into carbon dioxide and ethanol. The ethanol mostly evaporates during baking. In drinks such as beer, the alcohol stays in the liquid, and the carbon dioxide creates bubbles.\n\nTemperature matters. Yeast grows best at warm temperatures, usually around 25 to 35 degrees Celsius. Very cold slows it down, and very hot, above about 50 degrees, kills it. This is why bread dough rises faster on a warm day or in a warm oven.\n\nWorked example\nThree doughs each contain the same amount of yeast and sugar, but they rise at 5 degrees, 30 degrees and 50 degrees Celsius. After one hour, the 5-degree dough barely rises, the 30-degree dough doubles in size, and the 50-degree dough has stopped rising because the yeast was damaged by heat. The test shows temperature is the key variable.\n\nSummary\nYeast ferments sugar into carbon dioxide and alcohol. Gas trapped in dough makes bread rise, and temperature controls how quickly yeast works.",
     "cards": [
       {
         "id": "food-science-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "food-science-u2",
     "title": "Sugars, starch and energy",
-    "lesson": "Starch is a long chain of sugar units. Enzymes break starch into simpler sugars such as glucose. Yeast and other microbes use simple sugars for energy. Food scientists study how sugars and starches change during cooking, baking and storage.\n\nWorked example\nA cracker develops a sweeter taste as it is chewed. Saliva contains an enzyme that cuts long starch chains into smaller sugars. Those smaller molecules can stimulate sweet taste receptors.\n\nSummary\nStarch is built from linked sugar units. Digestion breaks those chains into smaller molecules the body can use.",
+    "lesson": "Foods contain carbohydrates, proteins and fats, which supply energy. Carbohydrates such as sugar and starch are the body's quickest source of energy. Starch is a long chain of glucose molecules, and it is broken down into glucose during digestion. Sugars are smaller molecules that the body absorbs quickly.\n\nEnergy in food is measured in calories or kilojoules. Fats store the most energy per gram, about 9 kilocalories, while carbohydrates and proteins each provide about 4 kilocalories per gram. Food labels use these values to estimate the energy in a serving.\n\nIn food science, starch often acts as a thickener. When starch is heated in water, its granules swell and trap water, making sauces and puddings thicker. Sugar can also change texture, for example by helping a cake stay soft.\n\nWorked example\nA snack contains 20 grams of carbohydrate, 5 grams of protein and 10 grams of fat. Its energy is about 20 × 4 + 5 × 4 + 10 × 9 = 80 + 20 + 90 = 190 kilocalories. Fat provides almost half the energy in this snack even though it weighs less than the carbohydrate.\n\nSummary\nCarbohydrates, proteins and fats supply energy, with fat providing the most per gram. Starch thickens when heated in water, and sugars affect sweetness and texture.",
     "cards": [
       {
         "id": "food-science-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "food-science-u3",
     "title": "Preservation and microbes",
-    "lesson": "Microbes can spoil food, but preservation methods slow them down. Cooling slows microbe growth, drying removes water they need, and sugar or salt draw out water. Heating kills many microbes. Food scientists test preservation methods to choose the safest and most effective one.\n\nWorked example\nA fresh grape and a raisin come from the same fruit. Drying removes much of the water that microbes need to grow. The raisin also tastes sweeter because the remaining sugar is packed into less mass.\n\nSummary\nWater availability influences microbial growth. Drying changes both preservation and the concentration of ingredients.",
+    "lesson": "Food spoils when microbes, enzymes or chemical reactions change it. Preservation slows these changes. Common methods include refrigeration, freezing, drying, salting, pickling and canning. Each method works in a different way. Cold slows microbe growth, drying removes the water microbes need, and salt draws water out of the cells that microbes need to grow.\n\nMicrobes are the main cause of spoilage. Bacteria and molds grow fastest at warm temperatures and in moist foods. A food that is kept in the refrigerator, which is usually about 4 degrees Celsius, spoils much more slowly than one left on the counter at room temperature.\n\nPreservation must be reliable. Canning uses heat to kill microbes, and jars must be sealed to prevent new microbes from entering. Unsafe methods can allow dangerous bacteria to survive, so scientific methods and tested recipes are important.\n\nWorked example\nTwo batches of fresh apple slices are stored. One is left at room temperature, and the other is refrigerated. After two days, the room-temperature slices show mold growth, while the refrigerated slices look fine. Temperature slowed microbial growth, showing that cold is an effective preservation method.\n\nSummary\nPreservation slows spoilage by controlling microbes, moisture and temperature. Refrigeration, drying, salting and canning each target a different part of the spoilage process.",
     "cards": [
       {
         "id": "food-science-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "food-science-u4",
     "title": "Testing food with care",
-    "lesson": "Food scientists test flavor, texture, safety and shelf life. A good test uses a fair comparison, a large enough group of samples and clear rules for scoring. Taste tests should keep conditions equal, and participants should not see which sample is which. Clear records help scientists trust the results.\n\nWorked example\nA team compares how much two flours absorb. They weigh 10 g of each and record the water needed to reach the same texture. Agreeing on a visible endpoint first makes the comparison easier to repeat.\n\nSummary\nMatch the sample amounts, define the endpoint and record the measurement for every trial.",
+    "lesson": "Food testing compares samples to find a difference that matters. A good test uses controls, records data carefully and focuses on one variable at a time. Testing food with people also requires care. Tasters should be healthy, free from food allergies that could harm them, and should not be given food that is unsafe to eat.\n\nFood safety rules apply in a science lab. Wash hands before handling food, use clean utensils and separate raw and cooked foods. Never taste a substance that is unknown or that could be a chemical, and never test a food that has spoiled. Keep test results in a notebook rather than relying on memory.\n\nSensory tests, such as rating color, smell or taste, can be biased. Use a scale with clear definitions, such as 1 for very weak and 5 for very strong, and ask several tasters. Randomizing the order of samples helps reduce bias.\n\nWorked example\nA student compares three brands of crackers using a taste test. Each taster receives the crackers in a random order and rates crunchiness on a 1 to 5 scale. The average crunchiness for brand B is 4.6, compared with 3.1 and 3.3 for the others. The student reports the average, the number of tasters and the scale definitions.\n\nSummary\nTest food with controls, safe procedures and clear scales. Randomize sample order and record results to reduce bias.",
     "cards": [
       {
         "id": "food-science-u4-c1",
@@ -609,6 +609,265 @@
             "correctIndex": 3,
             "explanation": "(80 + 82 + 81) ÷ 3 = 81.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food-science-u5",
+    "title": "Acids, bases and food chemistry",
+    "lesson": "The acidity of a food is measured on the pH scale, from 0 to 14. A pH of 7 is neutral, lower values are acidic and higher values are basic. Lemon juice has a pH near 2, which makes it sour. Baking soda mixed with water has a pH above 8. The pH scale is logarithmic, so a change of one unit means the acidity changes by a factor of about ten.\n\nAcids affect food in several ways. They add sour flavor, help keep some foods from spoiling and change the color of some plant pigments. Red cabbage juice, for example, turns pink in acid and green or blue in a basic solution. This makes it a useful natural indicator.\n\nBaking soda is a base that reacts with acids to release carbon dioxide. When it reacts with vinegar or lemon juice in a batter, bubbles form and the batter rises. Too much baking soda can leave a bitter taste, because the extra base is not used up by the acid.\n\nWorked example\nA student adds baking soda to lemon juice and observes fizzing. The fizzing shows carbon dioxide gas is released. When the student tests the mixture with red cabbage juice, the color shifts from pink to blue-green, showing that the mixture has become less acidic and closer to neutral.\n\nSummary\nThe pH scale measures acidity, and each unit is a tenfold change. Acids and bases react to release gas, and natural indicators such as red cabbage juice show pH changes by color.",
+    "cards": [
+      {
+        "id": "food-science-u5-c1",
+        "front": "What does the pH scale measure?",
+        "back": "How acidic or basic a solution is. A pH of 7 is neutral, below 7 is acidic and above 7 is basic.",
+        "problems": [
+          {
+            "id": "food-science-u5-c1-p1",
+            "prompt": "Which pH value is neutral?",
+            "choices": [
+              "2",
+              "5",
+              "7",
+              "12"
+            ],
+            "correctIndex": 2,
+            "explanation": "A pH of 7 is neutral, like pure water.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u5-c1-p2",
+            "prompt": "Lemon juice has a pH of about 2. Is it acidic or basic?",
+            "choices": [
+              "Acidic",
+              "Basic",
+              "Neutral",
+              "Cannot tell"
+            ],
+            "correctIndex": 0,
+            "explanation": "Values below 7 are acidic, and a pH of 2 is strongly acidic.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u5-c1-p3",
+            "prompt": "A solution has pH 3. Compared with pH 4, how many times more acidic is it?",
+            "choices": [
+              "Tenfold",
+              "Twice as much",
+              "Half as much",
+              "The same"
+            ],
+            "correctIndex": 0,
+            "explanation": "The pH scale is logarithmic, so each unit is a tenfold change in acidity.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u5-c2",
+        "front": "What happens when baking soda reacts with an acid?",
+        "back": "It releases carbon dioxide gas, which forms bubbles that make batters and doughs rise.",
+        "problems": [
+          {
+            "id": "food-science-u5-c2-p1",
+            "prompt": "What gas is released when baking soda reacts with an acid?",
+            "choices": [
+              "Oxygen",
+              "Carbon dioxide",
+              "Hydrogen",
+              "Nitrogen only"
+            ],
+            "correctIndex": 1,
+            "explanation": "The reaction of a base with an acid in this case releases carbon dioxide gas.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u5-c2-p2",
+            "prompt": "A batter contains baking soda but no acid. What is most likely to happen?",
+            "choices": [
+              "It will rise strongly",
+              "It will rise little, because the gas is not produced",
+              "It will turn green",
+              "It will freeze"
+            ],
+            "correctIndex": 1,
+            "explanation": "Baking soda needs an acid to release carbon dioxide in a useful amount, so without acid the batter will rise much less.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u5-c2-p3",
+            "prompt": "Why can too much baking soda leave a bitter taste?",
+            "choices": [
+              "It is always sweet",
+              "Extra base remains unreacted when there is not enough acid",
+              "It removes all acid",
+              "It changes the color to pink"
+            ],
+            "correctIndex": 1,
+            "explanation": "When base is in excess, some stays unreacted, and the remaining base can taste bitter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u5-c3",
+        "front": "How does red cabbage juice work as an indicator?",
+        "back": "Its pigments change color with pH. It tends to be pink or red in acid and blue or green in basic solutions.",
+        "problems": [
+          {
+            "id": "food-science-u5-c3-p1",
+            "prompt": "Red cabbage juice turns pink when added to a mixture. What does this suggest?",
+            "choices": [
+              "The mixture is basic",
+              "The mixture is acidic",
+              "The mixture is neutral and salty",
+              "The mixture has no pH"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pink color in red cabbage juice indicates an acidic solution.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u5-c3-p2",
+            "prompt": "Why is red cabbage juice called a natural indicator?",
+            "choices": [
+              "It is made of sugar",
+              "Its pigments change color depending on pH",
+              "It always stays red",
+              "It produces gas"
+            ],
+            "correctIndex": 1,
+            "explanation": "The pigments in red cabbage change color with pH, so it shows relative acidity or basicity visually.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u5-c3-p3",
+            "prompt": "A mixture changes the juice from pink to blue-green. What does this show about the mixture's pH?",
+            "choices": [
+              "It became more acidic",
+              "It became less acidic, moving toward basic",
+              "It became exactly pH 1",
+              "Nothing changed"
+            ],
+            "correctIndex": 1,
+            "explanation": "The change from pink to blue-green indicates the solution moved from acidic toward neutral or basic.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food-science-u6",
+    "title": "Emulsions and mixing oil and water",
+    "lesson": "Oil and water do not mix. Oil is nonpolar, so its molecules do not attract water molecules, and the two liquids separate into layers. An emulsion is a mixture in which tiny droplets of one liquid are spread evenly through another. Salad dressing and milk are emulsions, though they separate if left standing.\n\nAn emulsifier is a substance that helps oil and water stay mixed. Emulsifiers have two ends. One end attracts water and the other attracts oil. They gather at the surface of each oil droplet, which keeps the droplets from joining together. Egg yolk contains lecithin, a common natural emulsifier, and it is the key ingredient that makes mayonnaise thick and smooth.\n\nMixing breaks the oil into smaller droplets. Smaller droplets have more surface area, so the emulsifier can coat them more effectively and the mixture stays stable for longer. Whisking hard during the making of mayonnaise creates many small droplets.\n\nWorked example\nA cook whisks oil slowly into egg yolk. At first, the oil spreads into many tiny droplets, and the mixture thickens into mayonnaise. If the oil is added too quickly, the droplets are too big for the yolk to coat, and the mixture separates into a layer of oil and a thin watery layer.\n\nSummary\nOil and water form separate layers unless an emulsifier holds tiny droplets apart. Egg yolk lecithin is a common emulsifier, and small droplets keep emulsions stable.",
+    "cards": [
+      {
+        "id": "food-science-u6-c1",
+        "front": "Why do oil and water separate?",
+        "back": "Oil molecules do not attract water molecules, so the two liquids form separate layers.",
+        "problems": [
+          {
+            "id": "food-science-u6-c1-p1",
+            "prompt": "Which statement best explains why oil and water separate?",
+            "choices": [
+              "Oil is heavier than all water",
+              "Oil does not mix with water because its molecules do not attract water",
+              "Water is a solid",
+              "Oil and water have the same density"
+            ],
+            "correctIndex": 1,
+            "explanation": "Oil is nonpolar, so it does not attract water molecules, and the liquids form separate layers.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u6-c1-p2",
+            "prompt": "Which of these is an emulsion?",
+            "choices": [
+              "Sand in water that settles",
+              "Salad dressing with oil droplets spread in vinegar",
+              "Pure salt",
+              "Dry flour"
+            ],
+            "correctIndex": 1,
+            "explanation": "An emulsion has tiny droplets of one liquid spread through another, as in salad dressing.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u6-c1-p3",
+            "prompt": "Why does a mixture become more stable when the droplets are smaller?",
+            "choices": [
+              "Small droplets weigh more",
+              "Smaller droplets have more surface area for the emulsifier to coat",
+              "Small droplets are always warm",
+              "Small droplets have no surface"
+            ],
+            "correctIndex": 1,
+            "explanation": "More surface area means the emulsifier can coat the droplets and keep them from joining together.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "food-science-u6-c2",
+        "front": "What is an emulsifier?",
+        "back": "A substance with one end that attracts water and one end that attracts oil, which keeps droplets spread out.",
+        "problems": [
+          {
+            "id": "food-science-u6-c2-p1",
+            "prompt": "Which natural ingredient acts as an emulsifier in mayonnaise?",
+            "choices": [
+              "Sugar",
+              "Lecithin in egg yolk",
+              "Salt crystals",
+              "Flour"
+            ],
+            "correctIndex": 1,
+            "explanation": "Egg yolk contains lecithin, which helps hold oil droplets in water-based mixtures.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u6-c2-p2",
+            "prompt": "Why does an emulsifier have two different ends?",
+            "choices": [
+              "One end is heavier",
+              "One end attracts water and the other attracts oil, so it sits between the two",
+              "It is a solid and a liquid",
+              "It changes color"
+            ],
+            "correctIndex": 1,
+            "explanation": "The two-ended structure lets the emulsifier bridge oil and water at the droplet surface.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "food-science-u6-c2-p3",
+            "prompt": "A cook adds oil too quickly to egg yolk and the mayonnaise separates. What is the most likely cause?",
+            "choices": [
+              "The emulsifier cannot coat droplets that are too large",
+              "The egg yolk is too warm",
+              "Oil always separates",
+              "The cook added too much salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fast addition creates large droplets that the emulsifier cannot coat fully, so the mixture breaks apart.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

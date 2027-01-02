@@ -2,7 +2,7 @@
   {
     "id": "wright-stuff-u1",
     "title": "Lift and wings",
-    "lesson": "A model airplane flies when lift from its wings balances its weight. Lift depends on wing shape, wing area and airspeed. A thrust force from the propeller or rubber motor pulls the plane forward. Drag resists forward motion, and a plane flies steadily when these forces are balanced.\n\nWorked example\nA wing redirects air downward and the air pushes the wing upward. In steady level flight that upward lift balances the plane’s weight. Adding a heavier propeller means the wings need more lift to maintain level flight.\n\nSummary\nLift comes from the interaction of wings with moving air. In level flight it balances weight.",
+    "lesson": "A wing makes lift by pushing air downward. As a wing moves forward through air, it turns the air that hits its underside downward. Newton's third law says that for every action there is an equal and opposite reaction, so the air pushes the wing up. The curved top of a wing also speeds up the air flowing over it, which lowers the pressure above the wing and adds to the lift.\n\nThe shape of a wing is called its airfoil. A typical airfoil is rounded at the front, thicker near the front third, and tapers to a thin trailing edge. The angle at which the wing meets the oncoming air is its angle of attack. Increasing the angle of attack increases lift, up to a point. Beyond that angle, the airflow separates from the top of the wing, and lift drops suddenly. This is a stall.\n\nLift must balance weight for steady flight. A model plane that weighs 0.5 newtons needs at least 0.5 newtons of lift to stay in the air. Designers balance the wing area, the speed and the angle to produce that lift without creating too much drag.\n\nWorked example\nA paper glider has a wing area of 0.02 square meters and flies at a speed that gives a lift of 0.5 newtons per 0.01 square meters of wing. Its total lift is 0.5 × 2 = 1 newton. Since its weight is 0.6 newtons, the extra lift lets it climb. If the wing area is cut in half, the lift drops to 0.5 newtons, which is less than its weight, and it begins to descend.\n\nSummary\nWings make lift by turning air downward, and the shape and angle of the wing affect how much lift is made. Lift must be greater than or equal to weight for the craft to stay up.",
     "cards": [
       {
         "id": "wright-stuff-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "wright-stuff-u2",
     "title": "Thrust and motion",
-    "lesson": "Thrust moves the plane forward. A propeller pushes air backward, and the air pushes the plane forward with an equal and opposite reaction. Net force determines acceleration, and a plane at constant speed has balanced forces.\n\nWorked example\nA propeller pushes air backward. The air pushes the plane forward. At first thrust exceeds drag and the plane speeds up. When drag catches up to thrust in steady level flight, the plane holds its speed.\n\nSummary\nThrust drives the plane forward and drag opposes its motion. Their difference helps determine how speed changes.",
+    "lesson": "Thrust is the forward force that moves a plane or glider through the air. Propellers and jet engines produce thrust by pushing air backward, and the reaction pushes the aircraft forward. A rubber band glider stores energy in a twisted band, and the unwinding propeller creates thrust.\n\nDrag is the force that opposes motion through air. Drag comes from air pushing against the front of the craft, from friction along the surface and from turbulence at the back. Streamlined shapes reduce drag, while blunt or rough shapes increase it.\n\nAt steady flight, thrust equals drag. If thrust is larger, the craft speeds up. If drag is larger, it slows. Designers try to reduce drag so that a small amount of thrust can keep the craft moving at a good speed.\n\nWorked example\nA model plane produces 0.8 newtons of thrust at full power. At steady speed, its drag is also 0.8 newtons. If the pilot reduces the throttle so thrust falls to 0.5 newtons, the plane slows until drag drops to match, which is a new steady speed with lower drag.\n\nSummary\nThrust pushes an aircraft forward, and drag resists it. At steady speed, thrust equals drag, and streamlined designs reduce the thrust needed.",
     "cards": [
       {
         "id": "wright-stuff-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "wright-stuff-u3",
     "title": "Testing repeatedly",
-    "lesson": "Flight tests vary because of wind, launch angle and small differences in construction. Repeating each flight several times shows the typical result and the spread. Averages and ranges help decide whether a change really improved the design.\n\nWorked example\nThree flights last 42, 44 and 43 seconds. Their mean is 43 seconds. A new setting gives 44 seconds once. That result falls within the original range, so more flights would help tell whether the setting improved the time.\n\nSummary\nCompare several flights under similar conditions. Weigh the size of a change against the usual variation.",
+    "lesson": "Testing is how aircraft designers learn what works. A test should change one thing at a time, such as the wing angle, the wing size or the weight in the nose. The results should be recorded for each trial, and the trials should be repeated to check consistency.\n\nWright brothers-style testing used a wind tunnel to measure lift and drag on small wing models. They recorded the forces on each wing shape, then used the data to choose better designs. This approach shows that careful measurement can improve a design much more quickly than guessing.\n\nRecords should include the conditions. Wind speed, air temperature, launch method and weather all affect flight. When results differ, the notes help identify whether the design or the conditions caused the change.\n\nWorked example\nA glider is launched 10 times with the same wing, and the flight distances are 4.8, 5.3, 5.0, 4.9, 5.2, 5.1, 4.7, 5.0, 5.2 and 5.0 meters. The average is about 5.0 meters and the range is 0.6 meters. A wing with a larger angle is then tested 10 times, with an average of 5.6 meters. The change is larger than the range, so it is likely a real improvement.\n\nSummary\nTest one variable at a time, repeat each trial and record conditions. Compare changes with the range of the results before claiming improvement.",
     "cards": [
       {
         "id": "wright-stuff-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "wright-stuff-u4",
     "title": "Adjusting and improving",
-    "lesson": "A model plane needs adjustments to fly well. Small changes to wing angle, tail size or weight can have large effects. Test after each change, keep records and stop when the plane flies reliably. Good records help you undo changes that do not help.\n\nWorked example\nA plane repeatedly climbs steeply, slows and dips. A builder shifts a small balance weight slightly forward and repeats the same launch. Record whether the climb smooths out and whether flight time changes too.\n\nSummary\nLink one small adjustment to a specific flight pattern. Track the effect on stability and duration together.",
+    "lesson": "Adjusting a design is a cycle of testing, measuring and changing. After each test, decide what the data show. If the craft turns to one side, the center of gravity or the rudder may need adjusting. If it stalls, the wing angle may be too steep. Each change should have a reason.\n\nBalance affects flight. The center of gravity should sit ahead of the center of lift for most gliders, which keeps the nose from pitching up too far. Adding a small weight to the nose or moving the wing slightly backward can change the balance quickly.\n\nKeep a design log with each version, its change, the reason for the change and the result. A log lets you go back to an earlier design that worked better, and it helps explain the final design to reviewers.\n\nWorked example\nA glider stalls and dives straight down after launch. The design log shows that the wing angle was increased in the last version. The student lowers the wing angle by a small amount and retests. The glider now glides smoothly for about 6 meters. The log records the change, the reason and the new result.\n\nSummary\nImprove a design by testing, measuring and making one change at a time. Keep a design log with changes, reasons and results so progress is clear and reversible.",
     "cards": [
       {
         "id": "wright-stuff-u4-c1",
@@ -608,6 +608,216 @@
             ],
             "correctIndex": 3,
             "explanation": "Reporting both gives a fuller picture of the design’s performance.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wright-stuff-u5",
+    "title": "Drag, streamlining and glide",
+    "lesson": "Drag can be split into two main types. Skin friction is the drag caused by air rubbing along the surface. Pressure drag, also called form drag, comes from the shape of the object pushing air aside. A smooth, long, thin shape reduces pressure drag, while a flat plate facing the wind creates a lot of it.\n\nStreamlining shapes an object so that air flows smoothly around it. A teardrop shape is a common example. The front is rounded, and the back tapers gradually, which keeps the airflow attached and reduces turbulence. Sharp edges at the front increase drag, so designers round them.\n\nGlide ratio compares forward distance with height lost. A glider with a glide ratio of 10 travels 10 meters forward for every 1 meter it descends. Higher glide ratios mean the glider can cover more distance from the same height. Glide ratio depends on lift and drag: it equals lift divided by drag.\n\nWorked example\nA glider has a lift of 2 newtons and a drag of 0.2 newtons. Its glide ratio is 2 ÷ 0.2 = 10. Launched from a height of 3 meters, it can glide about 30 meters forward in still air. If the wing is made rougher, drag rises to 0.4 newtons, the glide ratio falls to 5, and the same glider can glide only about 15 meters.\n\nSummary\nDrag includes skin friction and pressure drag. Streamlining reduces both, and glide ratio equals lift divided by drag, which predicts how far a glider can travel from a given height.",
+    "cards": [
+      {
+        "id": "wright-stuff-u5-c1",
+        "front": "What is glide ratio?",
+        "back": "The forward distance a glider travels for each unit of height it loses. It equals lift divided by drag.",
+        "problems": [
+          {
+            "id": "wright-stuff-u5-c1-p1",
+            "prompt": "A glider has lift 4 N and drag 0.4 N. What is its glide ratio?",
+            "choices": [
+              "0.1",
+              "4",
+              "10",
+              "40"
+            ],
+            "correctIndex": 2,
+            "explanation": "Glide ratio equals lift divided by drag: 4 ÷ 0.4 = 10.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u5-c1-p2",
+            "prompt": "A glider with glide ratio 8 starts at 5 m high. About how far can it glide in still air?",
+            "choices": [
+              "5 m",
+              "8 m",
+              "40 m",
+              "100 m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Glide ratio 8 means 8 m forward per 1 m lost, so 5 m of height gives about 40 m.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u5-c1-p3",
+            "prompt": "Which change would increase glide ratio most effectively?",
+            "choices": [
+              "Adding more drag",
+              "Reducing drag while keeping lift",
+              "Making the wing rougher",
+              "Flying into a headwind only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Glide ratio is lift divided by drag, so reducing drag while maintaining lift raises the ratio.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u5-c2",
+        "front": "What is streamlining?",
+        "back": "A smooth shape that lets air flow around an object with less turbulence and less drag.",
+        "problems": [
+          {
+            "id": "wright-stuff-u5-c2-p1",
+            "prompt": "Which shape is most streamlined?",
+            "choices": [
+              "A flat plate facing the wind",
+              "A cube",
+              "A teardrop with a rounded front",
+              "A square box"
+            ],
+            "correctIndex": 2,
+            "explanation": "A teardrop has a rounded front and tapered back, which keeps airflow smooth.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u5-c2-p2",
+            "prompt": "Why do designers round sharp edges at the front of a glider?",
+            "choices": [
+              "To make the glider heavier",
+              "To reduce drag caused by turbulent airflow",
+              "To make the wing bigger",
+              "To increase thrust"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sharp edges create turbulence and increase drag, so rounded edges help air flow smoothly.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u5-c2-p3",
+            "prompt": "Which type of drag is mainly caused by the shape of an object pushing air aside?",
+            "choices": [
+              "Skin friction",
+              "Pressure drag",
+              "Thrust",
+              "Weight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pressure drag, or form drag, depends on the object's shape and how much air it must push out of the way.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wright-stuff-u6",
+    "title": "Stall, angle of attack and control",
+    "lesson": "The angle of attack is the angle between the wing and the oncoming air. At a small angle, air flows smoothly over the top, and lift increases as the angle grows. At a large angle, the airflow cannot follow the curve of the wing. It separates from the top surface, creating turbulence and a sudden loss of lift. This loss is called a stall.\n\nStall speed depends on weight and wing shape. A heavier aircraft must fly faster to produce enough lift, so its stall speed is higher. A larger wing area allows lower stall speed, because more area can produce lift at a given speed.\n\nControl surfaces change the angle of parts of the aircraft. Ailerons on the wings roll the plane, the elevator on the tail changes pitch and the rudder turns the nose left or right. Small movements of these surfaces can make large changes in direction, especially at high speed.\n\nWorked example\nA glider's lift is proportional to the angle of attack up to 12 degrees. At 14 degrees, the airflow separates and the lift falls. The designer keeps the normal flight angle below 10 degrees to stay safely away from the stall point. A pilot who pulls the nose up too steeply after launch may push the glider into a stall and cause a dive.\n\nSummary\nLift rises with angle of attack until the airflow separates and the wing stalls. Control surfaces change the aircraft's direction by adjusting the angle of parts of the wing or tail.",
+    "cards": [
+      {
+        "id": "wright-stuff-u6-c1",
+        "front": "What is a stall?",
+        "back": "A sudden loss of lift that happens when the angle of attack is too large and airflow separates from the wing.",
+        "problems": [
+          {
+            "id": "wright-stuff-u6-c1-p1",
+            "prompt": "What usually causes a stall?",
+            "choices": [
+              "Too little angle of attack",
+              "Too large an angle of attack",
+              "Too much weight removed",
+              "Flying in sunlight"
+            ],
+            "correctIndex": 1,
+            "explanation": "A steep angle makes the airflow separate from the top of the wing, causing a stall.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u6-c1-p2",
+            "prompt": "What happens to lift during a stall?",
+            "choices": [
+              "It increases sharply",
+              "It drops suddenly",
+              "It stays exactly the same",
+              "It doubles"
+            ],
+            "correctIndex": 1,
+            "explanation": "The separated airflow reduces lift suddenly, which is why a stalled glider can drop quickly.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u6-c1-p3",
+            "prompt": "A heavier glider and a lighter glider with the same wing are both launched. Which one has the higher stall speed?",
+            "choices": [
+              "The lighter one",
+              "The heavier one",
+              "They are the same",
+              "Neither has a stall speed"
+            ],
+            "correctIndex": 1,
+            "explanation": "The heavier glider needs more lift to stay up, so it must fly faster before it can avoid stalling.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "wright-stuff-u6-c2",
+        "front": "What do the ailerons, elevator and rudder control?",
+        "back": "Ailerons roll the aircraft, the elevator changes pitch (nose up or down), and the rudder turns the nose left or right.",
+        "problems": [
+          {
+            "id": "wright-stuff-u6-c2-p1",
+            "prompt": "Which control surface changes the nose up or down?",
+            "choices": [
+              "Aileron",
+              "Elevator",
+              "Rudder",
+              "Flap"
+            ],
+            "correctIndex": 1,
+            "explanation": "The elevator, on the tail, controls pitch, which moves the nose up or down.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u6-c2-p2",
+            "prompt": "Which control surface is used to roll the aircraft?",
+            "choices": [
+              "Ailerons",
+              "Rudder",
+              "Elevator",
+              "Fuselage"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ailerons are on the wings and work in opposite directions to roll the aircraft.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "wright-stuff-u6-c2-p3",
+            "prompt": "A glider's nose needs to turn left. Which control surface does this job?",
+            "choices": [
+              "The elevator",
+              "The rudder",
+              "The ailerons only",
+              "The wing tips only"
+            ],
+            "correctIndex": 1,
+            "explanation": "The rudder on the vertical tail turns the nose left or right.",
             "difficulty": 2,
             "source": "HeatLab"
           }

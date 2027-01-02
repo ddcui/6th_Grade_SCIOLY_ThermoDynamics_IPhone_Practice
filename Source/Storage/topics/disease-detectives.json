@@ -2,7 +2,7 @@
   {
     "id": "disease-detectives-u1",
     "title": "Counting cases",
-    "lesson": "Disease detectives track illness by counting people who got sick and people who were exposed. The attack rate is the number who became ill divided by the number exposed. Rates make it easier to compare groups of different sizes. A clear case definition helps everyone count the same way.\n\nWorked example\nClass A reports 6 cases among 30 students. Class B reports 8 among 80. Divide cases by students in each class. A has 20% affected and B has 10%, even though B has more cases.\n\nSummary\nUse the population at risk as the denominator. Compare groups over the same time period.",
+    "lesson": "Epidemiologists are scientists who study how diseases spread through populations. Their first tool is counting. They count how many people are sick, how many were exposed and how many were not. A case is a person who has the illness being studied. Public health workers need clear definitions so that everyone counts cases the same way.\n\nTwo important counts are incidence and prevalence. Incidence is the number of new cases during a set time, such as one week. Prevalence is the total number of people who have the disease at a given time, both new and existing cases. A disease can have high prevalence but low incidence if people recover slowly.\n\nRates make comparisons fair. A town of 10,000 people with 50 cases and a town of 1,000 people with 20 cases are compared by cases per 1,000 people. The first has 5 cases per 1,000, while the second has 20 cases per 1,000, so the smaller town has the higher rate.\n\nWorked example\nIn a school with 400 students, 24 catch the flu during one week. The weekly incidence rate is 24 ÷ 400 = 0.06, or 6%. If 120 students are sick at the end of the month, the prevalence on that day is 120 ÷ 400 = 30%.\n\nSummary\nDefine cases clearly and count them carefully. Incidence counts new cases over time, prevalence counts all cases at one time, and rates allow fair comparisons.",
     "cards": [
       {
         "id": "disease-detectives-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "disease-detectives-u2",
     "title": "How diseases spread",
-    "lesson": "Some diseases spread from person to person, some through food or water and some through insects or animals. An infectious agent must reach a host, get in, and multiply. Hand washing, clean water and vaccines break these chains. Knowing how a disease spreads guides how to stop it.\n\nWorked example\nSeveral people who ate lunch together got sick around the same time. Students who sat elsewhere but ate the same food also got sick. That pattern gives a reason to investigate a shared food exposure.\n\nSummary\nTrace what people shared and when symptoms began. Different routes of spread can produce different patterns.",
+    "lesson": "Diseases spread in different ways. Some spread through direct contact, such as touching an infected person or surface. Others spread through droplets when someone coughs or sneezes, through contaminated food or water, or through insects such as mosquitoes. The route of transmission determines how to stop the spread.\n\nEpidemiologists often draw an epidemic curve, a graph that shows the number of new cases by date of onset. A sharp peak suggests a single exposure, such as a meal at one event. A wave of cases spread over several incubation periods suggests continuing transmission between people.\n\nThe incubation period is the time between exposure and the first symptoms. Knowing it helps investigators decide how far back to search for exposures. If a disease has an incubation period of 3 to 5 days, investigators look at activities from about one week before symptoms began.\n\nWorked example\nTwelve people who ate at a picnic develop stomach illness within 12 to 24 hours of the meal. Eight people who did not attend get sick later and in small numbers. The short, concentrated onset points to a shared food source, not person-to-person spread.\n\nSummary\nDiseases spread by contact, droplets, food, water or insects. Epidemic curves and incubation periods show whether one exposure or continued spread is likely.",
     "cards": [
       {
         "id": "disease-detectives-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "disease-detectives-u3",
     "title": "Finding the source",
-    "lesson": "Investigators interview people, check what they ate or did, and look for patterns. They compare who got sick with who did not. If the sick people shared an exposure and the healthy people did not, that exposure is a strong suspect. Investigators then test the suspect to confirm it.\n\nWorked example\nOf 20 campers who drank from one cooler, 10 became ill. Of 20 who skipped it, 2 became ill. Compare 50% with 10%. The fivefold difference makes the cooler worth investigating alongside other shared exposures.\n\nSummary\nCompare illness rates in exposed and unexposed groups. Check other explanations before naming a source.",
+    "lesson": "Finding the source of an outbreak means looking for the shared exposure. Investigators interview cases and ask about food, travel, activities and contact with other people. They list the answers, then compare sick and healthy people. If most sick people ate a particular food and most healthy people did not, the food becomes a strong suspect.\n\nComparing groups uses a simple calculation called the attack rate. The attack rate is the number of people who got sick after an exposure divided by the number who were exposed. If 18 of 30 people who ate potato salad became ill, the attack rate for potato salad is 60%. If 2 of 20 people who did not eat it became ill, their attack rate is 10%.\n\nInvestigators must be careful not to confuse a correlation with a cause. A food may be linked to illness only because it was eaten at the same event as another food. Testing samples in a lab and checking preparation methods can confirm the real source.\n\nWorked example\nA group of 40 people attends a party. Among the 25 who ate the cake, 15 became sick. Among the 15 who did not eat the cake, 1 became sick. The attack rate for cake eaters is 15 ÷ 25 = 60%, and for non-eaters it is 1 ÷ 15 ≈ 7%. Cake is a strong suspect, and lab tests would be used to confirm it.\n\nSummary\nInterview cases and compare exposures. The attack rate in each group shows which exposure is most strongly linked to illness.",
     "cards": [
       {
         "id": "disease-detectives-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "disease-detectives-u4",
     "title": "Reporting and responding",
-    "lesson": "When investigators find an outbreak, they report it, warn the public and stop the source. Good records of dates, places and symptoms help the response. Reports should be clear, accurate and private for each person involved.\n\nWorked example\nA report says 9 of 45 visitors became sick during one weekend. That gives readers the group, the time period and the fraction affected, 20%. Adding which interviews are still missing explains how the estimate might change.\n\nSummary\nReport who was counted, where and when. Explain the evidence behind each conclusion and any gaps.",
+    "lesson": "Once the source of an outbreak is identified, public health officials act quickly to stop further cases. They may remove a contaminated food from sale, close a water supply, or ask people to isolate when they are sick. They also tell the public what symptoms to watch for and where to seek care.\n\nGood reports are clear and honest. A report should state the case definition, the number of cases, the likely source, the evidence and what is still unknown. It should avoid blaming individuals and should explain what people can do to protect themselves.\n\nFollow-up matters as much as the first response. Investigators check whether new cases appear after the source is removed, and they update recommendations if the picture changes. If no new cases appear after a full incubation period, the outbreak is usually considered over.\n\nWorked example\nA restaurant's salad bar is linked to an outbreak. The health department closes the bar, tells staff to wash hands more often, and publishes a notice. Two weeks later, no new cases appear beyond the longest incubation period, so the department declares the outbreak over and writes a short summary for the public.\n\nSummary\nRespond by removing the source, informing the public and monitoring for new cases. Clear reports explain evidence and limits, and an outbreak ends after a full incubation period with no new cases.",
     "cards": [
       {
         "id": "disease-detectives-u4-c1",
@@ -608,6 +608,216 @@
             ],
             "correctIndex": 3,
             "explanation": "A sharp drop after removing the suspected source supports that source as the cause.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disease-detectives-u5",
+    "title": "Vaccines and immunity",
+    "lesson": "Your immune system protects you from germs such as bacteria and viruses. When a germ enters the body, white blood cells recognize parts of it called antigens. Some white blood cells then make antibodies, which are proteins that bind to the germ and help remove it. Fighting an infection can take days, and you may feel sick while the body works.\n\nSome immune cells remember the germ after the infection ends. These memory cells allow a faster, stronger response if the same germ returns. This is why many diseases, such as chickenpox, usually happen only once.\n\nA vaccine trains the immune system without causing the full disease. A vaccine contains a weakened or killed germ, a piece of it, or instructions that help the body make a harmless piece of it. The immune system learns to recognize the antigen and builds memory cells. When the real germ arrives, the body responds quickly.\n\nWorked example\nA vaccine contains a harmless piece of a virus protein. The body makes antibodies and memory cells against that protein. Months later, the real virus enters the body. Memory cells respond within hours, and the virus is controlled before it causes serious illness.\n\nSummary\nThe immune system recognizes antigens and builds memory. Vaccines create that memory safely, so the body can respond quickly to the real germ.",
+    "cards": [
+      {
+        "id": "disease-detectives-u5-c1",
+        "front": "What is an antigen?",
+        "back": "A molecule, often on the surface of a germ, that the immune system recognizes as foreign.",
+        "problems": [
+          {
+            "id": "disease-detectives-u5-c1-p1",
+            "prompt": "What does the immune system recognize on a germ?",
+            "choices": [
+              "Antigens",
+              "Enzymes only",
+              "Chlorophyll",
+              "Glucose"
+            ],
+            "correctIndex": 0,
+            "explanation": "Antigens are the molecules that immune cells detect as foreign, which triggers a response.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u5-c1-p2",
+            "prompt": "What do antibodies do?",
+            "choices": [
+              "They make food",
+              "They bind to germs and help remove them",
+              "They carry oxygen",
+              "They digest starch"
+            ],
+            "correctIndex": 1,
+            "explanation": "Antibodies attach to antigens and help mark or disable germs for removal by other immune cells.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u5-c1-p3",
+            "prompt": "Why can a disease like chickenpox usually happen only once?",
+            "choices": [
+              "The germ disappears from the air",
+              "Memory cells remember the germ and respond faster next time",
+              "Skin becomes immune to all germs",
+              "Antibodies last forever in the blood"
+            ],
+            "correctIndex": 1,
+            "explanation": "Memory cells allow a faster response, which often prevents a second full infection.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u5-c2",
+        "front": "How does a vaccine protect a person?",
+        "back": "It exposes the immune system to a harmless form of an antigen, so the body builds memory cells without the full disease.",
+        "problems": [
+          {
+            "id": "disease-detectives-u5-c2-p1",
+            "prompt": "What is the main purpose of a vaccine?",
+            "choices": [
+              "To cause the disease for a short time",
+              "To train the immune system without the full illness",
+              "To replace white blood cells",
+              "To kill all bacteria in the body"
+            ],
+            "correctIndex": 1,
+            "explanation": "A vaccine teaches the immune system to recognize a germ safely, so the real infection is fought quickly.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u5-c2-p2",
+            "prompt": "Why can a vaccine work even though it does not contain the whole germ?",
+            "choices": [
+              "A piece of the germ carries the antigen the immune system needs to learn",
+              "Vaccines contain only water",
+              "Memory cells are made of germs",
+              "The germ is too small to see"
+            ],
+            "correctIndex": 0,
+            "explanation": "Only the antigen is needed to train the immune system, so a piece of the germ is often enough.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u5-c2-p3",
+            "prompt": "A community has many people vaccinated. Why can this protect people who cannot be vaccinated?",
+            "choices": [
+              "Vaccines make germs disappear from the air",
+              "Fewer infected people means less spread, which protects those not vaccinated",
+              "Unvaccinated people become immune by touching others",
+              "Germs only attack vaccinated people"
+            ],
+            "correctIndex": 1,
+            "explanation": "This is called herd immunity. When most people are protected, a germ has fewer chances to reach and infect susceptible people.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disease-detectives-u6",
+    "title": "Risk and measuring protection",
+    "lesson": "Public health workers measure how well a vaccine or treatment works by comparing groups. Efficacy is the reduction in disease among people who receive a vaccine compared with people who do not, measured in clinical trials under controlled conditions. Effectiveness measures how well the vaccine works in everyday life, where conditions can be less tidy.\n\nA simple way to describe protection is the risk in each group. The risk is the number of people who get sick divided by the number in the group. If 10 of 1,000 vaccinated people get sick and 50 of 1,000 unvaccinated people get sick, the risks are 1% and 5%.\n\nThe relative risk reduction compares the two risks. Relative risk reduction equals (unvaccinated risk minus vaccinated risk) divided by the unvaccinated risk. Using the numbers above, (5% minus 1%) ÷ 5% is 0.80, or 80%. Some reports also give absolute risk reduction, which is simply 5% minus 1%, or 4 percentage points. Both numbers are true, but they answer different questions.\n\nWorked example\nIn a study, 20 of 2,000 vaccinated children catch a disease, and 100 of 2,000 unvaccinated children catch it. The vaccinated risk is 1%, the unvaccinated risk is 5%, and the relative risk reduction is (5 − 1) ÷ 5 = 80%. The absolute reduction is 4 percentage points.\n\nSummary\nCompare risks between groups. Relative risk reduction shows the fraction prevented, while absolute risk reduction shows the difference in percentage points.",
+    "cards": [
+      {
+        "id": "disease-detectives-u6-c1",
+        "front": "What is risk in an epidemiology study?",
+        "back": "The number of people who become ill in a group divided by the total number of people in that group.",
+        "problems": [
+          {
+            "id": "disease-detectives-u6-c1-p1",
+            "prompt": "In a group of 500 people, 25 become ill. What is the risk?",
+            "choices": [
+              "5%",
+              "2%",
+              "25%",
+              "50%"
+            ],
+            "correctIndex": 0,
+            "explanation": "Risk equals 25 ÷ 500 = 0.05, which is 5%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u6-c1-p2",
+            "prompt": "Vaccinated risk is 2% and unvaccinated risk is 10%. What is the absolute risk reduction?",
+            "choices": [
+              "2 percentage points",
+              "8 percentage points",
+              "80 percentage points",
+              "12 percentage points"
+            ],
+            "correctIndex": 1,
+            "explanation": "Absolute risk reduction is 10% minus 2%, which is 8 percentage points.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u6-c1-p3",
+            "prompt": "Using the same risks, what is the relative risk reduction?",
+            "choices": [
+              "8%",
+              "20%",
+              "80%",
+              "200%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Relative reduction is (10 − 2) ÷ 10 = 0.80, or 80%.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "disease-detectives-u6-c2",
+        "front": "What is the difference between efficacy and effectiveness?",
+        "back": "Efficacy is measured under controlled trial conditions. Effectiveness is measured in everyday use across a real population.",
+        "problems": [
+          {
+            "id": "disease-detectives-u6-c2-p1",
+            "prompt": "Which term describes results measured in a controlled clinical trial?",
+            "choices": [
+              "Effectiveness",
+              "Efficacy",
+              "Incidence",
+              "Prevalence"
+            ],
+            "correctIndex": 1,
+            "explanation": "Efficacy is measured in trials where conditions are carefully controlled.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u6-c2-p2",
+            "prompt": "Why might real-world effectiveness be lower than trial efficacy?",
+            "choices": [
+              "Real people never follow instructions",
+              "Everyday conditions such as missed doses or different populations can reduce protection",
+              "Trials always lie",
+              "Effectiveness is measured in the lab"
+            ],
+            "correctIndex": 1,
+            "explanation": "Everyday life includes more variety in age, health and behavior, which can change how well a vaccine works.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "disease-detectives-u6-c2-p3",
+            "prompt": "A vaccine reduces cases from 8 per 1,000 to 2 per 1,000 in a town. What is the absolute risk reduction per 1,000 people?",
+            "choices": [
+              "2 cases",
+              "6 cases",
+              "8 cases",
+              "10 cases"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cases fall from 8 to 2 per 1,000, so 6 fewer cases occur for every 1,000 people.",
             "difficulty": 2,
             "source": "HeatLab"
           }

@@ -2,7 +2,7 @@
   {
     "id": "astronomy-u1",
     "title": "Light and distance",
-    "lesson": "Light travels at about 300,000 kilometers per second, but space is so large that light takes time to cross it. A light-year is the distance light travels in one year, about 9.46 trillion kilometers. When you see a distant star, you see light that left it long ago. Telescopes let astronomers collect more light and see fainter objects.\n\nWorked example\nTwo stars shine equally brightly at their surfaces and have the same size. One is twice as far away. Its light spreads over four times the area, so your telescope receives just a quarter as much light per second.\n\nSummary\nDistance affects both how far back in time you see and how bright a star appears.",
+    "lesson": "Astronomers study objects that are very far away, so they measure distance with light. Light travels about 300,000 kilometers every second. The Sun is about 150 million kilometers away, so its light takes about 8 minutes to reach Earth. The distance light travels in one year is called a light-year, which is about 9.5 trillion kilometers.\n\nDistance also changes how bright an object looks. If you move twice as far from a light bulb, it looks only one quarter as bright. Astronomers use this rule, called the inverse square law, to compare how bright a star really is with how bright it looks from Earth.\n\nBecause light takes time to travel, looking at a distant object is like looking into the past. When you see the Andromeda Galaxy, you see light that left it about 2.5 million years ago.\n\nWorked example\nThe nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away. Its light left about 4.2 years ago. If a star looks four times dimmer than a similar star nearby, it is about twice as far away, because brightness falls with the square of distance.\n\nSummary\nLight travels a finite speed, so distant objects appear as they were long ago. Brightness drops with the square of distance.",
     "cards": [
       {
         "id": "astronomy-u1-c1",
@@ -506,7 +506,7 @@
   {
     "id": "astronomy-u2",
     "title": "Stars",
-    "lesson": "Stars are huge balls of hot gas that make energy by nuclear fusion in their cores. Their brightness depends on their size, temperature and distance. A star’s color reveals its temperature: red stars are cooler than blue ones. Stars form from clouds of gas and dust and eventually run out of fuel.\n\nWorked example\nA small hot blue star and a huge cool red star can give off the same total light. Each patch of the blue star shines more intensely, but the red star has many more patches of surface to shine from.\n\nSummary\nColor gives a clue to surface temperature. Total light output depends on temperature and size.",
+    "lesson": "A star is a huge ball of hot gas held together by gravity. Stars shine because their cores are hot enough for nuclear fusion, where hydrogen nuclei join to form helium and release energy. The Sun converts about 600 million tons of hydrogen into helium every second. The energy from fusion slowly works its way out and escapes as light and heat.\n\nStars differ in color, temperature and brightness. A star's color tells you its surface temperature. Red stars are the coolest, at about 3,000 degrees Celsius. Yellow stars like the Sun are about 5,500 degrees Celsius on the surface. Blue stars are the hottest, sometimes more than 25,000 degrees Celsius. Astronomers sort stars into groups based on these properties, and the Hertzsprung–Russell diagram shows how they relate.\n\nStars are born in clouds of gas and dust, shine for millions or billions of years, and then change. Small stars like the Sun grow into red giants and later leave behind a dim white dwarf. Very massive stars end their lives in powerful supernova explosions.\n\nWorked example\nTwo stars both shine brightly. One looks blue and the other looks red. The blue star is hotter, so it emits more of its light at shorter wavelengths. Hot, massive stars burn their fuel much faster, so they live only millions of years. Cool red dwarfs use fuel slowly and can shine for trillions of years.\n\nSummary\nStars shine through nuclear fusion in their cores. Color reveals temperature: blue is hottest and red is coolest.",
     "cards": [
       {
         "id": "astronomy-u2-c1",
@@ -1010,7 +1010,7 @@
   {
     "id": "astronomy-u3",
     "title": "Galaxies",
-    "lesson": "A galaxy is a huge group of stars, gas, dust and dark matter held together by gravity. The Milky Way is our galaxy, and our Sun is one of its many stars. Galaxies come in shapes such as spirals, ellipticals and irregular forms. Distant galaxies appear to move away from us, and this observation supports the expansion of the universe.\n\nWorked example\nIn a telescope image, bright young stars trace arcs around a glowing center. The arcs suggest spiral arms. Dark lanes inside them can be dust blocking the light of stars behind it, so a dark patch can still contain matter.\n\nSummary\nUse the arrangement of stars, gas and dust to describe a galaxy. Our Sun is one star in the Milky Way.",
+    "lesson": "A galaxy is a huge system of stars, gas, dust and dark matter held together by gravity. The Milky Way is our galaxy. It is a spiral galaxy with a flat disk of stars, a central bulge and spiral arms. It contains hundreds of billions of stars. The Sun is located in one of its arms, about 26,000 light-years from the galactic center.\n\nGalaxies come in several shapes. Spiral galaxies have arms of young stars and gas. Elliptical galaxies are smooth, rounded collections of older stars. Irregular galaxies have no clear shape, often because they have collided with other galaxies.\n\nAstronomers learned that galaxies are moving away from one another. Light from distant galaxies is shifted toward longer, redder wavelengths. This is called redshift. The more redshift a galaxy shows, the faster it is moving away, which is evidence that the universe is expanding.\n\nWorked example\nAstronomers see a galaxy whose light has a redshift that is larger than another galaxy's. The first galaxy is moving away faster. Because it is also farther away, its light left much earlier in the history of the universe.\n\nSummary\nGalaxies are huge groups of stars. Redshift shows that many galaxies are moving away from us as the universe expands.",
     "cards": [
       {
         "id": "astronomy-u3-c1",
@@ -1514,7 +1514,7 @@
   {
     "id": "astronomy-u4",
     "title": "Planets and moons",
-    "lesson": "Planets orbit the Sun because of gravity. Inner planets are rocky and small, while outer planets are larger and made mostly of gas and ice. Moons orbit planets, and many were formed with their planets or were captured. Kepler’s third law relates a planet’s orbital period to its distance from the Sun.\n\nWorked example\nDuring a lunar eclipse Earth blocks sunlight from reaching much of the Moon. The Moon dims even though its distance from us barely changes. This gives evidence that ordinary moonlight comes from reflected sunlight.\n\nSummary\nPlanets orbit stars and moons orbit larger bodies such as planets. Both can shine by reflecting light.",
+    "lesson": "Planets are large objects that orbit a star and have cleared their orbit of smaller debris. The eight planets in our solar system fall into two groups. The four inner planets, Mercury, Venus, Earth and Mars, are small and rocky. The four outer planets, Jupiter, Saturn, Uranus and Neptune, are much larger. Jupiter and Saturn are gas giants made mostly of hydrogen and helium, while Uranus and Neptune are ice giants.\n\nA moon is a natural object that orbits a planet. Earth has one large moon, while Jupiter and Saturn have dozens. Some moons, like Jupiter's Europa, may have oceans under icy surfaces, which makes them interesting places to search for signs of life.\n\nPlanets orbit in paths that are ellipses, which are stretched circles, with the star at one focus. Johannes Kepler described these rules in the early 1600s. A planet moves faster when it is closer to the star and slower when it is farther away.\n\nWorked example\nJupiter is about five times farther from the Sun than Earth. Kepler's third law says the square of the orbital period equals the cube of the average distance, measured in astronomical units. Because 5³ = 125 and √125 is about 11.2, Jupiter takes about 11 Earth years to orbit the Sun.\n\nSummary\nInner planets are small and rocky, while outer planets are large and made of gas or ice. Moons orbit planets, and planets orbit stars in elliptical paths.",
     "cards": [
       {
         "id": "astronomy-u4-c1",
@@ -2008,6 +2008,216 @@
             ],
             "correctIndex": 1,
             "explanation": "Mercury has no moons and a magnetic field, though weak. Venus has no moons but no global magnetic field.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astronomy-u5",
+    "title": "Telescopes and observing",
+    "lesson": "Astronomers use telescopes because the human eye collects very little light. A telescope gathers light with a large lens or mirror and focuses it into an image. There are two main designs. A refractor uses lenses, while a reflector uses a curved mirror to focus light. Most large research telescopes are reflectors because mirrors can be made much larger than lenses.\n\nThe most important feature of a telescope is its aperture, which is the diameter of the main lens or mirror. A larger aperture gathers more light, so faint objects become visible. Because light is collected over an area, doubling the aperture collects four times as much light.\n\nResolution is the ability to see fine detail and to separate two close objects. A bigger aperture also improves resolution. Earth's atmosphere blurs images, which is why many telescopes are built on mountains or placed in space.\n\nWorked example\nA telescope with a 10 cm aperture collects light over an area of about 78.5 square centimeters. A telescope with a 20 cm aperture collects light over about 314 square centimeters, which is four times as much. The larger telescope can show stars that are four times fainter than the small one can see.\n\nSummary\nTelescopes collect light with lenses or mirrors. Aperture controls how much light is gathered, and larger apertures also show finer detail.",
+    "cards": [
+      {
+        "id": "astronomy-u5-c1",
+        "front": "What is a telescope's aperture?",
+        "back": "The diameter of the main lens or mirror. It controls how much light the telescope collects.",
+        "problems": [
+          {
+            "id": "astronomy-u5-c1-p1",
+            "prompt": "What does the aperture of a telescope control?",
+            "choices": [
+              "The color of the image",
+              "How much light is collected",
+              "The speed of light",
+              "The distance to the star"
+            ],
+            "correctIndex": 1,
+            "explanation": "The aperture is the size of the main light-gathering lens or mirror, so a larger aperture collects more light.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u5-c1-p2",
+            "prompt": "If you double a telescope's aperture, about how much more light does it collect?",
+            "choices": [
+              "Two times",
+              "Three times",
+              "Four times",
+              "Eight times"
+            ],
+            "correctIndex": 2,
+            "explanation": "Light is collected over an area, and area grows with the square of the diameter. Doubling the diameter gives four times the area.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u5-c1-p3",
+            "prompt": "Why are many large research telescopes reflectors?",
+            "choices": [
+              "Mirrors are easier to paint",
+              "Mirrors can be made much larger than lenses",
+              "Mirrors show color better",
+              "Reflectors need no light"
+            ],
+            "correctIndex": 1,
+            "explanation": "A mirror is supported from behind and can be made very large, while a big lens would be heavy and could sag.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u5-c2",
+        "front": "Why do telescopes on mountains or in space give sharper images?",
+        "back": "Earth's atmosphere blurs light, and high places or space avoid much of that air.",
+        "problems": [
+          {
+            "id": "astronomy-u5-c2-p1",
+            "prompt": "What most often blurs images from ground-based telescopes?",
+            "choices": [
+              "The telescope's paint",
+              "Turbulent air in the atmosphere",
+              "Moonlight only",
+              "Dust on the Sun"
+            ],
+            "correctIndex": 1,
+            "explanation": "Moving air in the atmosphere bends light unevenly, which makes stars twinkle and images blur.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u5-c2-p2",
+            "prompt": "A telescope is placed above most of the atmosphere. What is the main benefit?",
+            "choices": [
+              "It becomes a refractor",
+              "It sees sharper detail",
+              "It gathers less light",
+              "It stops working at night"
+            ],
+            "correctIndex": 1,
+            "explanation": "Less turbulent air means images are steadier and show finer detail.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u5-c2-p3",
+            "prompt": "Which improvement helps a telescope separate two close stars?",
+            "choices": [
+              "Using a smaller aperture",
+              "Improving resolution with a larger aperture and less blur",
+              "Making the eyepiece dimmer",
+              "Observing only at noon"
+            ],
+            "correctIndex": 1,
+            "explanation": "Resolution depends on aperture and on how steady the image is. Larger apertures and stable air both help.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astronomy-u6",
+    "title": "Phases, eclipses and seasons",
+    "lesson": "The Moon does not make its own light. We see it because sunlight reflects off its surface. As the Moon orbits Earth about every 29.5 days, we see different amounts of its sunlit side. These changes are the phases of the Moon. A new Moon is between Earth and the Sun, so the lit side faces away from us. A full Moon is on the far side of Earth from the Sun, so the whole lit side faces us.\n\nA solar eclipse happens when the Moon passes between the Sun and Earth and blocks the Sunlight. A lunar eclipse happens when Earth passes between the Sun and the Moon, and Earth's shadow falls on the Moon. Eclipses do not happen every month because the Moon's orbit is tilted by about 5 degrees compared with Earth's orbit.\n\nSeasons come from the tilt of Earth's axis, which is about 23.5 degrees. When your hemisphere leans toward the Sun, sunlight strikes it more directly and the days are longer, so it is summer. Six months later, the same hemisphere leans away and receives more spread-out light, so it is winter. Distance from the Sun has little to do with seasons.\n\nWorked example\nIn the Northern Hemisphere, summer starts around June, when the North Pole is tilted toward the Sun. The Sun rises higher in the sky and stays up longer. Australia, in the Southern Hemisphere, is tilted away and has winter at the same time.\n\nSummary\nThe Moon shows phases because we see different parts of its sunlit half. Earth's axial tilt causes the seasons.",
+    "cards": [
+      {
+        "id": "astronomy-u6-c1",
+        "front": "What causes the phases of the Moon?",
+        "back": "We see different amounts of the Moon's sunlit half as it orbits Earth. The Moon itself does not make light.",
+        "problems": [
+          {
+            "id": "astronomy-u6-c1-p1",
+            "prompt": "What is the main source of light we see from the Moon?",
+            "choices": [
+              "The Moon's own glow",
+              "Sunlight reflected from the Moon",
+              "Earth's light",
+              "Stars"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Moon reflects sunlight. It has no light of its own.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u6-c1-p2",
+            "prompt": "During a new Moon, where is the Moon relative to Earth and the Sun?",
+            "choices": [
+              "Behind Earth",
+              "Between Earth and the Sun",
+              "Beside Earth at a right angle",
+              "Far past Jupiter"
+            ],
+            "correctIndex": 1,
+            "explanation": "At new Moon, the unlit side faces Earth, which means the Moon is between Earth and the Sun.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u6-c1-p3",
+            "prompt": "About how long does the Moon take to go through one full cycle of phases?",
+            "choices": [
+              "1 day",
+              "7 days",
+              "About 29.5 days",
+              "365 days"
+            ],
+            "correctIndex": 2,
+            "explanation": "The lunar cycle from new Moon to new Moon is about 29.5 days.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "astronomy-u6-c2",
+        "front": "What causes the seasons on Earth?",
+        "back": "The tilt of Earth's axis, about 23.5 degrees, changes how directly sunlight hits each hemisphere during the year.",
+        "problems": [
+          {
+            "id": "astronomy-u6-c2-p1",
+            "prompt": "What is the main cause of the seasons?",
+            "choices": [
+              "Earth's distance from the Sun",
+              "The tilt of Earth's axis",
+              "The Moon's phases",
+              "Solar wind"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tilt changes the angle and length of daylight in each hemisphere, which changes the seasons.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u6-c2-p2",
+            "prompt": "When it is summer in the Northern Hemisphere, what is the Southern Hemisphere experiencing?",
+            "choices": [
+              "Summer",
+              "Winter",
+              "Always spring",
+              "No sunlight"
+            ],
+            "correctIndex": 1,
+            "explanation": "The hemispheres are tilted in opposite directions, so when one has summer, the other has winter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "astronomy-u6-c2-p3",
+            "prompt": "During a solar eclipse, the Moon is positioned so that it blocks the Sun from Earth. Why don't eclipses happen every month?",
+            "choices": [
+              "The Moon is always too far",
+              "The Moon's orbit is tilted about 5 degrees relative to Earth's orbit",
+              "The Sun turns off",
+              "Earth's shadow is too small"
+            ],
+            "correctIndex": 1,
+            "explanation": "The tilt usually makes the Moon pass above or below the Sun as seen from Earth, so the three bodies rarely line up exactly.",
             "difficulty": 3,
             "source": "HeatLab"
           }

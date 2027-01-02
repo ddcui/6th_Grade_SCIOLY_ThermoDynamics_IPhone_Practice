@@ -2,7 +2,7 @@
   {
     "id": "codebusters-u1",
     "title": "Letter patterns and substitution",
-    "lesson": "A substitution cipher replaces each letter with another letter or symbol using a fixed rule. Codebreakers look for patterns: common letters such as E, T and A appear often in English, and short words such as A and I stand alone. Repeated letter patterns can reveal which symbols match which letters.\n\nWorked example\nLook at the printed word LEVEL. The first and last letters match, as do the second and fourth. Reading it backward gives the same word. A word with five different letters could never have that symmetry.\n\nSummary\nDescribe a word by the positions of its repeated letters. Check each pair before deciding whether the word is symmetric.",
+    "lesson": "Codes and ciphers hide messages so that only the right person can read them. A code replaces whole words or phrases with symbols, while a cipher changes individual letters or symbols using a rule. In Codebusters, you usually work with ciphers, and your job is to find the rule that turns the scrambled text back into plain language.\n\nA substitution cipher replaces each letter with another letter or symbol. The same plaintext letter always becomes the same cipher symbol. In a monoalphabetic substitution, each plaintext letter has one fixed partner. Solvers look for patterns to find the partners. For example, a cipher with a short repeated word like \"XYZ\" might be \"THE\" if those three letters appear often.\n\nLetters in English are not used equally. E, T, A and O are the most common letters. Counting how often each cipher symbol appears gives a clue about which letter it stands for. Double letters such as LL and SS and common words such as THE and AND are also useful.\n\nWorked example\nIn a cipher, the symbol # appears many times and is the most common symbol in the message. Because E is the most common letter in English, a solver might test # = E. If the words that follow begin with #-pattern shapes such as \"#?#\", the guess could be checked against common words like \"THE\" or \"ONE\".\n\nSummary\nA substitution cipher replaces letters with consistent partners. Look for frequency, double letters and common short words to find the mapping.",
     "cards": [
       {
         "id": "codebusters-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "codebusters-u2",
     "title": "Counting arrangements",
-    "lesson": "Counting arrangements helps you know how many ways letters or tiles can be placed. With distinct items, the number of arrangements is found by multiplying choices: n items can be arranged in n × (n − 1) × … × 1 ways, written n!. Knowing this helps estimate how many codes are possible.\n\nWorked example\nThree runners fill three lanes. Any of the three can take the first lane, two choices remain for the second and one for the third. Multiply 3 × 2 × 1 to get six different lineups.\n\nSummary\nFor distinct objects used once each, count the choices left at each position and multiply.",
+    "lesson": "Counting arrangements helps solve many Codebusters problems. A permutation is an ordered arrangement of items. If you have four different letters, the number of ways to arrange all four is 4 × 3 × 2 × 1 = 24. This is written as 4! and read as four factorial.\n\nSome ciphers use a key to decide which letters move where. In a transposition cipher, the letters of the message are rearranged without being changed. The number of possible keys grows very quickly. With a short key of six different letters, there are 720 possible arrangements, so solvers use patterns rather than trying every one.\n\nCombinations count groups where order does not matter. Choosing 2 letters from 5 is a combination, not a permutation, because AB and BA are the same choice. The number of ways is written 5C2 and equals 10.\n\nWorked example\nA message has five letters that can be arranged in any order. The total number of arrangements is 5! = 5 × 4 × 3 × 2 × 1 = 120. If only the first letter is fixed as a specific letter, the remaining four can be arranged in 4! = 24 ways.\n\nSummary\nUse factorials to count ordered arrangements and combinations to count groups. Counting tells you how large the search space is before you start guessing.",
     "cards": [
       {
         "id": "codebusters-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "codebusters-u3",
     "title": "Logic and deduction",
-    "lesson": "Codebreakers use logic. They test a guess, check whether it creates contradictions, and narrow the possibilities. A clue that rules out options helps find the answer. Careful notes show each step, so a reasoning chain can be checked.\n\nWorked example\nA rock sits in one of three trays. The red tray is empty and the rock is in a tray beside the blue one. With only a green tray left, it must be green. Check that green is beside blue in the actual layout.\n\nSummary\nRecord what each clue requires and check that all the clues agree with your conclusion.",
+    "lesson": "Logic helps you narrow down possible answers. Start with a fact that must be true, then follow its consequences. If a cipher word has three letters and the third letter is a vowel, that limits the words you can test. Write each deduction down so you can trace your reasoning back if you reach a contradiction.\n\nUse elimination. When a letter cannot be the partner for one cipher symbol because another cipher symbol already uses it, cross it off. Keep a grid of possibilities for each letter. Eliminating options one by one is often more reliable than guessing the best candidate.\n\nA contradiction tells you that an earlier assumption was wrong. If two different cipher symbols seem to need the same plain letter in a substitution cipher, at least one assumption must change. Go back and test the other guess.\n\nWorked example\nA two-letter word in the cipher is \"QX.\" The letter X appears at the end of many words, and Q appears only before vowels in this message. Trying Q = T and X = O makes the word \"TO,\" which fits. If a later word like \"QXZ\" appears, the pattern can be checked against the same mapping.\n\nSummary\nDeduce from solid facts, write each step, and use elimination to narrow the options. Treat any contradiction as a sign to revisit an earlier guess.",
     "cards": [
       {
         "id": "codebusters-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "codebusters-u4",
     "title": "Checking and explaining",
-    "lesson": "A codebreaker checks the final answer against every clue and explains the steps clearly. A good explanation shows the assumptions, the tests and the final result. Others can then follow and check the reasoning.\n\nWorked example\nA teammate reports that a race took 80 seconds. Their notes show 1 minute and 20 seconds. Converting the minute to 60 seconds lets a second person verify the total and follow the reasoning.\n\nSummary\nState the evidence, show the intermediate steps and check the result against the original information.",
+    "lesson": "Checking an answer is as important as finding it. After you decode a message, read the whole result and ask whether it makes sense. Does each word fit the context? Do the letters form real words? If one word is wrong, the mapping behind it may also be wrong, so check every letter that depends on the mistake.\n\nExplaining your solution is part of the event. Write the key you found, the steps that led to it, and the evidence that supports it. A clear explanation shows the judges that your answer follows from the clues rather than from luck. Use short sentences and name the cipher type, such as substitution or transposition.\n\nA good habit is to test your final key on the whole message. If every word decodes correctly, you have confidence in the answer. If one or two words still look odd, look for a misplaced letter or a symbol you assigned by mistake.\n\nWorked example\nA solver decodes a message as \"MEET AT THE DOSK.\" The last word does not match any common word, so the solver checks the key. The symbol for the letter S was assigned from a wrong guess. Correcting it gives \"MEET AT THE DESK,\" and the solver writes the key and the changed letter in the explanation.\n\nSummary\nCheck the full decoded message against the context and common words. Write a clear explanation that shows the key and the evidence behind each step.",
     "cards": [
       {
         "id": "codebusters-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "One correct option out of three equally likely options is 1/3.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "codebusters-u5",
+    "title": "Shift ciphers and keys",
+    "lesson": "A shift cipher, also called a Caesar cipher, moves each letter a fixed number of places through the alphabet. With a shift of 3, A becomes D, B becomes E, and so on. Z wraps around back to the start, so Z shifted by 3 becomes C. Julius Caesar is said to have used this method to send messages to his generals.\n\nA shift cipher is easy to encode and decode once you know the shift, which is the key. Solvers can find the shift by trying all 25 possible shifts, which is quick by hand. They can also use letter frequency. If the most common cipher letter is X, and E is the most common letter in English, a shift of 19 or 20 may be worth testing.\n\nShift ciphers are a special case of substitution. Every letter has one fixed partner, so the same frequency methods apply. They are useful for learning because they show how a key controls the entire message.\n\nWorked example\nThe cipher word \"KHOOR\" appears in a message. Trying a shift of 3 backward gives K→H, H→E, O→L, O→L, R→O. The word is HELLO. The shift key is 3 because the letters moved three places forward to create the cipher.\n\nSummary\nA shift cipher moves every letter the same number of places. The key is the shift amount, and it can be found by trying all shifts or by comparing letter frequencies.",
+    "cards": [
+      {
+        "id": "codebusters-u5-c1",
+        "front": "What is a shift cipher?",
+        "back": "A cipher that moves each letter a fixed number of places through the alphabet. The shift amount is the key.",
+        "problems": [
+          {
+            "id": "codebusters-u5-c1-p1",
+            "prompt": "What does a shift of 3 turn the letter A into?",
+            "choices": [
+              "B",
+              "C",
+              "D",
+              "Z"
+            ],
+            "correctIndex": 2,
+            "explanation": "Moving three places forward from A gives B, C, D, so A becomes D.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u5-c1-p2",
+            "prompt": "In a Caesar cipher with shift 3, what does Z become?",
+            "choices": [
+              "A",
+              "B",
+              "C",
+              "Y"
+            ],
+            "correctIndex": 2,
+            "explanation": "The alphabet wraps around, so Z, then A, B, C. Z shifted by 3 becomes C.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u5-c1-p3",
+            "prompt": "A cipher word decodes to HELLO with a shift of 3. What was the cipher word?",
+            "choices": [
+              "KHOOR",
+              "IFMMP",
+              "GDKKN",
+              "LIPPS"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shifting each letter of HELLO three places forward gives K, H, O, O, R, which is KHOOR.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u5-c2",
+        "front": "How can you break a shift cipher quickly?",
+        "back": "Try all 25 possible shifts, or compare the most common cipher letter with the most common letter in English, E.",
+        "problems": [
+          {
+            "id": "codebusters-u5-c2-p1",
+            "prompt": "How many different nontrivial shifts are there for the 26-letter alphabet?",
+            "choices": [
+              "13",
+              "25",
+              "26",
+              "52"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shifts 1 through 25 are different. A shift of 26 returns every letter to itself, so it does not change the message.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u5-c2-p2",
+            "prompt": "In a shift cipher, the most frequent cipher letter is X. Which shift is worth testing first if E is the most common English letter?",
+            "choices": [
+              "Shift of 4 forward",
+              "Shift of 19 forward",
+              "Shift of 1 backward",
+              "No shift"
+            ],
+            "correctIndex": 1,
+            "explanation": "From X to E is 19 places forward, so a shift of 19 is a good first test.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u5-c2-p3",
+            "prompt": "Why is a shift cipher weak compared with a general substitution?",
+            "choices": [
+              "It uses numbers",
+              "It has only 25 useful keys and keeps letter frequencies",
+              "It changes the length of words",
+              "It hides the spaces"
+            ],
+            "correctIndex": 1,
+            "explanation": "Only 25 keys exist, so it is easy to test them all, and it keeps the same letter frequency patterns.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "codebusters-u6",
+    "title": "Transposition and keyword ciphers",
+    "lesson": "A transposition cipher keeps every letter but changes where it sits. Think of a message written across the rows of a grid, then read down the columns to create the cipher. Letter frequencies in a transposition cipher match plain English, so frequency counting alone will not reveal the message. Instead, solvers look for word shapes and try likely grid sizes.\n\nA keyword cipher uses a word to set up the cipher alphabet. Write the keyword first, removing repeated letters, then fill the rest of the alphabet in order. For the keyword \"CODE,\" the alphabet begins C O D E A B F G H I J K L M N P Q R S T U V W X Y Z. Each plain letter is matched to the letter in the same position of this new alphabet.\n\nWhen you solve a keyword cipher, you need to find the keyword or the correct alphabet. Look for common words, then use them to rebuild the mixed alphabet one letter at a time.\n\nWorked example\nThe message ATTACKNOW is written in rows of three letters: ATT, ACK, NOW. Reading down each column gives AANTCOTKW. A solver who tests the column width of three can rebuild the rows and read ATTACKNOW.\n\nSummary\nTransposition ciphers move letters without changing them. Keyword ciphers create a new alphabet from a keyword, so each letter is replaced by a position in that alphabet.",
+    "cards": [
+      {
+        "id": "codebusters-u6-c1",
+        "front": "How does a transposition cipher work?",
+        "back": "It keeps all the letters but rearranges their positions, often by writing the message in a grid and reading it in a different order.",
+        "problems": [
+          {
+            "id": "codebusters-u6-c1-p1",
+            "prompt": "What is the key difference between transposition and substitution?",
+            "choices": [
+              "Transposition changes letters, substitution moves them",
+              "Transposition moves letters, substitution changes them",
+              "They are identical",
+              "Substitution uses numbers only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Transposition moves the same letters to new positions. Substitution replaces each letter with a different symbol.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u6-c1-p2",
+            "prompt": "Why does frequency counting often fail on a transposition cipher?",
+            "choices": [
+              "The letters are missing",
+              "The letters are the same as in plain English, so their frequencies are unchanged",
+              "Frequency only works on numbers",
+              "The message has no spaces"
+            ],
+            "correctIndex": 1,
+            "explanation": "Transposition keeps the same letters, so their frequencies match the original English text.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u6-c1-p3",
+            "prompt": "Which statement about a transposition cipher is true?",
+            "choices": [
+              "It always uses a keyword",
+              "Each letter in the cipher is also in the plain message",
+              "It cannot use grids",
+              "It replaces vowels only"
+            ],
+            "correctIndex": 1,
+            "explanation": "No letters are added or removed, so each cipher letter also appears in the plaintext.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "codebusters-u6-c2",
+        "front": "How is a keyword alphabet built?",
+        "back": "Write the keyword without repeated letters, then fill in the remaining letters of the alphabet in order.",
+        "problems": [
+          {
+            "id": "codebusters-u6-c2-p1",
+            "prompt": "Using the keyword CODE, what is the first letter after the keyword letters are written?",
+            "choices": [
+              "A",
+              "F",
+              "Z",
+              "C"
+            ],
+            "correctIndex": 0,
+            "explanation": "After C, O, D and E, the remaining letters are filled in alphabetically, starting with A.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u6-c2-p2",
+            "prompt": "The keyword is CODE. Using the mixed alphabet C O D E A B F G ..., which letter is in position 5?",
+            "choices": [
+              "B",
+              "A",
+              "F",
+              "E"
+            ],
+            "correctIndex": 1,
+            "explanation": "Positions 1 to 4 are C, O, D and E. Position 5 is the first filled-in letter, A.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "codebusters-u6-c2-p3",
+            "prompt": "Why does a keyword cipher hide letter frequencies better than a simple shift?",
+            "choices": [
+              "It has fewer letters",
+              "Each plain letter maps to a mixed alphabet position, so the mapping is not a simple shift",
+              "It removes vowels",
+              "It uses the same keyword for every message"
+            ],
+            "correctIndex": 1,
+            "explanation": "A mixed alphabet can give any letter any partner, so the fixed shifts of a Caesar cipher no longer apply.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

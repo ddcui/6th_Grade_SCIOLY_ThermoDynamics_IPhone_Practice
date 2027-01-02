@@ -2,7 +2,7 @@
   {
     "id": "circuit-lab-u1",
     "title": "Voltage, current and resistance",
-    "lesson": "A circuit is a closed loop that lets charge flow. A battery provides voltage, which pushes charge through the circuit. Current measures how much charge passes a point each second. Resistance opposes the flow of current. Ohm’s law connects the three: voltage equals current times resistance.\n\nWorked example\nA 6 V supply pushes current through a 30 Ω resistor. Divide voltage by resistance to get 0.2 A. If resistance doubles at the same voltage, each second only half as much charge passes through.\n\nSummary\nFor an ohmic resistor, I = V ÷ R. Higher voltage increases current and higher resistance reduces it.",
+    "lesson": "An electric circuit is a closed loop that lets charge flow from a source, such as a battery, through wires and devices, and back to the source. Three quantities describe a circuit. Voltage, measured in volts (V), is the push that drives charge through the circuit. Current, measured in amperes or amps (A), is the rate at which charge flows. Resistance, measured in ohms (Ω), is how strongly a part opposes the flow.\n\nOhm's law connects the three: voltage equals current times resistance, or V = I × R. If the voltage stays the same and the resistance goes up, the current goes down. If you double the voltage across the same resistor, the current doubles.\n\nA circuit must be closed to work. If a wire breaks or a switch is open, the loop is broken and current stops everywhere in that loop. Measuring devices are connected in specific ways: an ammeter goes in series with the component, and a voltmeter goes in parallel across it.\n\nWorked example\nA 9 V battery is connected to a resistor of 300 Ω. The current is I = V ÷ R = 9 ÷ 300 = 0.03 A, which is 30 milliamps. If you replace the resistor with one of 150 Ω, the current doubles to 0.06 A.\n\nSummary\nVoltage pushes charge, current is the flow, and resistance opposes the flow. Ohm's law, V = I × R, links all three.",
     "cards": [
       {
         "id": "circuit-lab-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "circuit-lab-u2",
     "title": "Series and parallel circuits",
-    "lesson": "In a series circuit, parts share one path, so the same current flows through each part. Total resistance is the sum of the resistances. In a parallel circuit, each part has its own branch connected to the same voltage. Current divides among the branches, and adding branches lowers the total resistance.\n\nWorked example\nTwo identical resistors share a 6 V supply in series. Each drops 3 V because the drops add to 6 V. Connect them in parallel and both ends of each branch connect directly across the supply, giving each 6 V.\n\nSummary\nSeries components share one current path. Parallel branches share the same voltage across their ends.",
+    "lesson": "Components can be connected in series or in parallel, and the choice changes how a circuit behaves. In a series circuit, components are connected end to end along a single path. The same current flows through every component. The voltage from the source is shared among the components, so each gets a smaller part. Total resistance is the sum of the individual resistances.\n\nIn a parallel circuit, components are connected across the same two points, which creates several paths for the current. The voltage across each branch is the same as the source voltage. The current divides among the branches. Adding another branch gives the current an extra route, so total resistance goes down.\n\nIn a household, appliances are wired in parallel so that each one gets full voltage and can be switched off separately. If one light bulb in a series string breaks, the whole string goes dark. In a parallel set, the other lights keep working.\n\nWorked example\nTwo 10 Ω resistors are connected in series, so total resistance is 20 Ω. Connected in parallel, they give 1/R = 1/10 + 1/10 = 2/10, so R = 5 Ω. Parallel paths allow more current, so the parallel version has the lower total resistance.\n\nSummary\nSeries circuits have one path and share the voltage. Parallel circuits have several paths with the same voltage across each branch, and the total resistance is lower.",
     "cards": [
       {
         "id": "circuit-lab-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "circuit-lab-u3",
     "title": "Power and energy",
-    "lesson": "Power is how fast energy is transferred. In a circuit, electrical power equals voltage times current. Energy is power multiplied by time. Electrical energy is often measured in joules or kilowatt-hours. A device with higher power uses energy faster.\n\nWorked example\nA small motor draws 0.5 A at 6 V. Its input power is 6 × 0.5 = 3 W. In 20 seconds it receives 60 J. Some energy warms the motor, so less than 60 J goes into lifting a load.\n\nSummary\nMultiply voltage by current to find electrical power. Multiply steady power by elapsed time to find energy.",
+    "lesson": "Electrical power is the rate at which a circuit converts energy. It is measured in watts (W). Power equals voltage times current, P = V × I. A 12 V lamp that draws 2 A uses 24 W. Because power is energy per second, a device using 24 W for 10 seconds uses 240 joules of energy.\n\nEnergy use is usually reported in kilowatt-hours. One kilowatt-hour equals a power of 1000 W used for one hour. A 60 W light bulb left on for 10 hours uses 0.6 kilowatt-hours of energy.\n\nBattery capacity also matters. A battery rated in milliamp-hours (mAh) can supply a given current for a certain number of hours. A 1000 mAh battery can deliver 1000 mA for one hour, or 100 mA for ten hours, before it is empty, if it were perfectly efficient.\n\nWorked example\nA small motor runs at 6 V and draws 0.5 A. Its power is 6 × 0.5 = 3 W. If it runs for 20 seconds, the energy it uses is 3 × 20 = 60 J. A stronger motor drawing more current would use energy faster even at the same voltage.\n\nSummary\nPower is voltage times current, measured in watts. Energy equals power times time, so a device that uses more power drains energy faster.",
     "cards": [
       {
         "id": "circuit-lab-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "circuit-lab-u4",
     "title": "Building and testing circuits",
-    "lesson": "Safe circuit labs use low voltages and checked connections. Meters measure voltage and current, and they must be connected correctly: voltmeters in parallel and ammeters in series. Careful testing and clear data help you find faults such as loose wires or burned-out parts.\n\nWorked example\nA circuit diagram shows one complete loop, but the lamp stays dark. Trace the actual connections in order. If two wires end in separate rows of a breadboard with no link, the gap breaks the path back to the supply.\n\nSummary\nA working loop needs a continuous path. Compare each physical connection with the diagram.",
+    "lesson": "Building a circuit is a skill that improves with practice. Start with a clear diagram. Use the standard symbols for a cell, switch, lamp and resistor, and draw the wires as straight lines with right angles. A diagram lets you plan the path before you connect anything, and it helps others read your design.\n\nConnect components one at a time, and test each section. A simple bulb circuit should light before you add a second bulb. If nothing works, check the basics first. Is the battery charged? Is the switch closed? Are the wires touching bare metal at each connection? A loose alligator clip is a common cause of a dead circuit.\n\nTesting is most useful when you change one thing at a time. If you add a resistor and the bulb gets dimmer, you can link that change to the result. Record voltage, current and brightness for each version so you can compare them.\n\nWorked example\nA circuit with one bulb works. A second bulb is added in series, and both dim, because the voltage is shared between them. Adding the second bulb in parallel instead keeps both bulbs at full brightness, because each branch receives the full battery voltage.\n\nSummary\nDraw the circuit first, build and test it in stages, and change one variable at a time. Check the battery, switch and connections when something fails.",
     "cards": [
       {
         "id": "circuit-lab-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "Testing one part at a time reveals which one is causing the problem.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "circuit-lab-u5",
+    "title": "Circuit measurements and safety",
+    "lesson": "Measuring a circuit safely requires the right meter in the right place. A voltmeter measures the voltage across a component, so it is connected in parallel with that component. An ammeter measures current through a component, so it is connected in series, meaning the current must pass through it. Connecting an ammeter in parallel can create a short circuit with very low resistance and a large current.\n\nMeters have ranges. Start with the highest range available, then move to a lower range if the reading is too small to read accurately. Meters also have polarity. Connect the red lead to the positive side and the black lead to the negative side to get a positive reading.\n\nBatteries must be handled with care. Never short a battery by connecting its terminals directly with a wire, because the large current can heat the wire and damage the battery. Use low-voltage batteries for classroom circuits and keep the components dry.\n\nWorked example\nA student measures the current through a lamp by putting the ammeter in parallel with the lamp. The meter reads almost zero because nearly all of the current flows through the very low resistance of the meter rather than the lamp. Moving the ammeter in series with the lamp gives the correct current.\n\nSummary\nUse voltmeters in parallel and ammeters in series. Start with a high range, check polarity, and never short a battery.",
+    "cards": [
+      {
+        "id": "circuit-lab-u5-c1",
+        "front": "How is a voltmeter connected in a circuit?",
+        "back": "In parallel with the component whose voltage you want to measure.",
+        "problems": [
+          {
+            "id": "circuit-lab-u5-c1-p1",
+            "prompt": "Where should a voltmeter be placed to measure the voltage across a lamp?",
+            "choices": [
+              "In series with the lamp",
+              "In parallel with the lamp",
+              "Directly on the battery terminal only",
+              "Inside the lamp"
+            ],
+            "correctIndex": 1,
+            "explanation": "A voltmeter measures the difference in potential across a component, so it goes in parallel with it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u5-c1-p2",
+            "prompt": "Two identical bulbs are connected in series across a 6 V battery. What voltage does a voltmeter read across one bulb?",
+            "choices": [
+              "0 V",
+              "3 V",
+              "6 V",
+              "12 V"
+            ],
+            "correctIndex": 1,
+            "explanation": "In series, the 6 V from the battery is shared equally between identical bulbs, so each bulb has 3 V.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u5-c1-p3",
+            "prompt": "Why is it a mistake to connect an ammeter in parallel with a component?",
+            "choices": [
+              "It cannot read anything",
+              "It has very low resistance and can short the circuit",
+              "It blocks all current",
+              "It measures voltage instead"
+            ],
+            "correctIndex": 1,
+            "explanation": "An ammeter has very low resistance. In parallel it provides an easy path for current, which can give a nearly zero reading or overload the meter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u5-c2",
+        "front": "Why should you never short a battery with a wire?",
+        "back": "Shorting makes a very large current flow with almost no resistance, which can overheat the wire and damage the battery.",
+        "problems": [
+          {
+            "id": "circuit-lab-u5-c2-p1",
+            "prompt": "What is a short circuit?",
+            "choices": [
+              "A circuit with a very long wire",
+              "A path with very low resistance that lets too much current flow",
+              "A circuit with only one bulb",
+              "A circuit that is turned off"
+            ],
+            "correctIndex": 1,
+            "explanation": "A short circuit bypasses the components, letting a large current flow with very little resistance.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u5-c2-p2",
+            "prompt": "Why does a large current make a wire hot?",
+            "choices": [
+              "Current cools wires",
+              "Energy is converted to thermal energy as current flows through resistance",
+              "Wires absorb sunlight",
+              "Voltage turns to light"
+            ],
+            "correctIndex": 1,
+            "explanation": "Current flowing through resistance converts electrical energy into thermal energy, so a large current heats the wire.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u5-c2-p3",
+            "prompt": "Which is the safest way to start measuring an unknown current with a meter that has several ranges?",
+            "choices": [
+              "Use the lowest range first",
+              "Use the highest range first, then reduce it",
+              "Skip the meter",
+              "Connect it in parallel first"
+            ],
+            "correctIndex": 1,
+            "explanation": "Starting on the highest range protects the meter from overload. You can then switch to a lower range for a more precise reading.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "circuit-lab-u6",
+    "title": "Energy, power and batteries",
+    "lesson": "Energy is the ability to do work, and electrical energy is one common form. Electrical power is the rate at which energy is transferred. Power is measured in watts, where one watt is one joule per second. The formula is P = V × I, with voltage in volts and current in amps.\n\nEnergy equals power multiplied by time, E = P × t. A 5 W LED that runs for 60 seconds uses 300 joules. Energy bills use kilowatt-hours, where one kilowatt-hour is the energy used by a 1000 W device running for one hour.\n\nBatteries store chemical energy and release it as electrical energy when a circuit is closed. Battery capacity is often written in milliamp-hours (mAh). A battery of 2000 mAh can supply 200 mA for 10 hours in an ideal case. Real batteries deliver less when the current is high, and they lose energy as heat inside the cell.\n\nWorked example\nA toy car uses 4.5 V and draws 0.4 A. Its power is 4.5 × 0.4 = 1.8 W. In 30 seconds it uses 1.8 × 30 = 54 J. If the same motor is run at a higher voltage, the power grows and the battery drains faster.\n\nSummary\nPower equals voltage times current. Energy equals power times time. Battery capacity limits how long a circuit can run.",
+    "cards": [
+      {
+        "id": "circuit-lab-u6-c1",
+        "front": "What is the unit of power, and what does it mean?",
+        "back": "The watt. One watt equals one joule of energy transferred per second.",
+        "problems": [
+          {
+            "id": "circuit-lab-u6-c1-p1",
+            "prompt": "How many joules are used by a 10 W motor running for 5 seconds?",
+            "choices": [
+              "2 J",
+              "15 J",
+              "50 J",
+              "500 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Energy equals power times time: 10 W × 5 s = 50 J.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u6-c1-p2",
+            "prompt": "What is the power of a circuit with 12 V and 0.5 A?",
+            "choices": [
+              "6 W",
+              "12.5 W",
+              "24 W",
+              "0.04 W"
+            ],
+            "correctIndex": 0,
+            "explanation": "Power equals voltage times current: 12 × 0.5 = 6 W.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u6-c1-p3",
+            "prompt": "A device uses 1000 W for 2 hours. How many kilowatt-hours of energy does it use?",
+            "choices": [
+              "0.5 kWh",
+              "2 kWh",
+              "500 kWh",
+              "1000 kWh"
+            ],
+            "correctIndex": 1,
+            "explanation": "One kilowatt-hour is 1000 W for one hour, so 1000 W for two hours is 2 kWh.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "circuit-lab-u6-c2",
+        "front": "What limits how long a battery can run a circuit?",
+        "back": "Its capacity, often written in milliamp-hours, and the current the circuit draws. Higher current drains a battery faster.",
+        "problems": [
+          {
+            "id": "circuit-lab-u6-c2-p1",
+            "prompt": "A 1000 mAh battery supplies 500 mA. About how long does it last in an ideal case?",
+            "choices": [
+              "0.5 hours",
+              "2 hours",
+              "5 hours",
+              "500 hours"
+            ],
+            "correctIndex": 1,
+            "explanation": "Capacity divided by current gives time: 1000 mAh ÷ 500 mA = 2 hours.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u6-c2-p2",
+            "prompt": "Why does a battery drain faster when a circuit draws more current?",
+            "choices": [
+              "The battery stores more electricity when it is used faster",
+              "The same stored charge is used up more quickly",
+              "Current adds to capacity",
+              "Batteries only last a set time"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stored charge is a fixed amount. A larger current uses it up in less time.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "circuit-lab-u6-c2-p3",
+            "prompt": "A 2000 mAh battery powers a circuit drawing 200 mA, but it only runs 8 hours instead of 10. What is the most likely reason?",
+            "choices": [
+              "The circuit uses more power than expected",
+              "Real batteries lose some energy as heat and do not deliver the full rated capacity",
+              "Milliamps are not a real unit",
+              "Batteries gain capacity over time"
+            ],
+            "correctIndex": 1,
+            "explanation": "Real batteries have internal losses, so they usually deliver less than the ideal capacity, especially at higher currents.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

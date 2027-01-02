@@ -2,7 +2,7 @@
   {
     "id": "forensics-u1",
     "title": "Comparing samples",
-    "lesson": "Forensic scientists compare an unknown sample with a known sample. A fair comparison tests both under the same conditions. Matching properties suggest the samples may be related, while differences can rule out a match. Scientists use several properties together rather than relying on a single test.\n\nWorked example\nTwo samples match in color but differ in how easily they dissolve under the same conditions. Record the match and the difference. The second observation helps distinguish them even when the first one cannot.\n\nSummary\nCompare unknowns with reference samples using multiple properties. Keep a record of differences as well as matches.",
+    "lesson": "Forensic scientists compare samples to decide whether they could have come from the same source. A sample might be glass from a window, paint from a car, soil from a shoe or a fiber from clothing. A comparison looks for matching features, such as color, shape, density and chemical makeup. No single feature proves a match, so scientists use several features together.\n\nComparisons are made in a fixed order. Scientists usually begin with simple observations, such as color and size, then move to more detailed tests, such as microscopes or chemical analysis. Each step can rule out a match, which is often faster than proving one.\n\nTwo samples can look alike and still be different. Many cars are painted the same color, so color alone is weak evidence. A paint chip with the same layers, thickness and pigments is much stronger evidence of a common origin.\n\nWorked example\nTwo glass fragments are compared. Both are clear and about 2 millimeters thick, so they pass the first test. Under a microscope, one has small bubbles in a pattern that the other lacks. Because the bubble patterns differ, the investigator concludes that the fragments probably did not come from the same pane.\n\nSummary\nCompare samples using several features, starting with simple observations. A difference can rule out a match, and a close match with many shared features is stronger evidence.",
     "cards": [
       {
         "id": "forensics-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "forensics-u2",
     "title": "Evidence that changes",
-    "lesson": "Some evidence changes over time, such as blood drying or ink fading. Scientists record conditions like temperature and humidity, because these affect results. Storing evidence in stable conditions helps preserve it until testing.\n\nWorked example\nA wet footprint is photographed immediately and again after drying. The edges become faint as water evaporates. A later observer might miss small marks, so the time of each image helps explain the difference.\n\nSummary\nEvidence can change with time and surroundings. Record the original condition and when it was observed.",
+    "lesson": "Evidence can change over time. Soil dries, blood darkens, paint weathers and fingerprints fade. Forensic scientists know that the time between collection and analysis can change what they find, so they record dates and conditions and move evidence to a safe place quickly.\n\nSome changes are chemical. Iron in a stain may oxidize and turn darker. Some biological evidence breaks down when it is warm and moist. Storing the sample in a cool, dry and sealed container slows these changes and keeps the evidence closer to its original state.\n\nChanges can also come from careless handling. Touching a sample with bare hands or placing it in a dirty container can add new material. This is why collectors wear gloves and use clean tools for each item.\n\nWorked example\nA bloodstain is found on a wooden floor. It is photographed, collected on a swab and dried in a sealed envelope at room temperature. Two days later, a second swab from the same stain is collected. The stain has darkened, which is normal, but the photos and the first record show exactly how it looked when it was found.\n\nSummary\nEvidence can change through drying, oxidation, breakdown and contamination. Record the original condition, store samples properly and handle them carefully.",
     "cards": [
       {
         "id": "forensics-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "forensics-u3",
     "title": "Measuring and recording results",
-    "lesson": "Forensic work depends on accurate measurements. Scientists use balances, scales and rulers, and they record units and uncertainty. Repeated tests and clear tables help others check the results. Good records make it possible to explain how a conclusion was reached.\n\nWorked example\nA fiber starts at the 2 mm mark and ends at 17 mm. Subtract 2 from 17 to get 15 mm. Including a scale beside the fiber in a photo lets a partner check the measurement.\n\nSummary\nRecord endpoints, units and sample identifiers so each result can be checked independently.",
+    "lesson": "Measurements make forensic work reliable. Scientists measure length, mass, volume, temperature and other quantities with instruments that have known precision. Each measurement is recorded with its unit and the instrument used. A clear record allows another scientist to repeat the measurement and check the result.\n\nMeasurements should be repeated when possible. Three measurements of the same fiber diameter may give 12.1, 12.4 and 12.2 micrometers. The average is about 12.2 micrometers, and the range of 0.3 micrometers shows how consistent the measurements were. Reporting both values gives a fair picture of the evidence.\n\nCalibration checks the instrument. A scale that reads 5.0 grams when a known 5.0 gram mass is placed on it is calibrated. If it reads 5.3 grams, it must be corrected or repaired before use.\n\nWorked example\nA forensic scientist measures the mass of a glass bead using a balance. The balance is first checked with a 10.00 gram standard and reads 10.00 grams, so it is calibrated. The bead is weighed three times, giving 0.842, 0.845 and 0.840 grams. The average is 0.842 grams, and the report states the balance used and its precision.\n\nSummary\nMeasure with calibrated instruments, record units and repeat measurements. Report the average and the range so the evidence can be checked.",
     "cards": [
       {
         "id": "forensics-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "forensics-u4",
     "title": "Presenting forensic findings",
-    "lesson": "Scientists present findings clearly, stating what they tested, how they tested it and what the results show. They explain the limits of their evidence and avoid claiming more than the data support. Clear reports help others judge the work fairly.\n\nWorked example\nA fabric sample matches the color and weave of a jacket. Several jackets could use the same fabric. Report the matching features and explain that the available observations leave the source uncertain.\n\nSummary\nSeparate the observations from the conclusion. State how specifically the evidence can identify a source.",
+    "lesson": "A forensic report presents findings clearly and honestly. It describes what was collected, how it was tested and what the results show. It separates facts from conclusions, and it states the limits of the evidence. A report that says \"the samples were similar in color and density but differed in fiber shape\" is more useful than one that only says \"they matched.\"\n\nScientists must avoid overstating results. Instead of claiming that two samples came from the same source, a report may say that they are consistent with a common origin. The wording should match the strength of the evidence. Strong claims need strong data.\n\nTables and diagrams help explain complex results. A table can list each test and its result, while a labeled photo can show the features that matter. Each figure should have a caption that explains what it shows.\n\nWorked example\nA report on paint chips lists three features for each sample: layer count, color and thickness. Sample A has four layers, Sample B has four layers, and both have the same color. Their thickness differs by 20 percent. The report states that the chips share several features but differ in thickness, so the evidence supports a link that is possible but not certain.\n\nSummary\nWrite reports that separate facts from conclusions, state the limits of the evidence and match the wording to the strength of the results. Use tables and captioned figures to clarify findings.",
     "cards": [
       {
         "id": "forensics-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "9 ÷ 10 = 0.90, which is 90%.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forensics-u5",
+    "title": "Fingerprint and pattern matching",
+    "lesson": "Patterns help forensic scientists decide whether two items share a source. Fingerprints, tire treads, shoe soles and torn paper edges all form patterns that can be compared. Scientists look for both the general type of pattern and the specific details that make it unusual.\n\nFingerprint comparison uses three levels of detail. Level one is the overall pattern, such as a loop, whorl or arch. Level two is the path of the ridges. Level three is fine detail, including pores and the shape of each ridge. Most matches rely on level two and level three details, because the overall pattern is common to many people.\n\nTorn edges can be matched like a puzzle. When a piece of paper is torn, the two halves have jagged edges that fit together exactly. If the fit is perfect, the pieces came from the same sheet. A partial fit gives weaker evidence, since torn paper can still share a common origin without coming from the same tear.\n\nWorked example\nA torn note is found in two pieces. The edges fit together, and the handwriting continues across the join. The investigator records the number of matching edge features, photographs the fit and notes that the paper color and ink match. Because the fit is exact, the two pieces most likely came from the same sheet.\n\nSummary\nFingerprint matching compares overall patterns and fine ridge details. Torn edges can be matched like a puzzle, and a precise fit supports a common source.",
+    "cards": [
+      {
+        "id": "forensics-u5-c1",
+        "front": "What are the three levels of fingerprint detail?",
+        "back": "Level one is the overall pattern, level two is the ridge path, and level three is fine detail such as pores and ridge shape.",
+        "problems": [
+          {
+            "id": "forensics-u5-c1-p1",
+            "prompt": "Which level of fingerprint detail describes loops, whorls and arches?",
+            "choices": [
+              "Level one",
+              "Level two",
+              "Level three",
+              "Level four"
+            ],
+            "correctIndex": 0,
+            "explanation": "Level one is the overall pattern type, such as loop, whorl or arch.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u5-c1-p2",
+            "prompt": "Why are level one details weak evidence on their own?",
+            "choices": [
+              "They are too small to see",
+              "Many people share the same overall pattern",
+              "They change every day",
+              "They are recorded in color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Loops, whorls and arches are common, so the overall pattern alone cannot identify one person.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u5-c1-p3",
+            "prompt": "Two prints share the same loop pattern but differ in fine ridge detail. What is the best conclusion?",
+            "choices": [
+              "They definitely match",
+              "They probably do not match",
+              "They have the same level three detail",
+              "The loop is the deciding factor"
+            ],
+            "correctIndex": 1,
+            "explanation": "Differences in fine detail are strong evidence that the prints are not from the same finger, even when the overall pattern matches.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u5-c2",
+        "front": "How does a torn-edge match work?",
+        "back": "The jagged edges of two torn pieces fit together exactly if they came from the same tear. A perfect fit is strong evidence of a common source.",
+        "problems": [
+          {
+            "id": "forensics-u5-c2-p1",
+            "prompt": "Why can a torn edge be matched like a puzzle?",
+            "choices": [
+              "Torn edges are smooth",
+              "Each tear creates a unique jagged edge that fits only its partner",
+              "All paper tears the same way",
+              "Ink pulls the edges together"
+            ],
+            "correctIndex": 1,
+            "explanation": "The irregular edge of a tear is unique, so a precise fit suggests the pieces came from the same tear.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u5-c2-p2",
+            "prompt": "Two torn pieces share the same paper color but do not fit together. What can you conclude?",
+            "choices": [
+              "They came from the same tear",
+              "They are not known to come from the same tear",
+              "They are from different planets",
+              "They must be forged"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without an edge fit, the pieces are not shown to come from the same tear, so the paper color alone is weak support.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u5-c2-p3",
+            "prompt": "A partial fit is found across one section of the tear. Why should the report describe it carefully?",
+            "choices": [
+              "A partial fit proves a perfect match",
+              "A partial fit gives weaker evidence and should be reported as such",
+              "A partial fit means the paper is new",
+              "A partial fit removes the need for photos"
+            ],
+            "correctIndex": 1,
+            "explanation": "Partial fits support a link but not a certain one, so the wording should match the strength of the evidence.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forensics-u6",
+    "title": "Shoeprints and tread patterns",
+    "lesson": "Shoeprints are one of the most common forms of pattern evidence. A shoe leaves an impression in dust, mud, snow or on a smooth surface. The print shows the outline of the sole and the tread design. Investigators compare the print with a suspect's shoes by looking at the overall shape, the size, the tread pattern and the wear.\n\nSize is measured from the heel to the toe along the longest line of the print. A print that is 28 centimeters long is consistent with a shoe of about the same length. Shoe sizes vary by manufacturer, so investigators compare measured prints with the measured shoe rather than relying on a size label.\n\nWear and damage make a shoe unique over time. A cut in the sole, a worn heel or a missing piece of tread can appear in the print at the same position. These details are more powerful than the general tread design, because many shoes share the same pattern but few share the same damage.\n\nWorked example\nAn investigator finds a print 27.5 cm long with a tread of diagonal lines and a small square missing near the heel. A suspect's boot is 27.6 cm long with the same diagonal tread and a matching missing square. The investigator records each matching feature, photographs both prints at a scale and reports the features as consistent with the boot.\n\nSummary\nCompare shoeprints by size, tread pattern and individual wear or damage. Unique wear and damage give stronger evidence than a common tread design.",
+    "cards": [
+      {
+        "id": "forensics-u6-c1",
+        "front": "How is the size of a shoeprint measured?",
+        "back": "From the heel to the toe along the longest line of the print.",
+        "problems": [
+          {
+            "id": "forensics-u6-c1-p1",
+            "prompt": "Where should a shoeprint be measured?",
+            "choices": [
+              "From the left edge to the right edge",
+              "From the heel to the toe along the longest line",
+              "Across the widest part only",
+              "From the center to the top"
+            ],
+            "correctIndex": 1,
+            "explanation": "Measuring from heel to toe along the longest line gives the length that matches a shoe.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u6-c1-p2",
+            "prompt": "Why should investigators compare a print with the actual shoe rather than relying on the size label?",
+            "choices": [
+              "Labels are always correct",
+              "Sizes vary by manufacturer, so a measured shoe is more reliable",
+              "Labels are written in code",
+              "Prints do not have length"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shoe size labels vary between brands, so measuring the actual shoe is the dependable comparison.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u6-c1-p3",
+            "prompt": "A print is 26 cm long and the suspect's shoe is 29 cm long. What is the most likely conclusion about size?",
+            "choices": [
+              "The sizes are consistent",
+              "The sizes are not consistent",
+              "The print is larger than the shoe",
+              "The measurement is impossible"
+            ],
+            "correctIndex": 1,
+            "explanation": "A 3 cm difference is large enough to show that the shoe is not the source of this print.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "forensics-u6-c2",
+        "front": "Why is individual wear stronger evidence than tread pattern?",
+        "back": "Many shoes share a tread design, but few share the same cut, worn spot or missing piece at the same location.",
+        "problems": [
+          {
+            "id": "forensics-u6-c2-p1",
+            "prompt": "What is a good example of individual wear on a shoe?",
+            "choices": [
+              "A logo on the heel",
+              "A cut in the sole at a specific position",
+              "The color of the laces",
+              "The box the shoe came in"
+            ],
+            "correctIndex": 1,
+            "explanation": "A cut or worn spot at a specific location on the sole is unique to that shoe over time.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u6-c2-p2",
+            "prompt": "Two shoes have the same tread design, but only one has a missing block near the toe that appears in the print. What does this suggest?",
+            "choices": [
+              "The shoes are identical",
+              "The print is more likely from the shoe with the missing block",
+              "The print is from neither shoe",
+              "Tread design is the deciding factor"
+            ],
+            "correctIndex": 1,
+            "explanation": "The matching missing block is an individual feature that links the print to that shoe more strongly than the shared tread.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "forensics-u6-c2-p3",
+            "prompt": "A print shows a common tread with no unusual wear. Why is this weaker evidence than a print with a distinct cut?",
+            "choices": [
+              "It has no size",
+              "Common tread appears on many shoes, so it cannot link the print to one shoe",
+              "It cannot be photographed",
+              "It is too old to matter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shared tread patterns are found on many shoes, so without unique features the print cannot be connected to one shoe.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

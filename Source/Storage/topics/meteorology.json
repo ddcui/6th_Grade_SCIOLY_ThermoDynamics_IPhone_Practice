@@ -2,7 +2,7 @@
   {
     "id": "meteorology-u1",
     "title": "Air, pressure and temperature",
-    "lesson": "Weather happens in the atmosphere, a layer of gases held by gravity. Warm air is less dense and rises, while cool air sinks. Differences in air pressure move air from high to low pressure, which creates wind. Temperature, pressure and humidity together describe the weather.\n\nWorked example\nSunlight warms a patch of ground. The air above it warms and expands at nearly the same pressure as its surroundings. The same mass takes up more space, so the air becomes less dense and tends to rise.\n\nSummary\nAir pressure comes from the force of air on a surface. Warming air can expand and rise when it is less dense than nearby air.",
+    "lesson": "The atmosphere is a blanket of gases around Earth, and its air has weight. Air pressure is the force that the air above us exerts on every surface below. At sea level, the average air pressure is about 101,325 pascals, or 1013 millibars. Pressure drops as you go higher, because there is less air above you.\n\nPressure changes with temperature. Warm air is less dense, so it rises and leaves a region of lower pressure at the surface. Cool air is denser and sinks, which raises the pressure near the ground. Weather maps show these differences as high- and low-pressure systems.\n\nAir moves from high pressure toward low pressure, which is why wind blows. The greater the pressure difference over a distance, the stronger the wind. Weather forecasters use this principle every day to predict how air will move.\n\nWorked example\nA weather station records 1005 millibars in the morning and 1020 millibars in the afternoon. The pressure rose by 15 millibars, which often signals more stable, drier weather arriving. Air in the surrounding region will flow toward the station from the side with lower pressure, bringing gentle winds.\n\nSummary\nAir pressure is the weight of the air above. Warm air rises and lowers pressure, while cool air sinks and raises it. Wind moves from high toward low pressure.",
     "cards": [
       {
         "id": "meteorology-u1-c1",
@@ -506,7 +506,7 @@
   {
     "id": "meteorology-u2",
     "title": "Water in the air",
-    "lesson": "Water moves through the air as vapor. Relative humidity compares the water vapor in the air with the maximum it could hold at that temperature. When air cools to its dew point, it becomes saturated, and water vapor condenses into droplets on tiny particles, forming clouds, fog or dew.\n\nWorked example\nWater beads on the outside of a cold glass. Air touching the glass cools to its dew point. Some water vapor turns into liquid there. The drops can appear even if the glass holds a sealed bag of ordinary ice cubes.\n\nSummary\nCooling moist air to its dew point allows condensation. Relative humidity rises as air cools at constant water vapor content and pressure.",
+    "lesson": "Water moves through the air in a continuous cycle. Water evaporates from oceans, lakes and plants, and it enters the air as an invisible gas called water vapor. Warm air can hold more water vapor than cold air. The amount of water vapor the air holds compared with the maximum it could hold is called relative humidity.\n\nWhen air cools, its ability to hold water drops. If the air cools to its dew point, the water vapor starts to condense into tiny droplets. These droplets form clouds, fog or dew. Clouds form when moist air rises, expands and cools, then condenses around tiny particles such as dust and salt.\n\nPrecipitation falls when droplets or ice crystals in a cloud grow large enough to fall. Rain, snow, sleet and hail are forms of precipitation, and the type depends on the temperature of the air the drop passes through.\n\nWorked example\nWarm air at 25 degrees Celsius holds a large amount of water vapor. If this air cools to 15 degrees Celsius, it can hold less, and the extra vapor condenses into droplets. Cooling at the dew point is the reason a cold glass of water forms droplets on its outside surface on a humid day.\n\nSummary\nWater evaporates into the air and condenses when the air cools to its dew point. Clouds and precipitation form when water droplets grow and fall.",
     "cards": [
       {
         "id": "meteorology-u2-c1",
@@ -1010,7 +1010,7 @@
   {
     "id": "meteorology-u3",
     "title": "Fronts and storms",
-    "lesson": "Air masses are large bodies of air with similar temperature and humidity. Where two air masses meet, a front forms. A cold front pushes under warm air and often brings sharp showers. A warm front slides over cold air and brings long, steady rain. Storms form when warm, moist air rises rapidly.\n\nWorked example\nA wedge of cold dense air advances under warm moist air. The warm air rises quickly and cools. Water vapor condenses into clouds, and rapid uplift can produce a narrow band of heavy rain.\n\nSummary\nA front marks a boundary between air masses. How quickly moist air rises helps determine the clouds and precipitation.",
+    "lesson": "Weather fronts are boundaries between air masses with different temperatures and humidity. A cold front forms when a mass of cold, dense air pushes under warmer air and lifts it quickly. This often creates tall clouds, heavy rain and thunderstorms, followed by cooler, clearer weather.\n\nA warm front forms when warm air slides over a retreating cold air mass. Warm air rises gently over the cold air, creating layers of clouds and steady rain that can last for many hours. After a warm front passes, temperatures rise and the sky often clears.\n\nStorms need energy and moisture. Warm, moist air near the surface provides the fuel, and rising air provides the lift. Thunderstorms form when rising air is strong enough to build tall clouds, and lightning is a sign of electrical charge separation within the cloud.\n\nWorked example\nOn a summer afternoon, a cold front moves toward a town with warm, humid air. The air rises quickly, cumulonimbus clouds grow tall, and a thunderstorm forms. After the front passes, the temperature drops by 8 degrees and the wind shifts direction. The storm is brief but intense, as expected for a fast-moving cold front.\n\nSummary\nCold fronts lift warm air quickly and bring storms. Warm fronts rise gently and bring long, steady rain. Storms need moisture, warmth and strong lift.",
     "cards": [
       {
         "id": "meteorology-u3-c1",
@@ -1514,7 +1514,7 @@
   {
     "id": "meteorology-u4",
     "title": "Forecasts and measurement",
-    "lesson": "Meteorologists use thermometers, barometers, rain gauges and weather satellites to measure conditions. They combine the data in computer models and compare patterns over time. Accurate forecasts depend on good measurements and an understanding of how the atmosphere moves.\n\nWorked example\nA weather station records 1016, 1012 and 1008 hPa at three-hour intervals. Pressure fell 8 hPa in six hours. Look for increasing clouds and changing winds to check whether a storm system is approaching.\n\nSummary\nA trend needs several readings with times and units. Combine pressure, wind and cloud observations to make a forecast.",
+    "lesson": "Forecasts predict weather by combining measurements with models. Weather stations measure temperature, pressure, humidity, wind speed and precipitation. Balloons and satellites add data about the upper atmosphere, and radar shows where rain is falling. Computers combine these measurements to estimate how the atmosphere will change.\n\nMeasurements must be made carefully. Thermometers should be shaded from direct sunlight, and rain gauges should be placed away from buildings that block wind. A careless measurement can mislead a forecast, so meteorologists record the instrument and location of each reading.\n\nForecasts become less certain the farther ahead they reach. A forecast for tomorrow is usually accurate, but a forecast for ten days ahead is much less reliable because small errors grow over time. Forecasters often express this with a probability, such as a 60 percent chance of rain.\n\nWorked example\nA forecaster predicts a 60 percent chance of rain. Over many days with this forecast, rain should fall about 6 out of every 10 times. The forecast does not say how much rain will fall or where exactly. A clear report gives the probability, the area and the time period.\n\nSummary\nForecasts combine careful measurements with models. Accuracy drops with time, so forecasts are often stated as probabilities.",
     "cards": [
       {
         "id": "meteorology-u4-c1",
@@ -2009,6 +2009,216 @@
             "correctIndex": 3,
             "explanation": "Partly cloudy means clouds cover a portion of the sky.",
             "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meteorology-u5",
+    "title": "Clouds and cloud types",
+    "lesson": "Clouds are made of tiny water droplets or ice crystals that are suspended in the air. Their shape and height tell meteorologists about the air inside. Clouds are grouped by how high they form and by their shape. The main shapes are cumulus, which are puffy and piled up, and stratus, which are flat layers.\n\nHigh clouds form above about 6,000 meters. They are made mostly of ice crystals and are thin and wispy. Cirrus clouds look like white feathers. Middle clouds sit between about 2,000 and 6,000 meters, such as altocumulus, which looks like rows of gray or white patches.\n\nLow clouds form below about 2,000 meters. Stratus clouds spread across the sky like a gray blanket and can produce light drizzle. Cumulus clouds form when warm air rises in small bubbles, and they can grow into tall cumulonimbus clouds that produce heavy rain and thunder.\n\nWorked example\nA sky filled with puffy white clouds with flat bottoms and sunny gaps usually means fair weather cumulus clouds. If the clouds grow tall and dark over the afternoon, they may develop into cumulonimbus storm clouds, and the forecast should warn of possible thunderstorms.\n\nSummary\nClouds are grouped by height and shape. Cirrus are high and wispy, stratus are low layers, and cumulus are puffy clouds that can grow into storms.",
+    "cards": [
+      {
+        "id": "meteorology-u5-c1",
+        "front": "What are cirrus clouds?",
+        "back": "High, thin, wispy clouds made mostly of ice crystals, often seen as white streaks or feathers.",
+        "problems": [
+          {
+            "id": "meteorology-u5-c1-p1",
+            "prompt": "Which cloud type looks like thin white feathers at high altitude?",
+            "choices": [
+              "Cumulus",
+              "Cirrus",
+              "Stratus",
+              "Cumulonimbus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cirrus clouds are high, wispy clouds that appear as feather-like streaks.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u5-c1-p2",
+            "prompt": "Cirrus clouds are mostly made of what?",
+            "choices": [
+              "Ice crystals",
+              "Large rocks",
+              "Salt crystals only",
+              "Smoke"
+            ],
+            "correctIndex": 0,
+            "explanation": "At high altitude, temperatures are cold enough that the water in cirrus forms ice crystals.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u5-c1-p3",
+            "prompt": "Approximately what height do high clouds begin to form?",
+            "choices": [
+              "Below 2,000 m",
+              "Above about 6,000 m",
+              "At sea level",
+              "Exactly 1,000 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "High clouds form above about 6,000 meters.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u5-c2",
+        "front": "How can a puffy cumulus cloud become a storm?",
+        "back": "If warm air keeps rising strongly, cumulus clouds grow tall and can become cumulonimbus storm clouds.",
+        "problems": [
+          {
+            "id": "meteorology-u5-c2-p1",
+            "prompt": "Which cloud type is associated with heavy rain and thunder?",
+            "choices": [
+              "Cirrostratus",
+              "Cumulonimbus",
+              "Altostratus",
+              "Cirrus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cumulonimbus clouds are tall storm clouds that produce heavy rain, lightning and thunder.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u5-c2-p2",
+            "prompt": "What drives a cumulus cloud to grow taller?",
+            "choices": [
+              "Cooling and sinking air",
+              "Rising warm air that keeps lifting moisture",
+              "Snowfall at the base",
+              "Strong sunlight at night"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rising warm, moist air continues to build the cloud upward, which can form a storm.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u5-c2-p3",
+            "prompt": "A stratus cloud layer covers the whole sky. What weather is most likely?",
+            "choices": [
+              "Sunny and dry",
+              "Light drizzle or overcast skies",
+              "Hurricane winds",
+              "Clear night"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stratus clouds are low and flat, and they often produce light drizzle or an overcast sky.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meteorology-u6",
+    "title": "Measuring humidity and dew point",
+    "lesson": "Humidity describes how much water vapor the air contains. Relative humidity compares the vapor in the air with the maximum it could hold at that temperature. It is given as a percentage. Air at 50 percent relative humidity holds half of the maximum vapor possible at its temperature.\n\nRelative humidity depends on temperature. Warm air can hold much more vapor than cold air, so the same amount of vapor can give a low humidity on a hot day and a high humidity on a cold day. Meteorologists therefore report both the temperature and the humidity.\n\nThe dew point is the temperature at which the air becomes saturated and water starts to condense. A high dew point means more water vapor is in the air. When the air temperature falls to the dew point, relative humidity reaches 100 percent, and dew, fog or clouds can form.\n\nA wet-bulb and dry-bulb thermometer is one way to measure humidity. The wet bulb is covered with a wet cloth, and evaporation cools it. The difference between the two readings shows how dry the air is. A small difference means humid air, and a large difference means dry air.\n\nWorked example\nOn a morning when the air is 18 degrees Celsius and the dew point is 12 degrees Celsius, the air is not yet saturated. As the day cools to 12 degrees, the relative humidity reaches 100 percent, and dew or fog may form. This is why mornings with high humidity often show dew on grass.\n\nSummary\nRelative humidity compares vapor with the maximum the air can hold at its temperature. Dew point is where condensation begins, and a wet-bulb reading reveals the air's dryness.",
+    "cards": [
+      {
+        "id": "meteorology-u6-c1",
+        "front": "What is relative humidity?",
+        "back": "The amount of water vapor in the air compared with the maximum it could hold at that temperature, given as a percentage.",
+        "problems": [
+          {
+            "id": "meteorology-u6-c1-p1",
+            "prompt": "Air holds half the maximum water vapor it could at its temperature. What is the relative humidity?",
+            "choices": [
+              "5%",
+              "25%",
+              "50%",
+              "100%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Relative humidity is the percentage of the maximum vapor, so half the maximum is 50%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u6-c1-p2",
+            "prompt": "Why does the same amount of water vapor give a different relative humidity on a hot day and a cold day?",
+            "choices": [
+              "Vapor changes color",
+              "Warm air can hold more vapor, so the percentage changes with temperature",
+              "Cold air is always dry",
+              "Vapor has no weight"
+            ],
+            "correctIndex": 1,
+            "explanation": "The maximum amount of vapor depends on temperature, so the percentage changes even if the vapor amount stays the same.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u6-c1-p3",
+            "prompt": "Why do meteorologists report temperature along with humidity?",
+            "choices": [
+              "Humidity cannot be measured alone",
+              "Relative humidity depends on the temperature, so both are needed to understand the air",
+              "Temperature is always the same",
+              "Humidity is measured in degrees"
+            ],
+            "correctIndex": 1,
+            "explanation": "The same vapor content can give different humidity readings at different temperatures, so both values help explain the air.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "meteorology-u6-c2",
+        "front": "What is the dew point?",
+        "back": "The temperature at which air becomes saturated and water vapor begins to condense into droplets.",
+        "problems": [
+          {
+            "id": "meteorology-u6-c2-p1",
+            "prompt": "When the air temperature falls to the dew point, what happens?",
+            "choices": [
+              "Relative humidity drops to zero",
+              "Relative humidity reaches 100%, and condensation can form",
+              "The air becomes a solid",
+              "The wind stops"
+            ],
+            "correctIndex": 1,
+            "explanation": "At the dew point the air is saturated, so water vapor begins to condense into droplets.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u6-c2-p2",
+            "prompt": "Air is at 20 degrees Celsius with a dew point of 14 degrees. What will happen if the air cools to 14 degrees?",
+            "choices": [
+              "It will become drier",
+              "Dew, fog or clouds may form",
+              "The dew point will rise",
+              "Nothing changes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooling to the dew point makes the air saturated, so condensation begins.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "meteorology-u6-c2-p3",
+            "prompt": "A wet-bulb reading is 2 degrees below the dry-bulb reading. Is the air humid or dry?",
+            "choices": [
+              "Very dry",
+              "Humid",
+              "Freezing",
+              "Cannot tell"
+            ],
+            "correctIndex": 1,
+            "explanation": "A small difference between the wet and dry bulbs means evaporation is limited, which indicates humid air.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

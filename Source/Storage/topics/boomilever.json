@@ -2,7 +2,7 @@
   {
     "id": "boomilever-u1",
     "title": "Torque and levers",
-    "lesson": "A boomilever is a cantilever, a beam supported at one end, that holds a load at the other. The load creates a turning effect called torque about the support. Torque equals force times the perpendicular distance from the pivot. Doubling the distance doubles the torque, so loads far from the support are harder to hold.\n\nWorked example\nCompare a 2 N load 30 cm from a support with a 3 N load 10 cm away. For downward forces on a horizontal beam the turning effects are 60 and 30 N·cm. The lighter load produces twice the torque.\n\nSummary\nMultiply force by the perpendicular distance from the pivot to its line of action. A longer arm can outweigh a smaller force.",
+    "lesson": "A boomilever is a cantilever, a beam that is fixed at one end and holds weight at the other. Picture a diving board. Your weight pulls down at the far end, and the board bends to push back at the anchor. In competition, builders glue balsa wood into a light boom that extends out from a base and supports a load hung from its tip.\n\nThe force that turns an object around a pivot is called torque. Torque equals the force multiplied by the distance from the pivot. A load hung far from the base creates a much larger torque than the same load hung close to it. This is why the boom must be strong near the base, where the torque is largest.\n\nThe base and the joint carry the most stress. If you use the same force but move the load twice as far from the base, the torque doubles. Builders use this idea to decide where to add extra material.\n\nWorked example\nA 2 N load hangs 0.3 m from the base. The torque is 2 × 0.3 = 0.6 N·m. If the same load hangs at 0.15 m, the torque is only 0.3 N·m. Moving the load closer to the base halves the torque the structure must resist.\n\nSummary\nTorque is force times distance from a pivot. A cantilever is strongest where the torque is largest, near the fixed end.",
     "cards": [
       {
         "id": "boomilever-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "boomilever-u2",
     "title": "Trusses and triangles",
-    "lesson": "Trusses are frameworks of straight members joined at points called joints. Triangles are rigid, because a triangle cannot change shape without changing the lengths of its sides. Members in a truss are either in tension, pulled apart, or in compression, pushed together. Good designs place members where the forces flow.\n\nWorked example\nImagine a square frame with hinges at the corners. Push the top sideways and the square leans into a diamond. A diagonal brace would have to stretch or shorten for that to happen, so it helps the frame keep its shape.\n\nSummary\nTriangles resist changes in shape. Trace which members get pulled in tension and which get squeezed in compression.",
+    "lesson": "A truss is a framework of straight members joined at points called joints. Trusses are used in bridges, roofs and towers because they spread loads through many small pieces instead of bending one large piece. Each member is either in tension, being pulled apart, or in compression, being pushed together.\n\nThe triangle is the most important shape in a truss. A triangle cannot change its shape without changing the length of its sides, so it is rigid. A square with no diagonal can lean into a parallelogram, but adding one diagonal turns it into two triangles that resist the change. This is why boomilever designs often include diagonal braces.\n\nGood truss designers also keep members short and avoid long, unsupported spans. A long thin member buckles under compression much more easily than a short one.\n\nWorked example\nA square frame of balsa sticks can be pushed sideways and collapses into a slanted shape. When a diagonal stick is glued across the corner, the frame becomes two triangles, and pushing it does not change the angles. The triangle distributes the force into all three sides.\n\nSummary\nTriangles keep trusses rigid. Members carry forces in tension or compression, and short, well-braced members resist buckling.",
     "cards": [
       {
         "id": "boomilever-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "boomilever-u3",
     "title": "Materials and mass",
-    "lesson": "A boomilever design balances strength and mass. Strong materials carry more load, but a heavier design may bend more. Engineers compare the load held with the mass of the structure. This ratio shows how efficient a design is.\n\nWorked example\nTwo beams each support 4 kg. One weighs 10 g and the other weighs 8 g. Convert the load to 4,000 g. Each gram of beam supports 400 g in the first design and 500 g in the second.\n\nSummary\nCompare load to structure mass in matching units. Check which part fails before trimming material.",
+    "lesson": "Materials decide how strong a structure is and how much it weighs. Balsa wood is light and has a high strength-to-weight ratio, which is why it is common in light structures. Different pieces of balsa can have different densities, so builders often test and sort their wood before cutting.\n\nIn competitions, the score often depends on a ratio. Many events divide the load a structure holds by its own mass. A heavier boom can hold more weight, but if its mass rises faster than its strength, the ratio gets worse. Engineers look for the best balance between strength and mass.\n\nAdhesives matter too. A glue joint is often the weakest point of a structure. Builders use glue sparingly but evenly, and they let joints cure completely before testing. A thin, well-spread glue layer usually bonds better than a thick blob.\n\nWorked example\nBoom A holds 60 N and weighs 2 g. Boom B holds 50 N and weighs 1.5 g. Holding the mass constant would favor boom A, but per gram of boom, boom B is stronger. Compare the ratios, not just the single numbers.\n\nSummary\nBalsa offers a good strength-to-weight ratio. Compare materials by strength per unit of mass, and keep glue joints thin and fully cured.",
     "cards": [
       {
         "id": "boomilever-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "boomilever-u4",
     "title": "Designing and reporting",
-    "lesson": "A strong design report explains the goal, the design choices, the test results and the reasons for changes. Engineers describe which parts carried the most force and why. Good reports include data, units and a clear conclusion.\n\nWorked example\nThree beams bend near the same joint. To test a fix, change only the overlap there. Build several of each version and record both the supported mass and the location of the first bend. A new weak point can appear elsewhere.\n\nSummary\nUse the failure location to choose one design change. Keep a record that another builder can reproduce.",
+    "lesson": "Good engineers record what they build and why. Before a test, they write down the design, the materials, the glue used and the expected result. After a test, they record the load at failure, the mass of the boom and where the structure broke. A careful record turns a single test into useful information.\n\nA useful report explains a design choice and tests it. If you add a diagonal brace, state what you expected it to do. Then compare your result with the prediction. If the result matches, the design idea is supported. If it does not, look for a cause such as a weak glue joint or a crooked piece of wood.\n\nTesting should be fair. Build several booms with the same plan, test them under the same conditions, and report the average. Change only one thing at a time, so you can tell what made the difference.\n\nWorked example\nTwo booms use the same plan, but one has an extra diagonal. The first holds 40 N and the second holds 55 N. The diagonal likely added strength. The report should say that the booms had the same mass, which makes the comparison fair.\n\nSummary\nRecord the plan, the materials, the test results and any failures. Change one variable at a time, and compare predictions with results.",
     "cards": [
       {
         "id": "boomilever-u4-c1",
@@ -608,6 +608,216 @@
             ],
             "correctIndex": 3,
             "explanation": "The increase is 75 g. 75 ÷ 300 = 0.25, which is 25%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boomilever-u5",
+    "title": "Joints, glue and load paths",
+    "lesson": "A structure is only as strong as its weakest connection. In a boomilever, forces move from the load at the tip through the boom and into the base. The path the force follows is called the load path. Engineers trace the load path to find where stress gathers and where the structure might fail.\n\nJoints are where load paths change direction. A glued joint works well when the glued surfaces fit closely and the wood is pressed together while the glue sets. Gaps and thick glue layers are weak points. Gluing end grain, the cut ends of the wood, is usually weaker than gluing long side grain, so builders position the pieces so that long surfaces meet.\n\nStress concentrates at sharp corners and sudden changes in size. A smooth transition from thick to thin can spread the stress out. Adding a small gusset, which is a triangular piece glued over a corner, can move the load into a stronger direction.\n\nWorked example\nA boom snaps at a joint where two sticks meet at a right angle with only their ends glued. Adding a triangular gusset across the corner gives the load a longer glued surface and a triangular shape. On the next test, the boom holds more weight before the joint fails.\n\nSummary\nFollow the load path from the tip to the base. Strong joints have a large, tight glue surface and avoid sudden corners that concentrate stress.",
+    "cards": [
+      {
+        "id": "boomilever-u5-c1",
+        "front": "What is a load path?",
+        "back": "The route a force follows through a structure from where the load is applied to where it is supported.",
+        "problems": [
+          {
+            "id": "boomilever-u5-c1-p1",
+            "prompt": "In a boomilever, where does the load path end?",
+            "choices": [
+              "At the tip where the weight hangs",
+              "At the base where the boom is supported",
+              "In the glue",
+              "In the air around the boom"
+            ],
+            "correctIndex": 1,
+            "explanation": "Forces travel from the hanging load through the boom and are carried into the base that holds the structure.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u5-c1-p2",
+            "prompt": "Why should engineers trace the load path?",
+            "choices": [
+              "To decorate the design",
+              "To find where stress gathers and where failure might start",
+              "To reduce the paint",
+              "To make the boom heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Following the path shows which joints and corners carry the most force.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u5-c1-p3",
+            "prompt": "Which change would most likely make a joint stronger?",
+            "choices": [
+              "Adding a thick blob of glue",
+              "Gluing the cut end of the wood to a side surface",
+              "Gluing long, well-fitted surfaces together and pressing them while the glue sets",
+              "Leaving a small gap"
+            ],
+            "correctIndex": 2,
+            "explanation": "A tight, large glued surface that is pressed while it cures distributes force better than a gap or a thick blob.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u5-c2",
+        "front": "Why use a gusset at a corner?",
+        "back": "A gusset is a triangular piece glued over a corner. It adds a stronger shape and a longer glued surface, which spreads the load.",
+        "problems": [
+          {
+            "id": "boomilever-u5-c2-p1",
+            "prompt": "What is a gusset?",
+            "choices": [
+              "A heavy weight",
+              "A triangular piece glued across a corner",
+              "A type of glue",
+              "A tool for measuring torque"
+            ],
+            "correctIndex": 1,
+            "explanation": "A gusset is a small triangular reinforcement placed over a joint or corner.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u5-c2-p2",
+            "prompt": "Why does a smooth change in thickness help a boom?",
+            "choices": [
+              "It makes the boom look nicer",
+              "It spreads stress out instead of concentrating it at one point",
+              "It removes the need for glue",
+              "It reduces the load"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sudden changes concentrate stress. A gradual change spreads it across more material.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u5-c2-p3",
+            "prompt": "Two boom designs use the same mass. One has a gusset at a weak corner and the other does not. What should you predict?",
+            "choices": [
+              "The gusset boom holds less weight",
+              "The gusset boom is likely to hold more weight",
+              "Both fail at the same load",
+              "Neither holds any weight"
+            ],
+            "correctIndex": 1,
+            "explanation": "The gusset strengthens the corner and moves the load into a stronger shape, so the design is expected to hold more load, as long as the mass is similar.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boomilever-u6",
+    "title": "Testing to failure and safe loading",
+    "lesson": "Testing a boomilever means adding load until it breaks. The last load the structure holds is its failure load. Builders record this number and also the mass of the boom. Together these numbers show how efficient the design is, because a strong boom that is also very heavy may not score well.\n\nLoads should be added slowly and steadily. A sudden jerk can break a structure at a lower load than its true strength. Testing should be done on a stable, flat surface, and the area below should be clear so that nobody is hurt if the boom snaps or a weight falls.\n\nSafety also matters when building. Use a sharp hobby knife with a cutting mat, keep fingers away from the blade, and wear eye protection when sanding or cutting. Clean up broken balsa pieces right away, since small splinters can be sharp.\n\nWorked example\nA boom holds 25 N when weights are added slowly, but only 18 N when weights are dropped on it. The slow test reflects the structure's real strength. The rapid test adds impact forces that the boom cannot handle, so the drop result tells you about impact resistance, not static strength.\n\nSummary\nAdd load slowly, record the failure load and the mass, and keep the test area clear. Cut and sand with care.",
+    "cards": [
+      {
+        "id": "boomilever-u6-c1",
+        "front": "What is the failure load?",
+        "back": "The largest load a structure holds before it breaks. It is measured during a slow, steady test.",
+        "problems": [
+          {
+            "id": "boomilever-u6-c1-p1",
+            "prompt": "What does the failure load measure?",
+            "choices": [
+              "The mass of the glue",
+              "The largest load the boom holds before breaking",
+              "The length of the boom",
+              "The time it takes to build"
+            ],
+            "correctIndex": 1,
+            "explanation": "The failure load is the maximum load the structure supports before it breaks.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u6-c1-p2",
+            "prompt": "Why should loads be added slowly during a test?",
+            "choices": [
+              "Slow tests are quicker",
+              "A sudden jerk can cause failure at a lower load than the true strength",
+              "Slow tests use less glue",
+              "Slow loading makes the boom lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sudden impact adds extra force, so a boom can break before its steady strength is reached.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u6-c1-p3",
+            "prompt": "A boom holds 30 N but has a mass that is very high. Why might it still score poorly?",
+            "choices": [
+              "Strength never matters",
+              "Scores often compare load held with the boom's own mass",
+              "Heavy booms hold more load",
+              "Mass is always zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many scoring rules divide load held by mass, so a heavy boom can lose to a lighter boom that holds nearly as much.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "boomilever-u6-c2",
+        "front": "What are basic safety rules when cutting balsa?",
+        "back": "Use a sharp blade on a cutting mat, keep fingers away from the edge, wear eye protection, and clean up splinters.",
+        "problems": [
+          {
+            "id": "boomilever-u6-c2-p1",
+            "prompt": "Why is a sharp hobby knife safer than a dull one?",
+            "choices": [
+              "It needs more force and slips less",
+              "It cuts cleanly with less force, so it is less likely to slip",
+              "It makes the wood heavier",
+              "It does not need a cutting mat"
+            ],
+            "correctIndex": 1,
+            "explanation": "A sharp blade cuts with little force. A dull blade requires pressure that can make it slip.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u6-c2-p2",
+            "prompt": "Where should you cut balsa?",
+            "choices": [
+              "On your hand",
+              "On a cutting mat with fingers clear of the blade path",
+              "On a carpet",
+              "Near a lit candle"
+            ],
+            "correctIndex": 1,
+            "explanation": "A cutting mat protects surfaces, and keeping your fingers out of the path of the blade prevents cuts.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "boomilever-u6-c2-p3",
+            "prompt": "During a load test, what should be clear of the boom?",
+            "choices": [
+              "The table only",
+              "The area below, so no one is hurt if the boom or weights fall",
+              "The glue bottle",
+              "The scale"
+            ],
+            "correctIndex": 1,
+            "explanation": "Broken parts and falling weights can cause injury, so the area beneath the test should be clear.",
             "difficulty": 2,
             "source": "HeatLab"
           }

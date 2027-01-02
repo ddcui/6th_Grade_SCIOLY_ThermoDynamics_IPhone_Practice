@@ -2,7 +2,7 @@
   {
     "id": "mission-possible-u1",
     "title": "Simple machines",
-    "lesson": "Simple machines make work easier by changing the size or direction of a force. Levers, pulleys, wheels and axles, and inclined planes are common examples. Mechanical advantage tells how many times a machine multiplies the input force. Machines do not reduce the total work, but they can make a task easier.\n\nWorked example\nA ramp rises 1 m over a 4 m path. Ignoring friction, moving a 40 N load up it takes a 10 N push along the ramp. The push covers four times the distance, so both methods require 40 J.\n\nSummary\nA simple machine can trade force for distance. Compare the work put in with the work delivered.",
+    "lesson": "A simple machine is a device that changes the size or direction of a force. There are six classic simple machines: the lever, the pulley, the wheel and axle, the inclined plane, the wedge and the screw. Many everyday tools, such as scissors, wheelbarrows and staircases, combine these basic machines.\n\nA machine does not create energy. It trades force for distance. Mechanical advantage tells how many times a machine multiplies the input force. If a ramp lets you push a 200-newton crate up with only 50 newtons, the mechanical advantage is 200 ÷ 50 = 4. In return, you must push the crate over a longer distance.\n\nA lever has three parts: the fulcrum, the effort arm and the load arm. Moving the fulcrum closer to the load makes the effort easier, but you must push farther. Machines always follow this rule: the input work equals the output work, ignoring friction.\n\nWorked example\nA ramp is 4 meters long and 1 meter high. A 120-newton box is lifted to the top of the ramp. The work done is the force times the height, 120 × 1 = 120 joules. Without the ramp, the box would need a force of 120 newtons over 1 meter, which is the same work. The ramp lets you use a smaller force over a longer distance, which gives a mechanical advantage of 4.\n\nSummary\nSimple machines change force and distance but not total work. Mechanical advantage is the output force divided by the input force.",
     "cards": [
       {
         "id": "mission-possible-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "mission-possible-u2",
     "title": "Energy transfer and motion",
-    "lesson": "Energy can move from one object to another. A rolling ball can transfer energy to a lever, a ramp or a chain of parts. Each transfer loses some energy to friction, sound and thermal energy. A well-designed machine keeps the useful transfers as efficient as possible.\n\nWorked example\nA falling weight releases 5 J and a rolling ball receives 3 J. The other 2 J may warm parts or set them vibrating. Follow each transfer to see where a change could send more energy to the ball.\n\nSummary\nTrack energy from the starting source through each step. Friction and sound reduce what reaches the next step.",
+    "lesson": "Energy moves from one form to another when a machine runs. A falling ball stores gravitational potential energy, which becomes kinetic energy as it gains speed. A rolling cart transfers energy to a lever, and the lever transfers energy to a lifted object. Each step in a chain of events passes energy on.\n\nSome energy is lost as thermal energy and sound. Friction between moving parts turns useful energy into heat, and collisions create sound. A machine with more losses delivers less of its input energy to the final task, so designers reduce friction with smooth surfaces and good lubrication.\n\nEfficiency compares useful output with total input. Efficiency equals useful output energy divided by input energy, usually written as a percentage. A machine that receives 20 joules and delivers 15 joules of useful work is 75 percent efficient.\n\nWorked example\nA cart with 10 joules of kinetic energy hits a lever. The lever lifts a mass, and the mass gains 6 joules of potential energy. The remaining 4 joules became thermal energy and sound through friction and collision. The efficiency of this step is 6 ÷ 10 = 60 percent.\n\nSummary\nEnergy changes form as it moves through a machine. Friction and sound waste some energy, and efficiency is the useful output divided by the input.",
     "cards": [
       {
         "id": "mission-possible-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "mission-possible-u3",
     "title": "Forces and balance",
-    "lesson": "Forces can balance or unbalance. When forces on an object are balanced, it stays still or moves at a steady speed. When unbalanced, the object speeds up, slows down or changes direction. Levers balance forces around a fulcrum, using torque.\n\nWorked example\nA 4 N weight hangs 10 cm left of a pivot. A 2 N weight 20 cm right gives the same 40 N·cm turning effect in the opposite direction. With the beam supported at its center, it can balance.\n\nSummary\nFor balance, check both the net force and the turning effects around the pivot.",
+    "lesson": "A force is a push or pull that can change the motion of an object. A balanced set of forces produces no change in motion. An unbalanced set produces acceleration. Forces are measured in newtons, and they have both size and direction.\n\nBalance matters in machines. A structure that tips over has an unbalanced torque. The torque depends on the force and its distance from the pivot. A wide base, a low center of mass and supports placed near the load all help a machine stay upright.\n\nMachines also experience forces from their own parts. A moving arm exerts force on a hinge, and a spring pushes back. Designers check these forces to make sure the parts do not bend or break under load.\n\nWorked example\nA seesaw has a 30-newton child on one side at 2 meters from the pivot. On the other side, a 20-newton child sits at 3 meters. The torques are 30 × 2 = 60 newton-meters and 20 × 3 = 60 newton-meters. The torques balance, so the seesaw stays level.\n\nSummary\nBalanced forces do not change motion. Torque equals force times distance from the pivot, and balance requires equal torques on either side.",
     "cards": [
       {
         "id": "mission-possible-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "mission-possible-u4",
     "title": "Planning a multi-step machine",
-    "lesson": "A multi-step machine needs a plan. Designers list each step, estimate energy and forces, test each part, and then connect them. Each step should have a clear start, a reliable trigger and a clear end. Recording results helps you troubleshoot.\n\nWorked example\nA ball reaches a lever every time but sometimes rolls off the side. Test the lever alone with the ball entering at several positions. Adding a guide can narrow the range of entry points and help the next step start reliably.\n\nSummary\nTest each step and the connection to the next one. Record the first point where the planned sequence breaks down.",
+    "lesson": "A multi-step machine links several actions, each triggering the next. Planning begins with the final goal, such as ringing a bell or moving a marker. Then work backward. Ask what must happen just before the final step, and keep asking until you reach the starting action.\n\nEach step needs a clear input and output. Write the energy form at each step, such as potential energy in a marble, kinetic energy in the marble as it rolls, and sound energy from the bell. Check that each output is strong enough to trigger the next input. A marble that rolls too slowly may fail to hit the lever.\n\nPlan for failure. Keep extra height, extra length or a backup path so that small errors do not stop the whole machine. Record the time each step takes and the success rate of each step. This helps you find the weakest link.\n\nWorked example\nA marble must roll off a ramp and hit a lever that drops a weight onto a bell. The planner measures the marble's speed at the bottom and finds it too slow. The ramp is raised by 5 centimeters, the speed increases, and the lever now reliably tips. The success rate of the step rises from 60 percent to 95 percent.\n\nSummary\nPlan a multi-step machine backward from the goal, track the energy at each step, and build backup margins. Measure each step to find the weakest link.",
     "cards": [
       {
         "id": "mission-possible-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "(45 + 39) ÷ 2 = 42 s.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mission-possible-u5",
+    "title": "Gears, pulleys and mechanical advantage",
+    "lesson": "Gears and pulleys are simple machines that transmit motion and change force. A gear is a wheel with teeth that mesh with another gear. When a small gear turns a larger gear, the larger one turns more slowly but with more torque. The gear ratio compares the teeth. A 10-tooth gear turning a 30-tooth gear makes the second gear turn one-third as fast but with three times the turning force, ignoring losses.\n\nA pulley is a wheel with a groove for a rope or belt. A single fixed pulley changes the direction of the force but not its size. A movable pulley reduces the force needed to lift a load, because the rope supports the load in two places. A system with two supporting rope sections has a mechanical advantage of two.\n\nMechanical advantage is the output force divided by the input force. For a pulley system with two rope sections, you pull with half the load's weight, but you must pull twice as much rope. Gears and pulleys always trade force for distance, so the work remains about the same.\n\nWorked example\nA 60-newton crate is lifted with a movable pulley that has two rope sections supporting it. The pulling force needed is 60 ÷ 2 = 30 newtons. To raise the crate 1 meter, you must pull 2 meters of rope. The work done is 30 × 2 = 60 joules, the same as lifting the crate directly.\n\nSummary\nGear ratios trade speed for turning force. Pulleys reduce the force needed by spreading the load over more rope, and mechanical advantage is output force divided by input force.",
+    "cards": [
+      {
+        "id": "mission-possible-u5-c1",
+        "front": "What does a gear ratio tell you?",
+        "back": "It compares the number of teeth on two meshing gears. A small driver gear turning a larger driven gear slows the output and increases turning force.",
+        "problems": [
+          {
+            "id": "mission-possible-u5-c1-p1",
+            "prompt": "A 12-tooth gear drives a 24-tooth gear. How many turns of the driver make one turn of the driven gear?",
+            "choices": [
+              "One",
+              "Two",
+              "Three",
+              "Twelve"
+            ],
+            "correctIndex": 1,
+            "explanation": "The driven gear has twice as many teeth, so the driver must turn twice for each full turn of the driven gear.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u5-c1-p2",
+            "prompt": "A small gear drives a large gear. What happens to the turning force on the large gear?",
+            "choices": [
+              "It decreases",
+              "It increases, while speed decreases",
+              "It stays exactly the same",
+              "It disappears"
+            ],
+            "correctIndex": 1,
+            "explanation": "A larger gear turns more slowly but with greater turning force, ignoring losses.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u5-c1-p3",
+            "prompt": "A 10-tooth gear drives a 30-tooth gear. If the input torque is 2 N·m, what is the ideal output torque?",
+            "choices": [
+              "0.67 N·m",
+              "2 N·m",
+              "6 N·m",
+              "20 N·m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ideal torque multiplies by the ratio of teeth: 2 × 30 ÷ 10 = 6 N·m.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u5-c2",
+        "front": "How does a movable pulley help lift a load?",
+        "back": "The rope supports the load in two places, so the force needed is about half the load's weight, but more rope must be pulled.",
+        "problems": [
+          {
+            "id": "mission-possible-u5-c2-p1",
+            "prompt": "A movable pulley with two supporting rope sections lifts a 50-newton load. About how much force is needed to pull?",
+            "choices": [
+              "100 N",
+              "50 N",
+              "25 N",
+              "5 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Two rope sections share the load, so the force is about 50 ÷ 2 = 25 newtons.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u5-c2-p2",
+            "prompt": "What does a fixed pulley do?",
+            "choices": [
+              "Multiplies force",
+              "Changes the direction of the force",
+              "Stores energy",
+              "Creates new energy"
+            ],
+            "correctIndex": 1,
+            "explanation": "A fixed pulley changes the direction of the pull, but it does not reduce the force needed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u5-c2-p3",
+            "prompt": "You pull a pulley rope 4 meters to raise a load 2 meters. What is the mechanical advantage?",
+            "choices": [
+              "0.5",
+              "2",
+              "4",
+              "8"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mechanical advantage can be found by comparing distances: the input distance 4 m divided by the output distance 2 m equals 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mission-possible-u6",
+    "title": "Testing reliability and repeats",
+    "lesson": "A machine that works once is not yet reliable. Reliability means the machine performs the same way over many trials. Test each step many times, because small differences in starting position, friction or timing can change the outcome. A step that works nine times out of ten is useful information, and it shows where to improve.\n\nRecord each trial in a table. For each run, note whether the step succeeded, the time it took and any problems. A success rate is the number of successful trials divided by the total number of trials. If a marble hits the target in 8 of 10 runs, the success rate is 80 percent.\n\nChange one part at a time when improving a machine. If you raise a ramp and also change the lever, you cannot tell which change caused the improvement. Keep a record of each version so you can compare them fairly.\n\nWorked example\nA lever step succeeds in 6 of 10 trials. The designer adds a stop block so the lever always starts from the same angle. After 10 more trials, the lever succeeds in 9 of 10. The success rate rises from 60 percent to 90 percent, and the stop block is the only change, so it is the likely cause.\n\nSummary\nTest each step repeatedly, record the success rate, and change one variable at a time to find what truly improves reliability.",
+    "cards": [
+      {
+        "id": "mission-possible-u6-c1",
+        "front": "What is reliability in a machine?",
+        "back": "The ability to perform the same way consistently over many trials.",
+        "problems": [
+          {
+            "id": "mission-possible-u6-c1-p1",
+            "prompt": "Which statement describes a reliable machine?",
+            "choices": [
+              "It works once and never again",
+              "It works consistently over many trials",
+              "It works only when it is photographed",
+              "It works only with a new battery"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reliability means consistent performance across repeated trials, not a single lucky success.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u6-c1-p2",
+            "prompt": "A step succeeds in 7 of 10 trials. What is the success rate?",
+            "choices": [
+              "7%",
+              "17%",
+              "70%",
+              "30%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Success rate is 7 ÷ 10 = 0.70, or 70%.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u6-c1-p3",
+            "prompt": "Why might the same machine succeed in some trials and fail in others?",
+            "choices": [
+              "Machines have no variability",
+              "Small differences in starting position, friction or timing can change the result",
+              "The trials are always identical",
+              "Failures happen only in the dark"
+            ],
+            "correctIndex": 1,
+            "explanation": "Small variations in setup or conditions can influence results, which is why repeated trials matter.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "mission-possible-u6-c2",
+        "front": "Why change only one part at a time when improving a machine?",
+        "back": "So that any change in results can be linked to that single change.",
+        "problems": [
+          {
+            "id": "mission-possible-u6-c2-p1",
+            "prompt": "A designer changes the ramp and the lever together and the machine improves. What can be concluded?",
+            "choices": [
+              "The ramp caused the improvement",
+              "The lever caused the improvement",
+              "The cause cannot be identified",
+              "The machine is perfect"
+            ],
+            "correctIndex": 2,
+            "explanation": "Two changes at once make it impossible to tell which one caused the improvement.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u6-c2-p2",
+            "prompt": "A lever's success rate rises from 60% to 90% after only a stop block is added. What is the most reasonable conclusion?",
+            "choices": [
+              "The stop block likely helped",
+              "The stop block made the lever heavier",
+              "The improvement was random",
+              "The stop block caused friction"
+            ],
+            "correctIndex": 0,
+            "explanation": "Because the stop block was the only change, it is the most likely cause of the higher success rate.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "mission-possible-u6-c2-p3",
+            "prompt": "Which record best helps compare two versions of a machine fairly?",
+            "choices": [
+              "A single photo of the best run",
+              "A table with trial number, outcome and time for each version",
+              "A memory of how it went",
+              "A drawing with no numbers"
+            ],
+            "correctIndex": 1,
+            "explanation": "A consistent table of every trial lets you compare versions on the same evidence.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

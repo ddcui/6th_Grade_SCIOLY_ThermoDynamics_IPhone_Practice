@@ -2,7 +2,7 @@
   {
     "id": "ping-pong-parachute-u1",
     "title": "Weight, drag and falling",
-    "lesson": "A falling object is pulled down by its weight. Air resistance, or drag, pushes up against it. When drag grows until it equals weight, the net force is zero and the object falls at a steady speed called terminal velocity. A parachute makes the drag larger, so the steady falling speed is lower.\n\nWorked example\nA falling ball gains speed just after release because drag is small. As air pushes harder against the opened parachute, the downward acceleration shrinks. Once drag matches weight the ball keeps descending at steady speed.\n\nSummary\nWeight pulls down and drag opposes motion. At terminal speed the forces balance.",
+    "lesson": "A falling object speeds up because gravity pulls it down. Near Earth's surface, gravity gives every object an acceleration of about 9.8 meters per second squared. Air resistance, also called drag, pushes up against the fall. As the object speeds up, drag grows. Eventually drag equals weight, and the object stops speeding up. Its speed then stays constant, which is called terminal velocity.\n\nA ping-pong ball falls quickly because it is light, but its drag is large for its size. A heavier object of the same size would reach a higher terminal velocity, because it needs more drag to balance its weight. Drag depends on the surface area facing the air, the speed and the shape.\n\nA parachute works by greatly increasing drag. Its wide canopy catches a large amount of air, so drag rises and balances weight at a much lower speed.\n\nWorked example\nA ping-pong ball weighs 0.026 newtons. At terminal velocity, drag equals 0.026 newtons. If a parachute increases drag to 0.26 newtons at the same speed, the parachute has ten times the drag. The ball must slow down until its drag again equals its weight, so it falls at a lower terminal speed.\n\nSummary\nGravity speeds objects up, and drag increases with speed. Terminal velocity is reached when drag equals weight. A parachute raises drag so the fall speed drops.",
     "cards": [
       {
         "id": "ping-pong-parachute-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "ping-pong-parachute-u2",
     "title": "Canopy size and speed",
-    "lesson": "A larger parachute canopy catches more air, which creates more drag at the same speed. With the same load, a larger canopy reaches terminal velocity at a lower speed. Shape also matters, because a rounded canopy can let air flow around it more smoothly.\n\nWorked example\nCompare two circular canopies with diameters of 10 cm and 20 cm. Doubling the diameter multiplies the area by four. With the same payload and similar shape, the larger canopy can balance the weight at a lower speed.\n\nSummary\nA larger open area generally increases drag at the same speed. Compare canopies with the same payload.",
+    "lesson": "Drag depends on the area that faces the air. A large, flat canopy pushes more air aside, so the drag force is larger. This is why a flat sheet dropped horizontally falls more slowly than a folded sheet of the same mass. Shape matters too. A smooth, streamlined shape reduces drag, while a blunt shape increases it.\n\nThe canopy size is usually measured as the area of the material, often in square centimeters. For a circular canopy, the area is found with A = πr², where r is the radius. Doubling the radius makes the area four times larger, which can greatly increase drag.\n\nMaterial and holes also matter. A fabric that lets air pass through reduces the pressure build-up under the canopy. A small hole at the top can help stability. Designers test different sizes and materials to find the best balance between slow fall and steady flight.\n\nWorked example\nA circular canopy has a radius of 10 cm, so its area is 3.14 × 10 × 10 = 314 square centimeters. A second canopy has a radius of 20 cm, so its area is 3.14 × 20 × 20 = 1256 square centimeters. The larger canopy has four times the area, so it has much more drag and falls more slowly.\n\nSummary\nDrag increases with the area facing the air. A circular area is found with A = πr², so doubling the radius quadruples the area.",
     "cards": [
       {
         "id": "ping-pong-parachute-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "ping-pong-parachute-u3",
     "title": "Measuring fall time",
-    "lesson": "To measure how a parachute falls, drop it from a known height and time the fall. Speed equals distance divided by time. Repeated drops reveal variation, and averaging several trials gives a more reliable value. Drops should be made from the same height and in the same conditions.\n\nWorked example\nA 3 m descent takes 2.4 s. Divide 3 by 2.4 for an average downward speed of 1.25 m/s. Starting a timer late shortens the recorded time and makes that calculated speed too high.\n\nSummary\nUse the same release and landing cues for each drop. Average speed equals distance divided by elapsed time.",
+    "lesson": "Fall time is the time it takes a parachute to reach the ground from a set height. Measuring it fairly requires a consistent drop point and the same starting method. Release the parachute from the same height each time, and start the timer as soon as it leaves your hand. Use the same method for every run.\n\nReaction time affects hand timing. A person typically reacts in about 0.2 seconds, so a stopwatch can be off by a few tenths of a second. Using a second person to release and a third to time, or using a sensor, reduces the error. Record the times to the nearest hundredth of a second.\n\nAverage fall time gives a fair comparison. Repeat each design at least three times, then calculate the average. A design with a low average and a small range falls slowly and consistently.\n\nWorked example\nA parachute falls from 2.0 meters in 1.80, 1.95 and 1.86 seconds. The average is (1.80 + 1.95 + 1.86) ÷ 3 = 1.87 seconds. The range is 1.95 − 1.80 = 0.15 seconds. The average fall speed is 2.0 ÷ 1.87 ≈ 1.07 meters per second.\n\nSummary\nDrop each design from the same height and time it with a consistent method. Use the average fall time and range to compare designs fairly.",
     "cards": [
       {
         "id": "ping-pong-parachute-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "ping-pong-parachute-u4",
     "title": "Improving a parachute",
-    "lesson": "Improving a parachute means changing one feature at a time and measuring the result. Canopy size, shape, string length and load all affect the fall. Designers keep records of each change and compare results with a control parachute.\n\nWorked example\nA canopy opens crookedly in two of five trials. Measure the strings and find one shorter than the others. Match their lengths, then compare how often the canopy opens evenly in another five drops.\n\nSummary\nUse observations from poor drops to choose a change. Track how consistently the parachute opens as well as how long it falls.",
+    "lesson": "Improving a parachute starts with a clear question. For example, \"Does a larger canopy make the fall slower?\" Choose one variable to change, such as canopy size, and keep everything else the same. Predict the result before testing, and explain why you expect it.\n\nTest the design several times, then compare the average fall time with the prediction. If a larger canopy was predicted to slow the fall, and the average fall time increased, the prediction was supported. Any unexpected result should be explained, such as a tangled string or a gust of air.\n\nImprove one feature at a time. Changing the canopy size, the number of strings and the mass of the payload all at once makes the results hard to interpret. Keep a written record of each change, the results and the conclusion.\n\nWorked example\nA student first tests a canopy with a 15-centimeter radius and records an average fall time of 2.1 seconds. The radius is increased to 20 centimeters, and the average fall time falls to 1.6 seconds. Because only the radius changed, the student concludes that the larger canopy increased drag and slowed the fall more effectively.\n\nSummary\nMake a prediction, change one variable, test repeatedly and compare results with the prediction. Explain any surprises and record every change.",
     "cards": [
       {
         "id": "ping-pong-parachute-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "Average and range together give a complete picture.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ping-pong-parachute-u5",
+    "title": "Payload, mass and terminal speed",
+    "lesson": "The payload is the load a parachute carries, such as a small egg, a toy or a weight. Adding payload increases the total mass, and mass increases weight. Because weight is the downward force, a heavier payload needs more drag to balance it at terminal velocity. Without more drag, the parachute falls faster.\n\nThe relationship is simple at terminal velocity. Drag equals weight, so a parachute with twice the total weight needs twice the drag. Drag depends on the area and the speed, so to keep the same speed with a heavier load, the canopy must be larger or the shape must change.\n\nWeight is found with W = m × g, where g is about 9.8 newtons per kilogram on Earth. A 0.05-kilogram payload has a weight of about 0.49 newtons. A designer must choose a canopy large enough to produce this much drag at a safe landing speed.\n\nWorked example\nA parachute with a total mass of 0.02 kilograms has a weight of 0.02 × 9.8 = 0.196 newtons. It is then loaded with an extra 0.01 kilograms, which raises the total to 0.03 kilograms and the weight to 0.294 newtons. The drag must rise by 50 percent to balance the heavier parachute at the same speed, so the canopy area must grow.\n\nSummary\nWeight equals mass times gravity. A heavier payload requires more drag at terminal velocity, which usually means a larger or better shaped canopy.",
+    "cards": [
+      {
+        "id": "ping-pong-parachute-u5-c1",
+        "front": "What is terminal velocity?",
+        "back": "The steady speed reached when drag equals weight, so the object stops speeding up.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u5-c1-p1",
+            "prompt": "At terminal velocity, what is the relationship between drag and weight?",
+            "choices": [
+              "Drag is larger than weight",
+              "Drag equals weight",
+              "Drag is zero",
+              "Weight is zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "Terminal velocity occurs when drag balances weight, so the net force is zero and the speed is constant.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u5-c1-p2",
+            "prompt": "A parachute falls at constant speed. What can be said about the net force on it?",
+            "choices": [
+              "It is large and downward",
+              "It is zero",
+              "It is large and upward",
+              "It changes constantly"
+            ],
+            "correctIndex": 1,
+            "explanation": "Constant speed means no acceleration, so the net force is zero.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u5-c1-p3",
+            "prompt": "Two parachutes have the same canopy. One carries a heavier payload. Which falls faster at terminal velocity?",
+            "choices": [
+              "The lighter one",
+              "The heavier one",
+              "They fall at the same speed",
+              "Neither falls"
+            ],
+            "correctIndex": 1,
+            "explanation": "A heavier payload needs more drag to balance its weight, so it must reach a higher speed before drag is large enough.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u5-c2",
+        "front": "How is weight calculated?",
+        "back": "Weight equals mass times gravitational acceleration, W = m × g, with g about 9.8 m/s² on Earth.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u5-c2-p1",
+            "prompt": "A payload has a mass of 0.05 kg. What is its weight on Earth?",
+            "choices": [
+              "0.05 N",
+              "0.49 N",
+              "4.9 N",
+              "9.8 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "Weight is 0.05 × 9.8 = 0.49 newtons.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u5-c2-p2",
+            "prompt": "A total mass of 0.02 kg is doubled. What happens to the weight?",
+            "choices": [
+              "It halves",
+              "It doubles",
+              "It stays the same",
+              "It becomes zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "Weight is directly proportional to mass, so doubling the mass doubles the weight.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u5-c2-p3",
+            "prompt": "Why does weight matter when choosing a canopy size?",
+            "choices": [
+              "Weight sets the color of the canopy",
+              "Drag must match weight at terminal velocity, so a heavier load needs more canopy area",
+              "Weight changes the length of the string",
+              "Weight has no effect"
+            ],
+            "correctIndex": 1,
+            "explanation": "To reach a given slow speed with a heavier load, the drag must rise, which usually requires a larger canopy.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ping-pong-parachute-u6",
+    "title": "Fall speed and safe landing",
+    "lesson": "A good parachute lands gently. The landing speed is the fall speed at the moment the parachute touches the floor. A design that falls too quickly may break a fragile payload, while a design that falls very slowly may drift with the wind and be hard to control. Designers aim for a speed that is slow enough to protect the payload and steady enough to land where expected.\n\nFall speed is calculated as distance divided by time. If a parachute falls 2.0 meters in 1.6 seconds, its average speed is 2.0 ÷ 1.6 = 1.25 meters per second. This average is useful for comparing designs, though the speed may be higher at the start of the fall and lower near the end.\n\nWind can carry the parachute sideways and change the landing point. Tests are best done in still air, or the wind speed should be recorded. Tests indoors, away from open windows and fans, give more consistent results.\n\nWorked example\nA fragile egg must land at less than 1.5 meters per second. A drop from 3.0 meters takes 2.5 seconds, giving an average speed of 3.0 ÷ 2.5 = 1.2 meters per second. The design meets the limit. If the next design takes only 1.8 seconds, its speed is about 1.7 meters per second, which is too fast for the egg.\n\nSummary\nLanding speed is distance divided by fall time. Choose a design that meets the payload's speed limit, and test in still air to avoid wind effects.",
+    "cards": [
+      {
+        "id": "ping-pong-parachute-u6-c1",
+        "front": "Why is landing speed important in a parachute challenge?",
+        "back": "It determines whether a payload is protected. Too fast can break it, and too slow can make the landing hard to control.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u6-c1-p1",
+            "prompt": "A fragile payload must land below 1.5 m/s. Which fall speed is safe?",
+            "choices": [
+              "1.2 m/s",
+              "2.0 m/s",
+              "3.0 m/s",
+              "5.0 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "1.2 m/s is below the 1.5 m/s limit, so the payload is protected.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u6-c1-p2",
+            "prompt": "A parachute falls 3.0 m in 2.0 s. What is its average speed?",
+            "choices": [
+              "0.67 m/s",
+              "1.5 m/s",
+              "5.0 m/s",
+              "6.0 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Average speed is 3.0 ÷ 2.0 = 1.5 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u6-c1-p3",
+            "prompt": "Why might wind spoil a parachute test?",
+            "choices": [
+              "Wind makes the drop height change",
+              "Wind can carry the parachute sideways and change the measured landing or time",
+              "Wind adds weight",
+              "Wind removes gravity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sideways air movement changes the path and possibly the time, which makes results less consistent.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "ping-pong-parachute-u6-c2",
+        "front": "How do you find average fall speed from a test?",
+        "back": "Divide the drop height by the fall time: speed equals distance divided by time.",
+        "problems": [
+          {
+            "id": "ping-pong-parachute-u6-c2-p1",
+            "prompt": "A parachute falls 2.4 m in 1.6 s. What is the average speed?",
+            "choices": [
+              "0.67 m/s",
+              "1.5 m/s",
+              "3.8 m/s",
+              "4.0 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "2.4 ÷ 1.6 = 1.5 m/s.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u6-c2-p2",
+            "prompt": "Design A falls 2.0 m in 2.5 s. Design B falls 2.0 m in 1.6 s. Which design falls more slowly?",
+            "choices": [
+              "Design A",
+              "Design B",
+              "They are the same",
+              "Neither falls"
+            ],
+            "correctIndex": 0,
+            "explanation": "Design A takes longer for the same height, so its average speed is lower.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "ping-pong-parachute-u6-c2-p3",
+            "prompt": "The average speed is 1.25 m/s, but the parachute falls faster at the start. What does this mean for the average?",
+            "choices": [
+              "The average is wrong",
+              "The average hides changes in speed, so it is a summary rather than a full description",
+              "The parachute must be broken",
+              "The drop height is zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "An average summarizes the whole fall. Speed can change during the fall, and the average does not show each moment.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

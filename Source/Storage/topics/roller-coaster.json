@@ -2,7 +2,7 @@
   {
     "id": "roller-coaster-u1",
     "title": "Potential and kinetic energy",
-    "lesson": "A roller coaster car has gravitational potential energy when it is high and kinetic energy when it moves. Potential energy depends on mass, gravity and height: PE = mgh. As the car drops, potential energy changes into kinetic energy. Friction and air resistance change some energy into thermal energy.\n\nWorked example\nA 0.2 kg car drops 2 m. Using gravity of about 10 m/s², it loses 0.2 × 10 × 2 = 4 J of gravitational potential energy. With negligible friction all 4 J becomes extra kinetic energy.\n\nSummary\nA drop trades gravitational potential energy for motion. Use the vertical height change even on a winding track.",
+    "lesson": "A roller coaster car has gravitational potential energy when it is high and kinetic energy when it moves. Potential energy depends on mass, gravity and height: PE = mgh, where m is mass in kilograms, g is about 9.8 meters per second squared, and h is height in meters. Kinetic energy depends on mass and speed: KE = ½mv². As the car drops, potential energy changes into kinetic energy, and as it climbs, kinetic energy changes back into potential energy.\n\nEnergy is conserved in an ideal track. The total of potential and kinetic energy stays the same at every point, if friction and air resistance are ignored. The car can only rise as high as its starting height, because it cannot gain more energy than it started with.\n\nHeight above the lowest point matters most. A car released from a high point has more potential energy, so it reaches a higher speed at the bottom. Only the vertical height change matters for this calculation, not the length of the path.\n\nWorked example\nA 0.2 kg car drops 2 m. Using g ≈ 10 m/s², it loses 0.2 × 10 × 2 = 4 J of potential energy. With negligible friction, all 4 J becomes kinetic energy at the bottom. Its speed is found from ½ × 0.2 × v² = 4, which gives v² = 40 and v ≈ 6.3 m/s.\n\nSummary\nPotential energy equals mgh and kinetic energy equals ½mv². On an ideal track, energy changes form but the total stays the same, and the car can never rise above its starting height.",
     "cards": [
       {
         "id": "roller-coaster-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "roller-coaster-u2",
     "title": "Energy loss and friction",
-    "lesson": "No real ride keeps all of its energy. Friction between wheels and track, and air resistance, convert mechanical energy into thermal energy. This is why a car cannot reach its original height after a drop. Designers plan extra starting height to make up for these losses.\n\nWorked example\nA car starts with 10 J of mechanical energy. After a rough stretch it has 7 J. The missing 3 J went into other forms such as thermal energy and sound, leaving less energy to climb the next hill.\n\nSummary\nFriction transfers mechanical energy into other forms. A coasting car typically reaches a lower height on the next hill.",
+    "lesson": "No real ride keeps all of its energy. Friction between wheels and track, and air resistance, convert mechanical energy into thermal energy and sound. This is why a car cannot reach its original height after a drop. Designers plan extra starting height to make up for these losses.\n\nFriction also depends on the surface and the load. A smooth, clean track loses less energy than a rough one. Rolling wheels lose less to friction than sliding parts, and well-lubricated bearings reduce losses even further. Designers choose materials and bearings that keep energy loss small.\n\nEnergy loss can be estimated. If a car starts with 10 joules of mechanical energy and finishes a section with 7 joules, the lost 3 joules went into other forms. The car will have less energy for the next hill, so it will reach a lower height.\n\nWorked example\nA car starts with 10 J of mechanical energy. After a rough stretch it has 7 J. The missing 3 J went into thermal energy and sound, leaving less energy to climb the next hill. If the car reaches 70 percent of its starting height, that matches the 70 percent energy left after the loss.\n\nSummary\nFriction and air resistance turn mechanical energy into thermal energy and sound. Designers add extra height and choose low-friction parts to keep the ride smooth and reliable.",
     "cards": [
       {
         "id": "roller-coaster-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "roller-coaster-u3",
     "title": "Forces on a loop",
-    "lesson": "Riders feel forces when the car changes direction. At the top of a loop, the track and gravity both push toward the center, and the car must be moving fast enough to stay on the track. Centripetal force keeps the car moving in a circle. Riders feel heavier at the bottom and lighter at the top of a loop.\n\nWorked example\nAt the top of a loop, the center lies below the car. Gravity already points toward that center. At the bottom, the center is above the car, so the track must push upward hard enough to overcome weight and bend the path.\n\nSummary\nFind the center of the turn first. The net inward force changes the direction of motion throughout the loop.",
+    "lesson": "When a car travels around a loop, the track pushes inward to keep the car moving in a circle. This inward force is called centripetal force. The car needs enough speed so that it stays on the track at the top of the loop. At the top, gravity and the track both push downward toward the center, and the car can only stay in contact if its speed is high enough.\n\nThe minimum speed at the top of a loop is found when the track pushes with zero force. Then gravity alone provides the centripetal force, so mg = mv²/r. Solving for speed gives v = √(gr). For a loop with radius 5 m and g = 10 m/s², the minimum speed at the top is √(10 × 5) = √50 ≈ 7.1 m/s.\n\nRiders feel forces that change with their position. At the bottom of the loop, the track pushes up strongly, so riders feel heavier. At the top, they feel lighter, because the track pushes less on them.\n\nWorked example\nA car reaches the top of a 5-meter-radius loop at 6 m/s. The required speed is about 7.1 m/s, so the car is too slow and will fall off the track. To fix this, the release height must be increased until the speed at the top reaches at least 7.1 m/s.\n\nSummary\nAt the top of a loop, the car needs enough speed that gravity and the track together provide the centripetal force. The minimum speed is v = √(gr).",
     "cards": [
       {
         "id": "roller-coaster-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "roller-coaster-u4",
     "title": "Designing and testing a track",
-    "lesson": "Designing a track means choosing heights, curves and loops that keep the car safe and exciting. Engineers use energy calculations, test models and record speeds. They change one part of the design at a time and check whether the result matches their prediction.\n\nWorked example\nA car clears a hill in four of ten runs. Lower that hill a little while keeping the release point fixed. If it now clears nine times, the larger energy margin made the design more reliable in these trials.\n\nSummary\nKeep the release point fixed when comparing track shapes. Count successful runs and record where failures happen.",
+    "lesson": "Designing a track means choosing heights, curves and loops that keep the car safe and exciting. Engineers use energy calculations, test models and record speeds. They change one part of the design at a time and check whether the result matches their prediction.\n\nA good track starts with the release height. Engineers calculate the energy needed to complete every loop and hill, then add a safety margin to account for friction. The highest hill must be the tallest point the car can reach, and every later hill must be lower, unless a motor adds energy.\n\nTesting uses models. A small car can be released down a scale track, and its speed can be measured at key points. Results are compared with calculated values, and the difference shows how much energy was lost.\n\nWorked example\nA car clears a 4-meter hill in four of ten test runs. Lowering the hill by 0.3 meters while keeping the release point fixed makes it clear in nine of ten runs. The larger energy margin improved reliability. The engineer records both the height change and the success count to show the improvement.\n\nSummary\nDesign tracks with energy calculations, testing and safety margins. Keep the release point fixed while comparing designs, and record success counts.",
     "cards": [
       {
         "id": "roller-coaster-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "Lower friction reduces energy loss and helps the car keep more speed.",
             "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roller-coaster-u5",
+    "title": "Hills, speed and release height",
+    "lesson": "A roller coaster's top speed depends on how high it starts. The car's energy at the start is mostly potential energy, and it becomes kinetic energy as the car drops. The vertical drop decides the speed at the bottom, but not the path taken. A steep straight drop and a winding drop to the same low point give the same speed if friction is ignored.\n\nHills are limited by the starting height. A car can never reach a hill taller than its release point, because it cannot gain energy it did not start with. Engineers therefore place the tallest hill first, and each later hill must be shorter, unless the car is pushed or powered.\n\nThe energy equation helps with design. Mechanical energy at any point equals mgh plus ½mv². At the top of a hill of height h, the speed is found from mgh_start = mgh_hill + ½mv². Rearranging gives the speed at the hill.\n\nWorked example\nA 500 kg car is released from 30 m. Ignoring losses, it reaches a 20 m hill with speed v where ½v² = g(30 − 20) = 10 × 10 = 100, so v² = 200 and v ≈ 14 m/s. It can clear the hill, but a hill of 35 m would be impossible from that starting height.\n\nSummary\nSpeed depends on the vertical drop, not the path. A car cannot climb above its release height, so the tallest hill comes first.",
+    "cards": [
+      {
+        "id": "roller-coaster-u5-c1",
+        "front": "Why can't a car rise above its release height?",
+        "back": "It cannot gain more energy than it started with. Without a motor, its potential energy at any point cannot exceed the starting value.",
+        "problems": [
+          {
+            "id": "roller-coaster-u5-c1-p1",
+            "prompt": "A car is released from 20 m with no energy losses. What is the tallest hill it can climb?",
+            "choices": [
+              "Higher than 20 m",
+              "20 m",
+              "40 m",
+              "Any height"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without added energy, the car can reach at most its release height, 20 m.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u5-c1-p2",
+            "prompt": "Why should the tallest hill be placed first on a coaster?",
+            "choices": [
+              "It makes the car lighter",
+              "Later hills cannot be taller than the energy the car has left",
+              "It stops the car from moving",
+              "It makes the track cheaper"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each hill must be climbed with the remaining energy, so the tallest hill needs the most energy and comes first.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u5-c1-p3",
+            "prompt": "A car is released from 30 m and loses energy to friction. Which statement is most accurate?",
+            "choices": [
+              "It rises to exactly 30 m",
+              "It rises to a height lower than 30 m",
+              "It rises above 30 m",
+              "It does not move"
+            ],
+            "correctIndex": 1,
+            "explanation": "Friction removes energy, so the car cannot return to its starting height.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u5-c2",
+        "front": "How is speed at the bottom of a drop found?",
+        "back": "Set the potential energy lost equal to the kinetic energy gained: mgh = ½mv², so v = √(2gh).",
+        "problems": [
+          {
+            "id": "roller-coaster-u5-c2-p1",
+            "prompt": "A car drops 5 m with g = 10 m/s² and no losses. What is its speed at the bottom?",
+            "choices": [
+              "5 m/s",
+              "10 m/s",
+              "√100 = 10 m/s",
+              "50 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "v = √(2gh) = √(2 × 10 × 5) = √100 = 10 m/s.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u5-c2-p2",
+            "prompt": "Doubling the drop height multiplies the speed at the bottom by which factor?",
+            "choices": [
+              "2",
+              "√2",
+              "4",
+              "1/2"
+            ],
+            "correctIndex": 1,
+            "explanation": "Speed is proportional to the square root of height, so doubling the height multiplies the speed by √2.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u5-c2-p3",
+            "prompt": "A car's mass doubles, but its drop height stays the same. What happens to its speed at the bottom without losses?",
+            "choices": [
+              "It doubles",
+              "It is unchanged",
+              "It halves",
+              "It becomes zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mass cancels out when potential energy is set equal to kinetic energy, so speed depends only on height.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roller-coaster-u6",
+    "title": "G-forces and rider comfort",
+    "lesson": "A g-force is the force on a rider compared with their normal weight. One g is the force of standing still on Earth. Two g means the rider feels twice their normal weight. Riders feel g-forces when the car speeds up, slows down or changes direction. Most riders comfortably handle forces up to about 4 g for short periods, but designers limit forces to keep rides safe and comfortable.\n\nCurves and hills create g-forces. At the bottom of a dip, the track pushes up harder on the car, and riders feel heavier. At the top of a hill, the track pushes less, and riders can feel lifted out of their seats. The size of this effect depends on the car's speed and the radius of the curve.\n\nSmooth transitions reduce discomfort. Sudden changes in direction produce sharp forces, while gradual curves spread the change over more time. Designers use curves that change gradually to keep riders comfortable and the structure safe.\n\nWorked example\nAt the bottom of a circular dip with radius 10 m, a car travels at 10 m/s. The extra force from the track is mv²/r, which is m × 100 ÷ 10 = 10m newtons. Since weight is mg = 10m newtons, the track pushes with total force 20m, which is 2 g. The rider feels twice their normal weight at the bottom.\n\nSummary\nA g-force compares the rider's felt weight with normal weight. Speed and curve radius set the forces, so designers use gradual curves to keep rides comfortable.",
+    "cards": [
+      {
+        "id": "roller-coaster-u6-c1",
+        "front": "What is one g-force?",
+        "back": "The force on a rider that equals their normal weight while standing still on Earth.",
+        "problems": [
+          {
+            "id": "roller-coaster-u6-c1-p1",
+            "prompt": "A rider feels twice their normal weight. How many g's is this?",
+            "choices": [
+              "1 g",
+              "2 g",
+              "0.5 g",
+              "4 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "Twice normal weight is 2 g.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u6-c1-p2",
+            "prompt": "At the top of a hill, riders often feel lighter. What does this mean in g-force terms?",
+            "choices": [
+              "Less than 1 g",
+              "Exactly 2 g",
+              "Zero g always",
+              "Exactly 10 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "Feeling lighter means the felt force is less than the rider's normal weight, which is less than 1 g.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u6-c1-p3",
+            "prompt": "Why do designers use gradual curves rather than sudden turns?",
+            "choices": [
+              "Gradual curves are faster",
+              "Gradual curves spread the force change over time, which feels smoother",
+              "Sudden turns use no energy",
+              "Gradual curves remove gravity"
+            ],
+            "correctIndex": 1,
+            "explanation": "A gradual change reduces the sharp jolts riders feel and keeps forces within comfortable limits.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "roller-coaster-u6-c2",
+        "front": "What changes the size of the g-force at a dip?",
+        "back": "Speed and the radius of the curve. Higher speed or a tighter curve produces a larger extra force.",
+        "problems": [
+          {
+            "id": "roller-coaster-u6-c2-p1",
+            "prompt": "A car goes around a dip at higher speed with the same radius. What happens to the felt force at the bottom?",
+            "choices": [
+              "It decreases",
+              "It increases",
+              "It stays the same",
+              "It becomes zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "The extra force is mv²/r, so a higher speed increases the force felt at the bottom.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u6-c2-p2",
+            "prompt": "A dip of radius 20 m is changed to radius 10 m at the same speed. What happens to the extra force?",
+            "choices": [
+              "It halves",
+              "It stays the same",
+              "It doubles",
+              "It quadruples"
+            ],
+            "correctIndex": 2,
+            "explanation": "Extra force is inversely proportional to radius, so halving the radius doubles the force.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "roller-coaster-u6-c2-p3",
+            "prompt": "A car travels at 10 m/s through a 10 m radius dip. What extra force does the track give per kilogram of car mass?",
+            "choices": [
+              "1 N/kg",
+              "10 N/kg",
+              "20 N/kg",
+              "100 N/kg"
+            ],
+            "correctIndex": 1,
+            "explanation": "Extra force per kg is v²/r = 100 ÷ 10 = 10 N/kg, which is the same as g, so the total is about 2 g.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

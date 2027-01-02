@@ -2,7 +2,7 @@
   {
     "id": "water-quality-u1",
     "title": "Dissolved oxygen",
-    "lesson": "Fish and other aquatic animals breathe oxygen dissolved in water. Cold water holds more dissolved oxygen than warm water. Water with too little oxygen can harm or kill aquatic life. Decaying material and microbes use up dissolved oxygen, so pollution that adds organic matter can lower oxygen levels.\n\nWorked example\nA pond measures 8 mg of oxygen per liter at sunset and 5 mg/L at dawn. Plants and animals use oxygen through the night while photosynthesis stops in darkness. That helps explain the 3 mg/L overnight drop.\n\nSummary\nDissolved oxygen changes with temperature and biological activity. Compare samples at similar times of day.",
+    "lesson": "Dissolved oxygen is the oxygen gas dissolved in water. Fish, insects and other aquatic animals need it to breathe, just as we need oxygen from air. Oxygen enters water from the air at the surface and from photosynthesis by plants and algae. Cold water holds more dissolved oxygen than warm water, which is one reason fish may struggle in hot summers.\n\nOxygen is used up when living things break down organic matter. Bacteria and fungi consume oxygen as they decompose dead leaves and waste. If too much material decays at once, dissolved oxygen can drop to levels that stress or kill fish. Water with less than about 5 milligrams per liter of dissolved oxygen is often considered stressed for many fish.\n\nScientists measure dissolved oxygen with a probe or with a chemical test kit. The result is given in milligrams per liter, which is the same as parts per million for water.\n\nWorked example\nA stream sample at 10°C contains 11 mg/L of dissolved oxygen. The same stream at 25°C contains only 8 mg/L. The warmer water holds less oxygen, even though nothing else changed, so fish in the warm stream may have less oxygen to breathe.\n\nSummary\nDissolved oxygen supports aquatic life. Cold water holds more oxygen, and decaying matter uses it up.",
     "cards": [
       {
         "id": "water-quality-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "water-quality-u2",
     "title": "Nutrients and algae",
-    "lesson": "Plants and algae need nutrients such as nitrogen and phosphorus. Extra nutrients from fertilizer or sewage can cause algae blooms, which block light and later die. Their decay can deplete oxygen. Careful management of nutrients protects water quality.\n\nWorked example\nAfter a bloom dies, the water may look clearer while oxygen continues to fall. Microbes breaking down the dead algae use oxygen. Measuring both algae and oxygen over several days reveals the delayed effect.\n\nSummary\nExtra nutrients can fuel a bloom. Decomposition can later leave too little oxygen for aquatic animals.",
+    "lesson": "Nutrients such as nitrogen and phosphorus are essential for plant growth. In natural water, they are present in small amounts. When fertilizer, sewage or animal waste runs into a lake or pond, the nutrient levels rise. This extra food can cause algae to grow very quickly, forming a bloom that turns the water green or scummy.\n\nAn algal bloom can harm water quality. When the algae die, bacteria decompose them and use up dissolved oxygen. The water can become low in oxygen, and fish or other animals may die. Some algae also produce toxins that are dangerous to people and pets.\n\nNutrient pollution is a common problem, but it can be prevented. Farmers can use fertilizer at the right time and amount, and cities can treat wastewater before releasing it. Planting grass buffers along streams can trap runoff before it reaches the water.\n\nWorked example\nA pond receives runoff that raises its phosphorus level from 0.02 mg/L to 0.20 mg/L, which is ten times higher. Over the next two weeks, the algae population increases sharply, and the water turns green. Limiting the phosphorus runoff would reduce the chance of future blooms.\n\nSummary\nExtra nutrients cause algal blooms. When algae decay, they use oxygen, so controlling nutrient runoff protects water life.",
     "cards": [
       {
         "id": "water-quality-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "water-quality-u3",
     "title": "Testing water",
-    "lesson": "Scientists measure water quality with tests for pH, temperature, turbidity (cloudiness) and bacteria. pH shows how acidic or basic water is, on a scale from 0 to 14, with 7 neutral. Turbidity rises when soil or algae make water cloudy. Good tests use the same method each time so results can be compared.\n\nWorked example\nA stream looks cloudy after rain but its pH stays near 7. Runoff can carry fine soil particles that scatter light without greatly changing acidity. The two readings describe different properties of the same sample.\n\nSummary\nUse turbidity for cloudiness and pH for acidity. Record the place, time and method for each sample.",
+    "lesson": "Testing water gives reliable information only when the method is careful. Collect samples in clean bottles, rinse them with the water being tested first, and record the time and place of collection. Test soon after collection, because conditions such as temperature and oxygen can change.\n\nControl samples show whether a test is working. A distilled water sample should read close to zero on a test for contamination. If it does not, the test kit or the cleaning method may be at fault. Repeating each test at least three times improves confidence in the results.\n\nMeasurements must be recorded with units and instruments. A pH meter reads to one or two decimal places, and a turbidity tube gives readings in centimeters. Write down the reading, the unit and the tool used.\n\nWorked example\nA student tests three samples from a pond and finds dissolved oxygen of 7.2, 7.4 and 7.3 mg/L. The average is 7.3 mg/L, and the range is 0.2 mg/L. A distilled water control reads 0.0 mg/L, which confirms the meter and cleaning method are working.\n\nSummary\nCollect, handle and record samples carefully. Use control samples and repeated tests to check that results are reliable.",
     "cards": [
       {
         "id": "water-quality-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "water-quality-u4",
     "title": "Cleaning water",
-    "lesson": "Water treatment removes solids, germs and chemicals. Filtration passes water through sand, gravel or membranes to trap particles. Disinfection, such as chlorine or UV light, kills microbes. Clean water supports drinking, farming and healthy ecosystems.\n\nWorked example\nA sand filter removes visible sediment from a cloudy sample. The water looks clearer, yet dissolved salts can pass through with the water. A separate measurement of dissolved material would show how much stayed behind.\n\nSummary\nDifferent treatments target different contaminants. Clarity alone tells you only about how light passes through water.",
+    "lesson": "Clean water is safe to drink and use. Water treatment removes material and microbes in several steps. Large debris is screened out first, then small particles are removed by letting them settle or by passing the water through filters. Disinfection, usually with chlorine or ultraviolet light, kills harmful bacteria and viruses before the water reaches homes.\n\nTurbidity measures how cloudy water is. Cloudy water has tiny particles that scatter light. Higher turbidity can shield microbes from disinfection, so treatment plants aim for low turbidity. A simple home test is to look through a clear tube at a printed pattern and see how far down the pattern must be to be seen.\n\nFilters work by trapping particles. Sand and gravel remove larger particles, and activated carbon removes some chemicals and odors. Filters must be cleaned or replaced, or they can become a place where bacteria grow.\n\nWorked example\nA homemade filter uses layers of gravel, sand and cotton. Murky pond water is poured through the filter, and the result is clearer but still not safe to drink. The student explains that the filter removed particles but did not kill microbes, so boiling or disinfection is still needed before drinking.\n\nSummary\nWater treatment combines screening, settling, filtration and disinfection. Turbidity reveals cloudiness, and filters remove particles but do not always kill microbes.",
     "cards": [
       {
         "id": "water-quality-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "Testing and treatment reduce the risk of disease and harmful chemicals.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "water-quality-u5",
+    "title": "pH, temperature and water chemistry",
+    "lesson": "Water chemistry includes the pH, which measures how acidic or basic the water is. On the pH scale from 0 to 14, 7 is neutral. Most natural waters fall between 6.5 and 8.5, which suits most fish and plants. A sudden drop below about 6 can harm fish eggs and insects, and very high levels can irritate skin and eyes.\n\nTemperature affects many water properties. Warm water holds less dissolved oxygen, and it can speed up chemical reactions and the growth of bacteria. Temperature changes can also stress aquatic animals that have adapted to a narrow range.\n\nAcid rain and mine drainage can lower pH in streams and lakes. Carbon dioxide from the air also makes rainwater slightly acidic, with a pH of about 5.6. Buffers in natural water, such as carbonate minerals, help resist sudden changes in pH.\n\nWorked example\nA stream has a pH of 7.8 in the morning and 8.6 in the afternoon. The increase comes from algae using carbon dioxide during photosynthesis on a sunny day. At night, respiration releases carbon dioxide, and the pH may fall again. This daily cycle shows how living things can change water chemistry.\n\nSummary\npH measures acidity on a scale from 0 to 14, with most natural water between 6.5 and 8.5. Temperature and living things change dissolved gases and pH.",
+    "cards": [
+      {
+        "id": "water-quality-u5-c1",
+        "front": "What pH range suits most natural water life?",
+        "back": "Most natural waters fall between about 6.5 and 8.5, which suits most fish and plants.",
+        "problems": [
+          {
+            "id": "water-quality-u5-c1-p1",
+            "prompt": "A stream reads pH 7.0. What does this mean?",
+            "choices": [
+              "Strongly acidic",
+              "Neutral",
+              "Strongly basic",
+              "Salt water"
+            ],
+            "correctIndex": 1,
+            "explanation": "A pH of 7 is neutral, which is the midpoint of the pH scale.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u5-c1-p2",
+            "prompt": "Why might a pH below 6 harm fish eggs and insects?",
+            "choices": [
+              "Acidic water makes eggs heavier",
+              "Acidity can damage sensitive organisms and their eggs",
+              "Acidic water is always warm",
+              "pH has no effect on living things"
+            ],
+            "correctIndex": 1,
+            "explanation": "Low pH can harm the development and survival of sensitive aquatic life.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u5-c1-p3",
+            "prompt": "Rainwater in clean air has a pH of about 5.6. Why is it not neutral?",
+            "choices": [
+              "It contains dissolved carbon dioxide that makes it slightly acidic",
+              "It contains salt",
+              "It has no dissolved gases",
+              "It is always frozen"
+            ],
+            "correctIndex": 0,
+            "explanation": "Carbon dioxide dissolves in rain and forms a weak acid, which lowers the pH below 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u5-c2",
+        "front": "How does temperature affect water chemistry?",
+        "back": "Warm water holds less dissolved oxygen and can speed up reactions and bacterial growth.",
+        "problems": [
+          {
+            "id": "water-quality-u5-c2-p1",
+            "prompt": "Which water holds more dissolved oxygen?",
+            "choices": [
+              "Warm water",
+              "Cold water",
+              "Both hold the same",
+              "Neither holds oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cold water holds more dissolved gases, including oxygen, than warm water.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u5-c2-p2",
+            "prompt": "A stream's pH changes from 7.8 in the morning to 8.6 in the afternoon. Which process best explains the rise?",
+            "choices": [
+              "Respiration by fish",
+              "Algae using carbon dioxide during photosynthesis",
+              "Rain adding acid",
+              "Ice melting"
+            ],
+            "correctIndex": 1,
+            "explanation": "Photosynthesis removes carbon dioxide from the water, which raises the pH.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u5-c2-p3",
+            "prompt": "Why can a rise in temperature stress aquatic animals?",
+            "choices": [
+              "They get heavier",
+              "Warmer water holds less oxygen and may push animals beyond their range",
+              "Warm water is always salty",
+              "Warm water has no effect"
+            ],
+            "correctIndex": 1,
+            "explanation": "Animals adapted to a narrow range may struggle as warmer water lowers oxygen and changes their metabolism.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "water-quality-u6",
+    "title": "Bacteria and safe drinking water",
+    "lesson": "Some bacteria and viruses in water can cause serious illness. These microbes often come from sewage or animal waste. Water testing looks for indicator bacteria, such as E. coli, which show that contamination from waste may be present. Finding these indicators does not always mean a pathogen is present, but it signals that the water should not be drunk until it is treated.\n\nColiform bacteria are a larger group that includes E. coli. Labs count colonies that grow on a special growth plate after incubation. Results are often reported as colony-forming units per 100 milliliters. A count of zero is the goal for drinking water, because even a small number can indicate a risk.\n\nBoiling water for at least one minute at sea level kills most disease-causing microbes. At higher altitudes, boiling for three minutes is often recommended. Boiling does not remove chemicals or particles, so it is not a complete treatment for every water problem.\n\nWorked example\nA water sample is tested and shows 12 colony-forming units of coliform bacteria per 100 milliliters. The sample is not safe to drink. After boiling for one minute and cooling, a retest shows zero colonies, so the boiled water now meets the drinking-water goal for microbes.\n\nSummary\nIndicator bacteria show possible waste contamination, and zero is the goal for drinking water. Boiling kills microbes, but it does not remove chemicals or particles.",
+    "cards": [
+      {
+        "id": "water-quality-u6-c1",
+        "front": "What is E. coli used for in water testing?",
+        "back": "As an indicator that waste from animals or people may have contaminated the water.",
+        "problems": [
+          {
+            "id": "water-quality-u6-c1-p1",
+            "prompt": "What does finding E. coli in water suggest?",
+            "choices": [
+              "The water is salty",
+              "Possible contamination from waste",
+              "The water is too cold",
+              "The pH is too high"
+            ],
+            "correctIndex": 1,
+            "explanation": "E. coli lives in the guts of warm-blooded animals, so its presence suggests fecal contamination.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u6-c1-p2",
+            "prompt": "Why is an indicator organism useful even though it is not always harmful?",
+            "choices": [
+              "It is easy to test for and signals waste contamination",
+              "It makes water clearer",
+              "It removes chemicals",
+              "It cools water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Indicator organisms are easier to measure than every possible pathogen, so they give a practical warning.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u6-c1-p3",
+            "prompt": "A sample shows 12 colonies per 100 mL. What is the goal for drinking water?",
+            "choices": [
+              "12 colonies",
+              "Fewer than 20 colonies",
+              "Zero colonies",
+              "Any number is fine"
+            ],
+            "correctIndex": 2,
+            "explanation": "Drinking water should show zero indicator colonies, since even a small number signals a risk.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "water-quality-u6-c2",
+        "front": "How does boiling make water safer?",
+        "back": "Boiling kills most disease-causing microbes. It does not remove chemicals or dissolved or suspended particles.",
+        "problems": [
+          {
+            "id": "water-quality-u6-c2-p1",
+            "prompt": "What does boiling remove from water?",
+            "choices": [
+              "Disease-causing microbes",
+              "Dissolved chemicals",
+              "Salt",
+              "Color only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat kills most disease-causing microbes, but it does not remove chemicals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u6-c2-p2",
+            "prompt": "Why does boiling for three minutes at high altitude make sense?",
+            "choices": [
+              "Water boils at a lower temperature at high altitude, so a longer time helps",
+              "Water boils faster on mountains",
+              "Mountain water is always clean",
+              "Heat is stronger on mountains"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower air pressure at altitude lowers the boiling point, so a longer boil helps ensure microbes are killed.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "water-quality-u6-c2-p3",
+            "prompt": "A cloudy water sample is boiled and cooled. Is it automatically safe to drink?",
+            "choices": [
+              "Yes, always",
+              "No, boiling may not remove chemicals or all particles",
+              "Yes, if it is cold",
+              "Yes, if it smells good"
+            ],
+            "correctIndex": 1,
+            "explanation": "Boiling kills many microbes but does not remove every chemical or particle, so other treatment may still be needed.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

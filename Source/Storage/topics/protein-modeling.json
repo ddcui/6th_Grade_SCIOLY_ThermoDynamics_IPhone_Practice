@@ -2,7 +2,7 @@
   {
     "id": "protein-modeling-u1",
     "title": "Amino acids and proteins",
-    "lesson": "Proteins are chains of amino acids. There are 20 common amino acids, and each has a side group with its own properties. The order of amino acids in a chain is set by genes. A protein’s sequence determines how it folds and what job it can do.\n\nWorked example\nImagine a chain made from five beads of different colors. Switching the first and last beads keeps the same collection of colors but changes which beads are neighbors. In proteins the order changes where different amino acids can interact.\n\nSummary\nA protein contains a sequence of amino acids joined by peptide bonds. Their order influences how the chain folds.",
+    "lesson": "Proteins are large molecules built from chains of smaller units called amino acids. Your body uses about 20 common amino acids to build proteins. Each amino acid has a central carbon atom, a hydrogen atom, an amino group, an acid group and a side chain that makes it unique. The side chain determines how the amino acid behaves, whether it attracts water, repels water or carries a charge.\n\nAmino acids link together through peptide bonds. A chain of amino acids is called a polypeptide. The order of amino acids in the chain is set by the gene, and it is the first level of protein structure, called the primary structure. Changing one amino acid can change how the whole protein works.\n\nProteins do many jobs. Enzymes speed up reactions, antibodies fight germs, hemoglobin carries oxygen and structural proteins such as collagen give tissues strength. Each job depends on the protein's final shape.\n\nWorked example\nHemoglobin in red blood cells is made of four polypeptide chains. Its amino acid sequence allows it to fold into a shape with a pocket for oxygen. A single change in one amino acid can make the protein stick together and cause sickle-cell disease, showing how sequence affects function.\n\nSummary\nProteins are chains of amino acids linked by peptide bonds. The order of amino acids sets the protein's structure and its job.",
     "cards": [
       {
         "id": "protein-modeling-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "protein-modeling-u2",
     "title": "Folding and shape",
-    "lesson": "A protein folds into a specific three-dimensional shape. Folding is driven partly by attractions among amino acids, water, and the chain itself. Hydrogen bonds, charged attractions and hydrophobic effects help hold the shape. Shape determines function, so even small changes can matter.\n\nWorked example\nA chain folds so two amino acids far apart in its sequence touch. Together they form part of a pocket that holds another molecule. A change that shifts one side of the pocket can weaken binding.\n\nSummary\nFolding brings distant parts of a chain together. The resulting shape helps a protein recognize other molecules.",
+    "lesson": "A chain of amino acids folds into a specific three-dimensional shape. This is the protein's tertiary structure, and it is stabilized by several kinds of interactions. Hydrophobic amino acids, which repel water, tend to cluster inside the folded protein. Hydrophilic amino acids, which attract water, often sit on the outside. Hydrogen bonds between backbone atoms form regular patterns such as alpha helices and beta sheets, which are the secondary structure.\n\nSome proteins are made of more than one chain. The arrangement of these chains is the quaternary structure. Hemoglobin, for example, has four chains that fit together. Each chain contributes to the shape that binds oxygen.\n\nShape determines function. An enzyme has an active site, a pocket with a specific shape and charge. Its substrate must fit into that pocket, much like a key fits a lock. If the shape changes, the enzyme may stop working. High heat and strong acids can unfold, or denature, a protein, which is why cooking changes the texture of an egg.\n\nWorked example\nWhen an egg white is heated, the proteins unfold and bind to each other. The liquid turns into a firm solid. The unfolding exposes hydrophobic regions, which stick together, and the change is permanent. This is denaturation in a familiar food.\n\nSummary\nProtein shape arises from folding, driven by hydrophobic effects and hydrogen bonds. Shape sets function, and heat or acid can denature a protein.",
     "cards": [
       {
         "id": "protein-modeling-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "protein-modeling-u3",
     "title": "Models and visualization",
-    "lesson": "Scientists use models to picture protein shapes. Physical models, drawings and computer graphics help show how a chain folds. Models simplify real molecules, so they must be checked against data and used with care.\n\nWorked example\nA ribbon model makes a spiral easy to spot, while a surface model of the same protein shows a deep groove. Rotate both until the spiral lines up with the groove to locate the nearby part of the chain.\n\nSummary\nChoose a model to match the question. Ribbons reveal the chain’s path and surface views reveal pockets.",
+    "lesson": "Scientists use models to understand protein shapes that are too small to see. A physical model, such as a ball-and-stick kit, shows the bonds and angles between atoms. A computer model shows how the atoms move and how the protein might fold. Each model is useful, but each simplifies the real molecule in some way.\n\nModels must be checked against evidence. Scientists compare a model with experimental data, such as X-ray images or microscopy. If a model predicts that two regions are close together and experiments show they are far apart, the model must be revised.\n\nColor and labeling help viewers interpret a model. Hydrophobic regions are often shown in one color, and charged regions in another. A clear key and a consistent scale help readers understand what the colors mean.\n\nWorked example\nA student builds a ball-and-stick model of a small peptide with eight amino acids. The model folds into a loop. The student marks the water-loving amino acids in blue and the water-repelling ones in yellow. The yellow parts cluster inside the loop, which matches the rule that hydrophobic regions tend to hide from water.\n\nSummary\nModels help visualize protein shape and folding. Physical and computer models must be checked against evidence and labeled clearly.",
     "cards": [
       {
         "id": "protein-modeling-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "protein-modeling-u4",
     "title": "Proteins in daily life",
-    "lesson": "Proteins do many jobs. Enzymes speed up reactions, antibodies help fight germs, and structural proteins such as collagen support tissues. Understanding how a protein’s shape supports its job helps scientists design medicines, foods and materials.\n\nWorked example\nEgg white turns firm and cloudy when heated. Heat unfolds many of its proteins. Newly exposed parts stick together in a network that traps water and scatters light, changing both texture and appearance.\n\nSummary\nA change in protein shape can change its behavior. Heat can unfold proteins and allow them to clump together.",
+    "lesson": "Proteins are everywhere in daily life. Food supplies them, and the body builds new proteins from amino acids. Muscles are made mostly of contractile proteins, hair and nails are built from keratin, and skin contains collagen. Proteins also power many household items, from enzymes in laundry detergent to the proteins in milk that make it nutritious.\n\nProtein-based products are designed carefully. Enzymes in detergent work best at certain temperatures and pH levels, so manufacturers choose enzymes that remain active in cold water. Gelatin, which is made from collagen, sets into a jelly when it cools because the protein chains link into a network.\n\nNutrition depends on protein quality. Foods that contain all nine essential amino acids that the body cannot make are called complete proteins. Eggs, meat, dairy and soy are examples. A diet that combines grains and beans can also provide all the essential amino acids over the day.\n\nWorked example\nA pet food label lists 25 percent protein. The essential amino acids in the protein determine how useful it is. If the food is missing one essential amino acid, the body can only build new protein as far as that amino acid allows, so the food provides less benefit than its percentage suggests.\n\nSummary\nProteins build muscle, hair and skin, and they power enzymes in many products. Complete proteins contain all essential amino acids, and enzymes and gelatin show how shape and chemistry are used in practice.",
     "cards": [
       {
         "id": "protein-modeling-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "80 ÷ 100 = 0.80, which is 80%.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "protein-modeling-u5",
+    "title": "Bonds that hold proteins together",
+    "lesson": "A protein's shape depends on the bonds and forces that hold its parts together. Some bonds are strong and permanent, and others are weak and easy to break. Together these interactions fold the chain into a working shape. The strong bonds in a protein are the peptide bonds that link the amino acids in a chain, and the disulfide bonds that form between two cysteine amino acids.\n\nWeak bonds matter just as much. Hydrogen bonds form between hydrogen atoms and nearby oxygen or nitrogen atoms. One hydrogen bond is weak, but many together stabilize a fold. Ionic attractions form between a positive amino acid and a negative one, and they can anchor a part of the protein in place.\n\nHydrophobic interactions shape the protein more than any other force. Nonpolar side chains avoid water, so they pack together in the protein's interior. This effect is not a bond in itself, but it strongly drives folding.\n\nWorked example\nIn a small protein, two cysteine amino acids are close together and form a disulfide bond. This strong link holds that section in a fixed loop. Heat and chemicals can break some weak bonds, but the disulfide bond remains, so the protein keeps part of its shape even when partly unfolded.\n\nSummary\nPeptide and disulfide bonds are strong, while hydrogen bonds and ionic attractions are weaker. Hydrophobic interactions drive folding by pushing nonpolar side chains inward.",
+    "cards": [
+      {
+        "id": "protein-modeling-u5-c1",
+        "front": "What is a peptide bond?",
+        "back": "A strong covalent bond that links the amino group of one amino acid to the acid group of the next, forming a chain.",
+        "problems": [
+          {
+            "id": "protein-modeling-u5-c1-p1",
+            "prompt": "What links amino acids together into a chain?",
+            "choices": [
+              "Peptide bonds",
+              "Ionic bonds only",
+              "Hydrogen gas",
+              "Starch bonds"
+            ],
+            "correctIndex": 0,
+            "explanation": "Peptide bonds are the covalent bonds that join amino acids in a polypeptide chain.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u5-c1-p2",
+            "prompt": "Which statement about peptide bonds is correct?",
+            "choices": [
+              "They are weak and break easily with a touch",
+              "They are strong covalent bonds that form the backbone",
+              "They occur only between two proteins",
+              "They are made of sugar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Peptide bonds are strong covalent bonds that form the backbone of every protein.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u5-c1-p3",
+            "prompt": "A protein chain is 100 amino acids long. How many peptide bonds link them into one continuous chain?",
+            "choices": [
+              "100",
+              "99",
+              "50",
+              "200"
+            ],
+            "correctIndex": 1,
+            "explanation": "A chain of n amino acids has n − 1 peptide bonds, so 100 amino acids give 99 bonds.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u5-c2",
+        "front": "What is a hydrophobic interaction?",
+        "back": "The tendency of nonpolar side chains to cluster together inside a protein, away from water, which helps drive folding.",
+        "problems": [
+          {
+            "id": "protein-modeling-u5-c2-p1",
+            "prompt": "Where do hydrophobic amino acids tend to sit in a folded protein?",
+            "choices": [
+              "On the outside in water",
+              "Inside the folded structure, away from water",
+              "Only at the ends of the chain",
+              "Outside the cell"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hydrophobic side chains avoid water, so they cluster inside the folded protein.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u5-c2-p2",
+            "prompt": "A mutation puts a water-repelling amino acid on the outside of a protein. What is the likely effect?",
+            "choices": [
+              "It folds more tightly",
+              "It may cause the protein to clump or misfold",
+              "It becomes water soluble",
+              "Nothing changes at all"
+            ],
+            "correctIndex": 1,
+            "explanation": "Exposed hydrophobic regions can stick to each other, which may cause clumping or incorrect folding.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u5-c2-p3",
+            "prompt": "Why are hydrophobic interactions important even though they are not a true bond?",
+            "choices": [
+              "They are the only bonds in a protein",
+              "They strongly drive folding by organizing the chain",
+              "They replace peptide bonds",
+              "They make proteins lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Although not a covalent bond, the force from avoiding water is one of the most important drivers of protein folding.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "protein-modeling-u6",
+    "title": "Enzymes and the active site",
+    "lesson": "Enzymes are proteins that speed up chemical reactions in living things. They are not used up in the reaction, so one enzyme molecule can process many substrate molecules. The substrate is the molecule an enzyme acts upon. Enzymes lower the energy needed to start a reaction, which lets it happen quickly at body temperature.\n\nThe active site is a small groove or pocket in the enzyme where the substrate binds. Its shape and chemistry match the substrate closely. The classic model is the lock and key, where only the right key fits the lock. A more accurate model, the induced fit, says that the active site changes shape slightly as the substrate arrives, so the two fit more tightly.\n\nEnzymes work best under certain conditions. Each enzyme has an optimal temperature and pH. Too much heat or an extreme pH can change the enzyme's shape and make the active site lose its function. This is denaturation, and it is usually permanent.\n\nWorked example\nCatalase breaks down hydrogen peroxide into water and oxygen. If a piece of liver is added to hydrogen peroxide, bubbles form quickly, because the liver contains catalase. If the liver is boiled first, the heat denatures the catalase, and no bubbles appear. The test shows that enzyme shape determines function.\n\nSummary\nEnzymes speed reactions by binding substrates at an active site. Shape matters, and heat or extreme pH can denature an enzyme and stop its work.",
+    "cards": [
+      {
+        "id": "protein-modeling-u6-c1",
+        "front": "What is the active site of an enzyme?",
+        "back": "A pocket or groove in the enzyme where the substrate binds and the reaction takes place.",
+        "problems": [
+          {
+            "id": "protein-modeling-u6-c1-p1",
+            "prompt": "Where does the substrate bind to an enzyme?",
+            "choices": [
+              "At the active site",
+              "On the outside of any amino acid",
+              "In the cell membrane",
+              "In the nucleus only"
+            ],
+            "correctIndex": 0,
+            "explanation": "The substrate fits into the active site, where the reaction is catalyzed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u6-c1-p2",
+            "prompt": "In the induced fit model, what happens when a substrate arrives?",
+            "choices": [
+              "The substrate disappears",
+              "The active site changes shape slightly to fit the substrate more tightly",
+              "The enzyme is destroyed",
+              "The enzyme leaves the cell"
+            ],
+            "correctIndex": 1,
+            "explanation": "The induced fit model says the active site adjusts its shape to fit the substrate more closely.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u6-c1-p3",
+            "prompt": "Why can one enzyme molecule process many substrate molecules?",
+            "choices": [
+              "It is used up each time",
+              "It is not consumed by the reaction, so it can be reused",
+              "It changes into substrate",
+              "It stores the substrate forever"
+            ],
+            "correctIndex": 1,
+            "explanation": "Enzymes are catalysts, so they are released unchanged and can bind new substrates.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "protein-modeling-u6-c2",
+        "front": "Why does boiling catalase stop bubbles from forming?",
+        "back": "Heat denatures the enzyme, changing its shape so the active site no longer binds hydrogen peroxide.",
+        "problems": [
+          {
+            "id": "protein-modeling-u6-c2-p1",
+            "prompt": "What happens to an enzyme when it is denatured?",
+            "choices": [
+              "Its shape changes and it stops working",
+              "It becomes stronger",
+              "It makes more substrate",
+              "It speeds up at any temperature"
+            ],
+            "correctIndex": 0,
+            "explanation": "Denaturation changes the protein's shape, so the active site no longer fits the substrate.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u6-c2-p2",
+            "prompt": "An enzyme works best at pH 7 and becomes much less active at pH 2. What is the most likely reason?",
+            "choices": [
+              "The enzyme is hungry",
+              "Extreme pH can change the enzyme's shape and charges, reducing activity",
+              "The substrate is larger",
+              "The enzyme has no active site"
+            ],
+            "correctIndex": 1,
+            "explanation": "Changes in pH can alter the charges in the protein, which disrupts folding and the active site.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "protein-modeling-u6-c2-p3",
+            "prompt": "A catalase test with boiled liver produces no bubbles, but a test with fresh liver does. What is the best conclusion?",
+            "choices": [
+              "Heat makes enzymes work faster",
+              "The active enzyme needed a working shape to break down hydrogen peroxide",
+              "Fresh liver contains no water",
+              "Bubbles always come from heat"
+            ],
+            "correctIndex": 1,
+            "explanation": "Only the enzyme with its correct shape can split hydrogen peroxide, so the boiled sample produces no gas.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

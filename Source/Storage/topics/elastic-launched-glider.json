@@ -2,7 +2,7 @@
   {
     "id": "elastic-launched-glider-u1",
     "title": "Elastic energy",
-    "lesson": "Stretching an elastic band stores elastic potential energy. When the band is released, that energy transfers to the glider as kinetic energy, the energy of motion. Some energy is lost to friction and sound, so a glider always moves less than the stored energy could allow.\n\nWorked example\nSuppose a spring stretches twice as far and its pulling force doubles. The average force doubles over twice the distance, so it stores four times the energy. A real rubber band may behave differently, so its force needs measuring.\n\nSummary\nElastic energy depends on the pulling force throughout the stretch and the distance stretched.",
+    "lesson": "An elastic band stores energy when you stretch it. This stored energy is called elastic potential energy. When you release the band, the potential energy changes into kinetic energy, the energy of motion, and the glider moves forward. In a launcher, the hook pulls the band back and then lets it go in a very short time.\n\nThe amount of stored energy depends on how far the band is stretched. For a simple elastic band, doubling the stretch increases the stored energy by about four times. A band that is stretched twice as far pulls back harder and stores much more energy. This is why a slightly longer pull can produce a much longer flight, but only if the glider does not spin or crash.\n\nSome energy is lost. Friction between the band and the hook, and the band's own internal heating, turn some energy into thermal energy. Designers reduce these losses by using smooth hooks and a band that is not twisted.\n\nWorked example\nA band stretched 10 cm stores a certain amount of energy. If the same band is stretched 20 cm, the energy is about four times larger, because energy depends on the square of the stretch distance. The glider therefore leaves the launcher much faster, as long as the band stays within its safe stretch limit.\n\nSummary\nStretching an elastic band stores elastic potential energy. Releasing it converts that energy into the glider's kinetic energy, and friction wastes some of it.",
     "cards": [
       {
         "id": "elastic-launched-glider-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "elastic-launched-glider-u2",
     "title": "Motion and speed",
-    "lesson": "Speed is distance divided by time. A glider’s average speed can be found by measuring how far it flies and how long the flight takes. Acceleration happens while the band pushes the glider, and then the glider moves at a steadier speed until friction and air resistance slow it.\n\nWorked example\nA glider covers 12 m in 4 s. Its average speed is 3 m/s. A second flight covers 15 m in 6 s, or 2.5 m/s. The longer flight covers more ground even though it moves more slowly on average.\n\nSummary\nDivide total distance traveled by total time. Compare flight time, distance and speed separately.",
+    "lesson": "Speed is the distance an object travels divided by the time it takes. Velocity includes direction as well. A glider that travels 12 meters in 4 seconds has an average speed of 3 m/s. Average speed does not tell you how fast the glider moved at each instant, but it is a useful way to compare flights.\n\nAcceleration is the rate at which velocity changes. When a launcher releases the glider, the glider accelerates forward quickly. Once the glider leaves the launcher, air resistance and gravity slow its horizontal motion and pull it downward, so its speed changes again.\n\nScientists often use distance-time graphs. The slope of a distance-time graph is speed. A steep line means high speed, and a flat line means the object is not moving. A curved line means the speed is changing.\n\nWorked example\nA glider leaves the launcher and covers 3 m in the first second, 2 m in the next, and 1 m in the third second. Its total distance is 6 m in 3 seconds, so the average speed is 2 m/s. The speed is decreasing, which shows that the glider is slowing down after release.\n\nSummary\nAverage speed equals distance divided by time. Acceleration measures how quickly velocity changes, and it is positive when the glider speeds up and negative when it slows down.",
     "cards": [
       {
         "id": "elastic-launched-glider-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "elastic-launched-glider-u3",
     "title": "Lift and drag",
-    "lesson": "A glider flies because of lift, an upward force from air flowing over its wings. Drag is the air resistance that slows it. Lift must be greater than weight for the glider to rise. A streamlined shape reduces drag, and a larger wing area can increase lift.\n\nWorked example\nA glider descends 1 m while traveling 6 m forward. Another descends 1 m in just 3 m forward. The first glider travels twice as far per meter lost, a sign of a better lift-to-drag ratio in a steady glide.\n\nSummary\nLift acts across the airflow and drag acts along it against motion. A shallow steady glide covers more distance per meter of descent.",
+    "lesson": "A wing creates lift by shaping the air that passes over it. Air moving over the curved top of a wing travels a longer path than air moving under the bottom, and the pressure difference pushes the wing upward. The angle of the wing relative to the air, called the angle of attack, also changes lift. A small upward tilt often increases lift, but too steep an angle causes the air to separate from the wing, which is called a stall.\n\nDrag is the force of air resistance that opposes motion. Drag is larger when the glider has a large, flat surface facing forward, and it is smaller when the shape is slender and smooth. Designers balance lift and drag so that the glider stays in the air as long as possible.\n\nWeight pulls the glider down. For a steady flight, lift should be about equal to weight when the glider is flying level. Flight time is longest when drag is small and lift is strong enough to hold the glider up against its weight.\n\nWorked example\nTwo gliders have the same wing area, but one has a thick, blunt nose. The blunt nose adds drag, so the glider slows more quickly and lands sooner. The slender glider keeps its speed and stays aloft longer, even though both have the same launch energy.\n\nSummary\nLift comes from the shape and angle of the wing. Drag opposes motion, and good designs reduce drag while keeping enough lift to balance weight.",
     "cards": [
       {
         "id": "elastic-launched-glider-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "elastic-launched-glider-u4",
     "title": "Fair launch testing",
-    "lesson": "A fair test changes one variable at a time, such as band stretch or glider mass. Repeated launches show how much results vary. Scientists keep the launch angle, surface and measuring method the same so any difference comes from the variable being tested.\n\nWorked example\nA glider turns left after a tail adjustment, but the launch angle also changed. Restore the original angle and alternate trials with each tail setting. If the turn follows the tail setting, the evidence for its effect improves.\n\nSummary\nKeep the launch conditions consistent and compare several flights per setting.",
+    "lesson": "A fair test changes only one variable at a time. In a glider contest, the variables include the length of the band, the angle of the launch, the mass of the glider and the wing shape. If you change the wing and the band at the same time, you cannot tell which change made the glider fly farther.\n\nRepeat each launch several times. A single flight can be affected by a gust of wind or a small difference in how the band was released. Record each result, then calculate the average and the range. A design with a high average and a small range is more reliable than one with a single very high result.\n\nUse the same launch method for every trial. Hold the glider the same way, pull the band to the same mark and release it with the same motion. Measure the flight distance or time with a consistent method, such as marking where the glider lands.\n\nWorked example\nA student tests three band lengths with the same glider, five trials each. The average distances are 8 m, 11 m and 10 m. The 11 m setting gives the best average, but the range is wider than the others. A good report states the best setting, the average, and the spread, then explains why the result may vary.\n\nSummary\nChange one variable at a time and repeat each test. Use a consistent launch method and report both the average and the spread of the results.",
     "cards": [
       {
         "id": "elastic-launched-glider-u4-c1",
@@ -608,6 +608,216 @@
             ],
             "correctIndex": 3,
             "explanation": "The conclusion stays within what the data show.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elastic-launched-glider-u5",
+    "title": "Stability and balance",
+    "lesson": "A glider that flies well must be stable, meaning it returns to level flight if a gust tips it. Stability depends on the center of gravity, the point where the glider's weight seems to act. A glider with its center of gravity ahead of the center of lift tends to dive, while one with its center of gravity too far back tends to stall and climb sharply before falling.\n\nDesigners test balance by supporting the glider at one point and checking whether it tips. The point where it balances is the center of gravity. Moving a small piece of clay or a paper clip along the nose or wings shifts this balance point and can change the flight from looping to steady.\n\nThe horizontal tail, or stabilizer, helps keep the glider level. A stabilizer angled slightly upward produces a small downward force that pulls the nose down, which balances the wing's lift. Small changes in the stabilizer angle can change the flight path a lot.\n\nWorked example\nA glider dives into the ground after launch. Its balance point is close to the front edge of the wing. Moving a paper clip toward the tail shifts the center of gravity backward, and the glider now glides in a smooth, level path. The test shows that a small change in balance can make a large difference in flight.\n\nSummary\nBalance the glider so its center of gravity is in the right place. The stabilizer and small weight changes keep the flight level and steady.",
+    "cards": [
+      {
+        "id": "elastic-launched-glider-u5-c1",
+        "front": "What is the center of gravity of a glider?",
+        "back": "The point where the glider's weight acts. Its position relative to the lift strongly affects stability.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u5-c1-p1",
+            "prompt": "Where is the center of gravity of an object located?",
+            "choices": [
+              "At the tip of the wing",
+              "At the point where its weight seems to act",
+              "At the tail only",
+              "Outside the glider"
+            ],
+            "correctIndex": 1,
+            "explanation": "The center of gravity is the single point where the combined weight can be considered to act.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u5-c1-p2",
+            "prompt": "A glider is balanced on one finger, and it tips forward. What does this suggest?",
+            "choices": [
+              "The glider is too light",
+              "The center of gravity is ahead of the balance point",
+              "The glider has no wings",
+              "The launch was too weak"
+            ],
+            "correctIndex": 1,
+            "explanation": "If the glider tips forward, its weight is concentrated toward the nose, so the center of gravity is forward.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u5-c1-p3",
+            "prompt": "Moving weight toward the tail shifts the center of gravity. Which effect is most likely?",
+            "choices": [
+              "The glider becomes more likely to dive",
+              "The glider may climb and stall more easily",
+              "The glider becomes heavier",
+              "Nothing changes"
+            ],
+            "correctIndex": 1,
+            "explanation": "A rearward center of gravity can make the nose rise and increase the risk of stalling.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u5-c2",
+        "front": "What does a stabilizer do?",
+        "back": "It is a small horizontal tail surface that helps keep the glider level by balancing the wing's lift.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u5-c2-p1",
+            "prompt": "Which part of a glider helps keep it level?",
+            "choices": [
+              "The stabilizer",
+              "The band hook",
+              "The launch angle only",
+              "The label"
+            ],
+            "correctIndex": 0,
+            "explanation": "The horizontal stabilizer balances the forces on the wing and keeps the nose from pitching too far up or down.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u5-c2-p2",
+            "prompt": "A stabilizer is angled slightly upward. What force does it produce?",
+            "choices": [
+              "A small downward force at the tail",
+              "A large forward force",
+              "No force at all",
+              "A sideways force only"
+            ],
+            "correctIndex": 0,
+            "explanation": "An upward-angled stabilizer produces a small downward force at the tail, which helps balance the lift on the wing.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u5-c2-p3",
+            "prompt": "Why might a small change in stabilizer angle change the flight path a lot?",
+            "choices": [
+              "Stabilizers are very heavy",
+              "The stabilizer sits far from the center of gravity, so small forces create large turning effects",
+              "Stabilizers store elastic energy",
+              "Stabilizers slow the band"
+            ],
+            "correctIndex": 1,
+            "explanation": "A force acting at a distance from the center of gravity creates a turning effect, so a small change can have a large effect on pitch.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elastic-launched-glider-u6",
+    "title": "Timing and flight data",
+    "lesson": "Flight time is a common way to measure performance, and it is often more reliable than distance when the glider flies in a small room. To measure it, start a stopwatch the moment the glider leaves the launcher, and stop it when the glider first touches the floor. Use the same start and stop rules for every trial.\n\nReaction time affects hand timing. A person typically needs about a fifth of a second to react, so a hand-started stopwatch can be off by a few tenths of a second. Using a sensor, or having one person release while another starts the timer on a signal, improves accuracy. Record the times to the nearest hundredth of a second.\n\nData from many trials should be summarized. Calculate the mean flight time, and note the highest and lowest values. A large difference between the highest and lowest times may mean that the launch was not consistent or that the room had air currents.\n\nWorked example\nFive flights last 2.4, 2.9, 2.6, 3.1 and 2.5 seconds. The total is 13.5 seconds, so the mean is 13.5 ÷ 5 = 2.7 seconds. The range is 3.1 − 2.4 = 0.7 seconds. The result 2.7 seconds is the best estimate, and the range shows how much the flights varied.\n\nSummary\nTime flights with the same start and stop rules, and allow for reaction delay. Report the mean and range to show both performance and consistency.",
+    "cards": [
+      {
+        "id": "elastic-launched-glider-u6-c1",
+        "front": "Why does reaction time matter in flight timing?",
+        "back": "A person takes a fraction of a second to start or stop a timer, which adds error to hand-timed results.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u6-c1-p1",
+            "prompt": "What is the main source of error in hand-timing a glider flight?",
+            "choices": [
+              "Glider color",
+              "Reaction time when starting and stopping the timer",
+              "The length of the band",
+              "The room's paint"
+            ],
+            "correctIndex": 1,
+            "explanation": "Human reaction time delays the start and stop, which causes timing error.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u6-c1-p2",
+            "prompt": "A timer starts 0.2 seconds late and stops on time. Is the recorded flight time too long or too short?",
+            "choices": [
+              "Too long",
+              "Too short",
+              "Correct",
+              "Cannot tell"
+            ],
+            "correctIndex": 1,
+            "explanation": "A late start means the timer begins after the real start, so the measured time is shorter than the true flight time.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u6-c1-p3",
+            "prompt": "Why might two people timing the same flight get different results?",
+            "choices": [
+              "They always get the same result",
+              "Each person reacts at a different speed to the signal",
+              "The glider changes weight",
+              "Stopwatches never work"
+            ],
+            "correctIndex": 1,
+            "explanation": "Different reaction times produce different timing errors, which is why consistent methods and sensors are useful.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "elastic-launched-glider-u6-c2",
+        "front": "How do you summarize several flight times?",
+        "back": "Calculate the mean, and report the range (highest minus lowest) to show how consistent the flights were.",
+        "problems": [
+          {
+            "id": "elastic-launched-glider-u6-c2-p1",
+            "prompt": "Flight times are 2.0, 2.4 and 2.2 seconds. What is the mean?",
+            "choices": [
+              "2.0 s",
+              "2.2 s",
+              "2.4 s",
+              "6.6 s"
+            ],
+            "correctIndex": 1,
+            "explanation": "The total is 6.6 seconds. Dividing by 3 gives 2.2 seconds.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u6-c2-p2",
+            "prompt": "Using the same times, what is the range?",
+            "choices": [
+              "0.2 s",
+              "0.4 s",
+              "2.2 s",
+              "4.4 s"
+            ],
+            "correctIndex": 1,
+            "explanation": "The range is the highest minus the lowest: 2.4 − 2.0 = 0.4 seconds.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "elastic-launched-glider-u6-c2-p3",
+            "prompt": "Two gliders have the same mean flight time. Glider A has a range of 0.3 s and glider B has a range of 1.5 s. Which is the more reliable design?",
+            "choices": [
+              "Glider A, because its results are more consistent",
+              "Glider B, because its range is larger",
+              "Neither, because the means are equal",
+              "Glider B, because it must be faster"
+            ],
+            "correctIndex": 0,
+            "explanation": "A smaller range shows the results are more consistent, so glider A is more reliable for the same average.",
             "difficulty": 2,
             "source": "HeatLab"
           }

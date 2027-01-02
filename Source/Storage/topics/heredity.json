@@ -2,7 +2,7 @@
   {
     "id": "heredity-u1",
     "title": "Genes, alleles and traits",
-    "lesson": "A gene controls a trait. Different versions of a gene are called alleles. Each parent passes one allele to each child, so a child has two alleles for each gene. The genotype is the pair of alleles. The phenotype is the trait you can observe, which depends on the genotype and sometimes on the environment.\n\nWorked example\nIn a simple model of flower color, a plant inherits a purple allele from one parent and a white allele from the other. If purple is dominant, the flower looks purple but can still pass the white allele to offspring.\n\nSummary\nA gene can have different versions called alleles. The visible trait can hide part of the inherited combination.",
+    "lesson": "Every living thing passes instructions to its offspring. Those instructions are stored in genes, which are short sections of DNA. A gene controls a trait, such as flower color, eye color or seed shape. Different versions of the same gene are called alleles. For example, a pea plant might have a gene for flower color with a purple allele and a white allele.\n\nYou inherit two copies of most genes, one from each parent. So every child has a pair of alleles for each gene. The pair of alleles inside an organism is its genotype. The trait you can actually see is its phenotype. The phenotype depends on the genotype, and sometimes the environment also changes it. A plant that grows short in poor soil may be tall when it gets good food and light, even though its genotype stays the same.\n\nA dominant allele shows its trait even when only one copy is present. A recessive allele shows its trait only when both copies are the same. Scientists use capital letters for dominant alleles and lowercase letters for recessive ones.\n\nWorked example\nIn a simple model of flower color, purple (P) is dominant and white (p) is recessive. A plant with genotype Pp has purple flowers, because one purple allele is enough. It can still pass the white allele to its offspring. A plant with pp has white flowers, because both copies are recessive.\n\nSummary\nGenes come in alleles. Each child gets one allele from each parent. The genotype is the hidden pair, and the phenotype is the trait you can see.",
     "cards": [
       {
         "id": "heredity-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "heredity-u2",
     "title": "Punnett squares",
-    "lesson": "A Punnett square predicts the possible genotypes of offspring. Write one parent’s alleles across the top and the other parent’s alleles down the side. Each box combines one allele from each parent. Count the boxes to find the chance of each genotype. Each box has an equal chance when the parents are fixed for each allele.\n\nWorked example\nCross Aa with aa. The first parent can contribute A or a. The second always contributes a. Two of the four equally likely squares read Aa and two read aa, giving each combination a 50% chance.\n\nSummary\nEach square pairs one allele from each parent. Count every square that produces the outcome you want.",
+    "lesson": "A Punnett square is a simple chart that predicts the possible genotypes of offspring. It was named after Reginald Punnett, a British geneticist who popularized the method in the early 1900s. The chart works because each parent can only pass on one allele for each gene.\n\nTo build a square, write one parent's two alleles across the top, with one allele above each column. Write the other parent's two alleles down the left side, with one allele beside each row. Then fill each box by combining the allele from its column with the allele from its row. Each box represents one possible child.\n\nOnce the boxes are filled, count them. If there are four boxes, each box is worth one quarter, or 25%. Two boxes with the same genotype give that genotype a 50% chance. The square shows chances, not guarantees. A small family may not match the chart exactly.\n\nWorked example\nCross Bb with Bb, where B is dominant for brown fur and b is recessive for white fur. The top row is B and b, and the side column is B and b. The boxes read BB, Bb, Bb and bb. Three of four boxes show brown fur, so the predicted chance of brown fur is 3 out of 4, or 75%. The chance of white fur is 25%.\n\nSummary\nA Punnett square lists every equally likely combination of alleles from two parents. Count the boxes that match the trait you want, then divide by the total number of boxes.",
     "cards": [
       {
         "id": "heredity-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "heredity-u3",
     "title": "Probability in genetics",
-    "lesson": "Probability describes how likely an outcome is. In genetics, each child has a fixed chance for each genotype. The chance of two independent events is found by multiplying their probabilities. Each new child is independent of earlier children.\n\nWorked example\nEach offspring has a 1 in 4 chance of a particular trait. For two independent offspring the chance both show it is ¼ × ¼ = 1 in 16. The first result leaves the next offspring’s chance at 1 in 4.\n\nSummary\nMultiply probabilities for independent events that must both happen. A predicted fraction can differ from the result in a small family.",
+    "lesson": "Genetics problems are about chance. Each child of two parents receives one allele from each parent, and that choice is like a coin flip for each gene. Probability is a number from 0 to 1, or a percent from 0% to 100%, that tells how likely an outcome is. A probability of 0.5 means the outcome happens about half the time in the long run.\n\nTwo rules help you solve many genetics problems. First, the probability of one outcome out of several equal choices is the number of matching outcomes divided by the total number of outcomes. A Punnett square gives you both numbers. Second, for independent events, multiply the probabilities to find the chance that both happen. Independent means that one event does not change the chance of the other.\n\nEach child is independent of earlier children. If a couple has a 1 in 4 chance of having a child with a trait, that chance is the same for their next child, even if their first child has the trait. Families can still have surprising patterns by luck, especially when they have only a few children. Scientists need large numbers of offspring to see results match predictions closely.\n\nWorked example\nA couple has a 1 in 4 chance of a child with a recessive trait. The chance that their first two children both have the trait is 1/4 × 1/4 = 1/16. The chance that the first child has the trait and the second does not is 1/4 × 3/4 = 3/16.\n\nSummary\nUse the Punnett square to find each probability. Multiply probabilities for independent events, and remember that earlier results do not change later chances.",
     "cards": [
       {
         "id": "heredity-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "heredity-u4",
     "title": "Pedigree charts",
-    "lesson": "A pedigree is a family tree that shows how a trait passes through generations. Squares are males and circles are females. A filled shape shows a person with the trait. A pedigree can help show whether a trait is dominant or recessive and how likely it is to be passed on.\n\nWorked example\nIn a simple recessive model a child with genotype aa has two parents who lack the trait. Each supplied an a and each also needs an A to explain their own appearance. Both parents must be Aa in this model.\n\nSummary\nTrace alleles through parent and child connections. Apply the stated inheritance model before assigning genotypes.",
+    "lesson": "A pedigree is a family tree that shows how a trait passes from one generation to the next. Scientists and genetic counselors draw pedigrees to trace a trait through many relatives, even when the family is too small to test with a Punnett square. Each generation is drawn in its own row, with the oldest generation at the top.\n\nPedigree symbols are standard. A square stands for a male and a circle stands for a female. A horizontal line between a square and a circle means the two people had children together, and a vertical line leads to their children. A filled shape means the person shows the trait. An empty shape means the person does not show it. Some people are drawn with a half-filled shape to show that they carry one copy of a recessive allele but do not show the trait.\n\nPedigrees can reveal the pattern of inheritance. If a trait skips a generation, it is often recessive. If every affected person has an affected parent, it is often dominant. Look for patterns rather than single people, because one family can be misleading.\n\nWorked example\nA child shows a recessive trait, but both parents do not. Each parent must carry one recessive allele, because each gave a recessive allele to the child. Both parents are therefore carriers, with genotype Aa, even though they do not show the trait. The child, aa, received one recessive allele from each parent.\n\nSummary\nRead a pedigree one generation at a time. Use the trait pattern and the symbols to decide which genotypes are possible, and check that each child's alleles came from a parent.",
     "cards": [
       {
         "id": "heredity-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "With one dominant allele present, the trait is not expressed, but the recessive allele can still be passed on.",
             "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heredity-u5",
+    "title": "Codominance and incomplete dominance",
+    "lesson": "Not every gene follows the simple rule that one allele completely hides the other. In incomplete dominance, the heterozygous genotype shows a blend of the two parent traits. A red flower crossed with a white flower can make pink offspring, because the red allele makes some pigment but not as much as two copies would.\n\nIn codominance, both alleles show up at the same time. Human blood type AB is a common example. A person with an A allele and a B allele makes both types of marker on their red blood cells, so neither allele is hidden. Roan coat color in cattle and horses, which mixes white and colored hairs, is another example.\n\nTo tell the two cases apart, look at the heterozygous phenotype. A blend of the two parent traits suggests incomplete dominance. Two separate, clearly visible traits suggest codominance. In both cases, a Punnett square works exactly the same way as with simple dominance.\n\nWorked example\nCross two pink flowers, written as RW with R for red and W for white. The top and side each show R and W. The boxes read RR, RW, RW and WW. One quarter are red, one half are pink and one quarter are white. The phenotype ratio is 1 red : 2 pink : 1 white, which is different from the 3 : 1 ratio of simple dominance.\n\nSummary\nIncomplete dominance gives a blended middle trait. Codominance shows both alleles side by side. Use the phenotype ratio to recognize which pattern you are seeing.",
+    "cards": [
+      {
+        "id": "heredity-u5-c1",
+        "front": "What is incomplete dominance?",
+        "back": "A pattern where the heterozygous genotype shows a blend of the two parent traits, such as pink flowers from red and white parents.",
+        "problems": [
+          {
+            "id": "heredity-u5-c1-p1",
+            "prompt": "A red snapdragon (RR) is crossed with a white snapdragon (WW). What color are all the offspring?",
+            "choices": [
+              "Red",
+              "White",
+              "Pink",
+              "Purple"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each offspring is RW. Incomplete dominance blends the two alleles, so the flowers are pink.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u5-c1-p2",
+            "prompt": "Two pink snapdragons (RW) are crossed. What fraction of offspring are pink?",
+            "choices": [
+              "1/4",
+              "1/2",
+              "3/4",
+              "1"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Punnett square gives RR, RW, RW and WW. Two of four boxes are RW, so half are pink.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u5-c1-p3",
+            "prompt": "Which phenotype ratio is typical for incomplete dominance when two heterozygous parents are crossed?",
+            "choices": [
+              "3 : 1",
+              "1 : 2 : 1",
+              "9 : 3 : 3 : 1",
+              "All the same"
+            ],
+            "correctIndex": 1,
+            "explanation": "The genotypes RR, RW, RW and WW give one red, two pink and one white, a 1 : 2 : 1 ratio.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u5-c2",
+        "front": "What is codominance?",
+        "back": "A pattern where both alleles are fully visible in the heterozygote, such as the AB blood type.",
+        "problems": [
+          {
+            "id": "heredity-u5-c2-p1",
+            "prompt": "Which human blood type is an example of codominance?",
+            "choices": [
+              "Type O",
+              "Type AB",
+              "Type Rh negative",
+              "Type A only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Type AB shows both the A and the B markers at the same time, so both alleles are expressed.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u5-c2-p2",
+            "prompt": "A roan cow has both white hairs and red hairs visible. Why is this codominance rather than blending?",
+            "choices": [
+              "It has no alleles",
+              "Both colors appear as separate patches of hair",
+              "Only the white allele shows",
+              "It is a mutation"
+            ],
+            "correctIndex": 1,
+            "explanation": "In codominance, each allele produces its own visible trait. The white and red hairs are distinct, not mixed into one new color.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u5-c2-p3",
+            "prompt": "A person with blood type AB is crossed with a person with type O (genotype ii). Which blood types are possible for their children?",
+            "choices": [
+              "Only AB",
+              "Only O",
+              "A or B",
+              "O, A or B, but never AB"
+            ],
+            "correctIndex": 2,
+            "explanation": "The AB parent gives A or B, and the ii parent gives i, so the children are type A (Ai) or type B (Bi).",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heredity-u6",
+    "title": "Sex-linked and multiple-allele traits",
+    "lesson": "Most genes sit on chromosomes that both sexes share, but some genes sit on the sex chromosomes. Humans have X and Y chromosomes. Females have two X chromosomes, and males have one X and one Y. Because males have only one copy of most X-linked genes, a recessive allele on the X can show up in a male even when it is rare. Red-green color blindness is a well-known example.\n\nSome genes have more than two allele forms in the population, even though each person still has only two copies. Human ABO blood type has three alleles: A, B and O. Type O is recessive to both A and B, while A and B are codominant. The combinations give four blood types: A, B, AB and O.\n\nWhen you solve these problems, write the sex chromosomes for each person. For X-linked traits, show the X chromosome with the allele as a superscript, such as X^R for a normal allele and X^r for a color blindness allele. Males are X^R Y or X^r Y. Females can be X^R X^R, X^R X^r or X^r X^r.\n\nWorked example\nA mother is a carrier, X^R X^r, and the father has normal vision, X^R Y. Their sons have a 50% chance of being color blind, because each son gets the X from his mother and has a 50% chance of receiving X^r. Their daughters cannot be color blind unless the father also has the trait.\n\nSummary\nSons receive their X chromosome from the mother, so X-linked recessive traits appear more often in males. Multiple alleles create more blood types than two alleles alone.",
+    "cards": [
+      {
+        "id": "heredity-u6-c1",
+        "front": "Why are X-linked recessive traits more common in males?",
+        "back": "Males have one X chromosome, so a single recessive allele on that X shows the trait. Females need two copies.",
+        "problems": [
+          {
+            "id": "heredity-u6-c1-p1",
+            "prompt": "Why is a male more likely than a female to show an X-linked recessive trait?",
+            "choices": [
+              "Males have two X chromosomes",
+              "Males have only one X, so one recessive allele is enough",
+              "Males have no alleles",
+              "The Y chromosome hides the allele"
+            ],
+            "correctIndex": 1,
+            "explanation": "A male has one X chromosome. If that X carries the recessive allele, nothing on the Y can hide it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u6-c1-p2",
+            "prompt": "A carrier mother (X^R X^r) and a normal father (X^R Y) have a child. What is the chance the child is a color-blind son?",
+            "choices": [
+              "0%",
+              "25%",
+              "50%",
+              "100%"
+            ],
+            "correctIndex": 1,
+            "explanation": "Half of the sons get X^r, and half of all children are sons, so 1/2 × 1/2 = 1/4, or 25%.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u6-c1-p3",
+            "prompt": "A color-blind father (X^r Y) and a mother with normal vision (X^R X^R) have children. Which statement is true?",
+            "choices": [
+              "All sons and daughters are color blind",
+              "Only sons are color blind",
+              "No child is color blind, but all daughters are carriers",
+              "All daughters are color blind"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sons receive the father's Y, so they are normal. Daughters receive his X^r and the mother's X^R, so they are carriers who show normal vision.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "heredity-u6-c2",
+        "front": "How many blood types come from ABO alleles?",
+        "back": "Four: A, B, AB and O. Type O is recessive, and A and B are codominant.",
+        "problems": [
+          {
+            "id": "heredity-u6-c2-p1",
+            "prompt": "Which ABO genotype gives type O blood?",
+            "choices": [
+              "AO",
+              "BB",
+              "ii",
+              "AB"
+            ],
+            "correctIndex": 2,
+            "explanation": "Type O is recessive. Only the genotype with two recessive alleles, written ii, shows type O.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u6-c2-p2",
+            "prompt": "Two parents both have type A blood, and both are Ai. What blood types can their children have?",
+            "choices": [
+              "Only type A",
+              "Type A or type O",
+              "Type A or type B",
+              "Type AB or type O"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each parent gives A or i. The square gives AA, Ai, Ai and ii, so children are type A (three boxes) or type O (one box).",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "heredity-u6-c2-p3",
+            "prompt": "A child has type O blood. Which statement must be true?",
+            "choices": [
+              "Both parents have type O",
+              "Each parent gave an i allele",
+              "Both parents have type AB",
+              "One parent must be type B"
+            ],
+            "correctIndex": 1,
+            "explanation": "Type O needs two i alleles, so each parent must have contributed an i allele.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

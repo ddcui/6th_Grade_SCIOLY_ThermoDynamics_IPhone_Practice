@@ -2,7 +2,7 @@
   {
     "id": "engineering-cad-u1",
     "title": "Dimensions and scale",
-    "lesson": "Engineering drawings describe real objects with dimensions. Length, width and height are measured in units such as millimeters. A scale drawing shows a real object smaller or larger by a fixed ratio. Accurate dimensions are needed so that parts fit and work together.\n\nWorked example\nA drawing uses a scale of 1 to 5. A bracket measures 24 mm on paper. Each millimeter represents 5 mm on the part, so the bracket is 120 mm long. Dividing by five brings you back to the drawing.\n\nSummary\nRead the scale direction and units before converting between a drawing and the real object.",
+    "lesson": "Engineers describe objects with dimensions, which are measurements of length, width, height and other sizes. A drawing is only useful if its dimensions are accurate and clearly labeled. Every dimension on a drawing should have a unit, usually millimeters or inches, and the units used must be the same throughout the drawing.\n\nScale is a ratio that connects the drawing to the real object. A scale of 1:10 means that 1 unit on the drawing represents 10 units of the real object. If a bridge is 50 meters long and is drawn at 1:100, the drawing shows it as 0.5 meters long. Scale drawings must state the ratio so anyone can convert between the drawing and the real size.\n\nComputer-aided design, or CAD, software lets engineers draw with exact numbers. Each line can be set to a specific length, and the software calculates areas and volumes automatically. Checking the entered dimensions against a sketch is still important, because one wrong number can change the whole design.\n\nWorked example\nA rectangular part is 60 mm long and 25 mm wide. It is drawn at a scale of 2:1, which means the drawing is twice the real size. The drawing length is 60 × 2 = 120 mm and the drawing width is 25 × 2 = 50 mm. A reader checking the drawing can divide by 2 to recover the real dimensions.\n\nSummary\nDimensions need units and must be accurate. Scale relates drawing measurements to real sizes, and CAD software uses exact numbers to keep drawings precise.",
     "cards": [
       {
         "id": "engineering-cad-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "engineering-cad-u2",
     "title": "Circles and radius",
-    "lesson": "A circle is defined by its center and radius. The diameter is twice the radius. The circumference is π times the diameter, and the area is π times the radius squared. Engineers use these relationships to design holes, wheels and round parts.\n\nWorked example\nA circular hole measures 14 mm across its center. A compass would stretch halfway across, or 7 mm. A radius field in a drawing program needs that smaller value to make a 14 mm hole.\n\nSummary\nDiameter spans the full circle through the center. Radius reaches from the center to the edge.",
+    "lesson": "A circle is the set of points that are the same distance from a center. That distance is the radius, written r. The diameter is twice the radius, d = 2r, and it measures straight across the circle through the center. The circumference is the distance around the circle, found with C = 2πr or C = πd.\n\nEngineers use circles to design gears, wheels, pipes and holes. A hole that must fit a bolt has a diameter just slightly larger than the bolt, so it can be inserted without forcing. Mistakes with radius and diameter are common. Entering a radius as a diameter can make a hole twice as large as intended.\n\nArcs are parts of a circle. The length of an arc depends on the radius and the central angle. For a full circle of 360 degrees, the arc length equals the circumference. For a smaller angle, the arc length is a fraction of the full circumference.\n\nWorked example\nA wheel has a radius of 5 cm. Its diameter is 10 cm, and its circumference is 2 × 3.14 × 5 = 31.4 cm. If a designer mistakenly entered 10 cm as the radius, the circumference would be 62.8 cm, which is double the intended size.\n\nSummary\nRadius and diameter differ by a factor of two. Circumference equals 2πr, and mixing up radius and diameter doubles or halves the size of a circle.",
     "cards": [
       {
         "id": "engineering-cad-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "engineering-cad-u3",
     "title": "Drawing views and layers",
-    "lesson": "Engineers show a part with several views, such as front, top and side. Each view shows different features. Layers organize lines, such as visible edges, hidden edges and dimensions, so the drawing stays clear.\n\nWorked example\nA vertical cylinder looks like a circle from above and a rectangle from the front. The rectangle’s width must match the circle’s diameter. Comparing those two dimensions helps catch a view drawn at the wrong scale.\n\nSummary\nUse multiple views to recover depth. Keep dimensions and construction lines on identifiable layers.",
+    "lesson": "Drawings use views to show a three-dimensional object from several sides. A front view, top view and side view together describe the shape. Hidden details that the viewer cannot see are drawn with dashed lines. Center lines, drawn as long dash and short dash lines, mark the centers of circles and holes.\n\nLayers help organize a CAD drawing. Each layer can hold a specific type of information, such as outlines, dimensions, hidden lines or text. Turning a layer on or off lets the designer see only the information needed at that time. Layers should be named clearly so that other people can find items easily.\n\nConsistency matters. All views must match each other. A hole that appears in the top view should also appear in the front view at the same position. If the views disagree, the object cannot be built correctly.\n\nWorked example\nA front view shows a rectangular block with a circular hole in the middle. The top view must show the same hole, centered on the block's width. A designer keeps the hole on its own layer, which lets them hide it when printing a plain outline and show it when checking hole positions.\n\nSummary\nMultiple views describe a three-dimensional object. Layers organize information, and every view must agree with the others.",
     "cards": [
       {
         "id": "engineering-cad-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "engineering-cad-u4",
     "title": "Reviewing a design",
-    "lesson": "Designers review drawings for errors, missing dimensions and unclear notes. A good review checks units, scale, tolerances and whether the parts fit. Reviewers record changes so the design history stays clear.\n\nWorked example\nA lid is 50 mm across and the opening is exactly 50 mm. Even a small manufacturing difference could make it stick. Check the allowed size range for each part to see how much space remains at the tightest fit.\n\nSummary\nReview how parts fit together and compare their dimensions in the same units.",
+    "lesson": "Design review is a planned check of a drawing before it is used. Reviewers check that dimensions are correct, units are consistent, the scale is stated and the views match. They also check whether the design meets the requirements, such as fitting in a space or supporting a load.\n\nA good review compares the design with the rules. If the challenge limits a device to 20 cm in length, the reviewer measures the drawing and confirms that it meets the limit. Any part that fails the rule should be marked and corrected. Keeping a checklist helps reviewers remember each step.\n\nRecords of changes are part of good engineering. Each revision should be dated and labeled, and the reason for the change should be written down. If a later problem appears, the record shows what changed and when.\n\nWorked example\nA drawing shows a base plate 180 mm long, but the challenge limit is 150 mm. The reviewer notes the conflict, the designer shortens the plate to 145 mm, and the revision is dated and logged. The new drawing is checked again, and the dimension now meets the rule.\n\nSummary\nReview dimensions, units, scale, views and rules against a checklist. Keep dated records of changes so the design history is clear.",
     "cards": [
       {
         "id": "engineering-cad-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "8 × 5 = 40 cm.",
             "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engineering-cad-u5",
+    "title": "Tolerances and fit",
+    "lesson": "No part can be made exactly to its drawn size. Machines and hands make small errors, so engineers allow a tolerance, which is the acceptable range around a dimension. A dimension of 25 mm with a tolerance of plus or minus 0.1 mm can be any size from 24.9 mm to 25.1 mm. Tolerances are written on drawings so the maker knows how precise the part must be.\n\nFit describes how two parts work together. A clearance fit leaves a small gap, so a shaft turns freely in a hole. An interference fit makes the shaft slightly larger than the hole, so the parts must be pressed together and stay fixed. Choosing the right fit depends on whether the parts should move or stay still.\n\nTolerance stacks are important when several parts join. If three parts each have a tolerance of plus or minus 0.1 mm, their combined length can vary by up to 0.3 mm in the worst case. Designers sometimes add clearance to prevent parts from jamming.\n\nWorked example\nA hole is drawn 10.0 mm wide with a tolerance of plus or minus 0.05 mm. A pin is drawn 9.8 mm wide with a tolerance of plus or minus 0.02 mm. The largest pin is 9.82 mm and the smallest hole is 9.95 mm, so the pin always fits with a gap of at least 0.13 mm. This is a clearance fit.\n\nSummary\nTolerances define the acceptable size range. Clearance and interference fits describe how parts fit together, and tolerance stacks add up across parts.",
+    "cards": [
+      {
+        "id": "engineering-cad-u5-c1",
+        "front": "What is a tolerance?",
+        "back": "The acceptable range of variation around a drawn dimension.",
+        "problems": [
+          {
+            "id": "engineering-cad-u5-c1-p1",
+            "prompt": "A dimension is 40 mm with a tolerance of plus or minus 0.2 mm. What is the smallest acceptable size?",
+            "choices": [
+              "39.8 mm",
+              "39.2 mm",
+              "40.2 mm",
+              "40.0 mm"
+            ],
+            "correctIndex": 0,
+            "explanation": "The smallest acceptable size is 40 − 0.2 = 39.8 mm.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u5-c1-p2",
+            "prompt": "Why do engineers write tolerances on a drawing?",
+            "choices": [
+              "To make drawings look complete",
+              "To tell the maker how precise each dimension must be",
+              "To change the scale",
+              "To hide the units"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tolerances tell makers how much variation is allowed, which guides how carefully a part must be made.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u5-c1-p3",
+            "prompt": "A part is measured at 25.15 mm. Its drawn size is 25.00 mm with a tolerance of plus or minus 0.10 mm. What should happen?",
+            "choices": [
+              "Accept it",
+              "Reject it, because it is outside the allowed range",
+              "Change the scale",
+              "Add more units"
+            ],
+            "correctIndex": 1,
+            "explanation": "The largest allowed size is 25.10 mm, and 25.15 mm is outside that range.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u5-c2",
+        "front": "What is the difference between a clearance fit and an interference fit?",
+        "back": "A clearance fit leaves a gap so parts can move. An interference fit is tight, so the parts must be pressed together.",
+        "problems": [
+          {
+            "id": "engineering-cad-u5-c2-p1",
+            "prompt": "A shaft must spin freely inside a hole. Which fit is best?",
+            "choices": [
+              "Interference fit",
+              "Clearance fit",
+              "Press fit with no gap",
+              "Welded fit"
+            ],
+            "correctIndex": 1,
+            "explanation": "A clearance fit leaves a small gap, which allows the shaft to rotate.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u5-c2-p2",
+            "prompt": "A pin is slightly larger than the hole it enters. What is this called?",
+            "choices": [
+              "Clearance fit",
+              "Interference fit",
+              "Tolerance stack",
+              "Scale error"
+            ],
+            "correctIndex": 1,
+            "explanation": "When the pin is larger than the hole, the parts interfere, so they must be forced together.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u5-c2-p3",
+            "prompt": "Three parts each have a tolerance of plus or minus 0.1 mm and are placed end to end. What is the worst-case total variation?",
+            "choices": [
+              "0.1 mm",
+              "0.2 mm",
+              "0.3 mm",
+              "0.6 mm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Worst-case variation adds together: 3 × 0.1 = 0.3 mm.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engineering-cad-u6",
+    "title": "Choosing materials and checking strength",
+    "lesson": "Engineers choose materials based on the job a part must do. Strength tells how much force a material can take before it breaks. Stiffness tells how much it bends under a load. Weight matters when a design must move or be carried. Cost and ease of shaping matter too, because a good material is only useful if it can be made into the part.\n\nA simple design check compares the stress on a part with its strength. Stress is force divided by the area over which the force acts. A rod with a cross-sectional area of 0.5 square centimeters that carries 50 newtons has a stress of 100 newtons per square centimeter. If the material fails at 200 newtons per square centimeter, the rod has a safety factor of 2.\n\nSafety factors protect against surprises. Real loads can be larger than expected, materials can have flaws, and parts wear over time. Engineers add margin rather than designing to the exact limit. A safety factor of 2 or 3 is common in simple designs.\n\nWorked example\nA support bracket must hold a 120 N load. Its smallest cross-section is 1.5 cm², so the stress is 120 ÷ 1.5 = 80 N/cm². The material fails at 240 N/cm². The safety factor is 240 ÷ 80 = 3, which is a comfortable margin for a simple part.\n\nSummary\nChoose materials by strength, stiffness, weight and cost. Stress equals force divided by area, and the safety factor compares the material's strength with that stress.",
+    "cards": [
+      {
+        "id": "engineering-cad-u6-c1",
+        "front": "What is stress in a material?",
+        "back": "Force divided by the area over which it acts.",
+        "problems": [
+          {
+            "id": "engineering-cad-u6-c1-p1",
+            "prompt": "A force of 60 N acts on an area of 3 cm². What is the stress?",
+            "choices": [
+              "20 N/cm²",
+              "63 N/cm²",
+              "180 N/cm²",
+              "0.05 N/cm²"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stress equals force divided by area: 60 ÷ 3 = 20 N/cm².",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u6-c1-p2",
+            "prompt": "Two rods carry the same force. One has twice the cross-sectional area of the other. Which has lower stress?",
+            "choices": [
+              "The thinner rod",
+              "The thicker rod",
+              "They have the same stress",
+              "Neither has stress"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stress is inversely related to area, so the larger area spreads the force and has lower stress.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u6-c1-p3",
+            "prompt": "A rod has an area of 0.5 cm² and carries 50 N. What is its stress?",
+            "choices": [
+              "25 N/cm²",
+              "50 N/cm²",
+              "100 N/cm²",
+              "250 N/cm²"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stress is 50 ÷ 0.5 = 100 N/cm².",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "engineering-cad-u6-c2",
+        "front": "What is a safety factor?",
+        "back": "The ratio of a material's strength to the stress in the part. A factor above 1 gives a margin against unexpected loads.",
+        "problems": [
+          {
+            "id": "engineering-cad-u6-c2-p1",
+            "prompt": "A material fails at 200 N/cm² and the part has a stress of 100 N/cm². What is the safety factor?",
+            "choices": [
+              "0.5",
+              "1",
+              "2",
+              "100"
+            ],
+            "correctIndex": 2,
+            "explanation": "Safety factor equals strength divided by stress: 200 ÷ 100 = 2.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u6-c2-p2",
+            "prompt": "Why do engineers design with a safety factor rather than to the exact limit?",
+            "choices": [
+              "To make parts heavier for no reason",
+              "To allow for unexpected loads, flaws and wear",
+              "To remove the need for testing",
+              "To increase the drawing scale"
+            ],
+            "correctIndex": 1,
+            "explanation": "Real loads and materials vary, so a margin helps a part survive conditions that differ from the calculation.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "engineering-cad-u6-c2-p3",
+            "prompt": "A safety factor is 1.0 for a bracket. What does this mean?",
+            "choices": [
+              "The bracket is very safe",
+              "The stress is exactly at the material's strength, leaving no margin",
+              "The bracket is too strong",
+              "The bracket is weightless"
+            ],
+            "correctIndex": 1,
+            "explanation": "A safety factor of 1 means the stress equals the strength, so any extra load or flaw could cause failure.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

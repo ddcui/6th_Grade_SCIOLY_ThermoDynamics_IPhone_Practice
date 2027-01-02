@@ -2,7 +2,7 @@
   {
     "id": "remote-sensing-u1",
     "title": "Light and the electromagnetic spectrum",
-    "lesson": "Remote sensing collects information about objects without touching them. Sensors on satellites and aircraft measure light that is reflected or emitted by Earth’s surface. Visible light is only a small part of the electromagnetic spectrum. Infrared and other wavelengths reveal things our eyes cannot see.\n\nWorked example\nA satellite takes a visible image and a radar image of a cloudy coast. The first shows cloud tops. Many radar wavelengths can pass through clouds and return information about the surface, so the coastline may still appear in the second image.\n\nSummary\nDifferent wavelengths interact with matter in different ways. Choose a sensor that can detect the feature of interest.",
+    "lesson": "Remote sensing means collecting information about an object without touching it. Cameras on airplanes, satellites and drones record light and other energy that bounces off or is given off by the land, water and air. Scientists then analyze these recordings to map forests, track storms, measure crops and study ice.\n\nEverything sensors detect is part of the electromagnetic spectrum. Visible light is only a small band of it. Longer wavelengths include infrared and microwaves, and shorter ones include ultraviolet and X-rays. Wavelength is the distance between wave peaks, and frequency is how many peaks pass a point each second. Longer wavelengths have lower frequency, and shorter wavelengths have higher frequency. Light travels at about 300,000 kilometers per second in a vacuum.\n\nDifferent materials reflect different amounts of each wavelength. Water absorbs most red light and reflects more blue and green. Healthy leaves absorb red and blue light for photosynthesis and reflect a lot of near-infrared light. These differences let scientists tell materials apart from space.\n\nWorked example\nA satellite detects strong reflection in near-infrared and weak reflection in red light from a patch of land. This pattern suggests healthy vegetation, because leaves absorb red light for photosynthesis and reflect near-infrared. A flat, bare field would show a more even reflection across those wavelengths.\n\nSummary\nRemote sensors record energy across the electromagnetic spectrum. Materials reflect and absorb wavelengths differently, and those patterns reveal what is on the ground.",
     "cards": [
       {
         "id": "remote-sensing-u1-c1",
@@ -589,7 +589,7 @@
   {
     "id": "remote-sensing-u2",
     "title": "Healthy plants and vegetation",
-    "lesson": "Healthy green plants absorb much of the red light they receive for photosynthesis. They strongly reflect near-infrared light. Sensors compare these signals to make a vegetation index, which shows how healthy or dense plants are. Stressed or dead plants reflect less near-infrared light.\n\nWorked example\nA field looks dark in red light but bright in near infrared. Chlorophyll absorbs much of the red light while structures inside healthy leaves scatter near infrared. Comparing the two bands helps separate leafy patches from bare ground.\n\nSummary\nHealthy green leaves tend to absorb red light and reflect strongly in near infrared. Compare both bands to assess vegetation.",
+    "lesson": "Plants are easy to spot in satellite images because of their reflection pattern. Chlorophyll absorbs red and blue light, so leaves look green to our eyes. Plant cell structures reflect a large share of near-infrared light. Healthy, dense vegetation has a strong near-infrared reflection, while stressed or dying plants reflect less.\n\nScientists measure plant health with indices that compare two bands. The Normalized Difference Vegetation Index, or NDVI, uses near-infrared and red light. The formula is (NIR − Red) ÷ (NIR + Red). Values near +1 indicate dense, healthy vegetation, values near 0 suggest bare soil or rock, and negative values usually show water or clouds.\n\nUsing two bands instead of one reduces the effect of brightness changes, such as clouds or sunlight angle. The ratio shows how the land responds, not how bright the scene is.\n\nWorked example\nA field has a near-infrared reflection of 0.50 and a red reflection of 0.08. NDVI equals (0.50 − 0.08) ÷ (0.50 + 0.08) = 0.42 ÷ 0.58 ≈ 0.72. That high value suggests a healthy crop. A neighboring field with values of 0.30 and 0.20 gives NDVI of 0.10 ÷ 0.50 = 0.20, which points to sparse or stressed plants.\n\nSummary\nHealthy plants reflect strongly in near-infrared and absorb red light. NDVI compares these two bands, with values near +1 showing dense, healthy vegetation.",
     "cards": [
       {
         "id": "remote-sensing-u2-c1",
@@ -1177,7 +1177,7 @@
   {
     "id": "remote-sensing-u3",
     "title": "Thermal and infrared imaging",
-    "lesson": "Warm objects emit infrared radiation. Thermal sensors record this heat and create images that show temperature differences. Thermal images can reveal leaks, buildings losing heat, or areas of heat stress. Thermal images show surface temperature, not the temperature inside an object.\n\nWorked example\nAt sunset a road and a lawn look equally dark in a photo. A thermal sensor may still show a warmer road because pavement stored energy during the day. Read the image key to learn which color represents the higher temperature.\n\nSummary\nThermal sensors detect emitted radiation. A temperature map can reveal differences invisible to the eye.",
+    "lesson": "Thermal and infrared sensors detect heat rather than visible light. Every object emits infrared radiation, and warmer objects emit more. A thermal image shows temperature differences as colors, often with hot areas in bright colors and cool areas in dark ones. These images reveal heat leaks in buildings, hot spots in a forest fire and the temperature of lakes and oceans.\n\nInfrared imaging is useful at night. Because it measures emitted heat rather than reflected sunlight, it can show people, animals and engines in darkness. Some infrared cameras also see through thin smoke, which helps firefighters locate victims or flames.\n\nTemperature readings from thermal images must be interpreted carefully. Surface materials differ in how well they emit infrared, a property called emissivity. A shiny metal roof may look cooler than it really is, and a matte black surface may look warmer.\n\nWorked example\nA thermal image of a house shows a bright yellow strip along one wall. That area is warmer than the rest of the house, which suggests heat is escaping there through a gap or a poorly insulated section. A homeowner could check that spot first when sealing the building to save energy.\n\nSummary\nThermal sensors measure emitted infrared, which shows temperature patterns day or night. Material emissivity affects readings, so interpret colors with care.",
     "cards": [
       {
         "id": "remote-sensing-u3-c1",
@@ -1764,7 +1764,7 @@
   {
     "id": "remote-sensing-u4",
     "title": "Using satellite data",
-    "lesson": "Satellite data helps people make decisions about farming, water, forests and cities. Scientists check the data against ground measurements and consider clouds, shadows and sensor limits. Good use of remote sensing combines several kinds of data and states what the images can and cannot show.\n\nWorked example\nOne pixel covers a square 30 m on each side. A pond fills 10 such pixels. Each covers 900 m², giving about 9,000 m² in total. Partly filled shoreline pixels make the estimate less certain.\n\nSummary\nCheck the ground size of a pixel, the image date and the legend before measuring features.",
+    "lesson": "Satellite data come in many forms, and each has strengths and limits. Spatial resolution is the size of one pixel on the ground. A 10-meter pixel shows more detail than a 1-kilometer pixel. Temporal resolution is how often a satellite returns to the same spot, such as every few days. Spectral resolution is the number and width of wavelength bands recorded.\n\nScientists choose data that match their question. To track a fast-moving wildfire, frequent images are more useful than very detailed ones. To map the edges of a small farm, high spatial resolution is needed.\n\nSatellite images often contain clouds and shadows. Analysts use cloud masks to remove cloud-covered pixels, and they compare several dates to fill gaps. Checking the data against ground measurements helps confirm the results.\n\nWorked example\nA study of a 100-hectare forest uses a satellite with 10-meter pixels. Each pixel covers 100 square meters, so the forest contains 1,000,000 square meters ÷ 100 = 10,000 pixels. If the same satellite returns every 5 days, the forest can be checked six times in a month, which helps detect changes quickly.\n\nSummary\nSpatial resolution sets pixel size, temporal resolution sets revisit frequency, and spectral resolution sets the number of bands. Choose the data that best answers the question.",
     "cards": [
       {
         "id": "remote-sensing-u4-c1",
@@ -2316,6 +2316,265 @@
             "explanation": "A-train satellites use a sun-synchronous orbit, so they pass over each spot at about the same local time each day.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remote-sensing-u5",
+    "title": "Resolution and choosing data",
+    "lesson": "Every remote sensing image is a trade-off. Higher detail usually means covering a smaller area or returning less often, while a wide view may hide small features. Understanding resolution helps you pick the right image for a question about land, water or weather.\n\nSpatial resolution is the ground size covered by one pixel. A pixel of 30 meters means each square in the image stands for a 30-meter by 30-meter patch. Smaller pixels reveal individual trees or buildings, while larger pixels blur those details into a single color.\n\nTemporal resolution is how often a sensor passes over the same place. Some satellites return every day, and others every two weeks. Frequent passes help track changing conditions, such as flooding, crop growth or a spreading fire.\n\nRadiometric resolution is how finely a sensor measures brightness. An image with 8 bits per pixel can record 256 brightness levels, while 12 bits give 4,096 levels, which reveal subtle differences in dark or bright areas.\n\nWorked example\nAn analyst wants to measure the area of a lake that is about 2 kilometers across. A 30-meter pixel gives about 67 pixels across the lake, which is enough to measure its shape. A 1-kilometer pixel would give only two pixels across, which is not enough to map its edges accurately.\n\nSummary\nSpatial resolution sets the ground size of a pixel, temporal resolution sets how often a place is seen, and radiometric resolution sets how finely brightness is measured.",
+    "cards": [
+      {
+        "id": "remote-sensing-u5-c1",
+        "front": "What is spatial resolution?",
+        "back": "The ground size covered by one pixel. Smaller pixels show finer detail.",
+        "problems": [
+          {
+            "id": "remote-sensing-u5-c1-p1",
+            "prompt": "Which image shows finer detail on the ground?",
+            "choices": [
+              "A 1-kilometer pixel image",
+              "A 10-meter pixel image",
+              "An image with one pixel for an entire county",
+              "An image that never updates"
+            ],
+            "correctIndex": 1,
+            "explanation": "A 10-meter pixel covers a smaller area than a 1-kilometer pixel, so it shows more detail.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u5-c1-p2",
+            "prompt": "A 30-meter pixel covers how many square meters on the ground?",
+            "choices": [
+              "30",
+              "60",
+              "900",
+              "9000"
+            ],
+            "correctIndex": 2,
+            "explanation": "Area is 30 × 30 = 900 square meters.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u5-c1-p3",
+            "prompt": "A forest is 300 m by 300 m. How many 10-meter pixels cover it?",
+            "choices": [
+              "30",
+              "90",
+              "900",
+              "9000"
+            ],
+            "correctIndex": 2,
+            "explanation": "The forest spans 30 pixels by 30 pixels, so 30 × 30 = 900 pixels.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u5-c2",
+        "front": "What is temporal resolution?",
+        "back": "How often a satellite returns to the same place on the ground.",
+        "problems": [
+          {
+            "id": "remote-sensing-u5-c2-p1",
+            "prompt": "Which type of resolution would best help track a fast-spreading flood?",
+            "choices": [
+              "Spatial resolution only",
+              "Temporal resolution",
+              "Radiometric resolution only",
+              "Color depth only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Frequent revisits show how the flood changes over time, which is what temporal resolution measures.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u5-c2-p2",
+            "prompt": "A satellite returns every 5 days. How many times can a site be seen in 30 days?",
+            "choices": [
+              "3",
+              "5",
+              "6",
+              "30"
+            ],
+            "correctIndex": 2,
+            "explanation": "30 ÷ 5 = 6 passes in 30 days.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u5-c2-p3",
+            "prompt": "Why might a daily satellite be better than a detailed satellite that returns every month for monitoring a wildfire?",
+            "choices": [
+              "Daily images are always more detailed",
+              "Frequent images show the fire's growth and movement quickly",
+              "Monthly images cannot show smoke",
+              "Daily images are always smaller"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fast-changing events need frequent observation, even if each image has less detail.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u5-c3",
+        "front": "What is radiometric resolution?",
+        "back": "How finely a sensor measures brightness, often described by bits per pixel. More bits give more brightness levels.",
+        "problems": [
+          {
+            "id": "remote-sensing-u5-c3-p1",
+            "prompt": "How many brightness levels does an 8-bit sensor record?",
+            "choices": [
+              "8",
+              "64",
+              "256",
+              "4096"
+            ],
+            "correctIndex": 2,
+            "explanation": "2 to the power of 8 is 256 levels.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u5-c3-p2",
+            "prompt": "A 12-bit sensor is compared with an 8-bit sensor. What is the main advantage of the 12-bit sensor?",
+            "choices": [
+              "It covers a larger area",
+              "It records more subtle brightness differences",
+              "It returns every day",
+              "It makes images smaller"
+            ],
+            "correctIndex": 1,
+            "explanation": "A 12-bit sensor records 4,096 levels, which captures finer differences in brightness than 256 levels can.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u5-c3-p3",
+            "prompt": "A sensor records 1024 brightness levels. How many bits per pixel does it use?",
+            "choices": [
+              "8",
+              "9",
+              "10",
+              "12"
+            ],
+            "correctIndex": 2,
+            "explanation": "2 to the power of 10 equals 1024, so the sensor uses 10 bits per pixel.",
+            "difficulty": 3,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remote-sensing-u6",
+    "title": "Classifying land cover from images",
+    "lesson": "Land cover classification sorts every pixel in an image into a category, such as water, forest, farmland, urban or bare soil. Analysts first choose the categories that match their question. Then they find training areas, which are places where the land type is already known, often checked on the ground or in another map.\n\nEach category has a spectral signature, a pattern of reflected light across the bands. Water has low reflection in near-infrared, forests reflect strongly in near-infrared, and bare soil reflects more evenly across wavelengths. By comparing each pixel with the signatures, a computer can assign it to the closest category.\n\nClassification can go wrong. Shadows may look like water, and some roofs may look like bare soil. Analysts check the results against reference points and may combine several dates or bands to reduce errors. A simple accuracy check counts how many test points were assigned to the correct class.\n\nWorked example\nAn analyst classifies 200 test points in a city image. The map correctly labels 170 of them, so the overall accuracy is 170 ÷ 200 = 85 percent. The analyst also notes that dark shadows were often labeled as water, which suggests the water category needs a closer look.\n\nSummary\nLand cover classification assigns each pixel to a category using spectral signatures and training data. Check accuracy with test points and look for common mistakes such as shadows.",
+    "cards": [
+      {
+        "id": "remote-sensing-u6-c1",
+        "front": "What is a spectral signature?",
+        "back": "The pattern of reflected energy across a material's wavelength bands, which helps identify what it is.",
+        "problems": [
+          {
+            "id": "remote-sensing-u6-c1-p1",
+            "prompt": "Why can water often be identified by its near-infrared signature?",
+            "choices": [
+              "Water reflects strongly in near-infrared",
+              "Water absorbs strongly in near-infrared",
+              "Water emits sound",
+              "Water is always red"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water absorbs much of the near-infrared light, so it appears dark in that band.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u6-c1-p2",
+            "prompt": "Forests reflect strongly in near-infrared. What is the main cause?",
+            "choices": [
+              "Tree trunks are shiny",
+              "Leaf cell structures reflect much near-infrared light",
+              "Trees emit light at night",
+              "Soil reflects the trees"
+            ],
+            "correctIndex": 1,
+            "explanation": "Healthy leaves reflect a large share of near-infrared light, which makes forests bright in that band.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u6-c1-p3",
+            "prompt": "What is a training area used for?",
+            "choices": [
+              "To train the sensor to take photos",
+              "To show the analyst a known land type so the classifier can learn its signature",
+              "To set the pixel size",
+              "To make the image colorful"
+            ],
+            "correctIndex": 1,
+            "explanation": "Training areas are places with known land cover, which the classifier uses to learn each category's signature.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "remote-sensing-u6-c2",
+        "front": "How is classification accuracy calculated?",
+        "back": "Divide the number of correctly classified test points by the total number of test points.",
+        "problems": [
+          {
+            "id": "remote-sensing-u6-c2-p1",
+            "prompt": "A classifier labels 90 of 100 test points correctly. What is the accuracy?",
+            "choices": [
+              "9%",
+              "10%",
+              "90%",
+              "100%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Accuracy equals 90 ÷ 100, which is 90 percent.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u6-c2-p2",
+            "prompt": "Why can shadows cause classification errors?",
+            "choices": [
+              "Shadows add new pixels",
+              "Dark shadows may have a signature similar to water",
+              "Shadows change the sensor's resolution",
+              "Shadows are always labeled forest"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dark shadows can look like water, so a classifier may label them incorrectly unless the mistake is checked.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "remote-sensing-u6-c2-p3",
+            "prompt": "A classifier gets 170 of 200 points right, but 15 of its errors are shadows labeled as water. What should the analyst do next?",
+            "choices": [
+              "Ignore the errors",
+              "Review the water category and consider shadow correction",
+              "Remove all test points",
+              "Change the units to meters"
+            ],
+            "correctIndex": 1,
+            "explanation": "A systematic error like shadows should be investigated and corrected, not ignored.",
+            "difficulty": 3,
+            "source": "HeatLab"
           }
         ]
       }

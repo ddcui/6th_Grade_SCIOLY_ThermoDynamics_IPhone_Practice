@@ -2,7 +2,7 @@
   {
     "id": "experimental-design-u1",
     "title": "Variables",
-    "lesson": "A fair experiment tests one idea at a time. The independent variable is the factor you change on purpose. The dependent variable is what you measure. Controlled variables are kept the same so they do not affect the result. Naming the variables clearly makes the experiment easy to repeat.\n\nWorked example\nYou want to know whether light affects plant height. Give groups different hours of light and measure growth in centimeters over a week. Use the same species, starting size, soil and watering schedule to narrow the possible causes.\n\nSummary\nChange the independent variable, measure the dependent variable and hold other conditions steady.",
+    "lesson": "Every experiment tests a question by changing one factor and watching what happens. The factor you change on purpose is the independent variable. The factor you measure is the dependent variable. Everything else that could affect the result is a controlled variable, and it must be kept the same for every trial.\n\nSuppose you want to know whether a longer ramp makes a toy car go farther. The ramp length is the independent variable. The distance the car travels is the dependent variable. The car, the surface, the starting push and the room should all be kept the same. If you change the car between trials, you cannot tell whether the distance came from the ramp or the car.\n\nWriting a clear question helps. A good question names both variables, such as \"How does ramp length affect car distance?\" A testable hypothesis makes a prediction with a reason, such as \"If the ramp is longer, the car will travel farther because it gains more speed before it reaches the floor.\"\n\nWorked example\nA student wants to test how water temperature affects how fast sugar dissolves. Temperature is the independent variable and dissolving time is the dependent variable. The amount of sugar, the amount of water, the stirring speed and the cup are controlled variables. Only the temperature changes between trials.\n\nSummary\nChange one independent variable, measure one dependent variable, and keep the controlled variables the same. State a testable hypothesis with a reason.",
     "cards": [
       {
         "id": "experimental-design-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "experimental-design-u2",
     "title": "Fair trials and repeats",
-    "lesson": "Scientists repeat trials because measurements vary. A good design includes enough trials to see the pattern and to calculate an average. Replicates are repeated measurements of the same condition, and controls show what happens without the change being tested.\n\nWorked example\nOne paper plane flies 9 m once but only 3 m on each of two more flights. Its mean is 15 ÷ 3 = 5 m. A plane flying 6 m every time has a higher mean and less variation.\n\nSummary\nRepeat trials to see both a typical result and how much individual results vary.",
+    "lesson": "Fair trials give results you can trust. A single trial can be misleading because random events, such as a small change in how a car is released, can affect the outcome. Repeating each condition several times reveals how much the results vary. Three trials is a common minimum, and more is better when time allows.\n\nA control group is a trial that receives no treatment or the standard condition. It shows what would happen without the change you are testing. If a student tests a new fertilizer on plants, the control group receives only water, so any extra growth in the treated group can be attributed to the fertilizer.\n\nRandomization and order matter too. If all the trials for one condition are done in the morning and all the others in the afternoon, the time of day might affect the results. Alternating the order of trials reduces this problem.\n\nWorked example\nA student tests three paper towel brands by pouring the same volume of water into each and measuring how much is absorbed. Each brand is tested in three trials, and the trial order is mixed. The average absorption for brand A is 18 mL, which is higher than the others, and the range of its trials is only 1 mL, which suggests the result is consistent.\n\nSummary\nRepeat each condition several times, use a control when possible, and mix the order of trials to avoid hidden effects such as time of day.",
     "cards": [
       {
         "id": "experimental-design-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "experimental-design-u3",
     "title": "Measuring and recording data",
-    "lesson": "Good data are measured with appropriate tools, recorded with units, and organized in tables. Precision depends on the tool, and a measurement should not claim more digits than the tool can give. Clear tables make patterns easier to see and compare.\n\nWorked example\nA timer shows 2.40 s, 2.38 s and 2.42 s. Write each reading in a table before averaging. The mean is 2.40 s and the range is 0.04 s. Keeping the original readings lets a partner check both.\n\nSummary\nRecord raw data with units and consistent precision. Use the mean to describe the center and the range to describe spread.",
+    "lesson": "Good data collection starts before the experiment begins. Design a data table with clear headings and units. Each column should hold one variable, and each row should hold one trial. Write the table in pencil or in a notebook, and record values as you measure them rather than from memory.\n\nMeasure carefully and record the precision of your tool. A ruler marked in millimeters should be read to the nearest millimeter, and a stopwatch to the nearest tenth or hundredth of a second. Record every measurement, including values that seem strange. Crossing out a value without explanation hides useful information.\n\nCalculate derived values, such as averages, rates and ranges, and show the formula you used. Graphs help reveal patterns. Place the independent variable on the horizontal axis, label both axes with units, and choose a scale that uses most of the graph paper.\n\nWorked example\nA student measures how far a toy car rolls from four ramp heights, three trials each. The table lists height in centimeters and distance in meters, and the averages are calculated for each height. The graph plots average distance against height, and the points rise steadily, which shows a clear relationship between the two variables.\n\nSummary\nPlan a table with units before you start, record every measurement, and calculate averages and ranges with the formula shown. Graph the independent variable on the horizontal axis.",
     "cards": [
       {
         "id": "experimental-design-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "experimental-design-u4",
     "title": "Drawing conclusions",
-    "lesson": "A conclusion states what the data show about the hypothesis. It uses the evidence, mentions limits, and suggests a next test. A conclusion should not claim more than the experiment can show.\n\nWorked example\nPlants grew 2 cm in dim light and 5 cm in bright light. That supports a light effect under these conditions. If the bright shelf was also warmer, repeat with matched temperatures to test the competing explanation.\n\nSummary\nConnect each claim to measurements. Name other variables that could explain the pattern.",
+    "lesson": "A conclusion answers the original question using the data. It should state whether the results support or reject the hypothesis, and it should describe the pattern in the data with specific numbers. A good conclusion avoids claiming more than the data show.\n\nErrors and limits should be discussed. Every experiment has sources of error, such as imprecise tools, human reaction time or a small sample. Explain which errors were likely and how they might have affected the result. Suggest improvements, such as more trials or a better timing method.\n\nCheck whether the data truly support a cause. Two variables can change together without one causing the other. A conclusion may say that the data show a relationship, but establishing cause requires controlled tests.\n\nWorked example\nA hypothesis predicted that a steeper ramp would increase car speed. The data show average speeds of 0.40, 0.55 and 0.71 meters per second for three ramp angles. The conclusion states that speed increased with angle in all three trials, supporting the hypothesis. It also notes that friction may have varied slightly across trials.\n\nSummary\nState whether the data support the hypothesis, cite specific numbers, and discuss errors and limits. Be careful not to claim cause from correlation alone.",
     "cards": [
       {
         "id": "experimental-design-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "Changing only one variable keeps the new test fair and easy to interpret.",
             "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "experimental-design-u5",
+    "title": "Planning a control and a fair comparison",
+    "lesson": "A control is the standard against which a test is compared. In a control setup, everything is kept the same except for the independent variable. The control may receive no change at all, or it may receive the usual method. Without a control, you cannot tell whether an observed effect came from the change you made or from something else, such as room temperature or a new battery.\n\nA positive control is a test that you know should produce a result, which shows that your method works. A negative control is a test that should produce no result, which shows that nothing else is creating the effect. Using both helps you trust your data.\n\nBlind and double-blind designs reduce bias. If the person measuring results does not know which group received which treatment, they are less likely to record values in favor of what they expect. This is especially important when measurements involve judgment, such as rating how bright a light appears.\n\nWorked example\nA student tests whether a plant grows faster with a new plant food. Two pots receive identical soil, light and water, and one also receives the food. The plant without food is the control. A second set of plants receives the food but stays in a dark cabinet, which checks that the growth comes from the food and not from the food and light together.\n\nSummary\nA control keeps everything the same except the variable being tested. Positive and negative controls check that the method works and that nothing else is causing the effect.",
+    "cards": [
+      {
+        "id": "experimental-design-u5-c1",
+        "front": "What is a control in an experiment?",
+        "back": "A standard setup kept the same except for the variable being tested, so you can compare results against it.",
+        "problems": [
+          {
+            "id": "experimental-design-u5-c1-p1",
+            "prompt": "In a test of a new fertilizer, which group is the control?",
+            "choices": [
+              "The plants given fertilizer",
+              "The plants given the usual or no fertilizer",
+              "The plants in the dark only",
+              "The soil"
+            ],
+            "correctIndex": 1,
+            "explanation": "The control receives the standard condition without the new treatment, so it shows what happens without the fertilizer.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u5-c1-p2",
+            "prompt": "Why is a control needed?",
+            "choices": [
+              "To make the experiment more expensive",
+              "To show whether the observed effect came from the tested change",
+              "To remove the need for data",
+              "To make the graph bigger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Comparing against a control separates the effect of the change from other influences.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u5-c1-p3",
+            "prompt": "A student tests two car ramps but forgets to keep the car the same. What problem does this create?",
+            "choices": [
+              "The data become too precise",
+              "The car is a confounding variable that could explain the results",
+              "The graph cannot be drawn",
+              "The control becomes the treatment"
+            ],
+            "correctIndex": 1,
+            "explanation": "If the car changes, its differences could affect the results, making it unclear which variable caused the change.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u5-c2",
+        "front": "What is the difference between a positive and a negative control?",
+        "back": "A positive control should produce a known result, showing the method works. A negative control should produce no result, showing nothing else causes the effect.",
+        "problems": [
+          {
+            "id": "experimental-design-u5-c2-p1",
+            "prompt": "A test uses a substance known to cause a reaction to check that the method works. What is this called?",
+            "choices": [
+              "A negative control",
+              "A positive control",
+              "A blind test",
+              "A dependent variable"
+            ],
+            "correctIndex": 1,
+            "explanation": "A positive control is expected to produce a known effect, which confirms the method can detect it.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u5-c2-p2",
+            "prompt": "A negative control shows a reaction. What does this suggest?",
+            "choices": [
+              "The method is perfect",
+              "Something other than the tested variable may be causing the reaction",
+              "The data are ready to graph",
+              "The control should be removed"
+            ],
+            "correctIndex": 1,
+            "explanation": "A negative control should show no effect, so a reaction suggests contamination or another factor.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u5-c2-p3",
+            "prompt": "Why does a blind test reduce bias?",
+            "choices": [
+              "It makes the measurements faster",
+              "The person measuring does not know which group is which, so expectations do not shape the readings",
+              "It removes the need for controls",
+              "It changes the independent variable"
+            ],
+            "correctIndex": 1,
+            "explanation": "When the measurer does not know the group, expectations are less likely to influence how results are recorded.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "experimental-design-u6",
+    "title": "Choosing sample size and repeats",
+    "lesson": "A sample is the group of items or trials you actually measure. Sample size is the number of items in that group. A larger sample usually gives a more reliable average, because random differences tend to cancel out when you include more data. A sample of two trials can be strongly affected by one unusual result, while a sample of ten trials gives a clearer picture.\n\nChoosing a sample size involves trade-offs. More trials take more time, materials and effort, so experimenters balance the number of trials against the precision they need. When results vary a lot, more trials are needed to see a clear pattern.\n\nReplication means repeating the whole experiment on different days or with different materials, not just repeating one measurement. Repeating a measurement several times on the same object checks your reading. Replicating the experiment checks whether the pattern holds under new conditions.\n\nWorked example\nA student tests how far a paper airplane flies. Three flights give distances of 4.2, 7.9 and 4.5 meters. The 7.9 m flight is much higher, and the average is 5.5 m. Running seven more flights gives a clearer average, and the student finds that most flights land near 4.5 m, with one unusual flight. The larger sample shows the typical result more clearly.\n\nSummary\nA larger sample gives a more reliable average. Balance sample size against time, and replicate the full experiment when you want to know whether the pattern holds under new conditions.",
+    "cards": [
+      {
+        "id": "experimental-design-u6-c1",
+        "front": "Why does a larger sample usually give a more reliable average?",
+        "back": "Random differences tend to cancel out when more measurements are included, so one unusual result has less effect.",
+        "problems": [
+          {
+            "id": "experimental-design-u6-c1-p1",
+            "prompt": "Which sample is most likely to give a reliable average?",
+            "choices": [
+              "Two trials",
+              "Ten trials",
+              "One trial",
+              "No trials"
+            ],
+            "correctIndex": 1,
+            "explanation": "More trials reduce the effect of random variation, so ten trials give a more reliable average than two.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u6-c1-p2",
+            "prompt": "Three trials give 4, 5 and 12. Why might this average be misleading?",
+            "choices": [
+              "Averages can never be trusted",
+              "One unusual value, 12, pulls the average up",
+              "The numbers are too small",
+              "The trials were too fast"
+            ],
+            "correctIndex": 1,
+            "explanation": "An outlier can shift the average strongly when the sample is small.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u6-c1-p3",
+            "prompt": "A student repeats one measurement five times on the same object. What does this check?",
+            "choices": [
+              "Whether the pattern holds under new conditions",
+              "The precision of the measuring method for that object",
+              "The control group",
+              "The graph scale"
+            ],
+            "correctIndex": 1,
+            "explanation": "Repeating a measurement on the same object checks reading consistency, but it does not test if the pattern holds in new conditions.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "experimental-design-u6-c2",
+        "front": "What is replication in an experiment?",
+        "back": "Repeating the whole experiment, often on different days or with new materials, to see whether the pattern holds.",
+        "problems": [
+          {
+            "id": "experimental-design-u6-c2-p1",
+            "prompt": "Which action is replication?",
+            "choices": [
+              "Reading the same ruler twice",
+              "Repeating the whole experiment with new materials on another day",
+              "Changing two variables at once",
+              "Drawing a graph"
+            ],
+            "correctIndex": 1,
+            "explanation": "Replication repeats the entire experiment, so the result can be checked under new conditions.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u6-c2-p2",
+            "prompt": "Why is replication valuable even if the first experiment worked well?",
+            "choices": [
+              "It proves the first experiment was wrong",
+              "It shows whether the pattern holds beyond one setup",
+              "It makes the data smaller",
+              "It removes the control"
+            ],
+            "correctIndex": 1,
+            "explanation": "Results that appear in repeated experiments under different conditions are more trustworthy.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "experimental-design-u6-c2-p3",
+            "prompt": "A student's first set of flights averages 5.5 m but the replicate set averages 9.0 m with different paper. What should the student conclude?",
+            "choices": [
+              "The first set must be discarded",
+              "The result depends on conditions, so the report should describe both sets",
+              "Paper does not matter at all",
+              "The average is always 9.0 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Differences between sets suggest a factor such as paper type affects the result, which should be reported honestly.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

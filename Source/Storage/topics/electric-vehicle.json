@@ -2,7 +2,7 @@
   {
     "id": "electric-vehicle-u1",
     "title": "Wheels, distance and turns",
-    "lesson": "A wheel that rolls without slipping moves one circumference for each full turn. Circumference is π times the diameter. Distance equals the number of turns times the circumference. Gears change how many turns the wheel makes for each turn of the motor, which changes speed and force.\n\nWorked example\nA wheel rolls 25 cm in one turn. A 2 m trip is 200 cm, so predict 200 ÷ 25 = 8 turns. If eight turns fall short, look for slipping or a smaller actual rolling circumference.\n\nSummary\nOne full turn without slipping moves the vehicle one wheel circumference. Match units before counting turns.",
+    "lesson": "An electric vehicle, or EV, moves because a motor turns its wheels. The motor draws electrical energy from a battery and converts it into mechanical energy. Each wheel turns a number of times for every turn of the motor shaft, which is controlled by gears. Understanding how far one motor turn carries the vehicle helps you plan a design.\n\nThe distance a wheel travels in one full turn equals its circumference, which is found with C = π × d, where d is the diameter. A wheel with a diameter of 6 cm has a circumference of about 3.14 × 6 = 18.8 cm. If the wheel turns 10 times, the vehicle travels about 188 cm.\n\nGears change the relationship between the motor and the wheels. A large gear driving a small gear makes the wheel turn faster but with less turning force. A small gear driving a large gear makes the wheel turn slower but with more force. Choosing the right gear ratio matters for both speed and pulling power.\n\nWorked example\nA motor with a 10-tooth gear drives a 30-tooth gear on the axle. The motor must turn three times for the axle to turn once. If the wheel has a circumference of 20 cm, each axle turn moves the vehicle 20 cm, so three motor turns move it 20 cm.\n\nSummary\nDistance per wheel turn equals the wheel's circumference. Gear ratios decide how many motor turns each wheel turn requires, trading speed for turning force.",
     "cards": [
       {
         "id": "electric-vehicle-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "electric-vehicle-u2",
     "title": "Energy from batteries",
-    "lesson": "A battery stores chemical energy and changes it into electrical energy. The motor changes electrical energy into mechanical energy. Some energy is lost as thermal energy in the wires, the motor and the gears. Efficiency compares the useful energy output with the energy input.\n\nWorked example\nA motor draws 2 A from a 3 V battery for 5 s. The input is 6 watts, or 6 joules each second. In 5 seconds that adds up to 30 J. Some warms the wires and motor.\n\nSummary\nBatteries supply electrical energy. Only part of that energy becomes vehicle motion.",
+    "lesson": "A battery stores chemical energy and releases it as electrical energy when connected to a circuit. Its capacity, often written in watt-hours, tells how much energy it can supply before it runs out. A battery rated 12 watt-hours can supply 12 watts for one hour, or 3 watts for four hours, if it is ideal.\n\nEnergy flow matters for an electric vehicle. Power equals voltage times current, and energy equals power times time. A vehicle that draws more current uses energy faster and has a shorter run time on the same battery. Designers reduce power draw by choosing lightweight parts and efficient gears and wheels.\n\nEnergy is lost in several places. The motor loses some energy as heat, the wires have resistance, and friction in the wheels and gears turns some energy into thermal energy. A well-designed vehicle keeps these losses small so that more of the stored energy moves the car.\n\nWorked example\nA battery stores 6 watt-hours of energy. A vehicle draws an average of 2 watts while running. The run time is 6 ÷ 2 = 3 hours in theory. If friction and heat waste 25 percent of the energy, only 4.5 watt-hours reach the wheels, so the useful run time is 4.5 ÷ 2 = 2.25 hours.\n\nSummary\nBattery energy is the power drawn multiplied by time. Losses from heat, resistance and friction reduce the energy that reaches the wheels.",
     "cards": [
       {
         "id": "electric-vehicle-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "electric-vehicle-u3",
     "title": "Speed and acceleration",
-    "lesson": "Speed is distance divided by time. Acceleration is the change in speed divided by time. A vehicle with a higher average speed covers more distance in the same time. A test track measures speed by timing the vehicle over a known distance.\n\nWorked example\nA car goes from 1 m/s to 7 m/s in 3 s along a straight line. Its velocity increases by 6 m/s, so its average acceleration is 2 m/s each second. Once velocity stays steady, acceleration is zero.\n\nSummary\nSpeed describes how fast a car moves. Acceleration tracks changes in velocity over time.",
+    "lesson": "Speed and acceleration are different. Speed tells how fast a vehicle moves, while acceleration tells how quickly its speed changes. Acceleration is measured in meters per second squared. A vehicle that speeds up from 0 to 4 m/s in 2 seconds has an acceleration of 2 m/s².\n\nForce is needed to accelerate a vehicle. Newton's second law says that force equals mass times acceleration, F = m × a. A heavier vehicle needs more force to reach the same acceleration. This is why designers keep mass low when they want quick starts.\n\nFriction resists motion. The friction between the tires and the floor provides the grip the vehicle needs to accelerate. If the wheels spin without gripping, the vehicle loses acceleration. Choosing the right tires and keeping the wheels light helps the motor's force move the vehicle forward.\n\nWorked example\nTwo vehicles have the same motor force of 0.5 N. Vehicle A has a mass of 0.25 kg and accelerates at 0.5 ÷ 0.25 = 2 m/s². Vehicle B has a mass of 0.5 kg and accelerates at 1 m/s². Vehicle A speeds up twice as quickly because it is half as heavy.\n\nSummary\nAcceleration equals force divided by mass. Lighter vehicles speed up more quickly with the same force, and good grip lets that force move the vehicle.",
     "cards": [
       {
         "id": "electric-vehicle-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "electric-vehicle-u4",
     "title": "Designing for a challenge",
-    "lesson": "Vehicle challenges often reward a design that meets a goal, such as traveling far, carrying a load or stopping at a target. Designers balance speed, force, energy use and reliability. Testing a design and changing one feature at a time shows what truly helps.\n\nWorked example\nA car stops 6 cm, 5 cm and 7 cm beyond a target. The errors cluster around 6 cm long. Move the stopping setting a little earlier and repeat to see if the cluster moves toward zero.\n\nSummary\nA consistent miss suggests a setting to adjust. Widely scattered results call for checking repeatability.",
+    "lesson": "A design challenge asks you to meet specific goals, such as traveling a set distance, carrying a load or completing a course. Begin by writing down the goals and the rules. Then sketch several possible designs and predict how each might perform. Choose one design to build and test it against the goals.\n\nTesting should be repeated. Run the vehicle several times and record the distance, time and energy used. Compare the results with your predictions. If the vehicle does not meet a goal, identify the cause. Is the battery too weak, the wheels too heavy, or the gears too fast or too slow?\n\nImprove one feature at a time. If you change the wheels and the gears at the same time, you cannot tell which change helped. After each test, record what you changed and what happened. This makes your final design easier to explain.\n\nWorked example\nA challenge requires a vehicle to travel 3 meters as quickly as possible. The first test takes 12 seconds. The student changes the gear ratio to a faster setting and retests, reducing the time to 9 seconds. Then the student lightens the chassis, and the time drops to 7.5 seconds. Each change is tested separately, so the improvement can be attributed correctly.\n\nSummary\nDefine goals and rules, predict performance, and test repeatedly. Change one feature at a time and record results so you can explain the final design.",
     "cards": [
       {
         "id": "electric-vehicle-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "25 m ÷ 4 s = 6.25 m/s, faster than 25 m ÷ 5 s = 5 m/s.",
             "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electric-vehicle-u5",
+    "title": "Steering and turning",
+    "lesson": "A vehicle that can only drive straight is not very useful. Steering changes the direction a vehicle travels. In many small electric vehicles, two wheels are powered by the motor, while the front wheels or a caster turn to change direction. Differential steering is another method. The two drive wheels turn at different speeds, so the vehicle curves toward the slower wheel.\n\nTurning also depends on the vehicle's wheelbase, the distance between the front and rear axles, and its track width, the distance between left and right wheels. A longer wheelbase makes a wider turning circle. A wider track can make the vehicle more stable when turning at higher speeds.\n\nWhen a vehicle turns, the outer wheel must travel a longer path than the inner wheel. If both wheels are forced to turn at the same speed, one wheel may slip or drag. Designers allow for this by choosing a steering method that matches the vehicle's layout.\n\nWorked example\nA vehicle with differential steering has its left wheel turning at 4 cm per second and its right wheel turning at 8 cm per second. The vehicle curves toward the left, where the wheel is slower. If both wheels turned at 6 cm per second, the vehicle would drive straight.\n\nSummary\nSteering changes direction by turning wheels or by running drive wheels at different speeds. The wheelbase and track width affect how tightly the vehicle can turn.",
+    "cards": [
+      {
+        "id": "electric-vehicle-u5-c1",
+        "front": "What is differential steering?",
+        "back": "Steering by driving the two wheels at different speeds, so the vehicle curves toward the slower wheel.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u5-c1-p1",
+            "prompt": "In differential steering, which direction does the vehicle curve if the left wheel is slower?",
+            "choices": [
+              "Right",
+              "Left",
+              "Straight ahead",
+              "Backward"
+            ],
+            "correctIndex": 1,
+            "explanation": "The vehicle turns toward the slower wheel, so a slower left wheel makes the vehicle curve left.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u5-c1-p2",
+            "prompt": "Both drive wheels turn at the same speed. What is the most likely path?",
+            "choices": [
+              "A sharp turn",
+              "A straight path",
+              "A circle",
+              "Backward motion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Equal wheel speeds produce straight-line motion, so differential steering needs unequal speeds to turn.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u5-c1-p3",
+            "prompt": "A vehicle's right wheel turns at 10 cm/s and its left wheel turns at 5 cm/s. Which way does it curve, and why?",
+            "choices": [
+              "Right, because the left wheel is faster",
+              "Left, because the left wheel is slower",
+              "Left, because the right wheel is slower",
+              "It does not curve"
+            ],
+            "correctIndex": 1,
+            "explanation": "The right wheel is faster, which pushes the vehicle toward the slower left side, so it curves left.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u5-c2",
+        "front": "How does wheelbase affect turning?",
+        "back": "A longer wheelbase, the distance between front and rear axles, usually makes a wider turning circle.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u5-c2-p1",
+            "prompt": "Which change would most likely make a vehicle turn in a tighter circle?",
+            "choices": [
+              "A longer wheelbase",
+              "A shorter wheelbase",
+              "A heavier battery",
+              "A larger gear"
+            ],
+            "correctIndex": 1,
+            "explanation": "A shorter wheelbase lets the vehicle pivot in a smaller circle.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u5-c2-p2",
+            "prompt": "What is the track width of a vehicle?",
+            "choices": [
+              "The distance between front and rear axles",
+              "The distance between left and right wheels",
+              "The length of the battery",
+              "The height of the chassis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Track width is measured across the vehicle from one wheel to the other on the same axle.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u5-c2-p3",
+            "prompt": "Why does the outer wheel travel farther than the inner wheel in a turn?",
+            "choices": [
+              "It is heavier",
+              "It follows a larger circle in the same turn",
+              "It has more friction",
+              "It has more gears"
+            ],
+            "correctIndex": 1,
+            "explanation": "The outer wheel is farther from the center of the turn, so it must travel a longer path in the same time.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electric-vehicle-u6",
+    "title": "Friction, traction and grip",
+    "lesson": "Traction is the grip between a tire and the surface it rolls on. Without traction, the wheels spin and the vehicle does not move forward. Friction is the force that resists sliding between two surfaces. The friction between the tires and the floor provides the force that pushes the vehicle forward when the wheels turn.\n\nStatic friction acts on a wheel that is gripping the floor and rolling without sliding. It is the force that the motor depends on to move the vehicle. Kinetic friction acts when surfaces slide across each other, such as when a wheel skids. Kinetic friction is usually weaker than static friction, so a sliding wheel gives less forward force.\n\nThe maximum static friction depends on the weight pressing the tire to the floor and on the roughness of the two surfaces. A heavier vehicle can have more traction because it presses the tires harder. However, extra weight also needs more force to accelerate, so designers balance grip against mass.\n\nWorked example\nA vehicle has a total weight of 2 N. If the static friction coefficient between the tire and the floor is 0.5, the maximum traction force is 0.5 × 2 = 1 N. If the motor supplies more than 1 N of turning force, the wheel begins to spin instead of driving the vehicle forward.\n\nSummary\nTraction depends on friction between tires and the floor. Static friction gives forward force when wheels grip, while kinetic friction is weaker when wheels slide.",
+    "cards": [
+      {
+        "id": "electric-vehicle-u6-c1",
+        "front": "What is traction?",
+        "back": "The grip between a tire and the surface that lets the wheel push the vehicle forward without slipping.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u6-c1-p1",
+            "prompt": "What happens when a driven wheel has too little traction?",
+            "choices": [
+              "It grips more strongly",
+              "It spins without moving the vehicle forward",
+              "It stops the motor",
+              "It makes the battery charge"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without enough grip, the wheel slips and the vehicle does not move forward as much as the wheel turns.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u6-c1-p2",
+            "prompt": "Which type of friction acts on a wheel that rolls without sliding?",
+            "choices": [
+              "Kinetic friction",
+              "Static friction",
+              "Air resistance",
+              "Magnetic force"
+            ],
+            "correctIndex": 1,
+            "explanation": "Static friction acts on a wheel gripping the floor, and it is the friction that provides forward force.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u6-c1-p3",
+            "prompt": "Why does a heavier vehicle sometimes have more traction?",
+            "choices": [
+              "Weight removes friction",
+              "The extra weight presses the tires harder onto the floor",
+              "Heavy vehicles have no tires",
+              "Weight increases the battery voltage"
+            ],
+            "correctIndex": 1,
+            "explanation": "More weight increases the normal force on the tires, which allows more maximum friction.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "electric-vehicle-u6-c2",
+        "front": "Why is kinetic friction usually less than static friction?",
+        "back": "Once surfaces start to slide, less friction resists motion than was needed to start the motion.",
+        "problems": [
+          {
+            "id": "electric-vehicle-u6-c2-p1",
+            "prompt": "A wheel that skids across the floor loses forward force. Which friction is acting?",
+            "choices": [
+              "Static friction",
+              "Kinetic friction",
+              "Gravity",
+              "Tension"
+            ],
+            "correctIndex": 1,
+            "explanation": "A sliding wheel experiences kinetic friction, which usually gives less forward push than static friction.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u6-c2-p2",
+            "prompt": "A vehicle weighs 4 N and the friction coefficient is 0.25. What is the maximum traction force?",
+            "choices": [
+              "0.25 N",
+              "1 N",
+              "4 N",
+              "16 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "Maximum traction is the coefficient times the normal force: 0.25 × 4 = 1 N.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "electric-vehicle-u6-c2-p3",
+            "prompt": "A motor supplies 1.5 N of turning force but the maximum traction is 1 N. What will most likely happen?",
+            "choices": [
+              "The vehicle accelerates smoothly",
+              "The wheels slip and spin",
+              "The motor stops",
+              "The battery is recharged"
+            ],
+            "correctIndex": 1,
+            "explanation": "When the applied force exceeds maximum static friction, the wheel slides and spins instead of gripping.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]

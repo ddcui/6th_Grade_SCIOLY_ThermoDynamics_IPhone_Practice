@@ -2,7 +2,7 @@
   {
     "id": "chemistry-lab-u1",
     "title": "Mass, volume and density",
-    "lesson": "Mass measures how much matter an object contains. Volume measures how much space it takes up. Density is mass divided by volume. Solutions are mixtures in which one substance, the solute, dissolves in another, the solvent. The amount of solute compared with the whole solution is its concentration.\n\nWorked example\nA stone has a mass of 54 g. Water in a cylinder rises from 30 mL to 50 mL when the stone is submerged. The stone occupies 20 mL, so its density is 54 ÷ 20 = 2.7 g/mL.\n\nSummary\nFind the volume displaced by subtracting the two readings. Divide mass by that volume to find density.",
+    "lesson": "Mass is the amount of matter in an object. Volume is the amount of space it occupies. Density connects the two. It is the mass of a substance divided by its volume, and it is usually written in grams per cubic centimeter (g/cm³) for solids and liquids, or grams per milliliter (g/mL) for liquids.\n\nDensity helps identify materials. Water has a density of about 1.0 g/mL. Ice is less dense, about 0.92 g/mL, which is why ice floats. Aluminum is about 2.7 g/cm³, and iron is about 7.9 g/cm³. Two objects of the same size can have very different masses if they are made of different materials.\n\nTo find density, measure the mass with a balance and measure the volume. For a regular solid, multiply length, width and height. For an irregular solid, use water displacement: lower the object into a graduated cylinder and read how much the water level rises.\n\nWorked example\nA metal cube has a mass of 54 g and sides of 2 cm. Its volume is 2 × 2 × 2 = 8 cm³. Its density is 54 ÷ 8 = 6.75 g/cm³. Because this is close to aluminum's density, the cube is probably aluminum, although alloys can differ.\n\nSummary\nDensity equals mass divided by volume. Measure both carefully and compare your result with known values.",
     "cards": [
       {
         "id": "chemistry-lab-u1-c1",
@@ -156,7 +156,7 @@
   {
     "id": "chemistry-lab-u2",
     "title": "Concentration",
-    "lesson": "Concentration tells how much solute is in a solution. Percent by mass is the mass of solute divided by the total mass of the solution, multiplied by 100. Molarity is the number of moles of solute per liter of solution. Dilution adds solvent to lower the concentration while the amount of solute stays the same.\n\nWorked example\nA drink contains 6 g of sugar in 200 mL of solution. Add water until the total volume reaches 600 mL. Each 100 mL now contains 1 g of sugar because the same 6 g is spread across six equal portions.\n\nSummary\nConcentration measures the amount of solute per amount of solution. Dilution spreads the same solute through a larger volume.",
+    "lesson": "A solution is a mixture in which one substance, the solute, dissolves evenly in another, the solvent. Concentration tells you how much solute is in a given amount of solution. A common unit is grams per liter, which is the mass of solute divided by the volume of the whole solution.\n\nStronger solutions contain more solute for the same volume. If you dissolve 10 g of salt in 1 liter of water, the concentration is 10 g/L. If you dissolve 20 g in the same volume, the concentration doubles. Concentration is not the same as the amount of water. Adding water to a solution makes it weaker.\n\nDilution reduces concentration by adding solvent. When you dilute a solution, the amount of solute stays the same, but the total volume grows. Scientists often dilute stock solutions to make the needed strength for an experiment.\n\nWorked example\nYou have 100 mL of a 4 g/L salt solution. The total solute is 0.100 L × 4 g/L = 0.4 g. If you add water until the volume is 400 mL, the solute is still 0.4 g, so the new concentration is 0.4 g ÷ 0.400 L = 1 g/L.\n\nSummary\nConcentration is solute per unit of solution. Dilution adds solvent, which lowers concentration while the amount of solute stays the same.",
     "cards": [
       {
         "id": "chemistry-lab-u2-c1",
@@ -310,7 +310,7 @@
   {
     "id": "chemistry-lab-u3",
     "title": "Measuring with care",
-    "lesson": "Accurate lab work depends on careful measurement and clear records. Significant figures show the precision of a measurement. Repeating a measurement and averaging the results reduces random error. Calibrated tools, such as graduated cylinders and pipettes, give more reliable volumes.\n\nWorked example\nA cylinder reads 24 mL from above and 23 mL at eye level. Looking down shifts the apparent position against the marks. For water, line up your eye with the bottom of the curved surface and record the reading with units.\n\nSummary\nUse a consistent viewing angle and read the scale divisions before estimating between marks.",
+    "lesson": "Good measurement starts with the right tool. A graduated cylinder is good for measuring liquid volumes to the nearest 0.1 or 1 milliliter. A beaker is not accurate for measuring volume. A digital balance gives mass to a fixed number of decimal places. Read each instrument with your eye level even with the liquid, because looking from above or below changes the reading.\n\nEvery measurement has uncertainty. The last digit you record should be the estimated digit between the smallest marks on the scale. If a cylinder has marks every 1 mL, you can estimate to 0.1 mL. Recording 25 mL when you could read 25.3 mL throws away information, and writing 25.3 when the scale only shows 1 mL marks claims too much.\n\nAlways include units. A number without a unit is not a measurement. A reading of 12 is meaningless, but 12 g or 12 mL tells a reader what was measured.\n\nWorked example\nA balance shows 4.87 g. Adding 0.5 g of sample gives 5.37 g. Writing the result as 5.4 g would round away useful information, while writing 5.37 g keeps the precision of the balance. The unit g keeps the measurement meaningful.\n\nSummary\nChoose a precise tool, read it at eye level, record one estimated digit beyond the scale, and always write units.",
     "cards": [
       {
         "id": "chemistry-lab-u3-c1",
@@ -464,7 +464,7 @@
   {
     "id": "chemistry-lab-u4",
     "title": "Safety and records",
-    "lesson": "Safe labs protect people and results. Wear goggles, label containers, and never taste chemicals. Record data as you go, in clear tables with units, and keep notes that allow someone else to repeat the work. Good records show what was done, what was measured and what was concluded.\n\nWorked example\nA notebook says a solution turned cloudy. A second entry says sample B went from clear to cloudy 20 seconds after mixing. The second record lets a partner identify the sample and compare the timing in another trial.\n\nSummary\nFollow lab instructions and keep sample labels, measurements and observations together. Record changes as they happen.",
+    "lesson": "Laboratory safety comes first. Wear goggles whenever you work with chemicals, heating or glass. Tie back long hair, avoid loose sleeves, and never eat or drink in the lab. Read the label on every bottle before you open it, and never smell a substance by putting your nose over the container. Waft the vapor toward your nose with your hand.\n\nWhen you finish, clean up according to your teacher's directions. Dispose of chemicals in the correct containers, not down the sink, unless instructed. Wash your hands after every experiment.\n\nRecords are part of science. Write your observations in a notebook as you work, not from memory later. Record the date, the procedure, measurements with units, and anything unexpected. A clear record allows another person to repeat your experiment and check your results.\n\nWorked example\nA student sees a color change in a test tube and writes only \"it worked.\" A better record says: \"Solution turned from pale blue to dark green after 30 seconds at 21 °C, 5 mL of reagent added.\" The detailed note lets someone else repeat the experiment and spot a problem if the results differ.\n\nSummary\nWear goggles, read labels, and never taste or sniff chemicals directly. Keep complete, dated notes with measurements and units.",
     "cards": [
       {
         "id": "chemistry-lab-u4-c1",
@@ -609,6 +609,216 @@
             "correctIndex": 3,
             "explanation": "A careful claim notes the support and the need for more evidence.",
             "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemistry-lab-u5",
+    "title": "Mixtures and separating them",
+    "lesson": "Most materials around you are mixtures, not pure substances. A mixture contains two or more substances that are not chemically joined. Salt water, sand in soil and the pieces in a trail mix are all mixtures. Because the parts keep their own properties, you can separate them with physical methods.\n\nFiltration separates a solid that does not dissolve from a liquid. Pour the mixture through filter paper in a funnel. The liquid passes through the paper, while the solid stays behind. Evaporation separates a dissolved solid from its solvent. Heat the solution gently until the water turns to vapor and leaves the solid behind.\n\nSome mixtures separate by density or by magnetism. Iron filings can be pulled out of sand with a magnet, and oil floats on water because it is less dense. Chromatography separates colors in ink by how fast each dye moves through paper with a solvent.\n\nWorked example\nA mixture of sand, salt and water is separated in three steps. First, filter the sand out of the water. Second, heat the salt water until the water evaporates, leaving salt crystals. Each step uses a different property of the parts, such as solubility and particle size.\n\nSummary\nMixtures can be separated by properties such as particle size, solubility, density and magnetism. Choose the method that matches the difference you can exploit.",
+    "cards": [
+      {
+        "id": "chemistry-lab-u5-c1",
+        "front": "How do you separate sand from water?",
+        "back": "Filtration. The sand is too large to pass through filter paper, while the water passes through.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u5-c1-p1",
+            "prompt": "Which method separates an undissolved solid from a liquid?",
+            "choices": [
+              "Filtration",
+              "Melting",
+              "Electrolysis",
+              "Fermentation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Filtration passes the liquid through filter paper and keeps the solid behind.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u5-c1-p2",
+            "prompt": "How do you recover salt from salt water?",
+            "choices": [
+              "Filtration",
+              "Evaporation",
+              "Magnetism",
+              "Adding more water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Evaporation removes the water as vapor and leaves the dissolved salt as crystals.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u5-c1-p3",
+            "prompt": "Iron filings are mixed with sand. Which property makes them easy to separate?",
+            "choices": [
+              "Color",
+              "Magnetism",
+              "Taste",
+              "Temperature"
+            ],
+            "correctIndex": 1,
+            "explanation": "Iron is attracted to a magnet, so a magnet can pull the filings out of the sand.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u5-c2",
+        "front": "What does chromatography separate?",
+        "back": "Substances in a mixture, such as dyes in ink, based on how far each moves with a solvent through paper.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u5-c2-p1",
+            "prompt": "Why do dyes separate in chromatography?",
+            "choices": [
+              "They are different sizes and dissolve differently, so they travel at different speeds",
+              "They all weigh the same",
+              "They react with the paper",
+              "They are all the same color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each dye moves at a different rate depending on how strongly it sticks to the paper and how well it dissolves in the solvent.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u5-c2-p2",
+            "prompt": "Which property of oil and water lets oil float on top after mixing?",
+            "choices": [
+              "Oil is less dense than water",
+              "Oil is heavier than water",
+              "Oil has no mass",
+              "Water is a solid"
+            ],
+            "correctIndex": 0,
+            "explanation": "Oil has a lower density than water, so it rises to the top and separates.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u5-c2-p3",
+            "prompt": "A student wants to separate two dyes from ink. Which method should they try?",
+            "choices": [
+              "Filtration",
+              "Chromatography",
+              "Magnetism",
+              "Boiling until dry"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chromatography separates dissolved colors that travel at different speeds in paper.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemistry-lab-u6",
+    "title": "Significant figures and lab calculations",
+    "lesson": "When you calculate with measurements, your answer can only be as precise as the least precise number you used. Significant figures are the digits that carry meaning in a measurement. They include every non-zero digit, zeros between non-zero digits, and trailing zeros after a decimal point. Leading zeros, such as in 0.0045, are not significant.\n\nWhen multiplying or dividing, round the answer to the same number of significant figures as the measurement with the fewest. When adding or subtracting, round to the same number of decimal places as the measurement with the fewest decimal places.\n\nCalculations also need consistent units. Convert all quantities to the same system before you combine them. For example, 250 mL must become 0.250 L before you divide by a volume measured in liters. Writing units at every step helps you catch mistakes, because the units must cancel to give the correct final unit.\n\nWorked example\nA liquid has a mass of 12.4 g and a volume of 3.1 mL. Density is 12.4 ÷ 3.1 = 4.0 g/mL. The mass has three significant figures and the volume has two, so the answer keeps two: 4.0 g/mL.\n\nSummary\nRound results to the fewest significant figures in the measurements. Convert units first, and keep units in every step.",
+    "cards": [
+      {
+        "id": "chemistry-lab-u6-c1",
+        "front": "How many significant figures are in 0.0045?",
+        "back": "Two. The leading zeros are placeholders and do not count, while 4 and 5 are significant.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u6-c1-p1",
+            "prompt": "How many significant figures are in 0.0045?",
+            "choices": [
+              "5",
+              "4",
+              "2",
+              "3"
+            ],
+            "correctIndex": 2,
+            "explanation": "Leading zeros do not count. Only the 4 and 5 are significant.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u6-c1-p2",
+            "prompt": "How many significant figures are in 1200 (with no decimal point)?",
+            "choices": [
+              "4",
+              "3",
+              "2",
+              "Cannot be determined"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without a decimal point, the trailing zeros are not considered significant, so the number has two significant figures.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u6-c1-p3",
+            "prompt": "A student measures 3.20 g and 1.5 g and adds them. How precise should the sum be?",
+            "choices": [
+              "To the tenth of a gram",
+              "To the hundredth of a gram",
+              "To the thousandth of a gram",
+              "To the gram only"
+            ],
+            "correctIndex": 0,
+            "explanation": "For addition, the answer is limited by the measurement with the fewest decimal places, which is 1.5 g, so the sum is reported to the tenth of a gram.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-lab-u6-c2",
+        "front": "What do you do when multiplying or dividing measurements?",
+        "back": "Round the answer to the same number of significant figures as the measurement with the fewest.",
+        "problems": [
+          {
+            "id": "chemistry-lab-u6-c2-p1",
+            "prompt": "A calculation divides 12.4 g by 3.1 mL. How many significant figures should the density have?",
+            "choices": [
+              "One",
+              "Two",
+              "Three",
+              "Four"
+            ],
+            "correctIndex": 1,
+            "explanation": "The volume has two significant figures, which is the fewest, so the answer keeps two.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u6-c2-p2",
+            "prompt": "Convert 250 mL to liters before dividing by a volume in liters. What is the conversion?",
+            "choices": [
+              "250 L",
+              "2.50 L",
+              "0.250 L",
+              "0.0250 L"
+            ],
+            "correctIndex": 2,
+            "explanation": "There are 1000 mL in 1 L, so 250 mL equals 0.250 L.",
+            "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "chemistry-lab-u6-c2-p3",
+            "prompt": "A mass of 8.00 g is divided by a volume of 2.0 mL. Which answer is reported correctly?",
+            "choices": [
+              "4 g/mL",
+              "4.0 g/mL",
+              "4.00 g/mL",
+              "4.000 g/mL"
+            ],
+            "correctIndex": 1,
+            "explanation": "The volume has two significant figures, so the answer is rounded to two: 8.00 ÷ 2.0 = 4.0 g/mL.",
+            "difficulty": 3,
             "source": "HeatLab"
           }
         ]
