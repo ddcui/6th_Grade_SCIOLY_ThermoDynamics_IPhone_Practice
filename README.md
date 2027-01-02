@@ -502,3 +502,21 @@ An unsubmitted weekly test is not scored when the week ends, and the page says s
 **Code.** `RotationSchedule` in `Source/Storage/Pilot.swift` computes the next local midnight and the next ISO Monday. `Study` carries `nextDailyChange` and `nextWeeklyChange`, set on every load. `countdownText` formats the time left. `RotationCountdown` in `Source/App/HeatLabApp.swift` is a one-second `TimelineView` that reloads through `send(.load)`. No schema change was needed.
 
 **Verified.** `swift run StorageChecks` passes, including `checkRotationSchedule` (boundaries across a Friday and a Sunday, the Monday boundary, formatting, and the stored snapshot). `xcodebuild` builds HeatLab for the iOS Simulator. The app launched on the simulator title page. The Today and test-page countdowns were not viewed on screen, because they need a profile and topic first.
+
+### 2027-01-02 — Rewards phases 2 to 4: ledger, badges and celebration
+
+**Ledger (migration 7).** Schema version 7 adds a `reward` table with a stable `id`, a `kind` (`unit`, `milestone` or `streak`), the `unit_id` for unit rewards and the time earned. `finish` grants the unit reward only on the first completion of a unit, in the same transaction as `lesson_completion`. Existing completions are backfilled as unit rewards, and milestones for the earlier completions are backfilled by order. Streaks are not backfilled; they are checked on the next completion. Reset deletes rewards with progress. Profiles already have separate databases, so rewards are per profile without a profile column.
+
+**Milestones and streak.** Milestones are granted at 1, 3, 6 and 11 finished units, once each. The streak is granted when lessons were finished on three consecutive local calendar days, using the same `date(…, 'localtime')` as daily progress. Events with fewer units, such as the four-unit event catalogs, cannot reach 6 or 11 units, so those badges stay locked there.
+
+**Progress.** A **Rewards** panel lists each unit reward with its date, then shows the milestone and three-day badges as earned or locked. Locked badges are labelled as locked for VoiceOver.
+
+**Celebration.** Completing a lesson shows a **Reward earned** banner on Learn, naming each reward from that completion. It stays until the next action refreshes the snapshot, and it is never shown from the stored data on later loads. VoiceOver announces it once through `AccessibilityNotification`. Reduce Motion removes the fade.
+
+**Not changed.** Scoring, first-attempt accuracy, daily assignments and spaced repetition are unchanged. Rewards only add records and display.
+
+**Verified.** `swift run StorageChecks` passes, including the new `checkRewards` (first completion, repeated finish, day two and day three with streak, reopen, a gap that does not extend the streak, and reset) and the version 5 upgrade, which now also creates the reward table. The newer-schema check now expects version 8. `xcodebuild` builds HeatLab for the iOS Simulator.
+
+**Not yet checked.** The banner, ledger and badges were not viewed on a simulator screen, and not at accessibility text sizes. Unit and milestone rewards are not yet shown on Today beyond the existing line.
+
+**Note.** `Tests/` contains untracked PDF folders that are not part of this change, and SwiftPM prints a warning that it found unhandled files there. They are not committed here.

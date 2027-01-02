@@ -88,11 +88,37 @@ public enum RandomTestSource: Sendable, Hashable {
     }
 }
 
+/// A reward earned once and kept. Unit rewards come from the first completion of a unit.
+/// Milestones mark 1, 3, 6 and 11 finished units, and streaks mark lessons on three consecutive days.
+public struct Reward: Sendable, Identifiable, Hashable {
+    public enum Kind: String, Sendable { case unit, milestone, streak }
+    public static let milestoneUnits = [1, 3, 6, 11]
+    public static let streakDays = 3
+
+    public let id: String
+    public let kind: Kind
+    public let unitID: String?
+    public let earnedAt: Date
+
+    public init(id: String, kind: Kind, unitID: String?, earnedAt: Date) {
+        self.id = id
+        self.kind = kind
+        self.unitID = unitID
+        self.earnedAt = earnedAt
+    }
+
+    public static func milestoneID(_ units: Int) -> String { "milestone:units-\(units)" }
+    public static let streakID = "streak:\(streakDays)"
+}
+
 public struct Study: Sendable {
     public var day = ""
     public var subject = "Thermodynamics"
     public var lessonID = ""
     public var lessons: [Lesson] = []
+    public var rewards: [Reward] = []
+    /// Reward IDs earned by the action that produced this snapshot; empty on later loads.
+    public var newRewards: [String] = []
     public var cardCatalog: [Card] = []
     public var problemCatalog: [String: Problem] = [:]
     public var currentLesson: Lesson? { lessons.first { $0.id == lessonID } }

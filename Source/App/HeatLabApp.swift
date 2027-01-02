@@ -384,6 +384,7 @@ private struct StudyHome: View {
     @Environment(\.scenePhase) private var phase
     @Environment(\.colorScheme) private var scheme
     @Environment(\.dynamicTypeSize) private var size
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let topic: Topic
     let learner: Learner
     let profile: LearnerProfile?
@@ -927,8 +928,34 @@ private struct StudyHome: View {
         .accessibilityElement(children: .combine)
     }
 
+    /// Rewards roadmap, phase 4: a one-time banner for rewards earned by the last completion.
+    /// It stays until the next action, which refreshes the snapshot, and is announced once.
+    private var rewardBanner: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Label("Reward earned", systemImage: "star.circle.fill")
+                .font(.headline).foregroundStyle(accent).accessibilityAddTraits(.isHeader)
+            ForEach(data.newRewards, id: \.self) { id in Text(rewardName(id)) }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .panel()
+        .accessibilityElement(children: .combine)
+    }
+
+    private func rewardName(_ id: String) -> String {
+        if id.hasPrefix("unit:") {
+            let unit = String(id.dropFirst(5))
+            return "Unit complete: \(data.lessons.first { $0.id == unit }?.title ?? unit)"
+        }
+        if id == Reward.streakID { return "Three days in a row" }
+        if let units = Reward.milestoneUnits.first(where: { id == Reward.milestoneID($0) }) {
+            return "\(units) \(units == 1 ? "unit" : "units") finished"
+        }
+        return "Reward"
+    }
+
     private var learning: some View {
         Group {
+            if !data.newRewards.isEmpty { rewardBanner.transition(.opacity) }
             if data.currentLesson?.completed == true { rewardPanel }
             if let lesson = data.currentLesson {
                 Text(lesson.title).font(.title.bold())
@@ -958,6 +985,39 @@ private struct StudyHome: View {
                 }.panel()
             }
         }
+        .animation(reduceMotion ? nil : .easeOut(duration: 0.3), value: data.newRewards)
+        .onChange(of: data.newRewards) { _, earned in
+            guard !earned.isEmpty else { return }
+            AccessibilityNotification.Announcement("Reward earned. " + earned.map(rewardName).joined(separator: ". ")).post()
+        }
+    }
+
+
+    /// Rewards roadmap, phases 2 and 3: unit rewards with dates, and milestone and streak badges.
+    private var rewardsPanel: some View {
+        let units = data.rewards.filter { $0.kind == .unit }
+        return VStack(alignment: .leading, spacing: 12) {
+            Text("Rewards").font(.headline).accessibilityAddTraits(.isHeader)
+            Text("\(units.count) unit \(units.count == 1 ? "reward" : "rewards") earned").font(.title2.bold())
+            ForEach(units) { reward in
+                let unit = data.lessons.first { $0.id == reward.unitID }?.title ?? reward.unitID ?? "Unit"
+                Text("\(unit) • \(reward.earnedAt.formatted(date: .abbreviated, time: .omitted))")
+                    .font(.subheadline).foregroundStyle(.secondary)
+            }
+            ForEach(Reward.milestoneUnits, id: \.self) { count in
+                badge("\(count) \(count == 1 ? "unit" : "units") finished",
+                      earned: data.rewards.contains { $0.id == Reward.milestoneID(count) })
+            }
+            badge("Three days in a row", earned: data.rewards.contains { $0.id == Reward.streakID })
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .panel()
+    }
+
+    private func badge(_ title: String, earned: Bool) -> some View {
+        Label(title, systemImage: earned ? "star.circle.fill" : "lock.circle")
+            .foregroundStyle(earned ? accent : .secondary)
+            .accessibilityLabel("\(title), \(earned ? "earned" : "locked")")
     }
 
     @ViewBuilder private var flashcards: some View {
@@ -1212,6 +1272,7 @@ private struct StudyHome: View {
                 Text("\(data.completedLessons) of \(data.lessons.count) units").font(.title.bold())
                 ProgressView(value: Double(data.completedLessons), total: Double(max(1,data.lessons.count)))
             }.panel()
+            rewardsPanel
             Text("Progress by concept").font(.title2.bold())
             ForEach(data.lessons) { lesson in
                 VStack(alignment: .leading, spacing: 8) {

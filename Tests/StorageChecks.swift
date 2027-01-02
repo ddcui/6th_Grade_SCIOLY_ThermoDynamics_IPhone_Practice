@@ -349,12 +349,13 @@ struct StorageChecks {
         let afterUpgrade = try await upgraded.study(.load, on: tomorrow)
         precondition(afterUpgrade.problems == stable.problems && afterUpgrade.total == stable.total)
         try await checkNotes(path: path)
-        try await reopened.execute("PRAGMA user_version = 7")
+        try await reopened.execute("PRAGMA user_version = 8")
         do {
             _ = try Database.testing(path)
             fatalError("Newer schema accepted")
-        } catch StorageError.incompatibleVersion(7) {}
+        } catch StorageError.incompatibleVersion(8) {}
         try await checkRotation(path: path + ".rotation")
+        try await checkRewards(path: path + ".rewards")
         try await checkRotationSchedule(path: path + ".schedule")
         try await checkDailyTestQuestions(path: path + ".daily-tests")
         for version in [1, 2, 4] {
@@ -426,6 +427,36 @@ struct StorageChecks {
     static func unwrapDate(_ date: Date?) throws -> Date {
         guard let date else { throw StorageError.invalidStore }
         return date
+    }
+
+    /// Rewards: unit, milestone and streak grants happen once, survive reopening and are cleared by reset.
+    static func checkRewards(path: String) async throws {
+        defer { try? FileManager.default.removeItem(atPath: path) }
+        let db = try Database.testing(path)
+        let start = Date()
+        func date(_ offset: Int) -> Date {
+            Calendar.current.date(byAdding: .day, value: offset, to: start)!
+        }
+        let initial = try await db.study(.load, on: start)
+        precondition(initial.rewards.isEmpty && initial.newRewards.isEmpty)
+        let first = try await db.study(.finish, on: date(0))
+        let firstUnit = "unit:\(first.lessonID)"
+        precondition(Set(first.newRewards) == [firstUnit, Reward.milestoneID(1)], "First completion: \(first.newRewards)")
+        precondition(first.rewards.count == 2 && first.rewards.contains { $0.kind == .unit && $0.unitID == first.lessonID })
+        let repeated = try await db.study(.finish, on: date(0))
+        precondition(repeated.newRewards.isEmpty && repeated.rewards.count == 2, "Repeated finish granted a reward")
+        let second = try await db.study(.finish, on: date(1))
+        precondition(second.newRewards == ["unit:\(second.lessonID)"], "Day two: \(second.newRewards)")
+        let third = try await db.study(.finish, on: date(2))
+        precondition(Set(third.newRewards) == ["unit:\(third.lessonID)", Reward.milestoneID(3), Reward.streakID],
+                     "Day three: \(third.newRewards)")
+        let reopened = try await Database.testing(path).study(.load, on: date(2))
+        precondition(reopened.rewards.count == 6 && reopened.newRewards.isEmpty, "Rewards lost on reopen")
+        let gap = try await db.study(.finish, on: date(5))
+        precondition(gap.newRewards == ["unit:\(gap.lessonID)"], "Streak must require consecutive days")
+        let cleared = try await db.study(.reset, on: date(5))
+        precondition(cleared.rewards.isEmpty && cleared.completedLessons == 0, "Reset kept rewards")
+        print("Passed unit, milestone and streak rewards.")
     }
 
     static func checkRotation(path: String) async throws {

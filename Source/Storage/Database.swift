@@ -40,7 +40,7 @@ public actor Database {
                 guard let file = bundle.url(forResource: "schema", withExtension: "sql")
                 else { throw StorageError.missingSchema }
                 try Self.execute(db, String(contentsOf: file, encoding: .utf8))
-            case 1, 2, 3, 4, 5, 6: break
+            case 1, 2, 3, 4, 5, 6, 7: break
             case let version: throw StorageError.incompatibleVersion(version)
             }
             // Some version-two installations have daily items but lack the lesson table.
@@ -137,6 +137,28 @@ public actor Database {
                         modified REAL NOT NULL
                     );
                     PRAGMA user_version=6;
+                    COMMIT;
+                    """)
+            }
+            if try Self.integer(db, "PRAGMA user_version") < 7 {
+                // Rewards for units already completed are backfilled; streaks are checked on the next completion.
+                try Self.execute(db, """
+                    BEGIN IMMEDIATE;
+                    CREATE TABLE IF NOT EXISTS reward (
+                        id TEXT PRIMARY KEY NOT NULL,
+                        kind TEXT NOT NULL CHECK(kind IN ('unit','milestone','streak')),
+                        unit_id TEXT REFERENCES concept,
+                        earned_at INTEGER NOT NULL,
+                        CHECK((kind='unit') = (unit_id IS NOT NULL))
+                    );
+                    INSERT OR IGNORE INTO reward(id,kind,unit_id,earned_at)
+                        SELECT 'unit:'||concept_id,'unit',concept_id,completed_at FROM lesson_completion;
+                    INSERT OR IGNORE INTO reward(id,kind,unit_id,earned_at)
+                        SELECT 'milestone:units-'||rn,'milestone',NULL,completed_at FROM (
+                            SELECT completed_at, ROW_NUMBER() OVER (ORDER BY completed_at,concept_id) AS rn
+                            FROM lesson_completion
+                        ) WHERE rn IN (1,3,6,11);
+                    PRAGMA user_version=7;
                     COMMIT;
                     """)
             }
@@ -273,6 +295,33 @@ extension Database {
         }
     }
 
+    /// Grants the unit reward, any newly reached milestone and a three-day streak. Each reward is granted once.
+    private func award(unit: String, at now: String) throws -> [String] {
+        var granted: [String] = []
+        func grant(_ id: String, _ sql: String, _ values: [String]) throws {
+            guard try query("SELECT 1 FROM reward WHERE id=?", [id]).isEmpty else { return }
+            try query(sql, values)
+            granted.append(id)
+        }
+        try grant("unit:\(unit)", "INSERT INTO reward(id,kind,unit_id,earned_at) VALUES(?,'unit',?,?)",
+                  ["unit:\(unit)", unit, now])
+        let completed = Int(try query("SELECT COUNT(*) FROM lesson_completion")[0][0]) ?? 0
+        for milestone in Reward.milestoneUnits where completed >= milestone {
+            try grant(Reward.milestoneID(milestone), "INSERT INTO reward(id,kind,unit_id,earned_at) VALUES(?,'milestone',NULL,?)",
+                      [Reward.milestoneID(milestone), now])
+        }
+        let streak = try query("""
+            WITH d AS (SELECT DISTINCT date(completed_at,'unixepoch','localtime') AS day FROM lesson_completion)
+            SELECT EXISTS(SELECT 1 FROM d a JOIN d b ON julianday(b.day)=julianday(a.day)+1
+                          JOIN d c ON julianday(c.day)=julianday(a.day)+2)
+            """)[0][0]
+        if streak == "1" {
+            try grant(Reward.streakID, "INSERT INTO reward(id,kind,unit_id,earned_at) VALUES(?,'streak',NULL,?)",
+                      [Reward.streakID, now])
+        }
+        return granted
+    }
+
     private func lessons() throws -> [Lesson] {
         try query("""
             SELECT c.id,c.title,c.lesson,l.concept_id IS NOT NULL,
@@ -351,7 +400,7 @@ extension Database {
         do {
             if !catalogImported { try importCatalog() }
             if case .reset = action {
-                for table in ["study_note", "extra_practice", "weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "lesson_completion"] {
+                for table in ["study_note", "extra_practice", "weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "reward", "lesson_completion"] {
                     try query("DELETE FROM " + table)
                 }
                 // Bundled AI-generated questions (ai-bank-…) are part of the catalog and stay.
@@ -392,8 +441,11 @@ extension Database {
             switch action {
             case .load, .reset, .installDaily, .startWeekly: break
             case .finish:
+                let wasComplete = try !query("SELECT 1 FROM lesson_completion WHERE concept_id=?", [state.lessonID]).isEmpty
                 try query("INSERT OR IGNORE INTO lesson_completion VALUES(?,?)", [state.lessonID, now])
                 try query("INSERT INTO daily_content(day,finished) VALUES(?,1) ON CONFLICT(day) DO UPDATE SET finished=1", [today])
+                // Rewards come only from the first completion of a unit and never change scoring.
+                if !wasComplete { state.newRewards = try award(unit: state.lessonID, at: now) }
             case let .rate(id, rating):
                 guard state.cardCatalog.contains(where: { $0.id == id }), (0...2).contains(rating) else { throw StudyError.invalidRequest }
                 let previous = try query("SELECT step FROM review WHERE card_id=?", [id]).first.flatMap { Int($0[0]) } ?? 0
@@ -433,6 +485,11 @@ extension Database {
                 try query("UPDATE weekly_test SET submitted=1 WHERE week=?", [week])
             }
             state.lessons = try lessons()
+            state.rewards = try query("SELECT id,kind,unit_id,earned_at FROM reward ORDER BY earned_at,id").map { row in
+                Reward(id: row[0], kind: Reward.Kind(rawValue: row[1]) ?? .unit,
+                       unitID: row[2].isEmpty ? nil : row[2],
+                       earnedAt: Date(timeIntervalSince1970: Double(row[3]) ?? 0))
+            }
             if let content = try query("SELECT lesson,finished FROM daily_content WHERE day=?", [today]).first {
                 state.generatedLesson = content[0].isEmpty ? nil : content[0]
                 state.dailyFinished = content[1] == "1"
