@@ -176,6 +176,118 @@
             "explanation": "The solar wind is a constant flow of particles from the Sun.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-001",
+            "prompt": "Which planets are rocky?",
+            "choices": [
+              "Jupiter, Saturn, Uranus and Neptune",
+              "Venus, Neptune and Uranus",
+              "Mercury, Venus, Earth and Mars",
+              "Mars, Jupiter and Saturn"
+            ],
+            "correctIndex": 2,
+            "explanation": "The four inner planets are rocky, while the outer giants are gas and ice.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-002",
+            "prompt": "What is a common feature of rocky planets?",
+            "choices": [
+              "Ring systems",
+              "Thick hydrogen atmospheres",
+              "No surface at all",
+              "Solid surfaces with metal and rock"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rocky planets have solid surfaces made of silicate rock and metal.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-003",
+            "prompt": "Why are Mercury, Venus, Earth and Mars called terrestrial planets?",
+            "choices": [
+              "They orbit farther than the giants",
+              "They have the most moons",
+              "They are all the same size",
+              "They are rocky and Earth-like in composition"
+            ],
+            "correctIndex": 3,
+            "explanation": "The name \"terrestrial\" refers to Earth-like rocky bodies.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-037",
+            "prompt": "Which planet has the thinnest atmosphere among the rocky planets?",
+            "choices": [
+              "Earth",
+              "Venus",
+              "Mars",
+              "Mercury"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mercury has an extremely thin exosphere rather than a substantial atmosphere.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-038",
+            "prompt": "Why is Venus hotter than Mercury even though Mercury is closer to the Sun?",
+            "choices": [
+              "Venus has a thick atmosphere with a strong greenhouse effect",
+              "Mercury has more carbon dioxide",
+              "Venus has no atmosphere",
+              "Venus is closer to the Sun"
+            ],
+            "correctIndex": 0,
+            "explanation": "Venus's thick carbon dioxide atmosphere traps heat strongly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-061",
+            "prompt": "Which planet is closest to the Sun?",
+            "choices": [
+              "Mars",
+              "Venus",
+              "Earth",
+              "Mercury"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mercury orbits closest to the Sun.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-062",
+            "prompt": "Which planet is the largest in the solar system?",
+            "choices": [
+              "Saturn",
+              "Jupiter",
+              "Neptune",
+              "Earth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Jupiter has the largest volume and mass of the planets.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-093",
+            "prompt": "Which planet is known as the Red Planet?",
+            "choices": [
+              "Mars",
+              "Venus",
+              "Neptune",
+              "Jupiter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mars appears reddish due to iron oxide.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -337,6 +449,118 @@
             "explanation": "Mercury is the smallest planet in the solar system.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-004",
+            "prompt": "What are gas giants?",
+            "choices": [
+              "Small rocky planets",
+              "Moons of Earth",
+              "Asteroids in the belt",
+              "Large planets made mostly of hydrogen and helium"
+            ],
+            "correctIndex": 3,
+            "explanation": "Jupiter and Saturn are mostly hydrogen and helium.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-005",
+            "prompt": "Which gas giant has the most prominent ring system?",
+            "choices": [
+              "Mars",
+              "Saturn",
+              "Venus",
+              "Jupiter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Saturn's rings are the most prominent in the solar system.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-006",
+            "prompt": "Why are Uranus and Neptune called ice giants?",
+            "choices": [
+              "They have no atmosphere",
+              "They contain large amounts of water, ammonia and methane ices",
+              "They are made of iron only",
+              "They are larger than the Sun"
+            ],
+            "correctIndex": 1,
+            "explanation": "Their interiors include icy materials in addition to hydrogen and helium.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-039",
+            "prompt": "Which gas giant has the largest volume in the solar system?",
+            "choices": [
+              "Neptune",
+              "Saturn",
+              "Jupiter",
+              "Uranus"
+            ],
+            "correctIndex": 2,
+            "explanation": "Jupiter is the largest planet by volume and mass.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-040",
+            "prompt": "Why do gas giants have strong magnetic fields?",
+            "choices": [
+              "Rapid rotation and liquid metallic hydrogen in their interiors",
+              "They have no interior",
+              "Their moons create magnetism",
+              "Sunlight magnetizes them"
+            ],
+            "correctIndex": 0,
+            "explanation": "Jupiter and Saturn have conducting layers generating strong magnetic fields.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-063",
+            "prompt": "What is the main reason for Earth's seasons?",
+            "choices": [
+              "Axial tilt",
+              "Distance from the Sun",
+              "Ocean currents",
+              "Moon phases"
+            ],
+            "correctIndex": 0,
+            "explanation": "Earth's tilt changes the angle of sunlight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-064",
+            "prompt": "Why is the northern hemisphere summer when it is winter in the south?",
+            "choices": [
+              "The Sun moves between hemispheres",
+              "Earth is closer to the Sun in one hemisphere",
+              "Hemispheres are tilted toward the Sun at different times",
+              "The Moon blocks sunlight"
+            ],
+            "correctIndex": 2,
+            "explanation": "Opposite tilts give opposite seasons.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-094",
+            "prompt": "What is the main gas in the Sun?",
+            "choices": [
+              "Hydrogen",
+              "Carbon dioxide",
+              "Nitrogen",
+              "Oxygen"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Sun is mostly hydrogen and helium.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -498,6 +722,118 @@
             "explanation": "Atmospheres shield surfaces from radiation and buffer temperatures.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-007",
+            "prompt": "What is the asteroid belt?",
+            "choices": [
+              "A group of comets beyond Neptune",
+              "A ring around Saturn",
+              "A region between Mars and Jupiter with many rocky objects",
+              "A layer inside Earth"
+            ],
+            "correctIndex": 2,
+            "explanation": "The asteroid belt lies between Mars and Jupiter.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-008",
+            "prompt": "Why did the asteroid belt not form into a planet?",
+            "choices": [
+              "It is too hot",
+              "Jupiter's gravity disturbed the material",
+              "It is inside Mercury",
+              "It has no material"
+            ],
+            "correctIndex": 1,
+            "explanation": "Jupiter's gravity prevented material from accreting into a single planet.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-009",
+            "prompt": "What is the largest object in the asteroid belt?",
+            "choices": [
+              "Vesta",
+              "Ceres",
+              "Hygiea only",
+              "Pallas"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ceres is a dwarf planet and the largest object in the asteroid belt.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-041",
+            "prompt": "What is the dwarf planet in the asteroid belt?",
+            "choices": [
+              "Haumea",
+              "Ceres",
+              "Eris",
+              "Pluto"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ceres is the largest object in the main asteroid belt and is classified as a dwarf planet.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-042",
+            "prompt": "Why do asteroids in the belt not form a single planet?",
+            "choices": [
+              "They are too hot to stick together",
+              "Jupiter's gravity stirred their orbits and prevented accretion",
+              "They are all the same size",
+              "They orbit the Moon"
+            ],
+            "correctIndex": 1,
+            "explanation": "Jupiter's gravitational influence disrupted material from coalescing.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-065",
+            "prompt": "What is an astronomical unit?",
+            "choices": [
+              "A type of star",
+              "The average distance from Earth to the Sun",
+              "The length of a day",
+              "The mass of the Sun"
+            ],
+            "correctIndex": 1,
+            "explanation": "One AU is about 150 million km.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-066",
+            "prompt": "A planet is 4 AU from the Sun. How long would its orbit take, approximately, using Kepler's third law?",
+            "choices": [
+              "About 4 years",
+              "About 2 years",
+              "About 8 years",
+              "About 16 years"
+            ],
+            "correctIndex": 2,
+            "explanation": "T² ∝ a³, so T ≈ 4^(3/2) = 8 years.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-095",
+            "prompt": "Which planet has the hottest surface?",
+            "choices": [
+              "Neptune",
+              "Venus",
+              "Mars",
+              "Mercury"
+            ],
+            "correctIndex": 1,
+            "explanation": "Venus's thick atmosphere traps heat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -680,6 +1016,118 @@
             "explanation": "Farther planets move more slowly and take longer to orbit.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-010",
+            "prompt": "What keeps planets in orbit?",
+            "choices": [
+              "Light pressure only",
+              "Friction in space",
+              "Magnetism from Earth",
+              "The Sun's gravity"
+            ],
+            "correctIndex": 3,
+            "explanation": "Gravity from the Sun pulls planets into orbit.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-011",
+            "prompt": "What would happen if the Sun's gravity suddenly vanished?",
+            "choices": [
+              "Planets would become stars",
+              "Planets would stop moving at once",
+              "Planets would fall into the Sun immediately",
+              "Planets would move off in straight lines"
+            ],
+            "correctIndex": 3,
+            "explanation": "Without gravity, planets would continue in a straight line at their current velocity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-012",
+            "prompt": "Why do planets stay in orbit rather than falling straight into the Sun?",
+            "choices": [
+              "They have sideways velocity balancing gravity",
+              "They have no mass",
+              "They orbit because of friction",
+              "They are pushed by sunlight"
+            ],
+            "correctIndex": 0,
+            "explanation": "Orbital motion combines forward speed and gravitational pull.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-043",
+            "prompt": "What is the role of gravity in a planetary system?",
+            "choices": [
+              "It holds planets in orbit around the star",
+              "It creates moons only",
+              "It creates sunlight",
+              "It makes planets glow"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gravity provides the central force that keeps orbits stable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-044",
+            "prompt": "Why do planets orbit the Sun in nearly circular paths?",
+            "choices": [
+              "Their orbits are random",
+              "They formed from a flattened rotating disk of material",
+              "They were pushed into circles by light",
+              "They have no inertia"
+            ],
+            "correctIndex": 1,
+            "explanation": "The rotating disk of gas and dust settled into nearly circular orbits.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-067",
+            "prompt": "Which body orbits a planet as a natural satellite?",
+            "choices": [
+              "A planet's atmosphere",
+              "A natural satellite orbiting a planet",
+              "A star",
+              "A comet tail"
+            ],
+            "correctIndex": 1,
+            "explanation": "Moons orbit planets.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-068",
+            "prompt": "Why do the Moon's phases occur?",
+            "choices": [
+              "Our view of the sunlit side changes as the Moon orbits Earth",
+              "The Sun changes size",
+              "Earth's shadow grows and shrinks permanently",
+              "The Moon generates its own light"
+            ],
+            "correctIndex": 0,
+            "explanation": "Phases depend on viewing angle.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-096",
+            "prompt": "What is a planet's orbit period?",
+            "choices": [
+              "The time to rotate once",
+              "The time to complete one orbit",
+              "The time to cool",
+              "The time to shine"
+            ],
+            "correctIndex": 1,
+            "explanation": "Orbital period is the year length.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -841,6 +1289,118 @@
             "explanation": "Neptune takes about 165 Earth years to orbit the Sun.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-013",
+            "prompt": "What is an orbital period?",
+            "choices": [
+              "The time light takes to reach a planet",
+              "The time for a day on a planet",
+              "The time needed to complete one orbit",
+              "The time a comet is visible"
+            ],
+            "correctIndex": 2,
+            "explanation": "The orbital period is the time for one full orbit.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-014",
+            "prompt": "Which planet has the shortest orbital period?",
+            "choices": [
+              "Neptune",
+              "Jupiter",
+              "Mercury",
+              "Mars"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mercury is closest to the Sun and completes its orbit fastest.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-015",
+            "prompt": "Which planet has the longest orbital period of the eight major planets?",
+            "choices": [
+              "Earth",
+              "Neptune",
+              "Venus",
+              "Mercury"
+            ],
+            "correctIndex": 1,
+            "explanation": "Neptune is farthest from the Sun and takes about 165 Earth years to orbit.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-045",
+            "prompt": "What is the orbital period of Earth?",
+            "choices": [
+              "About 30 days",
+              "About 1 day",
+              "About 12 years",
+              "About 365 days"
+            ],
+            "correctIndex": 3,
+            "explanation": "Earth takes about one year to orbit the Sun.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-046",
+            "prompt": "Which planet has an orbital period of about 12 Earth years?",
+            "choices": [
+              "Venus",
+              "Mars",
+              "Mercury",
+              "Jupiter"
+            ],
+            "correctIndex": 3,
+            "explanation": "Jupiter takes about 12 Earth years to complete one orbit.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-069",
+            "prompt": "Which object is an icy body that can develop a tail near the Sun?",
+            "choices": [
+              "An icy body that can develop a tail near the Sun",
+              "A rocky planet",
+              "A moon of Jupiter",
+              "A type of star"
+            ],
+            "correctIndex": 0,
+            "explanation": "Comets have icy nuclei that produce tails when heated.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-070",
+            "prompt": "Why does a comet's tail point away from the Sun?",
+            "choices": [
+              "Solar wind and radiation push the material away",
+              "The tail is fixed",
+              "Gravity pulls the tail toward the Sun",
+              "Earth's rotation pushes it"
+            ],
+            "correctIndex": 0,
+            "explanation": "Radiation and solar wind push dust and gas away.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-097",
+            "prompt": "What is the largest moon in the solar system?",
+            "choices": [
+              "Io",
+              "Europa",
+              "Ganymede",
+              "Titan"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ganymede orbits Jupiter and is the largest moon.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1002,6 +1562,118 @@
             "explanation": "Gravity holds planets in orbit around the Sun.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-016",
+            "prompt": "What does Kepler's third law say?",
+            "choices": [
+              "The period is constant",
+              "Distance and period are unrelated",
+              "The square of the period is proportional to the cube of the average distance",
+              "The square of the distance is proportional to the period"
+            ],
+            "correctIndex": 2,
+            "explanation": "Kepler's third law relates orbital period and average distance from the Sun.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-017",
+            "prompt": "Earth is 1 AU from the Sun with a period of 1 year. What is Venus's period if its average distance is 0.72 AU?",
+            "choices": [
+              "About 0.72 years",
+              "About 1.4 years",
+              "About 1 year",
+              "About 0.61 years"
+            ],
+            "correctIndex": 3,
+            "explanation": "P² = 0.72³ ≈ 0.373, so P ≈ 0.61 years.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-018",
+            "prompt": "If one planet is four times farther from the Sun than another, how much longer is its period?",
+            "choices": [
+              "About 2 times longer",
+              "About 16 times longer",
+              "About 4 times longer",
+              "About 8 times longer"
+            ],
+            "correctIndex": 3,
+            "explanation": "P² ∝ a³, and 4³ = 64, so P is √64 = 8 times longer.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-047",
+            "prompt": "If a planet is 9 AU from the Sun, about how long is its orbital period?",
+            "choices": [
+              "About 81 years",
+              "About 27 years",
+              "About 3 years",
+              "About 9 years"
+            ],
+            "correctIndex": 1,
+            "explanation": "P² = 9³ = 729, so P = 27 years.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-048",
+            "prompt": "Which planet orbits the Sun with a period of about 2 Earth years?",
+            "choices": [
+              "Mars",
+              "Earth",
+              "Jupiter",
+              "Venus"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mars has a period of about 1.9 Earth years, consistent with Kepler's third law at 1.5 AU.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-071",
+            "prompt": "What is an asteroid?",
+            "choices": [
+              "A rocky object mainly found between Mars and Jupiter",
+              "A gas giant",
+              "An icy moon",
+              "A star"
+            ],
+            "correctIndex": 0,
+            "explanation": "The main asteroid belt lies between Mars and Jupiter.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-072",
+            "prompt": "Why do asteroids not form a planet?",
+            "choices": [
+              "They have no gravity",
+              "They are too hot",
+              "They are made of gas",
+              "Jupiter's gravity prevented their accumulation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Jupiter's gravity disrupted accretion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-098",
+            "prompt": "What is a gas giant?",
+            "choices": [
+              "A star",
+              "A large planet mainly made of gas and liquid",
+              "A moon",
+              "A small rocky planet"
+            ],
+            "correctIndex": 1,
+            "explanation": "Jupiter and Saturn are gas giants.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1184,6 +1856,118 @@
             "explanation": "Meteorites are fragments that reach the ground.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-019",
+            "prompt": "What is a moon?",
+            "choices": [
+              "A natural satellite that orbits a planet",
+              "A rocky planet",
+              "A star in a cluster",
+              "A comet tail"
+            ],
+            "correctIndex": 0,
+            "explanation": "A moon is a natural object that orbits a larger body.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-020",
+            "prompt": "Which moon is the largest in the solar system?",
+            "choices": [
+              "Europa",
+              "Io",
+              "Ganymede",
+              "Titan"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ganymede, which orbits Jupiter, is the largest moon in the solar system.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-021",
+            "prompt": "Why do some moons have subsurface oceans?",
+            "choices": [
+              "They have no gravity",
+              "Tidal heating and internal energy can keep water liquid",
+              "The Sun heats them directly",
+              "They are made of salt only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tidal forces can heat the interior and allow liquid water beneath icy surfaces.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-049",
+            "prompt": "Which moon of Jupiter is famous for active volcanism?",
+            "choices": [
+              "Io",
+              "Ganymede",
+              "Callisto",
+              "Europa"
+            ],
+            "correctIndex": 0,
+            "explanation": "Io has the most active volcanoes in the solar system.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-050",
+            "prompt": "Why do some moons have thick atmospheres?",
+            "choices": [
+              "They are made of air only",
+              "They are closer to the Sun",
+              "They have enough gravity to hold a gas layer",
+              "They have no gravity"
+            ],
+            "correctIndex": 2,
+            "explanation": "A moon must have enough mass to hold gases against escape.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-073",
+            "prompt": "Which planet has the most prominent ring system?",
+            "choices": [
+              "Mercury",
+              "Saturn",
+              "Mars",
+              "Venus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Saturn's rings are the most visible.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-074",
+            "prompt": "Why are Saturn's rings so bright?",
+            "choices": [
+              "They are made of rock only",
+              "They are made of gold",
+              "They are made largely of ice",
+              "They are made of glass"
+            ],
+            "correctIndex": 2,
+            "explanation": "Icy particles reflect much sunlight.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-099",
+            "prompt": "What causes a lunar eclipse?",
+            "choices": [
+              "The Moon blocks the Sun",
+              "Jupiter blocks Earth",
+              "Earth's shadow falls on the Moon",
+              "Clouds block the Moon"
+            ],
+            "correctIndex": 2,
+            "explanation": "Earth's shadow causes lunar eclipses.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1345,6 +2129,118 @@
             "explanation": "Evidence suggests a salty ocean beneath Europa's ice.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-022",
+            "prompt": "What is a comet?",
+            "choices": [
+              "An icy body that can develop a glowing coma and tail near the Sun",
+              "A star in a binary system",
+              "A moon of Jupiter",
+              "A rocky planet"
+            ],
+            "correctIndex": 0,
+            "explanation": "Comets are icy bodies that release gas and dust when warmed.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-023",
+            "prompt": "Why do comets form tails?",
+            "choices": [
+              "Comets are magnetized",
+              "Comets are pulled by Earth",
+              "Comets have no mass",
+              "Solar wind and radiation push gas and dust away from the nucleus"
+            ],
+            "correctIndex": 3,
+            "explanation": "Solar radiation and wind push material away, forming tails.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-024",
+            "prompt": "Where do most long-period comets come from?",
+            "choices": [
+              "The Moon's surface",
+              "The asteroid belt",
+              "Earth's atmosphere",
+              "The distant Oort Cloud"
+            ],
+            "correctIndex": 3,
+            "explanation": "Long-period comets are thought to originate in the outer Oort Cloud.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-051",
+            "prompt": "What part of a comet forms its tail?",
+            "choices": [
+              "Gas and dust released from the nucleus",
+              "The comet's orbit only",
+              "The comet's shadow",
+              "The comet's core of rock"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gas and dust are pushed away from the nucleus by sunlight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-052",
+            "prompt": "Why do comets often have two tails?",
+            "choices": [
+              "Comets are pulled by two suns",
+              "Each tail is a separate planet",
+              "One is dust and one is ionized gas pushed by solar forces",
+              "Comets have two cores"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dust and ion tails respond differently to radiation and solar wind.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-075",
+            "prompt": "What is a light-year?",
+            "choices": [
+              "A unit of light speed",
+              "A unit of distance light travels in one year",
+              "A unit of time",
+              "A star's age"
+            ],
+            "correctIndex": 1,
+            "explanation": "A light-year measures distance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-076",
+            "prompt": "A star is 10 light-years away. About how long does its light take to reach Earth?",
+            "choices": [
+              "1 year",
+              "10 years",
+              "0.1 years",
+              "100 years"
+            ],
+            "correctIndex": 1,
+            "explanation": "Light takes one year per light-year.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-100",
+            "prompt": "What is the solar wind?",
+            "choices": [
+              "A cold breeze",
+              "A comet tail",
+              "A planet's atmosphere",
+              "A stream of charged particles from the Sun"
+            ],
+            "correctIndex": 3,
+            "explanation": "The solar wind flows outward.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1506,6 +2402,118 @@
             "explanation": "Moons can reveal how planets formed and whether they could support life.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-025",
+            "prompt": "How did moons form?",
+            "choices": [
+              "Moons are made of sunlight",
+              "Many formed from disks of gas and dust around planets",
+              "All moons are captured asteroids",
+              "Moons formed after planets left orbit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many moons formed from material in circumplanetary disks.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-026",
+            "prompt": "Why do some moons orbit in the opposite direction from their planet's spin?",
+            "choices": [
+              "Moons have no mass",
+              "Moons are always stationary",
+              "They were captured or formed in a different way",
+              "Planets force them backward"
+            ],
+            "correctIndex": 2,
+            "explanation": "Irregular orbits suggest capture or disruption.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-027",
+            "prompt": "Why are scientists interested in the moons of the giant planets?",
+            "choices": [
+              "They are the same as Earth",
+              "They are all identical",
+              "Some may host conditions that could support life",
+              "They have no surfaces"
+            ],
+            "correctIndex": 2,
+            "explanation": "Several icy moons have subsurface oceans that could be habitable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-053",
+            "prompt": "Which process helped form many of the large moons of the giant planets?",
+            "choices": [
+              "Formation from comets only",
+              "Formation from disks of material around the planets",
+              "Capture of all moons from the Sun",
+              "Collisions that destroyed all moons"
+            ],
+            "correctIndex": 1,
+            "explanation": "Circumplanetary disks can form regular moons.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-054",
+            "prompt": "Why do irregular moons often have tilted or distant orbits?",
+            "choices": [
+              "They were created by rings",
+              "They orbit the Sun directly",
+              "They were probably captured rather than formed in place",
+              "They were formed with the planet"
+            ],
+            "correctIndex": 2,
+            "explanation": "Captured objects usually have irregular orbits.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-077",
+            "prompt": "What is a star?",
+            "choices": [
+              "A luminous ball of gas undergoing fusion",
+              "A cold rock",
+              "A galaxy",
+              "A planet with rings"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stars generate energy through fusion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-078",
+            "prompt": "Why do stars shine?",
+            "choices": [
+              "Stars reflect sunlight",
+              "Nuclear fusion releases energy",
+              "Stars are heated by comets",
+              "Stars burn oxygen like fire"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fusion in the core releases light and heat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-101",
+            "prompt": "What is the Oort Cloud?",
+            "choices": [
+              "A region of Mars",
+              "A distant cloud of icy bodies",
+              "A type of star",
+              "A ring around Saturn"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Oort Cloud is far beyond Neptune.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1688,6 +2696,118 @@
             "explanation": "Distant probes often use radioisotope generators because sunlight is weak.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-028",
+            "prompt": "What is a launch window?",
+            "choices": [
+              "A time when the Sun is invisible",
+              "A short break between classes",
+              "A time when Earth and the target planet are in favorable positions for a mission",
+              "A period when the rocket is painted"
+            ],
+            "correctIndex": 2,
+            "explanation": "Launch windows occur when the travel path is efficient.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-029",
+            "prompt": "Why do missions to Mars launch only every two years or so?",
+            "choices": [
+              "Rockets need a break",
+              "Mars has no gravity",
+              "The Sun is only active then",
+              "Earth and Mars must align favorably"
+            ],
+            "correctIndex": 3,
+            "explanation": "Planetary alignment determines efficient travel times.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-030",
+            "prompt": "A mission launched outside its window arrives much later. What is the likely reason?",
+            "choices": [
+              "It is slower due to color",
+              "It is lighter",
+              "The planets change orbit",
+              "It must use a longer, less efficient path"
+            ],
+            "correctIndex": 3,
+            "explanation": "Missing the window usually means a longer trip or more fuel.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-055",
+            "prompt": "Why do mission planners pick launch windows?",
+            "choices": [
+              "To make rockets more colorful",
+              "To avoid gravity",
+              "To keep the Sun on one side",
+              "To reduce travel time and fuel use"
+            ],
+            "correctIndex": 3,
+            "explanation": "Well-timed launches use favorable planetary alignments.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-056",
+            "prompt": "A spacecraft reaches Mars 10 months after launch. What is the usual implication for efficiency?",
+            "choices": [
+              "Mars was closer than normal",
+              "The spacecraft had no engines",
+              "The trip was optimal",
+              "The trip may have used a less efficient path than a direct window"
+            ],
+            "correctIndex": 3,
+            "explanation": "Efficient transfer windows usually provide shorter trips.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-079",
+            "prompt": "What causes day and night on Earth?",
+            "choices": [
+              "Earth's rotation",
+              "The Moon's orbit",
+              "Sun's movement",
+              "Earth's orbit only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Earth's rotation on its axis produces day and night.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-080",
+            "prompt": "Earth rotates once every 24 hours. How fast is a point on the equator moving? (Radius 6,400 km)",
+            "choices": [
+              "About 24 km/h",
+              "About 6,400 km/h",
+              "About 150 km/h",
+              "About 1,670 km/h"
+            ],
+            "correctIndex": 3,
+            "explanation": "Circumference ≈ 40,000 km; 40,000 ÷ 24 ≈ 1,670 km/h.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-102",
+            "prompt": "What is a meteor?",
+            "choices": [
+              "A moon",
+              "A star cluster",
+              "A planet",
+              "A streak of light from a meteoroid entering the atmosphere"
+            ],
+            "correctIndex": 3,
+            "explanation": "Meteors burn in the atmosphere.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1849,6 +2969,118 @@
             "explanation": "Planetary protection prevents contamination.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-031",
+            "prompt": "What is a rover?",
+            "choices": [
+              "A comet tail",
+              "A satellite in orbit",
+              "A telescope mirror",
+              "A vehicle that travels across a planetary surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rovers move across surfaces to collect data.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-032",
+            "prompt": "Why do rovers use cameras and spectrometers?",
+            "choices": [
+              "To study the surface and composition from close range",
+              "To reduce wind",
+              "To change the orbit",
+              "To make the planet brighter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Instruments help scientists analyze rocks, soil and atmosphere.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-033",
+            "prompt": "A rover must survive a dust storm. What is a reasonable design choice?",
+            "choices": [
+              "Move it into the Sun",
+              "Add solar-panel cleaning and power backup",
+              "Remove all instruments",
+              "Make the rover transparent"
+            ],
+            "correctIndex": 1,
+            "explanation": "Design features help keep power and communication during dust events.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-057",
+            "prompt": "Why do rovers often carry cameras on masts?",
+            "choices": [
+              "To reduce weight",
+              "To view the terrain from a higher position",
+              "To improve engine power",
+              "To block sunlight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Elevated cameras give a better view of the surroundings.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-058",
+            "prompt": "A rover must stay active through long nights. What design feature helps most?",
+            "choices": [
+              "Fewer instruments",
+              "Batteries or heaters that survive cold periods",
+              "Large unprotected wheels",
+              "No power storage"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy storage and thermal protection support operation through cold nights.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-081",
+            "prompt": "What is the gravitational force that keeps planets in orbit?",
+            "choices": [
+              "Magnetism",
+              "Buoyancy",
+              "Gravity from the Sun",
+              "Friction"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Sun's gravity keeps planets in orbit.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-082",
+            "prompt": "Why do planets orbit faster when closer to the Sun?",
+            "choices": [
+              "Distance does not matter",
+              "Closer planets have less mass",
+              "Closer planets are colder",
+              "Stronger gravity pulls them and they move at higher orbital speed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Orbital speed increases with gravitational pull.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-103",
+            "prompt": "What is a planet's axial tilt?",
+            "choices": [
+              "Its color",
+              "The angle between its axis and orbit",
+              "Its mass",
+              "Its orbit distance"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tilt affects seasons.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2010,6 +3242,118 @@
             "explanation": "Countries share costs, data and skills.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-034",
+            "prompt": "Why do scientists study other planets?",
+            "choices": [
+              "To learn how planets form, change and may support life",
+              "To stop space travel",
+              "To make planets smaller",
+              "To replace Earth studies"
+            ],
+            "correctIndex": 0,
+            "explanation": "Planetary science improves understanding of Earth and the solar system.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-035",
+            "prompt": "What can Mars tell us about Earth?",
+            "choices": [
+              "How Earth's oceans formed only",
+              "How Earth's moons formed only",
+              "How a rocky planet's climate and water can change",
+              "Nothing useful"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comparing planets helps scientists understand climate change and planetary evolution.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-036",
+            "prompt": "Why do comparisons between planets help scientists test theories?",
+            "choices": [
+              "They show that all planets are identical",
+              "They make theories unnecessary",
+              "They provide different conditions to test models",
+              "They remove the need for observations"
+            ],
+            "correctIndex": 2,
+            "explanation": "Diverse planetary data test models of formation and evolution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-059",
+            "prompt": "How do planetary missions help study Earth's climate?",
+            "choices": [
+              "By stopping climate change",
+              "By measuring Earth's oceans only",
+              "By comparing atmospheres and feedbacks on different planets",
+              "By replacing all climate models"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comparisons show how greenhouse effects and atmospheres behave.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-060",
+            "prompt": "Why do scientists study the Moon even though it has no atmosphere?",
+            "choices": [
+              "It has oceans",
+              "It is a gas giant",
+              "It preserves records of impacts and solar history",
+              "It has active weather"
+            ],
+            "correctIndex": 2,
+            "explanation": "Surfaces without weathering keep records of past events.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-083",
+            "prompt": "What is an orbit?",
+            "choices": [
+              "A straight line",
+              "The curved path of one body around another",
+              "A comet tail",
+              "A type of star"
+            ],
+            "correctIndex": 1,
+            "explanation": "Orbits are curved paths shaped by gravity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-084",
+            "prompt": "Why are orbits ellipses rather than perfect circles?",
+            "choices": [
+              "Circles cannot exist",
+              "Planets are flat",
+              "Gravity and initial velocity produce elliptical paths",
+              "Orbits are always straight lines"
+            ],
+            "correctIndex": 2,
+            "explanation": "Most orbits are elliptical.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-104",
+            "prompt": "What unit describes the size of solar system distances?",
+            "choices": [
+              "Astronomical unit",
+              "Liter",
+              "Kilogram",
+              "Volt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Astronomical units measure solar system distances.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2066,6 +3410,34 @@
             "explanation": "Since 0.4 AU is less than 1 AU, Mercury is closer to the Sun than Earth.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-085",
+            "prompt": "What is a constellation?",
+            "choices": [
+              "A type of planet",
+              "A group of stars that forms a recognizable pattern",
+              "A comet",
+              "A galaxy"
+            ],
+            "correctIndex": 1,
+            "explanation": "Constellations are star patterns seen from Earth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-086",
+            "prompt": "Why do constellations appear to change over the year?",
+            "choices": [
+              "Earth's orbit changes which stars are visible at night",
+              "Clouds change the stars",
+              "The Moon moves the stars",
+              "The stars move in and out of space"
+            ],
+            "correctIndex": 0,
+            "explanation": "Earth's position changes the night sky.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2115,6 +3487,34 @@
             "explanation": "Vast distances mean long travel times and long signal delays, so missions need advance planning and autonomy.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-087",
+            "prompt": "What is the Kuiper Belt?",
+            "choices": [
+              "A region beyond Neptune with icy bodies",
+              "A type of meteor",
+              "The Sun's outer atmosphere",
+              "A ring around Jupiter"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Kuiper Belt lies beyond Neptune.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-088",
+            "prompt": "Pluto is classified as a dwarf planet. Why?",
+            "choices": [
+              "It has no moons",
+              "It is a star",
+              "It is the largest planet",
+              "It has not cleared its orbital neighborhood"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dwarf planets do not clear their orbit of other objects.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2171,6 +3571,34 @@
             "explanation": "Mars gravity is about 3.7 m/s². Weight is 60 × 3.7 ≈ 222 N.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-089",
+            "prompt": "What is a solar eclipse?",
+            "choices": [
+              "The Moon blocks the Sun from Earth's view",
+              "The Sun blocks Earth",
+              "Earth blocks the Sun from the Moon",
+              "Jupiter blocks Mars"
+            ],
+            "correctIndex": 0,
+            "explanation": "Solar eclipses happen when the Moon passes between Earth and Sun.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-090",
+            "prompt": "Why are total solar eclipses rare at any given location?",
+            "choices": [
+              "The Sun rarely shines",
+              "Eclipses only happen in winter",
+              "The Moon is usually too small",
+              "The Moon's shadow is small and its path is narrow"
+            ],
+            "correctIndex": 3,
+            "explanation": "The shadow path covers a small region.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2220,6 +3648,34 @@
             "explanation": "Diameter comparison is direct: about 11 Earth diameters would fit across Jupiter.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-solar-system-091",
+            "prompt": "What is a planet's atmosphere?",
+            "choices": [
+              "The layer of gases surrounding a planet",
+              "A comet's tail",
+              "A ring of dust",
+              "A planet's core"
+            ],
+            "correctIndex": 0,
+            "explanation": "Atmospheres are gas layers held by gravity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-solar-system-092",
+            "prompt": "Mars has a thin atmosphere. What effect does this have on surface temperature?",
+            "choices": [
+              "Temperatures are lower and more variable",
+              "Temperature is unaffected",
+              "Temperatures are higher and stable",
+              "Mars is warmer than Venus"
+            ],
+            "correctIndex": 0,
+            "explanation": "A thin atmosphere retains less heat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

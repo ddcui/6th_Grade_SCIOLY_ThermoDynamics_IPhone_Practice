@@ -50,6 +50,118 @@
             "explanation": "The fan traps air under the craft, so the pressure there is higher.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-001",
+            "prompt": "How does a hovercraft lift off?",
+            "choices": [
+              "It uses wheels",
+              "It floats on water",
+              "A fan or engine pushes air under the craft and creates a cushion",
+              "It is magnetic"
+            ],
+            "correctIndex": 2,
+            "explanation": "Air pushed under the craft creates pressure that lifts it off the surface.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-002",
+            "prompt": "What happens to lift when the air cushion pressure increases?",
+            "choices": [
+              "Lift decreases",
+              "Lift becomes zero",
+              "Lift is unchanged",
+              "Lift increases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Higher cushion pressure pushes the craft up with more force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-003",
+            "prompt": "A hovercraft has a mass of 20 kg and its cushion needs to provide a force to lift it. Using g ≈ 10 m/s², what lift force is needed?",
+            "choices": [
+              "2 N",
+              "20 N",
+              "2,000 N",
+              "200 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "Weight = mass × g = 20 kg × 10 m/s² = 200 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-037",
+            "prompt": "A hovercraft's skirt holds cushion pressure of 500 Pa over an area of 2 m². About how much lift force is provided?",
+            "choices": [
+              "2,000 N",
+              "250 N",
+              "1,000 N",
+              "500 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Lift = pressure × area = 500 Pa × 2 m² = 1,000 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-038",
+            "prompt": "Why does a hovercraft need a fan or engine to stay lifted?",
+            "choices": [
+              "It continuously supplies air to replace air escaping under the skirt",
+              "It makes the air colder",
+              "It makes the craft heavier",
+              "It removes friction from the floor"
+            ],
+            "correctIndex": 0,
+            "explanation": "Air escapes through gaps, so the fan must keep replacing it.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-061",
+            "prompt": "A hovercraft has mass 2.0 kg. What is its weight on Earth? (g = 9.8 m/s²)",
+            "choices": [
+              "9.8 N",
+              "0.2 N",
+              "2.0 N",
+              "19.6 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "Weight = 2.0 × 9.8 = 19.6 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-062",
+            "prompt": "Why must a hovercraft's lift exceed its weight to rise off the surface?",
+            "choices": [
+              "Lift must be less than weight",
+              "Weight must be zero",
+              "A net upward force is needed to lift it",
+              "Lift is not a force"
+            ],
+            "correctIndex": 2,
+            "explanation": "Net upward force must be positive to lift.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-093",
+            "prompt": "Why do hovercraft teams record the surface they test on?",
+            "choices": [
+              "Surfaces change the fan",
+              "Surfaces change the name",
+              "Surfaces add mass",
+              "Surfaces change friction and results"
+            ],
+            "correctIndex": 3,
+            "explanation": "Surface affects drag and cushion behavior.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "10% of 40 N = 4 N.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-004",
+            "prompt": "How does a hovercraft reduce friction?",
+            "choices": [
+              "The craft is heavier",
+              "The air cushion separates the craft from the surface",
+              "The craft has very smooth wheels",
+              "The craft has no engine"
+            ],
+            "correctIndex": 1,
+            "explanation": "Air between the craft and surface greatly reduces contact friction.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-005",
+            "prompt": "Why is friction lower on a hovercraft than on wheels?",
+            "choices": [
+              "The wheels are rubber",
+              "There is no solid contact with the surface",
+              "The surface is wet",
+              "The craft is lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "The craft floats on air, so sliding friction is replaced by air resistance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-006",
+            "prompt": "Which part of a hovercraft mainly reduces drag from air resistance?",
+            "choices": [
+              "Fan blade only",
+              "Wheels",
+              "Heavy base",
+              "Streamlined shape"
+            ],
+            "correctIndex": 3,
+            "explanation": "Streamlining reduces air resistance as the craft moves.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-039",
+            "prompt": "Why does a cushion of air make a hovercraft easier to move than a wheeled cart?",
+            "choices": [
+              "Wheels create more friction",
+              "Sliding friction is replaced by much lower air resistance",
+              "Air adds mass",
+              "Air is a solid"
+            ],
+            "correctIndex": 1,
+            "explanation": "Air between the craft and surface reduces contact friction.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-040",
+            "prompt": "Why is a smooth, flat surface important for a hovercraft test?",
+            "choices": [
+              "It removes the fan",
+              "It keeps the cushion even and friction consistent",
+              "It makes the craft heavier",
+              "It increases drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "Uneven surfaces change the cushion and affect results.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-063",
+            "prompt": "What pushes air downward under a hovercraft?",
+            "choices": [
+              "The track",
+              "The fan or propeller system",
+              "The hull's paint",
+              "Gravity only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fans push air to create a cushion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-064",
+            "prompt": "Why is a skirt used on many hovercraft?",
+            "choices": [
+              "To reduce weight to zero",
+              "To trap air and raise pressure beneath the craft",
+              "To make the craft colder",
+              "To block sunlight"
+            ],
+            "correctIndex": 1,
+            "explanation": "A skirt helps contain the air cushion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-094",
+            "prompt": "What does a cushion pressure gauge measure?",
+            "choices": [
+              "Air pressure under the hull",
+              "Speed",
+              "Distance",
+              "Fan noise"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pressure shows cushion strength.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Force = pressure × area = 800 Pa × 4 m² = 3,200 N.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-007",
+            "prompt": "What is pressure?",
+            "choices": [
+              "Force per unit area",
+              "Force times area",
+              "Mass per volume",
+              "Energy per second"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pressure = force ÷ area.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-008",
+            "prompt": "A force of 100 N acts on an area of 0.5 m². What is the pressure?",
+            "choices": [
+              "200 Pa",
+              "100.5 Pa",
+              "0.005 Pa",
+              "50 Pa"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pressure = 100 N ÷ 0.5 m² = 200 Pa.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-009",
+            "prompt": "Why does a larger skirt area help a hovercraft lift?",
+            "choices": [
+              "Larger area adds mass and lowers lift",
+              "Area has no effect on lift",
+              "At the same pressure, a larger area supports more force, since force equals pressure times area",
+              "Larger area always reduces lift"
+            ],
+            "correctIndex": 2,
+            "explanation": "Lift force equals cushion pressure times the area it acts on, so a bigger area supports more weight at the same pressure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-041",
+            "prompt": "What is the pressure when 60 N acts over 0.2 m²?",
+            "choices": [
+              "3 Pa",
+              "300 Pa",
+              "12 Pa",
+              "0.003 Pa"
+            ],
+            "correctIndex": 1,
+            "explanation": "P = F ÷ A = 60 N ÷ 0.2 m² = 300 Pa.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-042",
+            "prompt": "Two hovercraft have the same weight, but one has twice the skirt area. What happens to the pressure needed for lift?",
+            "choices": [
+              "It is about half as large",
+              "It stays the same",
+              "It doubles",
+              "It becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pressure equals weight divided by area, so doubling area halves the pressure needed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-065",
+            "prompt": "What happens to friction when a hovercraft floats on an air cushion?",
+            "choices": [
+              "Friction increases greatly",
+              "Friction with the surface is greatly reduced",
+              "Friction becomes zero and gravity stops",
+              "Friction is unchanged in every case"
+            ],
+            "correctIndex": 1,
+            "explanation": "The cushion separates the hull from the surface.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-066",
+            "prompt": "Why does a hovercraft on a smooth surface move more easily than on a rough one?",
+            "choices": [
+              "Smooth surfaces add weight",
+              "Smooth surfaces remove air",
+              "Rough surfaces create lift",
+              "Less surface contact means less friction"
+            ],
+            "correctIndex": 3,
+            "explanation": "Friction depends on the roughness of the contact surface.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-095",
+            "prompt": "Why is a lighter hovercraft easier to lift?",
+            "choices": [
+              "It has more drag",
+              "It has no weight",
+              "It has more thrust",
+              "It needs less lift force"
+            ],
+            "correctIndex": 3,
+            "explanation": "Less weight requires less lift.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "A flexible skirt conforms to uneven surfaces, so the cushion stays in place.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-010",
+            "prompt": "What is a skirt on a hovercraft?",
+            "choices": [
+              "A fan cover",
+              "A type of wheel",
+              "A flexible edge that helps hold the air cushion",
+              "A decorative panel"
+            ],
+            "correctIndex": 2,
+            "explanation": "The skirt traps air under the craft and allows it to ride above the surface.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-011",
+            "prompt": "What happens if a skirt has a leak?",
+            "choices": [
+              "The craft stops moving at once",
+              "The cushion pressure drops and lift decreases",
+              "The craft gets faster",
+              "The craft gets heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Air escapes through leaks, reducing the cushion pressure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-012",
+            "prompt": "Why do hovercraft skirts sometimes have segments?",
+            "choices": [
+              "They change the color of the air",
+              "They let the craft follow uneven surfaces",
+              "They make the craft heavier",
+              "They hide the fan"
+            ],
+            "correctIndex": 1,
+            "explanation": "Segmented skirts conform to bumps and keep pressure more even.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-043",
+            "prompt": "What does the skirt do for the cushion?",
+            "choices": [
+              "Traps air so pressure can build",
+              "Makes the craft colder",
+              "Stops the fan",
+              "Pushes the craft backward"
+            ],
+            "correctIndex": 0,
+            "explanation": "The skirt keeps the air from escaping too quickly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-044",
+            "prompt": "A skirt has a rip along one edge. What should happen to the craft?",
+            "choices": [
+              "Its speed doubles",
+              "Nothing changes",
+              "Its lift increases on that side",
+              "Its lift decreases on that side"
+            ],
+            "correctIndex": 3,
+            "explanation": "A leak reduces cushion pressure on that side.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-067",
+            "prompt": "What is thrust?",
+            "choices": [
+              "A forward force produced by the propeller or fan",
+              "A sideways push from the wind only",
+              "A downward force from gravity",
+              "The weight of the craft"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thrust moves the craft forward.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-068",
+            "prompt": "A hovercraft has thrust 15 N and drag 12 N. What is the net force?",
+            "choices": [
+              "12 N forward",
+              "3 N forward",
+              "27 N forward",
+              "3 N backward"
+            ],
+            "correctIndex": 1,
+            "explanation": "Net force = 15 − 12 = 3 N in the direction of thrust.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-096",
+            "prompt": "What is the role of the hull?",
+            "choices": [
+              "Fuel storage only",
+              "Structure and air containment",
+              "Color only",
+              "Steering only"
+            ],
+            "correctIndex": 1,
+            "explanation": "The hull holds parts and helps contain air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "Pressure = force ÷ area. Doubling area halves the pressure needed.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-013",
+            "prompt": "Why is the weight spread out on a hovercraft?",
+            "choices": [
+              "To reduce lift",
+              "To make the craft float on water",
+              "To keep pressure more even under the craft",
+              "To increase drag"
+            ],
+            "correctIndex": 2,
+            "explanation": "Even weight distribution keeps the cushion stable.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-014",
+            "prompt": "If weight is concentrated at one end, what may happen?",
+            "choices": [
+              "The cushion becomes stronger everywhere",
+              "The craft may tilt or lose stability",
+              "The craft gains speed automatically",
+              "Nothing changes"
+            ],
+            "correctIndex": 1,
+            "explanation": "An uneven load can shift pressure and tilt the craft.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-015",
+            "prompt": "Why should the center of mass be near the center of the cushion?",
+            "choices": [
+              "It increases friction",
+              "It makes the craft lighter",
+              "It keeps the craft balanced",
+              "It reduces the fan's power"
+            ],
+            "correctIndex": 2,
+            "explanation": "A central center of mass helps keep lift and stability balanced.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-045",
+            "prompt": "What happens to a hovercraft if its weight is on one side?",
+            "choices": [
+              "It speeds up",
+              "It can tilt toward the heavier side",
+              "It lifts evenly",
+              "It stops moving"
+            ],
+            "correctIndex": 1,
+            "explanation": "Uneven loads shift the pressure and cause tilting.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-046",
+            "prompt": "Why should the load be centered over the fan and cushion?",
+            "choices": [
+              "To make the craft faster",
+              "To keep pressure balanced across the skirt",
+              "To reduce air",
+              "To change the color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Balanced loads give even lift across the cushion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-069",
+            "prompt": "A hovercraft accelerates from rest to 3 m/s in 6 s. What is its acceleration?",
+            "choices": [
+              "0.5 m/s²",
+              "3 m/s²",
+              "2 m/s²",
+              "18 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = 3 ÷ 6 = 0.5 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-070",
+            "prompt": "If the mass of a hovercraft doubles but the net force stays the same, what happens to acceleration?",
+            "choices": [
+              "It halves",
+              "It doubles",
+              "It becomes zero",
+              "It stays the same"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = F/m, so doubling m halves a.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-097",
+            "prompt": "A run is timed from a start line. What should be used to mark the finish?",
+            "choices": [
+              "A random spot",
+              "The end of the room",
+              "A consistent finish line",
+              "A sound only"
+            ],
+            "correctIndex": 2,
+            "explanation": "A consistent finish keeps results comparable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Torque = force × distance = 10 N × 0.3 m = 3 N·m.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-016",
+            "prompt": "What happens if the load shifts during a hovercraft test?",
+            "choices": [
+              "The craft always goes faster",
+              "The test is automatically valid",
+              "The craft may become unstable",
+              "The air cushion disappears"
+            ],
+            "correctIndex": 2,
+            "explanation": "A load shift changes the balance and can cause tilting.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-017",
+            "prompt": "Why should loads be secured before a hovercraft trial?",
+            "choices": [
+              "So the fan runs faster",
+              "So the craft is heavier",
+              "So the mass stays the same and the trial is fair",
+              "So the surface is dry"
+            ],
+            "correctIndex": 2,
+            "explanation": "Securing loads keeps the test conditions constant.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-018",
+            "prompt": "A load shifts halfway through a run. What should you do with the data?",
+            "choices": [
+              "Note the change and consider excluding or repeating the trial",
+              "Average it without comment",
+              "Ignore the note",
+              "Change the mass during the run"
+            ],
+            "correctIndex": 0,
+            "explanation": "Unplanned changes must be recorded and may require repeating the trial.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-047",
+            "prompt": "What is the likely effect of a load shift during a hovercraft run?",
+            "choices": [
+              "The craft speeds up by itself",
+              "The craft becomes lighter",
+              "The fan stops",
+              "The craft may drift or tilt"
+            ],
+            "correctIndex": 3,
+            "explanation": "A moving load changes the forces and balance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-048",
+            "prompt": "Two runs differ only because one load was secured better. What should be reported?",
+            "choices": [
+              "Nothing, because it is unimportant",
+              "Only the slower run",
+              "The securing difference as a possible source of variation",
+              "Only the faster run"
+            ],
+            "correctIndex": 2,
+            "explanation": "Any uncontrolled difference should be noted.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-071",
+            "prompt": "A hovercraft travels 20 m in 5 s. What is its average speed?",
+            "choices": [
+              "0.25 m/s",
+              "100 m/s",
+              "25 m/s",
+              "4 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Average speed = 20 ÷ 5 = 4 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-072",
+            "prompt": "A hovercraft speeds up from 2 m/s to 8 m/s over 3 s. What is its average speed during this time?",
+            "choices": [
+              "3 m/s",
+              "2 m/s",
+              "5 m/s",
+              "10 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "For constant acceleration, average speed = (2 + 8) ÷ 2 = 5 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-098",
+            "prompt": "What is a sensible reason to repeat a speed test?",
+            "choices": [
+              "To change the track",
+              "To remove data",
+              "To check variation in results",
+              "To make the craft heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeats reveal variability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "The air pushes back on the propeller and craft with an equal 50 N forward force.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-019",
+            "prompt": "What pushes a hovercraft forward?",
+            "choices": [
+              "Friction from the floor",
+              "Magnetic attraction",
+              "Gravity on a slope",
+              "A propeller or fan directed backward"
+            ],
+            "correctIndex": 3,
+            "explanation": "Thrust from a propeller or fan pushes the craft forward.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-020",
+            "prompt": "According to Newton's third law, what happens when a fan pushes air backward?",
+            "choices": [
+              "The air pushes the craft forward",
+              "The air stops",
+              "The air pushes the craft backward",
+              "Nothing happens"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each action has an equal and opposite reaction.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-021",
+            "prompt": "Why does increasing fan thrust usually increase acceleration?",
+            "choices": [
+              "Thrust makes the air lighter",
+              "A larger net forward force gives greater acceleration",
+              "Thrust removes drag",
+              "Thrust reduces mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Net force equals mass times acceleration, so more net force gives more acceleration.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-049",
+            "prompt": "Which direction does the propeller thrust push the hovercraft?",
+            "choices": [
+              "Forward",
+              "Down",
+              "Into the ground",
+              "Sideways only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thrust in the direction opposite the exhaust pushes the craft forward.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-050",
+            "prompt": "What happens to speed when thrust equals drag?",
+            "choices": [
+              "Speed decreases",
+              "Speed stays constant",
+              "Speed becomes zero immediately",
+              "Speed increases"
+            ],
+            "correctIndex": 1,
+            "explanation": "With balanced forces there is no net force, so speed is constant.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-073",
+            "prompt": "What is the purpose of a race course's turn markers?",
+            "choices": [
+              "To remove air",
+              "To change the hovercraft's weight",
+              "To generate lift",
+              "To define the route"
+            ],
+            "correctIndex": 3,
+            "explanation": "Markers keep the route consistent across trials.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-074",
+            "prompt": "Why should all trials use the same course layout?",
+            "choices": [
+              "So thrust increases",
+              "So drag disappears",
+              "So the times get longer",
+              "So results are comparable"
+            ],
+            "correctIndex": 3,
+            "explanation": "Consistent conditions make comparisons fair.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-099",
+            "prompt": "What is a fan's speed setting?",
+            "choices": [
+              "A size of the hull",
+              "A type of paint",
+              "A control of airflow",
+              "A record of the race"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fan speed controls airflow.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "a = 30 N ÷ 15 kg = 2 m/s².",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-022",
+            "prompt": "What makes a craft speed up?",
+            "choices": [
+              "A net force in the direction of motion",
+              "A force that cancels all motion",
+              "Removing the fan",
+              "Making the craft heavier only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Acceleration requires a net force in the direction of motion.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-023",
+            "prompt": "A hovercraft has a mass of 10 kg and a net forward force of 20 N. What is its acceleration?",
+            "choices": [
+              "2 m/s²",
+              "200 m/s²",
+              "30 m/s²",
+              "0.5 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = F ÷ m = 20 N ÷ 10 kg = 2 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-024",
+            "prompt": "Why does a craft stop speeding up when thrust equals drag?",
+            "choices": [
+              "Drag becomes zero",
+              "Mass becomes zero",
+              "The fan stops working",
+              "The net force becomes zero"
+            ],
+            "correctIndex": 3,
+            "explanation": "With balanced forces, there is no net force, so the speed stays constant.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-051",
+            "prompt": "A hovercraft has a net force of 30 N and a mass of 15 kg. What is its acceleration?",
+            "choices": [
+              "2 m/s²",
+              "45 m/s²",
+              "15 m/s²",
+              "0.5 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = F ÷ m = 30 N ÷ 15 kg = 2 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-052",
+            "prompt": "Why does the craft accelerate more slowly as it gets heavier with the same thrust?",
+            "choices": [
+              "Mass has no effect",
+              "Acceleration equals net force divided by mass",
+              "Heavier craft have less drag",
+              "Mass adds thrust"
+            ],
+            "correctIndex": 1,
+            "explanation": "Greater mass gives less acceleration for the same net force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-075",
+            "prompt": "What is the main purpose of a fan in a hovercraft?",
+            "choices": [
+              "To store energy",
+              "To steer the craft only",
+              "To move air to create lift",
+              "To measure speed"
+            ],
+            "correctIndex": 2,
+            "explanation": "The fan supplies air for the cushion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-076",
+            "prompt": "A fan produces more airflow but the cushion is leaking. What should be checked?",
+            "choices": [
+              "The name of the driver",
+              "The color of the fan",
+              "The skirt and hull seals",
+              "The test time"
+            ],
+            "correctIndex": 2,
+            "explanation": "Leaks reduce cushion pressure and lift.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-100",
+            "prompt": "What does steering on a hovercraft often rely on?",
+            "choices": [
+              "Gravity",
+              "Sound",
+              "Friction alone",
+              "Rudders or directed thrust"
+            ],
+            "correctIndex": 3,
+            "explanation": "Steering directs thrust or airflow.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Drag scales with speed squared, so doubling speed makes drag 2² = 4 times larger: 4 × 20 N = 80 N.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-025",
+            "prompt": "How does drag affect a hovercraft?",
+            "choices": [
+              "Drag has no effect",
+              "Drag opposes motion and reduces speed",
+              "Drag lifts the craft",
+              "Drag increases speed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Drag is a resistive force that slows the craft.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-026",
+            "prompt": "What increases air drag on a hovercraft?",
+            "choices": [
+              "A larger frontal area",
+              "A smaller frontal area",
+              "A lower speed only",
+              "A more streamlined shape"
+            ],
+            "correctIndex": 0,
+            "explanation": "A larger frontal area pushes more air out of the way.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-027",
+            "prompt": "Two hovercraft have equal thrust, but one has a more streamlined shape. What happens?",
+            "choices": [
+              "They have the same top speed",
+              "The streamlined one is slower",
+              "The streamlined one reaches a higher top speed",
+              "Drag increases for the streamlined one"
+            ],
+            "correctIndex": 2,
+            "explanation": "Less drag means the net force is larger at high speed, which raises top speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-053",
+            "prompt": "What increases the drag on a hovercraft?",
+            "choices": [
+              "A smoother shape",
+              "A lower speed",
+              "Greater frontal area",
+              "A lighter load"
+            ],
+            "correctIndex": 2,
+            "explanation": "Larger frontal area pushes more air and creates more resistance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-054",
+            "prompt": "A hovercraft reaches a steady speed. What does this suggest about the forces?",
+            "choices": [
+              "Thrust is zero",
+              "Thrust and drag are balanced",
+              "The craft is lighter",
+              "Drag is zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "At constant speed the net force is zero.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-077",
+            "prompt": "Why is a hovercraft's center of mass important?",
+            "choices": [
+              "It changes the color",
+              "It sets the race name",
+              "It affects stability and balance",
+              "It controls the timer"
+            ],
+            "correctIndex": 2,
+            "explanation": "A low, balanced center of mass improves stability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-078",
+            "prompt": "A hovercraft tips when turning sharply. What design change might help?",
+            "choices": [
+              "Lower the center of mass or widen the base",
+              "Add weight to the top",
+              "Increase speed only",
+              "Remove the skirt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lowering the center of mass and widening the base improve stability.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-101",
+            "prompt": "What effect does a larger skirt area usually have?",
+            "choices": [
+              "It removes the cushion",
+              "It reduces lift to zero",
+              "It supports more weight with a given pressure",
+              "It increases friction on the ground"
+            ],
+            "correctIndex": 2,
+            "explanation": "Larger area can support more load.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "A controlled variable is kept the same across trials.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-028",
+            "prompt": "What should you change in a fair hovercraft test?",
+            "choices": [
+              "The test surface",
+              "Several variables at once",
+              "Only the variable being tested",
+              "The stopwatch"
+            ],
+            "correctIndex": 2,
+            "explanation": "A fair test changes only one variable.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-029",
+            "prompt": "Why should the same surface be used in a hovercraft test?",
+            "choices": [
+              "Surfaces never affect motion",
+              "Surfaces make the craft lighter",
+              "Surfaces change mass",
+              "Surface roughness can change results"
+            ],
+            "correctIndex": 3,
+            "explanation": "Surface conditions change friction and cushion behavior.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-030",
+            "prompt": "Why should the fan setting be recorded in each trial?",
+            "choices": [
+              "So the power input can be compared",
+              "So the surface is colored",
+              "So the craft is heavier",
+              "So the results are hidden"
+            ],
+            "correctIndex": 0,
+            "explanation": "Recording fan settings allows comparison across trials.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-055",
+            "prompt": "Why should the same fan setting be used in each trial?",
+            "choices": [
+              "Fan settings change the weight",
+              "Fan settings do not matter",
+              "Fan settings change the color",
+              "Fan power affects the thrust and result"
+            ],
+            "correctIndex": 3,
+            "explanation": "Different fan settings produce different thrust.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-056",
+            "prompt": "A trial uses a different skirt without being recorded. What is the problem?",
+            "choices": [
+              "It makes the trial better",
+              "The change is uncontrolled and may explain differences",
+              "It has no effect",
+              "The change is recorded automatically"
+            ],
+            "correctIndex": 1,
+            "explanation": "Unrecorded changes confound the comparison.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-079",
+            "prompt": "Why should a test record the mass of a hovercraft?",
+            "choices": [
+              "Mass changes the track",
+              "Mass removes friction",
+              "Mass affects lift and acceleration",
+              "Mass sets the color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mass is a key variable in hovercraft performance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-080",
+            "prompt": "Two hovercraft differ in mass and fan power. What should a fair test do?",
+            "choices": [
+              "Test one variable at a time",
+              "Use different tracks",
+              "Ignore mass",
+              "Change both to save time"
+            ],
+            "correctIndex": 0,
+            "explanation": "Separating variables isolates their effects.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-102",
+            "prompt": "Why is a tidy test track useful?",
+            "choices": [
+              "It replaces timing",
+              "It reduces unexpected obstacles",
+              "It changes the fan",
+              "It makes the craft lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Clear tracks keep tests repeatable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "The 0.1 m difference is smaller than the ±0.3 m variation, so more trials are needed.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-031",
+            "prompt": "Why repeat hovercraft trials?",
+            "choices": [
+              "To make the craft heavier",
+              "To change the surface",
+              "To measure variation and improve reliability",
+              "To avoid timing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeats reveal variation and give a more reliable average.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-032",
+            "prompt": "Five trials give times of 4.2, 4.3, 4.1, 4.2 and 4.4 s. What is the mean?",
+            "choices": [
+              "4.20 s",
+              "21.2 s",
+              "4.30 s",
+              "4.24 s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sum = 21.2 s and mean = 21.2 ÷ 5 = 4.24 s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-033",
+            "prompt": "One trial is much slower than the rest because the fan was off. What should you do?",
+            "choices": [
+              "Remove all other data",
+              "Average it in without comment",
+              "Change the fan every trial",
+              "Record the error and exclude or repeat that trial with explanation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Known procedural errors should be documented and handled transparently.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-057",
+            "prompt": "How many repeated trials are useful for estimating a mean time?",
+            "choices": [
+              "Exactly two",
+              "Only the best run",
+              "Several, for example five",
+              "Only one"
+            ],
+            "correctIndex": 2,
+            "explanation": "Several trials reduce the effect of random variation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-058",
+            "prompt": "Three timing trials are 6.1 s, 6.3 s and 9.8 s. What should be done with the 9.8 s trial?",
+            "choices": [
+              "Check whether an error occurred and document the decision",
+              "Erase the other trials",
+              "Average all without comment",
+              "Change the fan"
+            ],
+            "correctIndex": 0,
+            "explanation": "An outlying value should be checked and explained.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-081",
+            "prompt": "Why measure the time for several runs?",
+            "choices": [
+              "To make the craft heavier",
+              "To change the track",
+              "To skip data",
+              "To find a more reliable average"
+            ],
+            "correctIndex": 3,
+            "explanation": "Several runs reduce the effect of random error.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-082",
+            "prompt": "Run times are 8.2 s, 8.4 s, 8.3 s and 8.9 s. Which value is most suspicious?",
+            "choices": [
+              "8.9 s",
+              "8.4 s",
+              "8.2 s",
+              "8.3 s"
+            ],
+            "correctIndex": 0,
+            "explanation": "8.9 s is farthest from the cluster and may need checking.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-103",
+            "prompt": "Which variable would you change to test its effect on speed?",
+            "choices": [
+              "Race name",
+              "Fan power",
+              "Team color",
+              "Judge name"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fan power is an independent variable for speed tests.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "Speed = distance ÷ time = 12 m ÷ 8 s = 1.5 m/s.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-034",
+            "prompt": "How do you record a hovercraft test?",
+            "choices": [
+              "Record only the best run",
+              "Record the setup, trial results and any observations",
+              "Record only the final photo",
+              "Record nothing but the conclusion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Complete records include setup, data and observations.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-035",
+            "prompt": "Why should observations such as air leaks be recorded?",
+            "choices": [
+              "They change the mass",
+              "They make the table shorter",
+              "They replace measurements",
+              "They may explain unusual results"
+            ],
+            "correctIndex": 3,
+            "explanation": "Notes help interpret unexpected data.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-036",
+            "prompt": "A table includes trial number, fan setting, load and time. What is missing that would help a fair comparison?",
+            "choices": [
+              "The name of the tester",
+              "The date only",
+              "The color of the craft",
+              "The surface type and any skirt condition"
+            ],
+            "correctIndex": 3,
+            "explanation": "Surface and skirt condition affect performance and should be recorded.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-059",
+            "prompt": "What should a hovercraft test record include?",
+            "choices": [
+              "Only the judge's score",
+              "Only the final photo",
+              "Setup, fan setting, surface and results",
+              "Only the craft name"
+            ],
+            "correctIndex": 2,
+            "explanation": "Setup and results together make the data reusable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-060",
+            "prompt": "Why should a test record note the surface type?",
+            "choices": [
+              "Surface type changes gravity",
+              "Surface type does not matter",
+              "Surface type changes the craft weight",
+              "Surface changes can change friction and cushion behavior"
+            ],
+            "correctIndex": 3,
+            "explanation": "Surface effects can change performance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-083",
+            "prompt": "Why should a hovercraft report include the fan setting?",
+            "choices": [
+              "So the race is faster",
+              "So drag is removed",
+              "So the report is shorter",
+              "So results can be repeated"
+            ],
+            "correctIndex": 3,
+            "explanation": "Setting details allow replication.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-084",
+            "prompt": "A report gives a top speed but no test conditions. What is missing?",
+            "choices": [
+              "A new title",
+              "A color name",
+              "A photo only",
+              "Information needed to interpret the speed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Conditions such as surface and mass affect results.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-104",
+            "prompt": "What should be included in the results table?",
+            "choices": [
+              "Only the date",
+              "Only a photo",
+              "Trial number, setting and time",
+              "Only the team's name"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tables need trials and conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "Controlled escape keeps the air moving, forming the cushion that lifts the craft.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-085",
+            "prompt": "What is a typical sign that a cushion is too weak?",
+            "choices": [
+              "The craft touches the surface",
+              "The craft gains speed",
+              "The craft becomes quieter",
+              "The craft is lighter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Without enough lift the hull makes contact.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-086",
+            "prompt": "A hovercraft needs more lift but the fan is already at maximum. What is a reasonable design change?",
+            "choices": [
+              "Remove the cushion",
+              "Reduce the craft's mass or improve the skirt",
+              "Make the hull thicker",
+              "Add more passengers"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reducing mass or sealing leaks increases lift effectively.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "The narrow skirt covers less area, so it needs a higher pressure to produce the same total lift.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-087",
+            "prompt": "What is drag on a hovercraft moving through air?",
+            "choices": [
+              "A force that pushes it forward",
+              "A force that creates air",
+              "A force opposing motion",
+              "A force that adds mass"
+            ],
+            "correctIndex": 2,
+            "explanation": "Drag resists motion through the air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-088",
+            "prompt": "Why does a streamlined shape reduce drag?",
+            "choices": [
+              "It lets air flow around the craft more smoothly",
+              "It removes lift",
+              "It adds friction on the ground",
+              "It increases the frontal area"
+            ],
+            "correctIndex": 0,
+            "explanation": "Smooth shapes reduce turbulence and drag.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "Faster means less time for the same distance. The 4.0 second run was faster.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-089",
+            "prompt": "Which energy conversion happens when a fan runs?",
+            "choices": [
+              "Heat to sound only",
+              "Electrical energy to kinetic energy of air",
+              "Kinetic energy to chemical energy",
+              "Light to electricity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fans convert electrical energy into air motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-090",
+            "prompt": "A hovercraft battery supplies 200 J and the fan produces 120 J of air motion. What is the remaining energy?",
+            "choices": [
+              "120 J",
+              "200 J",
+              "320 J",
+              "80 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "Remaining = 200 − 120 = 80 J, lost as heat and sound.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "Efficiency compares the result with the energy used, so distance per energy is the fair comparison.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-hovercraft-091",
+            "prompt": "What does a hovercraft's cushion height affect?",
+            "choices": [
+              "Its fuel tank",
+              "Its color",
+              "Its name",
+              "Its clearance above the surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cushion height sets how far the hull sits above the ground.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-hovercraft-092",
+            "prompt": "A taller cushion height reduces pressure under the hull. What is the effect on lift?",
+            "choices": [
+              "Lift is unaffected",
+              "Lift increases",
+              "Lift becomes zero always",
+              "Lift decreases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lower pressure means less upward force on the hull.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

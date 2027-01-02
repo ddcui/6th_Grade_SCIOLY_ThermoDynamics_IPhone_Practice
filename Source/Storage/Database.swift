@@ -354,8 +354,9 @@ extension Database {
                 for table in ["study_note", "extra_practice", "weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "lesson_completion"] {
                     try query("DELETE FROM " + table)
                 }
-                try query("DELETE FROM problem_metadata WHERE problem_id LIKE 'ai-%'")
-                try query("DELETE FROM problem WHERE id LIKE 'ai-%'")
+                // Bundled AI-generated questions (ai-bank-…) are part of the catalog and stay.
+                try query("DELETE FROM problem_metadata WHERE problem_id LIKE 'ai-%' AND problem_id NOT LIKE 'ai-bank-%'")
+                try query("DELETE FROM problem WHERE id LIKE 'ai-%' AND id NOT LIKE 'ai-bank-%'")
             }
             var state = Study()
             state.day = today

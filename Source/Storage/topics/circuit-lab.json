@@ -50,6 +50,132 @@
             "explanation": "V = I × R = 0.5 A × 10 Ω = 5 V.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-001",
+            "prompt": "What is Ohm's law?",
+            "choices": [
+              "Power equals voltage divided by current",
+              "Voltage equals current times resistance",
+              "Current equals voltage times resistance",
+              "Resistance equals current times voltage"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ohm's law is V = I × R.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-002",
+            "prompt": "A 12 V battery is connected across a 4 Ω resistor. What is the current?",
+            "choices": [
+              "48 A",
+              "0.33 A",
+              "8 A",
+              "3 A"
+            ],
+            "correctIndex": 3,
+            "explanation": "I = V ÷ R = 12 V ÷ 4 Ω = 3 A.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-003",
+            "prompt": "A 9 V source drives 0.3 A through a resistor. What is the resistance?",
+            "choices": [
+              "2.7 Ω",
+              "300 Ω",
+              "30 Ω",
+              "3 Ω"
+            ],
+            "correctIndex": 2,
+            "explanation": "R = V ÷ I = 9 V ÷ 0.3 A = 30 Ω.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-036",
+            "prompt": "A 9 V battery drives 1.5 A through a circuit. What is the total resistance?",
+            "choices": [
+              "6 Ω",
+              "10.5 Ω",
+              "0.17 Ω",
+              "13.5 Ω"
+            ],
+            "correctIndex": 0,
+            "explanation": "R = V ÷ I = 9 V ÷ 1.5 A = 6 Ω.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-037",
+            "prompt": "Current through a lamp is 0.4 A and its resistance is 15 Ω. What is the voltage across the lamp?",
+            "choices": [
+              "6 V",
+              "0.027 V",
+              "37.5 V",
+              "15.4 V"
+            ],
+            "correctIndex": 0,
+            "explanation": "V = I × R = 0.4 A × 15 Ω = 6 V.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-038",
+            "prompt": "If resistance doubles and voltage stays the same, what happens to current?",
+            "choices": [
+              "It halves",
+              "It doubles",
+              "It stays the same",
+              "It becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Current is inversely proportional to resistance when voltage is constant.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-066",
+            "prompt": "A resistor carries 0.25 A when connected to 5 V. What is its resistance?",
+            "choices": [
+              "1.25 Ω",
+              "20 Ω",
+              "0.05 Ω",
+              "5.25 Ω"
+            ],
+            "correctIndex": 1,
+            "explanation": "R = V ÷ I = 5 ÷ 0.25 = 20 Ω.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-067",
+            "prompt": "If the voltage across a resistor is tripled while resistance stays the same, what happens to the current?",
+            "choices": [
+              "It becomes zero",
+              "It stays the same",
+              "It is one third",
+              "It triples"
+            ],
+            "correctIndex": 3,
+            "explanation": "Current is proportional to voltage at constant resistance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-091",
+            "prompt": "What is a conductor?",
+            "choices": [
+              "A material that allows charge to flow easily",
+              "An insulator",
+              "A resistor",
+              "A switch"
+            ],
+            "correctIndex": 0,
+            "explanation": "Metals are good conductors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +225,132 @@
             "explanation": "Batteries in series add their voltages: 1.5 + 1.5 = 3 V.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-004",
+            "prompt": "What is voltage?",
+            "choices": [
+              "Charge per second",
+              "Resistance per meter",
+              "Power per current",
+              "Energy per unit charge"
+            ],
+            "correctIndex": 3,
+            "explanation": "Voltage is the energy given to each coulomb of charge. It is measured in volts.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-005",
+            "prompt": "Why does a battery with higher voltage push more current through the same resistor?",
+            "choices": [
+              "Higher voltage creates a stronger push on charges",
+              "Higher voltage lowers resistance",
+              "Voltage stores charge",
+              "Voltage removes friction"
+            ],
+            "correctIndex": 0,
+            "explanation": "By Ohm's law, current increases when voltage increases and resistance stays the same.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-006",
+            "prompt": "Two 6 V batteries are connected in series. What is the total voltage?",
+            "choices": [
+              "3 V",
+              "12 V",
+              "6 V",
+              "0 V"
+            ],
+            "correctIndex": 1,
+            "explanation": "Voltages add in series, so 6 V + 6 V = 12 V.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-039",
+            "prompt": "What is the unit of voltage?",
+            "choices": [
+              "Ohm",
+              "Ampere",
+              "Watt",
+              "Volt"
+            ],
+            "correctIndex": 3,
+            "explanation": "Voltage is measured in volts.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-040",
+            "prompt": "Why is voltage called a potential difference?",
+            "choices": [
+              "It is the difference in mass",
+              "It is the difference in electric potential energy per charge between two points",
+              "It is the difference in size",
+              "It is the difference in temperature"
+            ],
+            "correctIndex": 1,
+            "explanation": "Voltage describes how much energy per charge is available between two points.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-041",
+            "prompt": "A battery provides 1.5 V and a charge of 2 C moves through a lamp. How much energy is transferred?",
+            "choices": [
+              "0.75 J",
+              "3 J",
+              "1.33 J",
+              "3.5 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy = V × Q = 1.5 V × 2 C = 3 J.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-068",
+            "prompt": "What is the voltage across a 9 V battery with two 3 V lamps in series?",
+            "choices": [
+              "3 V for each lamp only",
+              "9 V across the combination",
+              "0 V",
+              "18 V"
+            ],
+            "correctIndex": 1,
+            "explanation": "In series, the battery voltage is shared among the lamps.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-069",
+            "prompt": "Two 1.5 V cells are placed in parallel. What is the output voltage?",
+            "choices": [
+              "0.75 V",
+              "2.25 V",
+              "3 V",
+              "1.5 V"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cells in parallel share the same voltage without adding it.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-092",
+            "prompt": "What is an insulator?",
+            "choices": [
+              "A material that resists charge flow",
+              "A wire",
+              "A battery",
+              "A lamp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Plastics and rubber are insulators.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +400,132 @@
             "explanation": "Charge = current × time = 3 A × 4 s = 12 C.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-007",
+            "prompt": "What is current?",
+            "choices": [
+              "The stored energy in a battery",
+              "The voltage across a bulb",
+              "The resistance in a wire",
+              "The flow of electric charge"
+            ],
+            "correctIndex": 3,
+            "explanation": "Current is the rate of charge flow, measured in amperes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-008",
+            "prompt": "What is the unit of current?",
+            "choices": [
+              "Ampere",
+              "Watt",
+              "Ohm",
+              "Volt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Current is measured in amperes, or amps.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-009",
+            "prompt": "How many electrons per second flow past a point in a 2 A current? (One coulomb is about 6.24 × 10¹⁸ electrons.)",
+            "choices": [
+              "About 6.24 × 10¹⁸",
+              "About 1.25 × 10¹⁹",
+              "About 2 electrons",
+              "About 3.1 × 10¹⁸"
+            ],
+            "correctIndex": 1,
+            "explanation": "2 A means 2 C per second, and 2 × 6.24 × 10¹⁸ ≈ 1.25 × 10¹⁹ electrons per second.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-042",
+            "prompt": "What is the unit of electric charge?",
+            "choices": [
+              "Kelvin",
+              "Ohm",
+              "Coulomb",
+              "Volt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Electric charge is measured in coulombs.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-043",
+            "prompt": "A 0.5 A current flows for 20 s. How much charge passes a point?",
+            "choices": [
+              "20.5 C",
+              "0.025 C",
+              "10 C",
+              "40 C"
+            ],
+            "correctIndex": 2,
+            "explanation": "Charge = current × time = 0.5 A × 20 s = 10 C.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-044",
+            "prompt": "Why does current stay the same in all parts of a series circuit?",
+            "choices": [
+              "Batteries create new current at each resistor",
+              "Each resistor absorbs the same charge",
+              "Voltage is the same everywhere",
+              "Charge has only one path, so the same charge flows past each point"
+            ],
+            "correctIndex": 3,
+            "explanation": "There is one path, so charge that enters must leave.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-070",
+            "prompt": "What is the current in a circuit with 12 C of charge passing a point in 4 s?",
+            "choices": [
+              "48 A",
+              "3 A",
+              "0.33 A",
+              "16 A"
+            ],
+            "correctIndex": 1,
+            "explanation": "Current = charge ÷ time = 12 C ÷ 4 s = 3 A.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-071",
+            "prompt": "Electrons carry negative charge. In which direction do electrons move in a circuit?",
+            "choices": [
+              "Sideways only",
+              "The same as conventional current",
+              "They do not move",
+              "Opposite to conventional current"
+            ],
+            "correctIndex": 3,
+            "explanation": "Conventional current is defined as flowing from positive to negative, opposite to electron flow.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-093",
+            "prompt": "What is a switch used for?",
+            "choices": [
+              "To store charge",
+              "To produce heat",
+              "To measure voltage",
+              "To open or close a circuit"
+            ],
+            "correctIndex": 3,
+            "explanation": "Switches control current paths.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +582,132 @@
             "explanation": "Total resistance is 9 Ω. I = 9 V ÷ 9 Ω = 1 A.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-010",
+            "prompt": "What is a series circuit?",
+            "choices": [
+              "A circuit with no battery",
+              "A circuit with no wire",
+              "Components connected end to end in one path",
+              "Components connected in separate branches"
+            ],
+            "correctIndex": 2,
+            "explanation": "In a series circuit, current has only one path through each component.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-011",
+            "prompt": "In a series circuit, what is the same for each resistor?",
+            "choices": [
+              "Current",
+              "Voltage",
+              "Power only",
+              "Resistance"
+            ],
+            "correctIndex": 0,
+            "explanation": "Current is the same through each component in series.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-012",
+            "prompt": "Two 10 Ω resistors are in series with a 12 V battery. What is the current?",
+            "choices": [
+              "1.2 A",
+              "0.3 A",
+              "0.6 A",
+              "2.4 A"
+            ],
+            "correctIndex": 2,
+            "explanation": "Total resistance is 20 Ω, so I = 12 V ÷ 20 Ω = 0.6 A.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-045",
+            "prompt": "Three 4 Ω resistors are in series. What is the total resistance?",
+            "choices": [
+              "4 Ω",
+              "1.33 Ω",
+              "12 Ω",
+              "64 Ω"
+            ],
+            "correctIndex": 2,
+            "explanation": "Series resistances add: 4 + 4 + 4 = 12 Ω.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-046",
+            "prompt": "A 6 V battery is connected across two resistors in series, 2 Ω and 4 Ω. What is the voltage across the 4 Ω resistor?",
+            "choices": [
+              "4 V",
+              "2 V",
+              "1.5 V",
+              "6 V"
+            ],
+            "correctIndex": 0,
+            "explanation": "Current is 6 ÷ 6 = 1 A, so voltage across 4 Ω is 1 × 4 = 4 V.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-047",
+            "prompt": "What happens to the other bulbs in a series string when one bulb burns out?",
+            "choices": [
+              "They go out because the path is broken",
+              "They get more voltage",
+              "They get brighter",
+              "They stay the same"
+            ],
+            "correctIndex": 0,
+            "explanation": "A break in a series path stops current through every component.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-072",
+            "prompt": "What is the total resistance of 2 Ω, 5 Ω and 3 Ω resistors in series?",
+            "choices": [
+              "30 Ω",
+              "10 Ω",
+              "0.5 Ω",
+              "1 Ω"
+            ],
+            "correctIndex": 1,
+            "explanation": "Series resistances add: 2 + 5 + 3 = 10 Ω.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-073",
+            "prompt": "What is the voltage across a 5 Ω resistor in a series circuit with a 12 V battery and a 7 Ω resistor?",
+            "choices": [
+              "7 V",
+              "2.4 V",
+              "5 V",
+              "12 V"
+            ],
+            "correctIndex": 2,
+            "explanation": "Current = 12 ÷ 12 = 1 A, so voltage across 5 Ω = 5 V.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-094",
+            "prompt": "What does a capacitor store?",
+            "choices": [
+              "Mass",
+              "Heat only",
+              "Electrical charge",
+              "Sound"
+            ],
+            "correctIndex": 2,
+            "explanation": "Capacitors store charge in an electric field.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +757,132 @@
             "explanation": "1/R = 1/6 + 1/6 = 2/6, so R = 3 Ω.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-013",
+            "prompt": "What is a parallel circuit?",
+            "choices": [
+              "A circuit with one branch only",
+              "Components connected across the same two points",
+              "Components connected end to end",
+              "A circuit with no voltage"
+            ],
+            "correctIndex": 1,
+            "explanation": "In parallel, each component has its own branch between the same two nodes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-014",
+            "prompt": "In a parallel circuit, what is the same across each branch?",
+            "choices": [
+              "Voltage",
+              "Charge only",
+              "Resistance",
+              "Current"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each branch has the same voltage as the source.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-015",
+            "prompt": "Two 10 Ω resistors are in parallel across a 12 V battery. What is the total current?",
+            "choices": [
+              "4.8 A",
+              "1.2 A",
+              "0.6 A",
+              "2.4 A"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each branch carries 1.2 A, so total current is 2.4 A. Equivalent resistance is 5 Ω.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-048",
+            "prompt": "Two 6 Ω resistors are in parallel. What is the equivalent resistance?",
+            "choices": [
+              "6 Ω",
+              "12 Ω",
+              "1.5 Ω",
+              "3 Ω"
+            ],
+            "correctIndex": 3,
+            "explanation": "1/R = 1/6 + 1/6 = 1/3, so R = 3 Ω.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-049",
+            "prompt": "A 12 Ω and a 4 Ω resistor are in parallel. What is the equivalent resistance?",
+            "choices": [
+              "0.33 Ω",
+              "16 Ω",
+              "3 Ω",
+              "8 Ω"
+            ],
+            "correctIndex": 2,
+            "explanation": "1/R = 1/12 + 1/4 = 4/12, so R = 3 Ω.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-050",
+            "prompt": "Why is the total resistance of a parallel circuit always less than the smallest branch resistance?",
+            "choices": [
+              "Current stops in parallel",
+              "Branches add their resistances",
+              "Parallel circuits have no resistance",
+              "Each added branch gives another path for current"
+            ],
+            "correctIndex": 3,
+            "explanation": "More parallel paths reduce the overall resistance below the smallest branch.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-074",
+            "prompt": "Three 6 Ω resistors are in parallel. What is the equivalent resistance?",
+            "choices": [
+              "18 Ω",
+              "6 Ω",
+              "0.5 Ω",
+              "2 Ω"
+            ],
+            "correctIndex": 3,
+            "explanation": "1/R = 1/6 + 1/6 + 1/6 = 1/2, so R = 2 Ω.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-075",
+            "prompt": "A 4 Ω and a 12 Ω resistor are in parallel. What is the total current from a 6 V battery?",
+            "choices": [
+              "0.5 A",
+              "4 A",
+              "1.5 A",
+              "2 A"
+            ],
+            "correctIndex": 3,
+            "explanation": "Equivalent resistance = 3 Ω, so I = 6 ÷ 3 = 2 A.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-095",
+            "prompt": "What is a diode?",
+            "choices": [
+              "A device that allows current in one direction",
+              "A battery",
+              "A resistor",
+              "A fuse"
+            ],
+            "correctIndex": 0,
+            "explanation": "Diodes are one-way devices.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +932,104 @@
             "explanation": "In parallel, the other bulb has its own path, so it stays lit when one burns out.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-016",
+            "prompt": "What happens to total resistance when a resistor is added in parallel?",
+            "choices": [
+              "It stays the same",
+              "It becomes infinite",
+              "It decreases",
+              "It increases"
+            ],
+            "correctIndex": 2,
+            "explanation": "More parallel paths give the current more ways to flow, lowering the total resistance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-017",
+            "prompt": "Why do household outlets use parallel circuits?",
+            "choices": [
+              "They make current flow in one path only",
+              "Each device can operate at full voltage independently",
+              "They use less voltage",
+              "They stop short circuits"
+            ],
+            "correctIndex": 1,
+            "explanation": "Parallel connections keep each device at the supply voltage, so devices can be turned on separately.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-051",
+            "prompt": "Adding a third identical lamp in parallel does what to the total current from the battery?",
+            "choices": [
+              "It stays the same",
+              "It becomes zero",
+              "It increases",
+              "It decreases"
+            ],
+            "correctIndex": 2,
+            "explanation": "More branches draw more total current at the same voltage.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-052",
+            "prompt": "Why do lights in a parallel circuit remain bright when one bulb is removed?",
+            "choices": [
+              "Removed bulbs give extra current",
+              "The battery creates more voltage",
+              "Other branches still have full voltage and a path for current",
+              "Bulbs are connected in series"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each branch remains connected across the source voltage.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-076",
+            "prompt": "What happens to the brightness of a parallel lamp when another lamp is added in parallel?",
+            "choices": [
+              "It stays the same",
+              "It becomes dimmer",
+              "It goes out",
+              "It becomes brighter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each lamp keeps the source voltage, so its brightness does not change.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-077",
+            "prompt": "Why does the battery drain faster when many devices run in parallel?",
+            "choices": [
+              "Current is unchanged",
+              "Voltage in each branch drops",
+              "Resistance increases",
+              "Total current increases as more branches draw current"
+            ],
+            "correctIndex": 3,
+            "explanation": "More branches draw more current from the source.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-096",
+            "prompt": "What is an LED?",
+            "choices": [
+              "A transformer",
+              "A light-emitting diode",
+              "A fuse",
+              "A logic gate"
+            ],
+            "correctIndex": 1,
+            "explanation": "LEDs emit light when current flows.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1086,118 @@
             "explanation": "Energy = power × time = 60 W × 2 s = 120 J.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-018",
+            "prompt": "What is electrical power?",
+            "choices": [
+              "The total charge in a circuit",
+              "The resistance of a wire",
+              "The rate at which electrical energy is used",
+              "The voltage of a battery"
+            ],
+            "correctIndex": 2,
+            "explanation": "Power is energy per second, measured in watts.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-019",
+            "prompt": "What is the power of a 12 V device that draws 2 A?",
+            "choices": [
+              "14 W",
+              "24 W",
+              "6 W",
+              "0.17 W"
+            ],
+            "correctIndex": 1,
+            "explanation": "Power = V × I = 12 V × 2 A = 24 W.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-020",
+            "prompt": "Using P = I²R, what is the power in a 5 Ω resistor carrying 2 A?",
+            "choices": [
+              "2.5 W",
+              "40 W",
+              "10 W",
+              "20 W"
+            ],
+            "correctIndex": 3,
+            "explanation": "P = 2² × 5 = 4 × 5 = 20 W.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-053",
+            "prompt": "A 100 W lamp runs at 120 V. What current does it draw?",
+            "choices": [
+              "About 83 A",
+              "About 1.2 A",
+              "About 0.83 A",
+              "About 12,000 A"
+            ],
+            "correctIndex": 2,
+            "explanation": "I = P ÷ V = 100 W ÷ 120 V ≈ 0.83 A.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-054",
+            "prompt": "A resistor carries 3 A and has a resistance of 4 Ω. What power does it dissipate?",
+            "choices": [
+              "36 W",
+              "0.75 W",
+              "12 W",
+              "7 W"
+            ],
+            "correctIndex": 0,
+            "explanation": "P = I²R = 3² × 4 = 36 W.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-078",
+            "prompt": "A device uses 60 W at 120 V. What current does it draw?",
+            "choices": [
+              "2 A",
+              "7,200 A",
+              "60 A",
+              "0.5 A"
+            ],
+            "correctIndex": 3,
+            "explanation": "I = P ÷ V = 60 ÷ 120 = 0.5 A.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-079",
+            "prompt": "A 10 Ω resistor carries 0.5 A. How much power is dissipated?",
+            "choices": [
+              "20 W",
+              "0.05 W",
+              "5 W",
+              "2.5 W"
+            ],
+            "correctIndex": 3,
+            "explanation": "P = I²R = 0.25 × 10 = 2.5 W.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-097",
+            "prompt": "What is the unit of resistance?",
+            "choices": [
+              "Volt",
+              "Ampere",
+              "Ohm",
+              "Watt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Resistance uses ohms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1247,118 @@
             "explanation": "For the same time, higher power means more energy is transferred.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-021",
+            "prompt": "How is electrical energy calculated?",
+            "choices": [
+              "Resistance times time only",
+              "Current plus resistance",
+              "Voltage divided by time",
+              "Power times time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Energy = power × time, often measured in joules or kilowatt-hours.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-022",
+            "prompt": "A 60 W bulb runs for 2 hours. How much energy does it use?",
+            "choices": [
+              "120 kWh",
+              "0.12 kWh",
+              "2 kWh",
+              "30 kWh"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy = 0.060 kW × 2 h = 0.12 kWh.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-023",
+            "prompt": "Why might a 100 W bulb use twice the energy of a 50 W bulb in the same time?",
+            "choices": [
+              "The dimmer bulb is longer",
+              "Power is not related to energy",
+              "The brighter bulb has less resistance",
+              "Energy is proportional to power times time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Energy depends directly on power, so doubling power doubles energy for the same time.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-055",
+            "prompt": "How much energy does a 100 W bulb use in 10 hours?",
+            "choices": [
+              "0.1 kWh",
+              "10 kWh",
+              "100 kWh",
+              "1 kWh"
+            ],
+            "correctIndex": 3,
+            "explanation": "Energy = 0.1 kW × 10 h = 1 kWh.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-056",
+            "prompt": "An electric kettle uses 2 kWh of energy. If electricity costs 0.15 per kWh, what is the cost?",
+            "choices": [
+              "13.33",
+              "2.15",
+              "0.30",
+              "0.075"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cost = 2 kWh × 0.15 = 0.30.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-080",
+            "prompt": "How much energy does a 40 W lamp use in 3 hours?",
+            "choices": [
+              "1.2 kWh",
+              "0.12 kWh",
+              "12 kWh",
+              "120 kWh"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy = 0.04 kW × 3 h = 0.12 kWh.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-081",
+            "prompt": "Two appliances use the same energy. One runs for 2 hours at 500 W and the other for 5 hours. What is the power of the second?",
+            "choices": [
+              "50 W",
+              "200 W",
+              "1,000 W",
+              "500 W"
+            ],
+            "correctIndex": 1,
+            "explanation": "P = E ÷ t, and E = 0.5 kW × 2 h = 1 kWh, so P = 1 ÷ 5 = 0.2 kW = 200 W.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-098",
+            "prompt": "What is a fuse for?",
+            "choices": [
+              "Lighting lamps",
+              "Protecting the circuit from excess current",
+              "Storing energy",
+              "Measuring resistance"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fuses break when current is too high.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1408,118 @@
             "explanation": "P = 3² × 2 = 9 × 2 = 18 W.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-024",
+            "prompt": "Why do wires warm up when current flows?",
+            "choices": [
+              "Wires absorb light",
+              "Electrons collide with atoms, transferring energy as heat",
+              "Current removes heat from the wire",
+              "Voltage creates cold"
+            ],
+            "correctIndex": 1,
+            "explanation": "Collisions in a resistive conductor convert electrical energy into thermal energy.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-025",
+            "prompt": "What formula shows heating in a resistor?",
+            "choices": [
+              "P = V/I²",
+              "P = I/R",
+              "P = I²R",
+              "P = R/I"
+            ],
+            "correctIndex": 2,
+            "explanation": "Power dissipated as heat is P = I²R.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-026",
+            "prompt": "Why do thick wires warm less than thin wires with the same current?",
+            "choices": [
+              "Thick wires absorb less energy",
+              "Thick wires have higher voltage",
+              "Thick wires carry less charge",
+              "Thick wires have lower resistance"
+            ],
+            "correctIndex": 3,
+            "explanation": "Resistance depends on length and cross-section, and larger area gives less resistance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-057",
+            "prompt": "What happens to the heat produced in a resistor if its current doubles?",
+            "choices": [
+              "It stays the same",
+              "It increases four times",
+              "It halves",
+              "It doubles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heating power is P = I²R, so doubling current quadruples power.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-058",
+            "prompt": "Why are power lines carried at high voltage over long distances?",
+            "choices": [
+              "High voltage means lower current for the same power, reducing I²R losses",
+              "High voltage makes lines heavier",
+              "High voltage is only for short distances",
+              "High voltage adds resistance"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower current reduces heating losses in the wires.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-082",
+            "prompt": "What happens to the heat produced in a resistor if its resistance doubles with the same current?",
+            "choices": [
+              "It becomes zero",
+              "It halves",
+              "It doubles",
+              "It stays the same"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heating power is I²R, so doubling R doubles the power.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-083",
+            "prompt": "Why are electronic devices designed to minimize resistance in their wiring?",
+            "choices": [
+              "To stop current",
+              "To make wires heavier",
+              "To increase heat",
+              "To reduce heating and energy losses"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lower resistance means less energy converted to heat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-099",
+            "prompt": "What is a battery's internal resistance?",
+            "choices": [
+              "Resistance within the battery itself",
+              "A wire length",
+              "The battery's color",
+              "The battery's mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Internal resistance causes voltage drop.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1576,118 @@
             "explanation": "An ammeter has very low resistance, so connecting it across a battery can draw a damaging current.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-027",
+            "prompt": "How is a voltmeter connected in a circuit?",
+            "choices": [
+              "Inside the resistor",
+              "In parallel across the component",
+              "Directly across the battery only",
+              "In series with the component"
+            ],
+            "correctIndex": 1,
+            "explanation": "A voltmeter measures voltage, so it is placed across the part being measured.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-028",
+            "prompt": "How is an ammeter connected?",
+            "choices": [
+              "In series with the component",
+              "Across the wire ends only",
+              "Across the battery terminals",
+              "In parallel across the component"
+            ],
+            "correctIndex": 0,
+            "explanation": "An ammeter measures the current through the component, so it must be in series.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-029",
+            "prompt": "Why should an ammeter have very low resistance?",
+            "choices": [
+              "It does not change the current it measures",
+              "It removes all current",
+              "It stores charge",
+              "It makes the voltage higher"
+            ],
+            "correctIndex": 0,
+            "explanation": "A low-resistance meter keeps the circuit nearly the same as before it was connected.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-059",
+            "prompt": "How must a voltmeter's resistance compare with the circuit resistance?",
+            "choices": [
+              "It should be very high",
+              "It should be very low",
+              "It should equal zero",
+              "It should match the battery"
+            ],
+            "correctIndex": 0,
+            "explanation": "A high voltmeter resistance draws very little current and does not change the circuit much.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-060",
+            "prompt": "Why is it dangerous to connect an ammeter directly across a battery?",
+            "choices": [
+              "It has very low resistance, causing very large current",
+              "It has very high resistance",
+              "It stores charge",
+              "It removes voltage"
+            ],
+            "correctIndex": 0,
+            "explanation": "An ammeter in parallel with a battery creates a near short circuit.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-084",
+            "prompt": "Where is a voltmeter placed to measure the voltage across a lamp?",
+            "choices": [
+              "Across the battery only",
+              "In series with the lamp",
+              "In parallel with the lamp",
+              "Inside the lamp"
+            ],
+            "correctIndex": 2,
+            "explanation": "A voltmeter measures the potential difference across a component when connected in parallel.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-085",
+            "prompt": "An ammeter reads zero in a circuit that has a working battery and lamp. What is a likely cause?",
+            "choices": [
+              "A parallel branch",
+              "A high voltage",
+              "An open break in the circuit",
+              "A short circuit"
+            ],
+            "correctIndex": 2,
+            "explanation": "If no current flows, the path is broken somewhere.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-100",
+            "prompt": "What does a potentiometer do?",
+            "choices": [
+              "Emits light",
+              "Measures mass",
+              "Stores charge",
+              "Varies resistance by turning"
+            ],
+            "correctIndex": 3,
+            "explanation": "Potentiometers act as adjustable resistors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1737,118 @@
             "explanation": "Stop the current and alert the teacher, since heat signals a possible fault.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-030",
+            "prompt": "What is a short circuit?",
+            "choices": [
+              "An open circuit with no battery",
+              "A path with almost no resistance between two points",
+              "A circuit with no current",
+              "A circuit with two bulbs"
+            ],
+            "correctIndex": 1,
+            "explanation": "A short circuit allows very large current because resistance is nearly zero.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-031",
+            "prompt": "Why is a short circuit dangerous?",
+            "choices": [
+              "It makes wires colder",
+              "It produces no heat",
+              "It reduces voltage to zero always",
+              "It can cause large current and overheating"
+            ],
+            "correctIndex": 3,
+            "explanation": "Very high current heats wires and can start fires.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-032",
+            "prompt": "Why do fuses and circuit breakers protect wiring?",
+            "choices": [
+              "They add current",
+              "They lower resistance",
+              "They break the circuit when current becomes too high",
+              "They remove voltage from the battery"
+            ],
+            "correctIndex": 2,
+            "explanation": "A fuse or breaker interrupts high current before wires overheat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-061",
+            "prompt": "In a short circuit, why does current become very large?",
+            "choices": [
+              "Voltage disappears",
+              "Resistance is nearly zero, so Ohm's law gives a huge current",
+              "Resistance increases",
+              "Charge stops moving"
+            ],
+            "correctIndex": 1,
+            "explanation": "With almost no resistance, I = V ÷ R becomes very large.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-062",
+            "prompt": "A 12 V battery is shorted through a wire with 0.01 Ω resistance. What current results?",
+            "choices": [
+              "0.83 A",
+              "1,200 A",
+              "12 A",
+              "0.12 A"
+            ],
+            "correctIndex": 1,
+            "explanation": "I = 12 V ÷ 0.01 Ω = 1,200 A.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-086",
+            "prompt": "Why does a short circuit cause a fuse to blow?",
+            "choices": [
+              "Current becomes very high and heats the fuse wire",
+              "Voltage drops to zero",
+              "Current stops",
+              "Resistance increases"
+            ],
+            "correctIndex": 0,
+            "explanation": "The fuse melts when current exceeds its rating.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-087",
+            "prompt": "A 9 V battery has a short circuit with 0.9 Ω of wire resistance. What current flows?",
+            "choices": [
+              "0.1 A",
+              "10 A",
+              "90 A",
+              "9 A"
+            ],
+            "correctIndex": 1,
+            "explanation": "I = 9 ÷ 0.9 = 10 A.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-101",
+            "prompt": "What is a node in a circuit?",
+            "choices": [
+              "A type of battery",
+              "A junction where wires meet",
+              "A fuse",
+              "A lamp"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nodes connect several branches.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1898,146 @@
             "explanation": "Testing one part at a time reveals which one is causing the problem.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-circuit-lab-033",
+            "prompt": "How do you troubleshoot a dead circuit?",
+            "choices": [
+              "Touch the wires with bare hands",
+              "Connect the battery backward to see",
+              "Check connections, battery and switch in order",
+              "Cut the wires"
+            ],
+            "correctIndex": 2,
+            "explanation": "A systematic check of power, connections and components finds the fault.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-034",
+            "prompt": "A bulb does not light, but the battery is fresh. What should you check first?",
+            "choices": [
+              "The battery voltage is zero",
+              "The ammeter is broken",
+              "The room temperature",
+              "Connections and the bulb itself"
+            ],
+            "correctIndex": 3,
+            "explanation": "With a good battery, loose wires or a burned bulb are likely causes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-035",
+            "prompt": "A series circuit with three bulbs goes dark when one bulb is removed. What does this show?",
+            "choices": [
+              "The other bulbs are too hot",
+              "The series path was broken, so no current flows",
+              "The bulbs are in parallel",
+              "The battery is too strong"
+            ],
+            "correctIndex": 1,
+            "explanation": "In series, one break interrupts the only path for current.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-063",
+            "prompt": "What should you check first in a circuit that is not working?",
+            "choices": [
+              "Battery and connections",
+              "The name of the builder",
+              "The color of the wires",
+              "The room's temperature only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Power and connections are the most common causes of failure.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-064",
+            "prompt": "A circuit has a switch that is open. What happens?",
+            "choices": [
+              "The current doubles",
+              "The circuit is open and no current flows",
+              "The resistance drops to zero",
+              "The voltage rises"
+            ],
+            "correctIndex": 1,
+            "explanation": "An open switch breaks the path for current.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-065",
+            "prompt": "Three lamps in series are dim and all have the same brightness. What does this suggest?",
+            "choices": [
+              "The battery is a short circuit",
+              "Each lamp has full battery voltage",
+              "The total voltage is shared among the lamps",
+              "The lamps are in parallel"
+            ],
+            "correctIndex": 2,
+            "explanation": "In series, the source voltage divides among the resistances.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-088",
+            "prompt": "What is a common cause of a dead flashlight?",
+            "choices": [
+              "Too much light",
+              "Cold weather only",
+              "Heavy casing",
+              "A depleted battery or a loose connection"
+            ],
+            "correctIndex": 3,
+            "explanation": "Batteries or connections are the most likely causes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-089",
+            "prompt": "A circuit has a working battery and a lamp that does not light. What should you test next?",
+            "choices": [
+              "The color of the wires",
+              "The room's temperature",
+              "The connections and the lamp",
+              "The weight of the battery"
+            ],
+            "correctIndex": 2,
+            "explanation": "Checking connections and components narrows the cause.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-090",
+            "prompt": "A parallel circuit has one bulb out and the others remain on. What does this suggest?",
+            "choices": [
+              "The whole circuit is broken",
+              "The bulbs are in series",
+              "The battery is empty",
+              "The other branches still have a path and voltage"
+            ],
+            "correctIndex": 3,
+            "explanation": "Parallel branches operate independently.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-circuit-lab-102",
+            "prompt": "Why use a multimeter?",
+            "choices": [
+              "To measure voltage, current and resistance",
+              "To store energy",
+              "To make sound",
+              "To heat water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Multimeters measure electrical values.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

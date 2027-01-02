@@ -50,6 +50,118 @@
             "explanation": "Peptide bonds join amino acids into a chain.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-001",
+            "prompt": "What is a protein built from?",
+            "choices": [
+              "Sugars only",
+              "Fatty acids only",
+              "Nucleotides only",
+              "Amino acids"
+            ],
+            "correctIndex": 3,
+            "explanation": "Proteins are polymers of amino acids linked by peptide bonds.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-002",
+            "prompt": "How many common amino acids are used to build most human proteins?",
+            "choices": [
+              "64",
+              "100",
+              "20",
+              "4"
+            ],
+            "correctIndex": 2,
+            "explanation": "Most proteins are built from a set of 20 standard amino acids.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-003",
+            "prompt": "What bond links amino acids together in a protein chain?",
+            "choices": [
+              "Peptide bond",
+              "Glycosidic bond",
+              "Hydrogen bond only",
+              "Ionic bond only"
+            ],
+            "correctIndex": 0,
+            "explanation": "A peptide bond forms between the amino group of one amino acid and the carboxyl group of the next.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-037",
+            "prompt": "How many amino acids are needed to make a chain of 150 residues?",
+            "choices": [
+              "150",
+              "50",
+              "300",
+              "15"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each amino acid in a polypeptide chain is one residue.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-038",
+            "prompt": "Which group is at the end of an amino acid that forms a peptide bond with the next amino acid?",
+            "choices": [
+              "Methyl group only",
+              "Sulfur group only",
+              "Carboxyl group",
+              "Phosphate group only"
+            ],
+            "correctIndex": 2,
+            "explanation": "A peptide bond links the amino group of one amino acid with the carboxyl group of the previous one.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-061",
+            "prompt": "What are the building blocks of proteins?",
+            "choices": [
+              "Nucleotides",
+              "Monosaccharides",
+              "Fatty acids",
+              "Amino acids"
+            ],
+            "correctIndex": 3,
+            "explanation": "Proteins are chains of amino acids.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-062",
+            "prompt": "How many common amino acids are used to build most proteins?",
+            "choices": [
+              "64",
+              "4",
+              "100",
+              "20"
+            ],
+            "correctIndex": 3,
+            "explanation": "Most proteins are built from 20 standard amino acids.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-093",
+            "prompt": "What is the N-terminus of a protein?",
+            "choices": [
+              "The end with a free amino group",
+              "The disulfide bond",
+              "The side chain",
+              "The end with a free carboxyl group"
+            ],
+            "correctIndex": 0,
+            "explanation": "The N-terminus carries a free amino group.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "Hydrophobic side groups tend to move away from water and toward other nonpolar groups.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-004",
+            "prompt": "What is a side group in an amino acid?",
+            "choices": [
+              "The variable R group attached to the central carbon",
+              "The backbone of the protein",
+              "The cell membrane",
+              "The nucleus of the cell"
+            ],
+            "correctIndex": 0,
+            "explanation": "The R group gives each amino acid its unique chemical properties.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-005",
+            "prompt": "Why are side groups important for protein folding?",
+            "choices": [
+              "They interact with one another and shape the protein",
+              "They make the protein heavier only",
+              "They store DNA",
+              "They decide the cell color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Attractions and repulsions between side groups guide folding.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-006",
+            "prompt": "Which side-group property makes an amino acid likely to sit on the protein surface in water?",
+            "choices": [
+              "Polar or charged",
+              "Always metal",
+              "Always radioactive",
+              "Nonpolar and hydrophobic"
+            ],
+            "correctIndex": 0,
+            "explanation": "Polar and charged side groups interact well with water, so they tend to face outward.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-039",
+            "prompt": "Why do amino acids with charged side groups often sit on a protein's surface?",
+            "choices": [
+              "They interact favorably with water",
+              "They are always inside the membrane",
+              "They repel all water",
+              "They form DNA"
+            ],
+            "correctIndex": 0,
+            "explanation": "Charged groups are attracted to water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-040",
+            "prompt": "Which side group type is most likely to be found in the protein core?",
+            "choices": [
+              "Metal ion",
+              "Positively charged and exposed",
+              "Nonpolar hydrophobic",
+              "Polar and hydrated"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hydrophobic residues are packed away from water in the core.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-063",
+            "prompt": "What is the primary structure of a protein?",
+            "choices": [
+              "The folded 3D shape",
+              "The number of atoms",
+              "The color of the protein",
+              "The sequence of amino acids"
+            ],
+            "correctIndex": 3,
+            "explanation": "Primary structure is the linear order of amino acids.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-064",
+            "prompt": "Changing one amino acid in a sequence can do what?",
+            "choices": [
+              "Always double the protein's size",
+              "Never affect the protein",
+              "Remove the protein",
+              "Change the protein's shape or function"
+            ],
+            "correctIndex": 3,
+            "explanation": "A single substitution can alter folding and activity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-094",
+            "prompt": "What is a disulfide bond?",
+            "choices": [
+              "A hydrogen bond in a helix",
+              "A metal ion",
+              "A peptide bond",
+              "A covalent link between two cysteine residues"
+            ],
+            "correctIndex": 3,
+            "explanation": "Disulfide bonds stabilize some proteins.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Order changes folding and function, so proteins with the same parts may behave differently.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-007",
+            "prompt": "What is a protein sequence?",
+            "choices": [
+              "The color of the protein",
+              "The order of amino acids in a chain",
+              "The temperature of the cell",
+              "The number of water molecules"
+            ],
+            "correctIndex": 1,
+            "explanation": "The primary structure is the linear order of amino acids.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-008",
+            "prompt": "What determines the sequence of amino acids in a protein?",
+            "choices": [
+              "The gene's DNA sequence",
+              "The cell's temperature",
+              "The amount of water",
+              "The time of day"
+            ],
+            "correctIndex": 0,
+            "explanation": "Genes code for the amino acid order through codons.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-009",
+            "prompt": "Why does changing one amino acid in a sequence sometimes matter a lot?",
+            "choices": [
+              "It makes the protein a sugar",
+              "It always has no effect",
+              "It can change folding and function",
+              "It changes the DNA into RNA"
+            ],
+            "correctIndex": 2,
+            "explanation": "Some amino acid changes disrupt the folded structure or active site.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-041",
+            "prompt": "Why does a single change in the sequence of a protein matter?",
+            "choices": [
+              "It removes the backbone",
+              "It can change how the chain folds",
+              "It adds water",
+              "It only changes the color of the protein"
+            ],
+            "correctIndex": 1,
+            "explanation": "Changing residues can alter folding and binding.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-042",
+            "prompt": "Which sequence change would most likely disrupt an enzyme's active site?",
+            "choices": [
+              "Adding a flexible tail",
+              "Changing a key catalytic residue",
+              "Changing a surface residue far from the active site",
+              "Changing a spacer residue in a loop far away"
+            ],
+            "correctIndex": 1,
+            "explanation": "Active-site residues are directly involved in catalysis.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-065",
+            "prompt": "What holds the alpha helix together?",
+            "choices": [
+              "Hydrogen bonds along the backbone",
+              "Magnetism",
+              "Sunlight",
+              "Covalent bonds only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hydrogen bonds stabilize helices.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-066",
+            "prompt": "Which structure has repeating hydrogen-bonded strands side by side?",
+            "choices": [
+              "Alpha helix",
+              "Beta sheet",
+              "Random coil",
+              "Primary chain"
+            ],
+            "correctIndex": 1,
+            "explanation": "Beta sheets link strands with hydrogen bonds.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-095",
+            "prompt": "Which amino acid is the smallest?",
+            "choices": [
+              "Arginine",
+              "Tryptophan",
+              "Phenylalanine",
+              "Glycine"
+            ],
+            "correctIndex": 3,
+            "explanation": "Glycine has a single hydrogen side chain.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "A protein’s shape lets it fit with other molecules, which is key to its job.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-010",
+            "prompt": "Why does a protein fold into a specific shape?",
+            "choices": [
+              "It follows the cell wall",
+              "It is shaped by sunlight",
+              "It is pushed by gravity",
+              "Its sequence and interactions favor a stable structure"
+            ],
+            "correctIndex": 3,
+            "explanation": "The folded state is determined by the amino acid sequence and its interactions.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-011",
+            "prompt": "Which force helps hold secondary structures such as alpha helices together?",
+            "choices": [
+              "Magnetic force",
+              "Gravity",
+              "Radioactive decay",
+              "Hydrogen bonds"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hydrogen bonds stabilize alpha helices and beta sheets.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-012",
+            "prompt": "Why do hydrophobic amino acids often cluster in the protein interior?",
+            "choices": [
+              "They bind only to DNA",
+              "They attract water",
+              "They are always charged",
+              "They avoid contact with water"
+            ],
+            "correctIndex": 3,
+            "explanation": "Nonpolar side groups are pushed into the core, away from water.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-043",
+            "prompt": "What does folding do for a protein?",
+            "choices": [
+              "Breaks all peptide bonds",
+              "Turns it into DNA",
+              "Adds new amino acids",
+              "Creates a stable shape for function"
+            ],
+            "correctIndex": 3,
+            "explanation": "Folding produces the three-dimensional structure needed for function.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-044",
+            "prompt": "Why do proteins often fold quickly rather than searching every possible shape?",
+            "choices": [
+              "Proteins fold by random guessing only",
+              "Proteins never fold",
+              "Folding is controlled by sunlight",
+              "The folding pathway is guided by energy landscapes and local interactions"
+            ],
+            "correctIndex": 3,
+            "explanation": "Folding follows energy-favorable paths.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-067",
+            "prompt": "What does the tertiary structure describe?",
+            "choices": [
+              "The amino acid sequence",
+              "The color",
+              "The overall 3D fold of one chain",
+              "The number of chains"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tertiary structure is the full 3D shape of a polypeptide.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-068",
+            "prompt": "Which interaction is a hydrophobic effect important for?",
+            "choices": [
+              "Exposing all residues to water",
+              "Breaking peptide bonds",
+              "Making DNA",
+              "Burying nonpolar residues inside a protein"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hydrophobic residues cluster away from water.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-096",
+            "prompt": "What is a hydrophilic residue?",
+            "choices": [
+              "A nucleotide",
+              "A residue that avoids water",
+              "A residue that interacts well with water",
+              "A metal atom"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hydrophilic residues are polar or charged.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "Breaking the bonds can unfold the protein, which often stops it from working.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-013",
+            "prompt": "What is a hydrogen bond?",
+            "choices": [
+              "A strong covalent bond",
+              "A bond formed by sunlight",
+              "A bond between two metals",
+              "A weak attraction between a hydrogen atom and a nearby electronegative atom"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hydrogen bonds are weak but many together stabilize protein structure.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-014",
+            "prompt": "Why are many hydrogen bonds important in a protein?",
+            "choices": [
+              "They replace all peptide bonds",
+              "They break the protein apart",
+              "Together they add significant stability",
+              "They make the protein radioactive"
+            ],
+            "correctIndex": 2,
+            "explanation": "Numerous weak bonds add up to a stable structure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-015",
+            "prompt": "Which temperature change could weaken hydrogen bonds in a protein?",
+            "choices": [
+              "Reducing light",
+              "Heating",
+              "Cooling to just above freezing only",
+              "Adding a small amount of salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heat adds energy that can break weak bonds and unfold the protein.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-045",
+            "prompt": "Which interaction is a weak bond that helps hold secondary structure?",
+            "choices": [
+              "Hydrogen bond",
+              "Double bond in carbon dioxide",
+              "Ionic bond in a metal",
+              "Covalent peptide bond"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hydrogen bonds stabilize helices and sheets.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-046",
+            "prompt": "Why are many hydrogen bonds needed for stable structure even though each is weak?",
+            "choices": [
+              "They replace peptide bonds",
+              "They are not needed",
+              "Each hydrogen bond is strong alone",
+              "Their combined effect provides stability"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many weak interactions add up to a stable structure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-069",
+            "prompt": "What does quaternary structure describe?",
+            "choices": [
+              "How multiple chains assemble",
+              "The color of a protein",
+              "The sequence of one chain",
+              "The size of one atom"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quaternary structure refers to multi-subunit complexes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-070",
+            "prompt": "A protein made of two identical subunits has what structure type?",
+            "choices": [
+              "Secondary structure only",
+              "Nucleic acid structure",
+              "Multi-subunit quaternary structure",
+              "Primary structure only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Two or more chains form quaternary structure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-097",
+            "prompt": "What is a domain in a protein?",
+            "choices": [
+              "A structurally distinct region",
+              "A cell organelle",
+              "An enzyme substrate",
+              "A type of bond"
+            ],
+            "correctIndex": 0,
+            "explanation": "Domains can fold independently.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Heat denatures egg proteins, which unfold and clump together, making the egg white solid.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-016",
+            "prompt": "What is denaturation?",
+            "choices": [
+              "Loss of a protein's folded shape",
+              "Adding a new amino acid",
+              "Copying of a protein into DNA",
+              "Growth of a protein chain"
+            ],
+            "correctIndex": 0,
+            "explanation": "Denaturation unfolds a protein and often destroys its function.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-017",
+            "prompt": "What can cause protein denaturation?",
+            "choices": [
+              "Darkness",
+              "Sitting still",
+              "Cool water only",
+              "Heat, strong acid or strong base"
+            ],
+            "correctIndex": 3,
+            "explanation": "Extreme conditions disrupt the bonds that hold the folded shape.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-018",
+            "prompt": "Why does cooking an egg white change its texture?",
+            "choices": [
+              "Heat denatures proteins, which then clump together",
+              "Heat creates new amino acids",
+              "Heat makes the protein into sugar",
+              "Heat removes all water from the egg white"
+            ],
+            "correctIndex": 0,
+            "explanation": "Denatured proteins unfold and form a solid network.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-047",
+            "prompt": "What can unfold a protein by breaking its bonds?",
+            "choices": [
+              "Gentle cooling",
+              "Stillness",
+              "High heat",
+              "Darkness"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heat provides energy that disrupts weak interactions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-048",
+            "prompt": "A protein is denatured by a strong acid. What happens to its function?",
+            "choices": [
+              "It becomes a gene",
+              "It is unaffected",
+              "It becomes stronger",
+              "It is often lost because its shape changes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Shape changes usually disrupt function.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-071",
+            "prompt": "What does a ribbon diagram show?",
+            "choices": [
+              "The backbone path and secondary structure",
+              "Every atom's charge",
+              "Only the sequence",
+              "The cell's color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ribbons trace the backbone and highlight helices and sheets.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-072",
+            "prompt": "Why do modelers often use ribbon diagrams?",
+            "choices": [
+              "They show exact electron density",
+              "They clarify the fold without every atom",
+              "They replace the sequence",
+              "They show DNA only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Simplified views make folds easier to see.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-098",
+            "prompt": "What does a protein's isoelectric point describe?",
+            "choices": [
+              "The pH where net charge is zero",
+              "The mass",
+              "The melting point",
+              "The color"
+            ],
+            "correctIndex": 0,
+            "explanation": "At the isoelectric point the net charge is zero.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "Drawings are a simple type of model that show structure.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-019",
+            "prompt": "Why do scientists use models?",
+            "choices": [
+              "To make molecules larger",
+              "To avoid measurements",
+              "To replace all experiments",
+              "To represent complex structures and test ideas"
+            ],
+            "correctIndex": 3,
+            "explanation": "Models help visualize and test ideas about structure and function.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-020",
+            "prompt": "What is a limitation of any physical model?",
+            "choices": [
+              "It is always exact",
+              "It simplifies the real molecule",
+              "It never changes",
+              "It has the same size as the real molecule"
+            ],
+            "correctIndex": 1,
+            "explanation": "Models leave out detail and may not capture all behaviors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-021",
+            "prompt": "Why should a model be compared with real data?",
+            "choices": [
+              "To make the model bigger",
+              "To prove the model is perfect",
+              "To check whether its predictions match observations",
+              "To remove the need for data"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comparison with data tests how well a model explains reality.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-049",
+            "prompt": "Why do scientists compare a model's predictions to experiments?",
+            "choices": [
+              "To test whether the model captures real behavior",
+              "To make the model larger",
+              "To remove the experiment",
+              "To prove the model is exact"
+            ],
+            "correctIndex": 0,
+            "explanation": "Comparison with data tests a model.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-050",
+            "prompt": "A model of a protein predicts the active site is in one location, but mutation data show a different location. What should be done?",
+            "choices": [
+              "Delete the mutation data",
+              "Keep the model and ignore the data",
+              "Change the protein's name",
+              "Revise the model to match the evidence"
+            ],
+            "correctIndex": 3,
+            "explanation": "Models should be revised when evidence disagrees.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-073",
+            "prompt": "What is a protein model?",
+            "choices": [
+              "A type of food",
+              "A chemical reaction",
+              "A living protein",
+              "A representation of a protein's structure"
+            ],
+            "correctIndex": 3,
+            "explanation": "Models represent structures for study.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-074",
+            "prompt": "A model is built from a sequence alone without experimental data. What should be stated?",
+            "choices": [
+              "The model cannot exist",
+              "The model is predicted and has uncertainty",
+              "The model is a crystal structure",
+              "The model is exact"
+            ],
+            "correctIndex": 1,
+            "explanation": "Predicted models need to state their uncertainty.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-099",
+            "prompt": "What does an enzyme do?",
+            "choices": [
+              "Speeds up a chemical reaction",
+              "Forms membranes",
+              "Carries oxygen only",
+              "Stores DNA"
+            ],
+            "correctIndex": 0,
+            "explanation": "Enzymes are biological catalysts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Scale helps viewers judge distances and sizes correctly.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-022",
+            "prompt": "How can a model show a protein's parts?",
+            "choices": [
+              "Using colors and shapes for different regions",
+              "By hiding the backbone",
+              "By using only one color",
+              "By removing all side groups"
+            ],
+            "correctIndex": 0,
+            "explanation": "Colors and shapes show regions such as helices, sheets and active sites.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-023",
+            "prompt": "Why might a model use different colors for different amino acids?",
+            "choices": [
+              "To make the protein heavier",
+              "To change the protein chemistry",
+              "To make the structure easier to read",
+              "To hide the sequence"
+            ],
+            "correctIndex": 2,
+            "explanation": "Color coding helps identify types of residues and regions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-024",
+            "prompt": "What does a ribbon diagram emphasize?",
+            "choices": [
+              "The backbone path and secondary structure",
+              "Each atom's electron cloud",
+              "The mass of the water",
+              "The color of the cell"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ribbon diagrams show the overall path of the chain and helices or sheets.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-051",
+            "prompt": "How can a model show where a protein binds a small molecule?",
+            "choices": [
+              "By using one color only",
+              "By removing the sequence",
+              "By highlighting the binding pocket",
+              "By hiding the protein"
+            ],
+            "correctIndex": 2,
+            "explanation": "Highlighting helps identify functional regions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-052",
+            "prompt": "Why might a space-filling model be used instead of a ribbon model?",
+            "choices": [
+              "It shows the surface and overall atom packing",
+              "It removes all side groups",
+              "It shows only the backbone",
+              "It hides the surface"
+            ],
+            "correctIndex": 0,
+            "explanation": "Space-filling models show how atoms fill space.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-075",
+            "prompt": "What is an active site?",
+            "choices": [
+              "The region where a protein binds and acts on a substrate",
+              "The end of the chain",
+              "The protein's color",
+              "The protein's label"
+            ],
+            "correctIndex": 0,
+            "explanation": "Active sites are specialized binding regions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-076",
+            "prompt": "Mutating an active site residue affects what?",
+            "choices": [
+              "Only the color of the model",
+              "Substrate binding or catalysis",
+              "Only the sequence length",
+              "Nothing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Active site residues are key to function.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-100",
+            "prompt": "What is a ligand?",
+            "choices": [
+              "A protein's color",
+              "A cell membrane",
+              "A molecule that binds to a protein",
+              "A DNA strand"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ligands bind to sites on proteins.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Good science updates models when new data disagree with predictions.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-025",
+            "prompt": "What are the limits of models?",
+            "choices": [
+              "They show every atom always",
+              "They never need testing",
+              "They are always perfect",
+              "They simplify reality and may miss real behavior"
+            ],
+            "correctIndex": 3,
+            "explanation": "Every model makes assumptions that can limit its accuracy.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-026",
+            "prompt": "Why should a model's assumptions be stated?",
+            "choices": [
+              "So the model is not tested",
+              "So readers know where the model may fail",
+              "So the model is hidden",
+              "So the model looks complete"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stating assumptions helps evaluate the model's reliability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-027",
+            "prompt": "A model predicts that a mutation will not affect function, but an experiment shows a loss of function. What should scientists do?",
+            "choices": [
+              "Ignore the experiment",
+              "Stop all research",
+              "Revise the model and test again",
+              "Keep the model unchanged"
+            ],
+            "correctIndex": 2,
+            "explanation": "Disagreement with data shows the model needs revision.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-053",
+            "prompt": "What is a limitation of a static model of a protein?",
+            "choices": [
+              "It includes all water molecules",
+              "It shows every atom exactly",
+              "It is always correct",
+              "It may not show motion or conformational change"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many proteins move, and static models can miss this.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-054",
+            "prompt": "Why might a model of a protein in water differ from a crystal structure?",
+            "choices": [
+              "Crystal conditions may restrict motion and water interactions",
+              "Crystals are made of sugar",
+              "Water changes the sequence",
+              "Crystals have no atoms"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different environments can change the observed structure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-077",
+            "prompt": "Which interaction is a weak attraction between a hydrogen atom and an electronegative atom?",
+            "choices": [
+              "A metal bond",
+              "A strong covalent bond",
+              "A hydrophobic patch",
+              "A weak attraction between a hydrogen atom and an electronegative atom"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hydrogen bonds are relatively weak but important.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-078",
+            "prompt": "Why are many hydrogen bonds needed to stabilize a protein fold?",
+            "choices": [
+              "They only form in DNA",
+              "Each bond is weak, so many together provide stability",
+              "Each bond is very strong",
+              "Hydrogen bonds do not affect folding"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooperative weak bonds stabilize structures.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-101",
+            "prompt": "Why are proteins often studied in complex with ligands?",
+            "choices": [
+              "To reveal binding sites",
+              "To change the sequence",
+              "To make them larger",
+              "To remove the fold"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bound structures show binding details.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Very high temperatures can unfold the enzyme and stop its activity.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-028",
+            "prompt": "What is an enzyme?",
+            "choices": [
+              "A type of DNA",
+              "A protein that speeds up a specific chemical reaction",
+              "A sugar that stores energy",
+              "A fat used for insulation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Enzymes are biological catalysts made of protein.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-029",
+            "prompt": "What part of an enzyme binds its target molecule?",
+            "choices": [
+              "Nucleus",
+              "Active site",
+              "Cell wall",
+              "Tail only"
+            ],
+            "correctIndex": 1,
+            "explanation": "The active site is a pocket shaped to fit a specific substrate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-030",
+            "prompt": "Why can a small change near an enzyme's active site reduce its activity?",
+            "choices": [
+              "It always makes the enzyme bigger",
+              "It can change the shape or chemistry of the binding pocket",
+              "It changes the cell's color",
+              "It removes the enzyme from the cell"
+            ],
+            "correctIndex": 1,
+            "explanation": "The active site must fit the substrate, so shape changes can block binding.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-055",
+            "prompt": "What is the role of an enzyme's active site?",
+            "choices": [
+              "Holds the DNA",
+              "Binds the substrate and catalyzes the reaction",
+              "Stores energy",
+              "Makes the cell wall"
+            ],
+            "correctIndex": 1,
+            "explanation": "The active site provides a specific environment for the reaction.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-056",
+            "prompt": "Why do enzymes often work best at a specific temperature?",
+            "choices": [
+              "Heat always makes enzymes stronger",
+              "Cold destroys enzymes",
+              "Too much heat can denature them",
+              "Enzymes do not respond to temperature"
+            ],
+            "correctIndex": 2,
+            "explanation": "Temperature affects shape and activity, with an optimum range.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-079",
+            "prompt": "Which process describes loss of a protein's folded structure?",
+            "choices": [
+              "Adding a new amino acid",
+              "Making a protein longer",
+              "Copying a gene",
+              "Loss of a protein's folded structure"
+            ],
+            "correctIndex": 3,
+            "explanation": "Heat or acid can unfold proteins.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-080",
+            "prompt": "Why does heating an egg white make it solid?",
+            "choices": [
+              "Heat creates DNA",
+              "Heat denatures proteins, which then aggregate",
+              "Heat builds new proteins",
+              "Heat removes water only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Denatured proteins can form a solid network.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-102",
+            "prompt": "What is a homolog?",
+            "choices": [
+              "A related protein in another species",
+              "A lipid membrane",
+              "A protein with no sequence",
+              "A type of sugar"
+            ],
+            "correctIndex": 0,
+            "explanation": "Homologs share ancestry.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "Protein chains link together as they cool, trapping water and forming a gel.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-031",
+            "prompt": "What is collagen?",
+            "choices": [
+              "An enzyme in the stomach",
+              "A hormone in blood",
+              "A structural protein found in connective tissue",
+              "A mineral in bone only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Collagen gives strength to skin, tendons and bone.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-032",
+            "prompt": "Why is collagen strong?",
+            "choices": [
+              "It forms triple helices that pack together",
+              "It contains only water",
+              "It has no amino acids",
+              "It forms a liquid"
+            ],
+            "correctIndex": 0,
+            "explanation": "Collagen's triple helix and tight packing provide tensile strength.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-033",
+            "prompt": "Collagen has a repeating Gly-X-Y pattern. Why is glycine important in this pattern?",
+            "choices": [
+              "It makes the protein magnetic",
+              "It is the largest amino acid",
+              "It forms a disulfide bond always",
+              "Its small size allows tight helix packing"
+            ],
+            "correctIndex": 3,
+            "explanation": "Glycine's small side group fits in the tight center of the triple helix.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-057",
+            "prompt": "What is the main structural role of collagen?",
+            "choices": [
+              "Storing calcium",
+              "Providing tensile strength to tissues",
+              "Carrying oxygen",
+              "Digesting food"
+            ],
+            "correctIndex": 1,
+            "explanation": "Collagen fibers resist being pulled apart.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-058",
+            "prompt": "Why does collagen contain many glycine and proline residues?",
+            "choices": [
+              "They digest fats",
+              "They help form its characteristic helix structure",
+              "They make it soluble",
+              "They bind oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Glycine and proline enable the tight collagen triple helix.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-081",
+            "prompt": "Which amino acid is commonly found on the surface of proteins in water?",
+            "choices": [
+              "Only glycine",
+              "Only nonpolar amino acids",
+              "Only methionine",
+              "A polar or charged amino acid"
+            ],
+            "correctIndex": 3,
+            "explanation": "Surface residues often interact with water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-082",
+            "prompt": "A nonpolar residue is placed on the surface of a model. What might this do?",
+            "choices": [
+              "Remove the chain",
+              "Reduce stability in water",
+              "Change the color",
+              "Increase stability always"
+            ],
+            "correctIndex": 1,
+            "explanation": "Exposed hydrophobic residues can destabilize folding.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-103",
+            "prompt": "What is a motif?",
+            "choices": [
+              "A large organelle",
+              "A short recurring sequence pattern",
+              "A chemical element",
+              "A type of sugar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Motifs can indicate function.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "80 ÷ 100 = 0.80, which is 80%.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-034",
+            "prompt": "What is an antibody?",
+            "choices": [
+              "A sugar in blood",
+              "A mineral in bones",
+              "A type of enzyme in the stomach",
+              "A protein that recognizes and binds a specific target"
+            ],
+            "correctIndex": 3,
+            "explanation": "Antibodies bind antigens to help the immune system respond.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-035",
+            "prompt": "Why are antibodies specific?",
+            "choices": [
+              "Their binding sites match particular antigen shapes",
+              "They bind anything at random",
+              "They are made of sugar",
+              "They never bind"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each antibody's binding site has a specific shape and chemistry.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-036",
+            "prompt": "Why might scientists design antibodies to bind a particular protein in a model?",
+            "choices": [
+              "To study or detect that protein specifically",
+              "To make the protein disappear",
+              "To change the gene sequence",
+              "To replace all enzymes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Specific antibodies are used as tools to detect and study target proteins.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-059",
+            "prompt": "Why are antibodies useful in laboratory tests?",
+            "choices": [
+              "They digest all proteins",
+              "They bind specific target proteins",
+              "They turn proteins into DNA",
+              "They make proteins unfolded"
+            ],
+            "correctIndex": 1,
+            "explanation": "Specific binding lets scientists detect or isolate targets.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-060",
+            "prompt": "What part of an antibody binds the target?",
+            "choices": [
+              "Nucleus",
+              "Variable region",
+              "Cell membrane",
+              "Constant tail only"
+            ],
+            "correctIndex": 1,
+            "explanation": "The variable region forms the antigen-binding site.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-083",
+            "prompt": "What does a mutation in a gene usually change?",
+            "choices": [
+              "The number of cells",
+              "The amino acid sequence of the protein",
+              "The color of the cell",
+              "The shape of the Sun"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gene changes can alter protein sequence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-084",
+            "prompt": "A silent mutation does what to the protein sequence?",
+            "choices": [
+              "Leaves the amino acid sequence unchanged",
+              "Changes it completely",
+              "Deletes the protein",
+              "Adds a chain"
+            ],
+            "correctIndex": 0,
+            "explanation": "Silent changes code for the same amino acid.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-104",
+            "prompt": "What does a model's confidence score indicate?",
+            "choices": [
+              "How reliable a prediction is",
+              "How many cells were used",
+              "How long the protein is",
+              "How colorful the model is"
+            ],
+            "correctIndex": 0,
+            "explanation": "Confidence reflects predicted accuracy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "A chain of n amino acids has n − 1 peptide bonds, so 100 amino acids give 99 bonds.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-085",
+            "prompt": "What does a modeling software's energy score estimate?",
+            "choices": [
+              "The protein's size in grams",
+              "The protein's color",
+              "The number of bonds in the room",
+              "The stability of a predicted structure"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lower energy often indicates a more stable model.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-086",
+            "prompt": "Two models have different scores. What should be considered before choosing one?",
+            "choices": [
+              "Nothing",
+              "Whether the score is trustworthy for that type of model",
+              "The color of the output",
+              "The software's logo"
+            ],
+            "correctIndex": 1,
+            "explanation": "Scores need context and validation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "Although not a covalent bond, the force from avoiding water is one of the most important drivers of protein folding.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-087",
+            "prompt": "What is a common unit for measuring bond length in structure models?",
+            "choices": [
+              "Kilogram",
+              "Angstrom",
+              "Liter",
+              "Second"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bond lengths are often given in angstroms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-088",
+            "prompt": "Two atoms are 3.8 angstroms apart in a model. What does this indicate?",
+            "choices": [
+              "They are not directly bonded",
+              "They form a covalent bond",
+              "The model is impossible",
+              "They are the same atom"
+            ],
+            "correctIndex": 0,
+            "explanation": "Covalent bonds are typically about 1 to 2 angstroms.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "Enzymes are catalysts, so they are released unchanged and can bind new substrates.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-089",
+            "prompt": "What is a peptide bond?",
+            "choices": [
+              "A bond linking amino acids",
+              "A bond between metals",
+              "A bond linking DNA strands",
+              "A bond between water molecules"
+            ],
+            "correctIndex": 0,
+            "explanation": "Peptide bonds join amino acids into chains.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-090",
+            "prompt": "Which part of an amino acid forms the peptide bond with the next amino acid?",
+            "choices": [
+              "Side chain only",
+              "Phosphate group",
+              "Amino group and carboxyl group",
+              "Sugar group"
+            ],
+            "correctIndex": 2,
+            "explanation": "Peptide bonds form between the amino and carboxyl groups.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "Only the enzyme with its correct shape can split hydrogen peroxide, so the boiled sample produces no gas.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-protein-modeling-091",
+            "prompt": "Why do scientists compare models with experimental structures?",
+            "choices": [
+              "To make the model heavier",
+              "To remove the sequence",
+              "To check accuracy",
+              "To change the protein"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comparison helps validate predictions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-protein-modeling-092",
+            "prompt": "A predicted model differs from an experimental structure at one loop. What does this suggest?",
+            "choices": [
+              "The experiment was wrong",
+              "The whole model is useless",
+              "Loop regions can be harder to predict",
+              "The sequence has no loops"
+            ],
+            "correctIndex": 2,
+            "explanation": "Flexible loops are often less accurate.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

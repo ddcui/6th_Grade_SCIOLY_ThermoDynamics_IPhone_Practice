@@ -50,6 +50,118 @@
             "explanation": "Identical methods make a fair comparison possible.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-001",
+            "prompt": "Why compare an unknown sample with a known one?",
+            "choices": [
+              "To destroy evidence",
+              "To prove the sample is new",
+              "To see whether their properties are consistent with each other",
+              "To make the unknown sample disappear"
+            ],
+            "correctIndex": 2,
+            "explanation": "A comparison of unknown and known samples tests whether they could share a source.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-002",
+            "prompt": "A known glass sample and an unknown glass sample have the same refractive index. What does this suggest?",
+            "choices": [
+              "The test was invalid",
+              "They are definitely from the same window",
+              "They are different glass types",
+              "They could come from the same source"
+            ],
+            "correctIndex": 3,
+            "explanation": "Matching properties is consistent with a common source but does not prove it.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-003",
+            "prompt": "Why is a single matching property weaker evidence than several matching properties?",
+            "choices": [
+              "Many different samples can share one property by chance",
+              "Several properties always disagree",
+              "Single properties are always wrong",
+              "One property is always random"
+            ],
+            "correctIndex": 0,
+            "explanation": "Multiple independent matches give stronger support than one.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-037",
+            "prompt": "Two glass fragments have the same density and refractive index as a known window. Why is this stronger than matching only color?",
+            "choices": [
+              "Density is always unique",
+              "Color is never useful",
+              "Multiple independent properties agree",
+              "Refractive index alone proves the match"
+            ],
+            "correctIndex": 2,
+            "explanation": "Several measured properties that agree give stronger support than a single shared feature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-038",
+            "prompt": "A fiber matches a known sample in color but not in cross-section shape. What is the correct conclusion?",
+            "choices": [
+              "The fibers are probably not from the same source",
+              "Shape does not matter",
+              "Color is enough to decide",
+              "The fibers are definitely from the same source"
+            ],
+            "correctIndex": 0,
+            "explanation": "A mismatch in a measured property weakens or rules out a common source.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-061",
+            "prompt": "Two unknown samples share a property that is common among many materials. What conclusion is appropriate?",
+            "choices": [
+              "The test is invalid",
+              "They are definitely different",
+              "They may be related, but more properties are needed",
+              "They are definitely the same"
+            ],
+            "correctIndex": 2,
+            "explanation": "Common properties alone support only weak evidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-062",
+            "prompt": "A sample matches a known standard in three independent measured properties. How should this be described?",
+            "choices": [
+              "It provides stronger support for a common source",
+              "It proves the source",
+              "It matches every sample",
+              "It is meaningless"
+            ],
+            "correctIndex": 0,
+            "explanation": "Multiple matching properties improve support, though not proof.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-085",
+            "prompt": "What is a forensic analyst's role?",
+            "choices": [
+              "Arresting suspects",
+              "Examining evidence and reporting findings",
+              "Judging cases",
+              "Selling evidence"
+            ],
+            "correctIndex": 1,
+            "explanation": "Analysts examine and report.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "A blank shows what the test reads when no sample is present, which helps detect contamination.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-004",
+            "prompt": "What is a control in a forensic test?",
+            "choices": [
+              "A suspect's statement",
+              "A known sample processed the same way as the unknown",
+              "A police report",
+              "An evidence bag"
+            ],
+            "correctIndex": 1,
+            "explanation": "Controls show how known materials behave under the same test conditions.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-005",
+            "prompt": "Why use a positive control?",
+            "choices": [
+              "To change the sample color",
+              "To hide false results",
+              "To show the test can detect the material it is supposed to detect",
+              "To make the result negative"
+            ],
+            "correctIndex": 2,
+            "explanation": "A positive control confirms the method is working.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-006",
+            "prompt": "Why use a negative control?",
+            "choices": [
+              "To make the test faster",
+              "To show the test works only with blood",
+              "To show the test does not produce a false positive with blank material",
+              "To remove the unknown sample"
+            ],
+            "correctIndex": 2,
+            "explanation": "A negative control confirms no signal appears without the target material.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-039",
+            "prompt": "Why should a known sample be run with an unknown under identical conditions?",
+            "choices": [
+              "So the unknown becomes known",
+              "So differences are not caused by different conditions",
+              "So the test takes less time",
+              "So the known sample is destroyed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Identical conditions make the comparison fair.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-040",
+            "prompt": "A test gives a positive result for a known control that should be negative. What does this suggest?",
+            "choices": [
+              "The control is perfect",
+              "The unknown is definitely a match",
+              "The test may have a contamination or calibration problem",
+              "The test is always correct"
+            ],
+            "correctIndex": 2,
+            "explanation": "A control that behaves unexpectedly signals a problem with the method or materials.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-063",
+            "prompt": "What should a control result show in a test with a known sample?",
+            "choices": [
+              "The unknown result",
+              "No outcome",
+              "The expected outcome",
+              "A random outcome"
+            ],
+            "correctIndex": 2,
+            "explanation": "A known control indicates whether the method behaves as expected.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-064",
+            "prompt": "A negative control shows a signal. What does this suggest?",
+            "choices": [
+              "A real match",
+              "A perfect method",
+              "Contamination or a method problem",
+              "A false control"
+            ],
+            "correctIndex": 2,
+            "explanation": "A signal in a blank points to contamination or interference.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-086",
+            "prompt": "What is a crime scene sketch for?",
+            "choices": [
+              "Listing suspects",
+              "Setting prices",
+              "Showing the layout and evidence locations",
+              "Decorating the report"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sketches record spatial relationships.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Paint can be compared by its color, layer structure and chemical makeup.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-007",
+            "prompt": "Why use several properties to compare materials?",
+            "choices": [
+              "One property is always enough",
+              "A combination of properties gives stronger evidence than one property",
+              "Properties are all the same",
+              "Properties cannot be measured"
+            ],
+            "correctIndex": 1,
+            "explanation": "Multiple properties reduce the chance of a false match.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-008",
+            "prompt": "What might be compared in fibers?",
+            "choices": [
+              "Color, diameter and structure",
+              "Only weight",
+              "Only the scene's date",
+              "Only the investigator's name"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fiber comparisons use several physical and optical features.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-009",
+            "prompt": "Two paint chips match in color but differ in layer structure. What does this suggest?",
+            "choices": [
+              "They are probably not from the same source",
+              "They are definitely from the same source",
+              "Layer structure is not evidence",
+              "Color is the only important property"
+            ],
+            "correctIndex": 0,
+            "explanation": "A difference in a second property weakens the link.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-041",
+            "prompt": "Why use a microscope to compare hair samples?",
+            "choices": [
+              "To identify the time of collection",
+              "To measure weight",
+              "To see the sample's taste",
+              "To compare structural features such as shape and pigment"
+            ],
+            "correctIndex": 3,
+            "explanation": "Microscopic features help compare hairs.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-042",
+            "prompt": "Why are several features compared rather than one in fiber analysis?",
+            "choices": [
+              "Features are not measurable",
+              "Some features may be shared by many sources",
+              "Single features are always unique",
+              "Several features make the analysis slower only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Multiple features reduce the chance that a match is coincidental.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-065",
+            "prompt": "What is one reason to analyze several fiber properties?",
+            "choices": [
+              "To make the sample heavier",
+              "To remove the microscope",
+              "To hide differences",
+              "To reduce the chance of coincidental matches"
+            ],
+            "correctIndex": 3,
+            "explanation": "Multiple properties reduce coincidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-066",
+            "prompt": "Two fibers match in color and diameter but differ in fiber shape under the microscope. What is the best conclusion?",
+            "choices": [
+              "The microscope is broken",
+              "They are from the same source",
+              "Color determines the source",
+              "They probably have different sources"
+            ],
+            "correctIndex": 3,
+            "explanation": "A mismatch in a structural property weakens the link.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-087",
+            "prompt": "What is a reference sample?",
+            "choices": [
+              "A known sample used for comparison",
+              "A fake sample",
+              "An unknown sample",
+              "A stained sample"
+            ],
+            "correctIndex": 0,
+            "explanation": "Reference samples are known.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Dry, sealed and cool storage limits changes and contamination.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-010",
+            "prompt": "Why do temperature and humidity matter for evidence?",
+            "choices": [
+              "They change the color of the evidence bag",
+              "They are irrelevant to evidence",
+              "They can change how samples dry, degrade or react",
+              "They change the suspect's height"
+            ],
+            "correctIndex": 2,
+            "explanation": "Environmental conditions can alter evidence over time.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-011",
+            "prompt": "Why should a wet sample be dried under controlled conditions?",
+            "choices": [
+              "To make the sample heavier",
+              "To prevent mold and changes in the sample",
+              "To change the evidence color",
+              "To remove all evidence"
+            ],
+            "correctIndex": 1,
+            "explanation": "Controlled drying reduces damage and microbial growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-012",
+            "prompt": "What is a risk of storing evidence in a hot car?",
+            "choices": [
+              "Heat adds new evidence",
+              "Heat has no effect",
+              "Heat improves all samples",
+              "Heat may alter the sample and make tests unreliable"
+            ],
+            "correctIndex": 3,
+            "explanation": "High temperature can change many materials and biological samples.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-043",
+            "prompt": "How can high humidity affect a sample?",
+            "choices": [
+              "It turns liquids into solids",
+              "It can promote mold growth",
+              "It removes all proteins",
+              "It makes metals melt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Moisture supports microbial and fungal growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-044",
+            "prompt": "Why might a sample be stored at a lower temperature?",
+            "choices": [
+              "To increase the sample's mass",
+              "To change its color",
+              "To speed up evaporation",
+              "To slow chemical and microbial changes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cooler storage slows degradation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-067",
+            "prompt": "Why might humidity affect a fingerprint sample?",
+            "choices": [
+              "Humidity erases all prints",
+              "Moisture can change ridge visibility",
+              "Humidity makes prints permanent",
+              "Moisture adds ridges"
+            ],
+            "correctIndex": 1,
+            "explanation": "Moisture changes the transfer and visibility of prints.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-068",
+            "prompt": "Why should evidence be dried completely before packaging?",
+            "choices": [
+              "Drying creates new evidence",
+              "Dry evidence is heavier",
+              "Wet evidence is illegal to package",
+              "Wet packaging can promote mold and degradation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Moisture left in packaging can damage evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-088",
+            "prompt": "What does \"consistent with\" mean in a report?",
+            "choices": [
+              "It is unrelated",
+              "It excludes all sources",
+              "It proves the source",
+              "The evidence could share the same source"
+            ],
+            "correctIndex": 3,
+            "explanation": "Consistent means compatible.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "25 ÷ 50 = 0.50, which is 50%.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-013",
+            "prompt": "What is the effect of evaporation on a liquid sample?",
+            "choices": [
+              "It makes the sample heavier",
+              "It has no effect",
+              "It adds water",
+              "It can change the concentration or composition"
+            ],
+            "correctIndex": 3,
+            "explanation": "Loss of solvent can change the measured properties.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-014",
+            "prompt": "Why should a liquid sample be capped quickly after collection?",
+            "choices": [
+              "To change its color",
+              "To make it easier to read",
+              "To prevent evaporation and contamination",
+              "To raise its temperature"
+            ],
+            "correctIndex": 2,
+            "explanation": "Covering limits evaporation and outside contamination.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-015",
+            "prompt": "A sample loses 20% of its volume through evaporation before testing. What is the most likely effect?",
+            "choices": [
+              "Its concentration of solutes increases",
+              "Nothing changes",
+              "Its concentration decreases",
+              "Its mass becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "When solvent leaves, dissolved substances become more concentrated.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-045",
+            "prompt": "Why is it important to cap a solvent-based sample?",
+            "choices": [
+              "It stops the sample from reacting with glass",
+              "It increases the solvent volume",
+              "It changes the color",
+              "It reduces evaporation that could change concentration"
+            ],
+            "correctIndex": 3,
+            "explanation": "Closing the container limits evaporation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-046",
+            "prompt": "A sample evaporates and its volume drops by 10%. What is the effect on the concentration of a dissolved substance?",
+            "choices": [
+              "It stays the same",
+              "It becomes zero",
+              "It increases by about 11%",
+              "It decreases by 10%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Volume drops to 90%, so concentration rises by 1/0.9, about 11%.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-069",
+            "prompt": "Why is evaporation a concern for liquid evidence?",
+            "choices": [
+              "It makes the sample colorless",
+              "It removes mass from the bag",
+              "It adds water",
+              "It can change concentrations"
+            ],
+            "correctIndex": 3,
+            "explanation": "Loss of solvent changes what is measured.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-070",
+            "prompt": "A liquid sample is left open for hours. Which result is most likely?",
+            "choices": [
+              "Its concentration falls",
+              "Its color is unchanged",
+              "Its concentration of dissolved substances rises",
+              "Its mass increases"
+            ],
+            "correctIndex": 2,
+            "explanation": "Evaporation removes solvent and concentrates solutes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-089",
+            "prompt": "What is a chromatogram?",
+            "choices": [
+              "A pattern showing separated components",
+              "A lab tool",
+              "A photo of a scene",
+              "A DNA profile"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chromatograms show separations.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "The sample stored warm for two days may have changed, so the comparison may not be fair.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-016",
+            "prompt": "Why do scientists note the time between collection and testing?",
+            "choices": [
+              "Time can change the sample and affect results",
+              "Time has no meaning",
+              "Time only changes the suspect",
+              "Time only changes the paper"
+            ],
+            "correctIndex": 0,
+            "explanation": "Delays can cause degradation and changes in evidence.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-017",
+            "prompt": "A biological sample is tested 3 days after collection. What should be recorded?",
+            "choices": [
+              "Nothing",
+              "The storage conditions and collection time",
+              "Only the color of the container",
+              "Only the investigator's shoe size"
+            ],
+            "correctIndex": 1,
+            "explanation": "Records of storage and time help interpret any change.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-018",
+            "prompt": "Why is a delay in testing a problem even when the sample looks unchanged?",
+            "choices": [
+              "Time only changes mass",
+              "Some changes are invisible to the eye",
+              "Samples never change",
+              "Visible changes always appear immediately"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chemical or microbial changes may not be visible.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-047",
+            "prompt": "Why should delays between collection and analysis be minimized?",
+            "choices": [
+              "Delays help the sample",
+              "Delays make the sample lighter",
+              "Delays make the sample larger",
+              "Samples can change with time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many samples degrade or change with time.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-048",
+            "prompt": "A report omits the storage conditions of a sample. What is the problem?",
+            "choices": [
+              "Storage has no effect",
+              "The report is complete",
+              "The sample is automatically valid",
+              "Readers cannot judge whether the sample may have changed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Storage conditions are part of the evidence history.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-071",
+            "prompt": "Why should samples be analyzed soon after collection when possible?",
+            "choices": [
+              "To avoid labels",
+              "To make them more valuable",
+              "To limit changes over time",
+              "To reduce paperwork"
+            ],
+            "correctIndex": 2,
+            "explanation": "Time can change composition or appearance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-072",
+            "prompt": "A sample is tested weeks after collection without storage records. What is the main concern?",
+            "choices": [
+              "Storage records are unnecessary",
+              "The result may not reflect the original condition",
+              "The test is always valid",
+              "The sample cannot be tested"
+            ],
+            "correctIndex": 1,
+            "explanation": "Unknown storage history weakens interpretation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-090",
+            "prompt": "What is an exclusion in a comparison?",
+            "choices": [
+              "Losing evidence",
+              "Ruling out a source",
+              "Changing evidence",
+              "Proving a source"
+            ],
+            "correctIndex": 1,
+            "explanation": "Exclusions remove possibilities.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "Fibers are short, so millimeters are an appropriate length unit.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-019",
+            "prompt": "Why record units every time?",
+            "choices": [
+              "To hide uncertainty",
+              "To make the table longer",
+              "To prevent misreading of measurements",
+              "To change the value"
+            ],
+            "correctIndex": 2,
+            "explanation": "Units are essential for interpreting any measurement.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-020",
+            "prompt": "A reading is recorded as 12 without a unit. What is the problem?",
+            "choices": [
+              "The value is automatically in grams",
+              "The value is exact",
+              "The value cannot be interpreted properly",
+              "The value is larger"
+            ],
+            "correctIndex": 2,
+            "explanation": "A number without units is ambiguous.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-021",
+            "prompt": "Why should units be consistent within one table?",
+            "choices": [
+              "Mixed units are more accurate",
+              "Mixed units make comparisons error-prone",
+              "Units change the measurements",
+              "Units are optional in tables"
+            ],
+            "correctIndex": 1,
+            "explanation": "Consistent units allow correct comparison and calculation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-049",
+            "prompt": "Why is it important to include units in a table of mass values?",
+            "choices": [
+              "To change the results",
+              "To hide the values",
+              "To prevent confusion between grams and milligrams",
+              "To make the table heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Units clarify magnitude and prevent misreading.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-050",
+            "prompt": "A table lists 5 for one sample in grams and 5 for another in milligrams. What is the problem?",
+            "choices": [
+              "They are the same mass",
+              "The table is correct",
+              "Milligrams are larger",
+              "The values cannot be compared without conversion"
+            ],
+            "correctIndex": 3,
+            "explanation": "The same number means very different masses in different units.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-073",
+            "prompt": "Why should units be written with each measurement in a report?",
+            "choices": [
+              "So the report is longer",
+              "So the values can be interpreted correctly",
+              "So the values are hidden",
+              "So the values change"
+            ],
+            "correctIndex": 1,
+            "explanation": "Units define what the number represents.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-074",
+            "prompt": "Two readings are 0.5 and 500. One is in grams and the other in milligrams. What is the mass equality?",
+            "choices": [
+              "They represent the same mass",
+              "The 0.5 value is larger",
+              "They are different by a factor of 10",
+              "The 500 value is a volume"
+            ],
+            "correctIndex": 0,
+            "explanation": "500 mg equals 0.5 g.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-091",
+            "prompt": "What is a dust or debris analysis used for?",
+            "choices": [
+              "Counting people",
+              "Measuring mass",
+              "Checking weather",
+              "Comparing trace materials"
+            ],
+            "correctIndex": 3,
+            "explanation": "Trace analysis compares debris.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "The ranges are 5.1 to 5.3 g and 5.5 to 5.7 g. They do not overlap, so the masses differ beyond the uncertainty.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-022",
+            "prompt": "What is measurement uncertainty?",
+            "choices": [
+              "The range within which the true value is likely to fall",
+              "The color of the measuring device",
+              "The number of measurements",
+              "A mistake in the result"
+            ],
+            "correctIndex": 0,
+            "explanation": "Uncertainty describes the precision of a measurement.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-023",
+            "prompt": "A balance reads 5.00 g ± 0.01 g. What is the likely true mass range?",
+            "choices": [
+              "0.01 g to 5.00 g",
+              "4.90 g to 5.10 g",
+              "5.00 g only",
+              "4.99 g to 5.01 g"
+            ],
+            "correctIndex": 3,
+            "explanation": "Adding and subtracting the uncertainty gives the likely range.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-024",
+            "prompt": "Why should uncertainty be reported with a result?",
+            "choices": [
+              "It is not needed if the result is correct",
+              "It makes the result look bigger",
+              "It tells readers how much confidence to place in the value",
+              "It hides the result"
+            ],
+            "correctIndex": 2,
+            "explanation": "Uncertainty helps others judge the reliability of a measurement.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-051",
+            "prompt": "A balance reads 12.3 g with an uncertainty of ±0.1 g. What is the likely range?",
+            "choices": [
+              "11.3 g to 13.3 g",
+              "12.2 g to 12.4 g",
+              "12.3 g only",
+              "12.0 g to 12.6 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "Adding and subtracting the uncertainty gives 12.2 to 12.4 g.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-052",
+            "prompt": "Why is it important to state the precision of an instrument?",
+            "choices": [
+              "It tells readers how much the result could vary",
+              "It hides the measurement",
+              "It makes the result larger",
+              "It proves the instrument is accurate"
+            ],
+            "correctIndex": 0,
+            "explanation": "Precision indicates the reliability of each measurement.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-075",
+            "prompt": "What is uncertainty in a measurement?",
+            "choices": [
+              "The color of the scale",
+              "A mistake in the reading",
+              "The unit of the instrument",
+              "The range around a measured value"
+            ],
+            "correctIndex": 3,
+            "explanation": "Uncertainty expresses the possible range of the true value.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-076",
+            "prompt": "An instrument reads 20.0 mg with ±0.2 mg uncertainty. Which range is correct?",
+            "choices": [
+              "20.0 mg to 20.2 mg",
+              "19.8 mg to 20.2 mg",
+              "19.8 mg only",
+              "19.0 mg to 21.0 mg"
+            ],
+            "correctIndex": 1,
+            "explanation": "Subtract and add the uncertainty from the reading.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-092",
+            "prompt": "What does a test blank detect?",
+            "choices": [
+              "Contamination",
+              "Sample color",
+              "Sample identity",
+              "Sample mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Blanks reveal contamination.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "(14.0 + 13.6 + 14.4) ÷ 3 = 42.0 ÷ 3 = 14.0 mg.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-025",
+            "prompt": "What belongs in a results table?",
+            "choices": [
+              "Sample ID, measurement, units and notes",
+              "Only a photograph of the sample",
+              "Only the investigator's name",
+              "Only a summary sentence"
+            ],
+            "correctIndex": 0,
+            "explanation": "A complete table includes identifying information and the measurements.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-026",
+            "prompt": "Why should a results table include notes about sample condition?",
+            "choices": [
+              "Notes make the table heavier",
+              "Notes change the units",
+              "Condition may explain unusual results",
+              "Notes replace measurements"
+            ],
+            "correctIndex": 2,
+            "explanation": "Observations such as contamination or damage help interpret results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-027",
+            "prompt": "A table lists values for two samples but not how they were collected. What is missing?",
+            "choices": [
+              "Only a title",
+              "Only the final score",
+              "Nothing important",
+              "Information needed to judge the comparison"
+            ],
+            "correctIndex": 3,
+            "explanation": "Collection method affects interpretation and should be recorded.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-053",
+            "prompt": "What should a results table show for each sample?",
+            "choices": [
+              "Only the final average",
+              "Its identifier and each measured value with units",
+              "Only the examiner's name",
+              "Only a photograph"
+            ],
+            "correctIndex": 1,
+            "explanation": "Clear tables identify each sample and its data.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-054",
+            "prompt": "Why should raw data be kept alongside summary values in a forensic table?",
+            "choices": [
+              "So summaries can be checked against the original measurements",
+              "So the summary is hidden",
+              "So the units change",
+              "So the table is longer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Raw data allow verification and reanalysis.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-077",
+            "prompt": "What information helps a reader interpret a results table?",
+            "choices": [
+              "Only the report title",
+              "Only the final answer",
+              "Only a photo",
+              "Sample identity, conditions and units"
+            ],
+            "correctIndex": 3,
+            "explanation": "Context and units make values interpretable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-078",
+            "prompt": "A results table omits which samples were tested together. What is missing?",
+            "choices": [
+              "Context needed to compare samples",
+              "Sample weight only",
+              "Color",
+              "Page numbers"
+            ],
+            "correctIndex": 0,
+            "explanation": "Grouping information helps interpret comparisons.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-093",
+            "prompt": "Why is double-checking results important?",
+            "choices": [
+              "To remove data",
+              "To lengthen reports",
+              "To catch errors",
+              "To change samples"
+            ],
+            "correctIndex": 2,
+            "explanation": "Checks reduce errors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "A careful statement matches the strength of the evidence and admits other possibilities.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-028",
+            "prompt": "What should a forensic report state?",
+            "choices": [
+              "Only a photo",
+              "Only the investigator's opinion",
+              "The method, results, uncertainty and limits",
+              "Only the conclusion"
+            ],
+            "correctIndex": 2,
+            "explanation": "A forensic report explains what was done, what was found and how reliable it is.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-029",
+            "prompt": "Why should a report describe the method?",
+            "choices": [
+              "So results are hidden",
+              "So others can evaluate and repeat the analysis",
+              "So samples are destroyed",
+              "So the report is longer"
+            ],
+            "correctIndex": 1,
+            "explanation": "A clear method allows independent review.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-030",
+            "prompt": "A report says a match is likely but does not explain the test used. What is the problem?",
+            "choices": [
+              "The conclusion is exact",
+              "The report is complete",
+              "The test is unnecessary",
+              "The conclusion cannot be evaluated"
+            ],
+            "correctIndex": 3,
+            "explanation": "Without the method, readers cannot judge the strength of the evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-055",
+            "prompt": "Why should a forensic report describe the method in enough detail to repeat it?",
+            "choices": [
+              "So another analyst can check the result",
+              "So the method can be hidden",
+              "So the report looks technical",
+              "So the report is longer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeatable methods allow independent verification.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-056",
+            "prompt": "A report states that a sample is a match but gives no comparison criteria. What is the problem?",
+            "choices": [
+              "The match cannot be evaluated",
+              "The report is complete",
+              "Criteria are not needed",
+              "The match is certain"
+            ],
+            "correctIndex": 0,
+            "explanation": "Without criteria, the conclusion cannot be judged.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-079",
+            "prompt": "Why should a forensic report include limitations?",
+            "choices": [
+              "So the method is secret",
+              "So the results are hidden",
+              "So the report is shorter",
+              "So readers know where the conclusion may not apply"
+            ],
+            "correctIndex": 3,
+            "explanation": "Limitations help readers judge the evidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-080",
+            "prompt": "A report gives a conclusion but no method. What is the best improvement?",
+            "choices": [
+              "Add a photo only",
+              "Change the title",
+              "Remove the conclusion",
+              "Add the method and how it was applied"
+            ],
+            "correctIndex": 3,
+            "explanation": "Method information allows evaluation and repeat testing.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-094",
+            "prompt": "What does a lab notebook provide?",
+            "choices": [
+              "A price list",
+              "A list of colors",
+              "A map of the lab",
+              "A dated record of work"
+            ],
+            "correctIndex": 3,
+            "explanation": "Notebooks document procedures.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "Keeping only supporting results distorts the overall picture.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-031",
+            "prompt": "Why should a scientist avoid bias?",
+            "choices": [
+              "Bias is required by law",
+              "Bias improves accuracy",
+              "Bias can lead to conclusions that the evidence does not support",
+              "Bias makes experiments faster"
+            ],
+            "correctIndex": 2,
+            "explanation": "Bias distorts judgment and must be controlled.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-032",
+            "prompt": "What is a good way to reduce bias in an analysis?",
+            "choices": [
+              "Skip the controls",
+              "Analyze samples blind to expectations",
+              "Read results only from the suspect's side",
+              "Change the conclusion after testing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Blind analysis reduces the influence of expectations.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-033",
+            "prompt": "An analyst knows which sample came from the suspect before running the test. What is the risk?",
+            "choices": [
+              "There is no risk",
+              "Expectations may influence the interpretation",
+              "The test becomes invalid automatically",
+              "The analyst gets better results"
+            ],
+            "correctIndex": 1,
+            "explanation": "Knowledge of the expected result can bias observations.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-057",
+            "prompt": "What is a typical effect of bias on a forensic analysis?",
+            "choices": [
+              "It always improves the analysis",
+              "It removes uncertainty",
+              "It can make a conclusion go beyond the evidence",
+              "It makes results exact"
+            ],
+            "correctIndex": 2,
+            "explanation": "Bias can push interpretations toward an expected outcome.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-058",
+            "prompt": "What is a good way to reduce the effect of bias in analysis?",
+            "choices": [
+              "Have the analyst not know the sample's expected identity",
+              "Change the conclusion after the test",
+              "Tell the analyst the expected result",
+              "Skip the comparison"
+            ],
+            "correctIndex": 0,
+            "explanation": "Blinding limits the influence of expectations on interpretation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-081",
+            "prompt": "How can bias affect forensic interpretation?",
+            "choices": [
+              "It always improves accuracy",
+              "It removes all errors",
+              "It makes every result certain",
+              "It can influence how ambiguous results are judged"
+            ],
+            "correctIndex": 3,
+            "explanation": "Expectations can shift interpretation of unclear evidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-082",
+            "prompt": "Why might analysts be given only the information they need for a test?",
+            "choices": [
+              "To reduce contextual bias",
+              "To prevent any analysis",
+              "To avoid records",
+              "To make results larger"
+            ],
+            "correctIndex": 0,
+            "explanation": "Limiting irrelevant context reduces bias.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-095",
+            "prompt": "What is a match probability?",
+            "choices": [
+              "The chance of a coincidental match",
+              "The price of a test",
+              "The number of samples",
+              "The age of the evidence"
+            ],
+            "correctIndex": 0,
+            "explanation": "Match probabilities assess coincidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "9 ÷ 10 = 0.90, which is 90%.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-forensics-034",
+            "prompt": "How do you present an uncertain finding?",
+            "choices": [
+              "Omit the finding",
+              "State the finding, the uncertainty and the reasons it is uncertain",
+              "Present it as certain",
+              "Change the wording after testing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Honest reporting includes uncertainty and its causes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-035",
+            "prompt": "What does it mean when a result is 'inconclusive'?",
+            "choices": [
+              "The sample is identical",
+              "The sample was destroyed",
+              "The test definitely failed",
+              "The evidence does not allow a firm decision"
+            ],
+            "correctIndex": 3,
+            "explanation": "Inconclusive results mean the data cannot support a definite conclusion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-036",
+            "prompt": "Why should an inconclusive result still be reported?",
+            "choices": [
+              "It replaces all other evidence",
+              "It proves guilt",
+              "It hides the investigation",
+              "It gives accurate information about what the evidence does and does not show"
+            ],
+            "correctIndex": 3,
+            "explanation": "Honest reporting helps decision makers weigh the evidence appropriately.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-059",
+            "prompt": "What does a finding of \"consistent with\" mean?",
+            "choices": [
+              "The evidence is irrelevant",
+              "The evidence is contaminated",
+              "The evidence agrees with a hypothesis but does not prove it",
+              "The evidence proves the hypothesis"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistent with means the evidence fits the hypothesis without proving it alone.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-060",
+            "prompt": "Why is it important to state the probability or confidence of a forensic conclusion?",
+            "choices": [
+              "It makes the conclusion certain",
+              "It replaces the evidence",
+              "It makes the report longer",
+              "It helps decision makers weigh the strength of the evidence"
+            ],
+            "correctIndex": 3,
+            "explanation": "Stated confidence helps people understand the strength of a finding.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-083",
+            "prompt": "What is a reasonable way to state a finding that is not definitive?",
+            "choices": [
+              "Describe it as suggestive with stated uncertainty",
+              "Call it impossible",
+              "Omit it entirely",
+              "Call it proof"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stating uncertainty is honest and useful.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-084",
+            "prompt": "Why should an inconclusive result be documented?",
+            "choices": [
+              "It proves guilt",
+              "It replaces all evidence",
+              "Decision makers need to know the evidence limits",
+              "It removes uncertainty"
+            ],
+            "correctIndex": 2,
+            "explanation": "Documenting limits helps others use the evidence correctly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-forensics-096",
+            "prompt": "What does a forensic report summarize?",
+            "choices": [
+              "Only the name",
+              "Only the cover",
+              "Only the date",
+              "Methods, results and limits"
+            ],
+            "correctIndex": 3,
+            "explanation": "Reports state methods and limits.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

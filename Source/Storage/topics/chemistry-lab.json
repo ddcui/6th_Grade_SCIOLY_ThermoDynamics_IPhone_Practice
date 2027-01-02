@@ -50,6 +50,146 @@
             "explanation": "Mass = density × volume = 1.2 g/mL × 50 mL = 60 g.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-001",
+            "prompt": "What is density?",
+            "choices": [
+              "Force per area",
+              "Volume per unit mass",
+              "Energy per second",
+              "Mass per unit volume"
+            ],
+            "correctIndex": 3,
+            "explanation": "Density is mass divided by volume, often written in g/mL or g/cm³.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-002",
+            "prompt": "A 50 g block has a volume of 25 cm³. What is its density?",
+            "choices": [
+              "0.5 g/cm³",
+              "1,250 g/cm³",
+              "2 g/cm³",
+              "75 g/cm³"
+            ],
+            "correctIndex": 2,
+            "explanation": "Density = mass ÷ volume = 50 g ÷ 25 cm³ = 2 g/cm³.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-003",
+            "prompt": "A liquid with density 1.2 g/mL is poured into a 40 mL container. About how much does the liquid weigh in grams?",
+            "choices": [
+              "1,600 g",
+              "33 g",
+              "0.03 g",
+              "48 g"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mass = density × volume = 1.2 g/mL × 40 mL = 48 g.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-004",
+            "prompt": "Why does an object float when its density is less than water's?",
+            "choices": [
+              "Water pushes it down",
+              "It is lighter than air",
+              "Its volume is zero",
+              "It displaces a weight of water equal to its own weight"
+            ],
+            "correctIndex": 3,
+            "explanation": "A floating object displaces water whose weight equals the object's weight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-036",
+            "prompt": "A block has mass 120 g and volume 40 cm³. Which material is it most likely to be, given densities of about 2.7 g/cm³ for aluminum and 8.9 g/cm³ for copper?",
+            "choices": [
+              "Copper",
+              "Neither; its density is 3 g/cm³",
+              "Aluminum exactly",
+              "Water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Density = 120 ÷ 40 = 3.0 g/cm³, which is between aluminum and copper, so neither matches well.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-037",
+            "prompt": "A cube with 2 cm sides has mass 20 g. What is its density?",
+            "choices": [
+              "10 g/cm³",
+              "40 g/cm³",
+              "2.5 g/cm³",
+              "0.4 g/cm³"
+            ],
+            "correctIndex": 2,
+            "explanation": "Volume = 2 × 2 × 2 = 8 cm³, so density = 20 ÷ 8 = 2.5 g/cm³.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-038",
+            "prompt": "Why does oil float on water?",
+            "choices": [
+              "Oil has a higher density than water",
+              "Oil dissolves in water",
+              "Water is denser than air only",
+              "Oil has a lower density than water"
+            ],
+            "correctIndex": 3,
+            "explanation": "Less dense liquids float on denser liquids.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-063",
+            "prompt": "Which is denser, 1 kg of feathers or 1 kg of lead?",
+            "choices": [
+              "Feathers",
+              "Lead",
+              "It depends on the room",
+              "They have the same density"
+            ],
+            "correctIndex": 3,
+            "explanation": "Density depends on mass per volume, not mass alone; the comparison needs volumes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-064",
+            "prompt": "A 20 mL sample of oil has mass 16 g. What is its density?",
+            "choices": [
+              "1.25 g/mL",
+              "36 g/mL",
+              "0.8 g/mL",
+              "320 g/mL"
+            ],
+            "correctIndex": 2,
+            "explanation": "Density = 16 g ÷ 20 mL = 0.8 g/mL.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-087",
+            "prompt": "What is an element?",
+            "choices": [
+              "A solution",
+              "A compound",
+              "A mixture",
+              "A substance made of one type of atom"
+            ],
+            "correctIndex": 3,
+            "explanation": "Elements contain only one kind of atom.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +239,146 @@
             "explanation": "Sugar is dissolved, so it is the solute.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-005",
+            "prompt": "What is a solution?",
+            "choices": [
+              "A mixture that separates by settling",
+              "A gas with no particles",
+              "A pure element",
+              "A uniform mixture of a solute dissolved in a solvent"
+            ],
+            "correctIndex": 3,
+            "explanation": "In a solution, particles are evenly spread through the solvent.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-006",
+            "prompt": "In salt water, which substance is the solvent?",
+            "choices": [
+              "Both are solvents",
+              "Water",
+              "Salt",
+              "Neither"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water is the solvent because it dissolves the salt, which is the solute.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-007",
+            "prompt": "What happens to the rate of dissolving when a solid is ground into powder?",
+            "choices": [
+              "It stops completely",
+              "It stays the same always",
+              "It increases because surface area increases",
+              "It decreases because the powder is heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Smaller particles have more surface area exposed to the solvent, so they dissolve faster.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-008",
+            "prompt": "Why does stirring speed up dissolving?",
+            "choices": [
+              "It raises the mass of the solute",
+              "It removes all the solute",
+              "It lowers the temperature of the solvent",
+              "It brings fresh solvent into contact with the solute"
+            ],
+            "correctIndex": 3,
+            "explanation": "Stirring replaces the solvent around the solute, keeping the concentration gradient high.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-039",
+            "prompt": "In a solution, what is the solute?",
+            "choices": [
+              "The liquid that does the dissolving",
+              "The gas above the liquid",
+              "The container",
+              "The substance that dissolves"
+            ],
+            "correctIndex": 3,
+            "explanation": "The solute is dissolved in the solvent to form the solution.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-040",
+            "prompt": "Sugar dissolves in tea. Which substance is the solvent?",
+            "choices": [
+              "Sugar and tea are both solvents",
+              "Tea",
+              "Sugar",
+              "The spoon"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tea is the liquid that dissolves the sugar.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-041",
+            "prompt": "Why do hot drinks dissolve sugar faster than cold drinks?",
+            "choices": [
+              "Sugar melts only in cold water",
+              "Higher temperature increases particle motion, so solute spreads faster",
+              "Cold liquids repel sugar",
+              "Hot liquids have no particles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Faster particle motion speeds up dissolving.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-065",
+            "prompt": "What is the solvent in a sports drink solution made with water?",
+            "choices": [
+              "Water",
+              "Sugar",
+              "Flavor",
+              "Salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Water is the solvent because it dissolves the dissolved substances.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-066",
+            "prompt": "Why does a solution made with more solute in the same volume of solvent become more concentrated?",
+            "choices": [
+              "Solvent gains mass",
+              "Solute changes the solvent's density only",
+              "More solute particles are present per unit of solvent",
+              "Concentration depends on color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Concentration increases as solute amount increases for the same volume.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-088",
+            "prompt": "What is a compound?",
+            "choices": [
+              "A gas only",
+              "A colloid",
+              "A single atom",
+              "Two or more elements chemically combined"
+            ],
+            "correctIndex": 3,
+            "explanation": "Compounds have fixed ratios.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +428,118 @@
             "explanation": "A number without a unit can be misread, such as 5 g versus 5 mL.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-009",
+            "prompt": "What does a balance measure?",
+            "choices": [
+              "Mass",
+              "Temperature",
+              "Density",
+              "Volume"
+            ],
+            "correctIndex": 0,
+            "explanation": "A balance compares an unknown mass with known standard masses.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-010",
+            "prompt": "Why should a balance be zeroed before weighing?",
+            "choices": [
+              "So the sample becomes a gas",
+              "So the reading reflects only the sample mass",
+              "So the balance gets warmer",
+              "So the sample dissolves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Zeroing sets the starting point to zero so that the reading is the sample mass.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-011",
+            "prompt": "A container weighs 12.4 g empty and 47.9 g with a sample. What is the sample mass?",
+            "choices": [
+              "11.5 g",
+              "35.5 g",
+              "60.3 g",
+              "59.3 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sample mass = 47.9 g − 12.4 g = 35.5 g.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-042",
+            "prompt": "Why might a balance read slightly different values for the same sample at different times?",
+            "choices": [
+              "The number of atoms changes",
+              "Drafts, vibration or unzeroed settings can change the reading",
+              "The sample changes its identity",
+              "Balances measure volume"
+            ],
+            "correctIndex": 1,
+            "explanation": "Small disturbances and calibration changes can shift a reading.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-043",
+            "prompt": "A sample is weighed on a paper towel and the towel's mass is not subtracted. What is the effect?",
+            "choices": [
+              "The sample becomes heavier",
+              "The measured mass is too high",
+              "The sample mass is unchanged",
+              "The measured mass is too low"
+            ],
+            "correctIndex": 1,
+            "explanation": "Extra mass from the towel adds to the reading.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-067",
+            "prompt": "What reading is a balance expected to show for a zeroed empty dish?",
+            "choices": [
+              "Negative 10 g",
+              "It cannot read",
+              "0.00 g",
+              "1.00 g"
+            ],
+            "correctIndex": 2,
+            "explanation": "A properly zeroed balance reads zero with an empty dish.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-068",
+            "prompt": "A student records a mass as 4.2 g but the true mass is 4.0 g. What is this type of error?",
+            "choices": [
+              "Random error",
+              "Systematic error",
+              "No error",
+              "Correct measurement"
+            ],
+            "correctIndex": 1,
+            "explanation": "A consistent offset, such as an unzeroed balance, is systematic error.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-089",
+            "prompt": "What is a mixture?",
+            "choices": [
+              "Substances combined without chemical bonding",
+              "A single compound",
+              "A pure element",
+              "An atom"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mixtures keep their components.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +596,104 @@
             "explanation": "3 g ÷ 0.06 = 50 g of solution.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-012",
+            "prompt": "What is percent by mass of a solution with 10 g of salt in 90 g of water?",
+            "choices": [
+              "11.1%",
+              "90%",
+              "10%",
+              "100%"
+            ],
+            "correctIndex": 2,
+            "explanation": "The total solution mass is 100 g, so 10 g ÷ 100 g × 100% = 10%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-013",
+            "prompt": "How many grams of salt are needed for a 5% by mass solution with 200 g total?",
+            "choices": [
+              "5 g",
+              "10 g",
+              "100 g",
+              "40 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "5% of 200 g is 0.05 × 200 = 10 g of salt.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-044",
+            "prompt": "A solution has 25 g of sugar dissolved in 75 g of water. What is the percent by mass of sugar?",
+            "choices": [
+              "33%",
+              "75%",
+              "100%",
+              "25%"
+            ],
+            "correctIndex": 3,
+            "explanation": "Total solution mass is 100 g, so 25 g ÷ 100 g = 25%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-045",
+            "prompt": "How many grams of solute are in 500 g of a 12% by mass solution?",
+            "choices": [
+              "5 g",
+              "120 g",
+              "60 g",
+              "12 g"
+            ],
+            "correctIndex": 2,
+            "explanation": "0.12 × 500 g = 60 g.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-069",
+            "prompt": "What is the percent by mass of a solution with 5 g of salt and 95 g of water?",
+            "choices": [
+              "95%",
+              "100%",
+              "0.05%",
+              "5%"
+            ],
+            "correctIndex": 3,
+            "explanation": "Total solution mass is 100 g, so 5 g ÷ 100 g = 5%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-070",
+            "prompt": "How many grams of sugar are needed to prepare 250 g of a 8% by mass solution?",
+            "choices": [
+              "8 g",
+              "20 g",
+              "250 g",
+              "31.25 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "0.08 × 250 g = 20 g.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-090",
+            "prompt": "What is the pH of a neutral solution at 25 °C?",
+            "choices": [
+              "0",
+              "1",
+              "14",
+              "7"
+            ],
+            "correctIndex": 3,
+            "explanation": "Neutral solutions have pH 7.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +743,118 @@
             "explanation": "Moles = molarity × liters = 2 × 0.25 = 0.5 mol.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-014",
+            "prompt": "Molarity is defined as what?",
+            "choices": [
+              "Grams of solute per gram of solvent",
+              "Liters of solution per mole",
+              "Volume of solute per mass of solvent",
+              "Moles of solute per liter of solution"
+            ],
+            "correctIndex": 3,
+            "explanation": "Molarity uses moles of solute divided by liters of solution.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-015",
+            "prompt": "How many moles of NaCl are in 0.5 L of a 2 M solution?",
+            "choices": [
+              "4 mol",
+              "1 mol",
+              "0.25 mol",
+              "2.5 mol"
+            ],
+            "correctIndex": 1,
+            "explanation": "Moles = molarity × volume = 2 mol/L × 0.5 L = 1 mol.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-046",
+            "prompt": "What is the molarity of a solution with 0.25 mol of solute in 0.5 L?",
+            "choices": [
+              "0.5 M",
+              "0.25 M",
+              "2 M",
+              "0.125 M"
+            ],
+            "correctIndex": 0,
+            "explanation": "Molarity = 0.25 mol ÷ 0.5 L = 0.5 M.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-047",
+            "prompt": "How many grams of NaCl (molar mass 58.5 g/mol) are needed for 0.2 L of 1.0 M solution?",
+            "choices": [
+              "58.5 g",
+              "11.7 g",
+              "2.9 g",
+              "292.5 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "Moles = 1.0 × 0.2 = 0.2 mol, and mass = 0.2 × 58.5 = 11.7 g.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-048",
+            "prompt": "Why does molarity depend on the total solution volume rather than only the solvent volume?",
+            "choices": [
+              "Solvent volume is always zero",
+              "Molarity is moles of solute per liter of the full solution",
+              "Molarity uses the mass of the container",
+              "Solute has no volume"
+            ],
+            "correctIndex": 1,
+            "explanation": "The solution volume includes the solute and solvent together.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-071",
+            "prompt": "How many moles are in 2 L of a 0.5 M solution?",
+            "choices": [
+              "0.25 mol",
+              "2.5 mol",
+              "1 mol",
+              "4 mol"
+            ],
+            "correctIndex": 2,
+            "explanation": "Moles = 0.5 mol/L × 2 L = 1 mol.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-072",
+            "prompt": "How many liters of 3.0 M solution contain 1.5 mol of solute?",
+            "choices": [
+              "4.5 L",
+              "2 L",
+              "0.5 L",
+              "1.5 L"
+            ],
+            "correctIndex": 2,
+            "explanation": "Volume = 1.5 mol ÷ 3.0 mol/L = 0.5 L.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-091",
+            "prompt": "What is an acid?",
+            "choices": [
+              "A salt",
+              "A gas",
+              "A substance that donates protons",
+              "A base"
+            ],
+            "correctIndex": 2,
+            "explanation": "Acids give off H⁺ ions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +904,104 @@
             "explanation": "Dilution adds solvent, but the amount of solute does not change.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-016",
+            "prompt": "What happens to the concentration when water is added to a solution?",
+            "choices": [
+              "It decreases",
+              "It becomes a solid",
+              "It stays the same",
+              "It increases"
+            ],
+            "correctIndex": 0,
+            "explanation": "Adding solvent spreads the same amount of solute through a larger volume.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-017",
+            "prompt": "A 1 M solution is diluted from 100 mL to 400 mL. What is the new molarity?",
+            "choices": [
+              "0.25 M",
+              "1 M",
+              "0.4 M",
+              "4 M"
+            ],
+            "correctIndex": 0,
+            "explanation": "C1V1 = C2V2, so 1 M × 100 mL = C2 × 400 mL, giving C2 = 0.25 M.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-049",
+            "prompt": "What is the concentration after diluting 50 mL of 2 M solution to 200 mL?",
+            "choices": [
+              "0.5 M",
+              "8 M",
+              "2 M",
+              "0.25 M"
+            ],
+            "correctIndex": 0,
+            "explanation": "C1V1 = C2V2, so 2 × 50 = C2 × 200 and C2 = 0.5 M.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-050",
+            "prompt": "How much water must be added to 100 mL of 3 M solution to make 1 M?",
+            "choices": [
+              "100 mL",
+              "300 mL",
+              "400 mL",
+              "200 mL"
+            ],
+            "correctIndex": 3,
+            "explanation": "3 × 100 = 1 × V, so V = 300 mL total, so 200 mL of water is added.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-073",
+            "prompt": "What happens to the number of moles of solute during dilution?",
+            "choices": [
+              "It stays the same",
+              "It doubles",
+              "It halves",
+              "It becomes zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dilution adds solvent, so the moles of solute are unchanged.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-074",
+            "prompt": "How much of a 6 M stock is needed to make 300 mL of 2 M solution?",
+            "choices": [
+              "600 mL",
+              "200 mL",
+              "18 mL",
+              "100 mL"
+            ],
+            "correctIndex": 3,
+            "explanation": "C1V1 = C2V2, so V1 = (2 × 300) ÷ 6 = 100 mL.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-092",
+            "prompt": "What is the molar mass of water, approximately?",
+            "choices": [
+              "36 g/mol",
+              "18 g/mol",
+              "9 g/mol",
+              "2 g/mol"
+            ],
+            "correctIndex": 1,
+            "explanation": "H2O has about 18 g/mol.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1058,118 @@
             "explanation": "The digits show the precision of the measuring tool.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-018",
+            "prompt": "What is the purpose of significant figures?",
+            "choices": [
+              "To show the precision of a measurement",
+              "To convert units",
+              "To make numbers bigger",
+              "To count atoms"
+            ],
+            "correctIndex": 0,
+            "explanation": "Significant figures show how precise a measured value is.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-019",
+            "prompt": "How many significant figures does 0.00450 have?",
+            "choices": [
+              "5",
+              "3",
+              "2",
+              "6"
+            ],
+            "correctIndex": 1,
+            "explanation": "Leading zeros do not count. The trailing zero after the 5 counts because the decimal point is shown.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-020",
+            "prompt": "What is 12.34 × 2.1 rounded to the correct significant figures?",
+            "choices": [
+              "26.0",
+              "26",
+              "25.914",
+              "25.9"
+            ],
+            "correctIndex": 1,
+            "explanation": "2.1 has two significant figures, so the product rounds to 26 when calculated from 25.914.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-051",
+            "prompt": "How many significant figures are in 3.0040?",
+            "choices": [
+              "5",
+              "2",
+              "3",
+              "4"
+            ],
+            "correctIndex": 0,
+            "explanation": "All nonzero digits and zeros between or after them count when a decimal point is present.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-052",
+            "prompt": "A reading of 0.0500 m is multiplied by 2.50. What is the answer to the correct significant figures?",
+            "choices": [
+              "0.125 m",
+              "0.1250 m",
+              "0.12500 m",
+              "0.13 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "Both values have three significant figures, so the answer should have three significant figures.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-075",
+            "prompt": "How many significant figures does 1.0 × 10⁴ have?",
+            "choices": [
+              "5",
+              "4",
+              "2",
+              "1"
+            ],
+            "correctIndex": 2,
+            "explanation": "The coefficient 1.0 has two significant figures.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-076",
+            "prompt": "A mass is 12.5 g and a volume is 3.1 mL. What is the density to correct significant figures?",
+            "choices": [
+              "4.032 g/mL",
+              "4 g/mL",
+              "4.0 g/mL",
+              "4.03 g/mL"
+            ],
+            "correctIndex": 2,
+            "explanation": "The least precise value has two significant figures, so the result rounds to 4.0 g/mL.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-093",
+            "prompt": "What does a precipitate form in a reaction?",
+            "choices": [
+              "A light",
+              "An insoluble solid",
+              "A liquid only",
+              "A gas only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Precipitates are solids formed in solution.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1219,118 @@
             "explanation": "A result far from the others may signal a mistake, so check the procedure before deciding.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-021",
+            "prompt": "Why repeat a measurement?",
+            "choices": [
+              "To make the result bigger",
+              "To check consistency and reduce random error",
+              "To change the units",
+              "To remove the need for a control"
+            ],
+            "correctIndex": 1,
+            "explanation": "Repeated trials show how much the results vary and give a better average.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-022",
+            "prompt": "Three balance readings are 4.21 g, 4.19 g and 4.23 g. What is the mean?",
+            "choices": [
+              "4.19 g",
+              "12.63 g",
+              "4.23 g",
+              "4.21 g"
+            ],
+            "correctIndex": 3,
+            "explanation": "The mean is (4.21 + 4.19 + 4.23) ÷ 3 = 4.21 g.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-023",
+            "prompt": "Why is the range of repeated trials useful?",
+            "choices": [
+              "It shows the true value exactly",
+              "It replaces the mean",
+              "It removes systematic error",
+              "It shows how spread out the measurements are"
+            ],
+            "correctIndex": 3,
+            "explanation": "Range measures spread, which helps judge precision.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-053",
+            "prompt": "Five repeated mass readings have a mean of 9.60 g. What does the mean represent?",
+            "choices": [
+              "The balance error",
+              "The best estimate of the true mass",
+              "The smallest reading",
+              "The largest reading"
+            ],
+            "correctIndex": 1,
+            "explanation": "The average is used as a best estimate of the value from repeated measurements.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-054",
+            "prompt": "Why is it useful to report standard deviation with repeated trials?",
+            "choices": [
+              "It quantifies how spread out the results are",
+              "It replaces the mean",
+              "It makes the data exact",
+              "It shows the sample color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Standard deviation measures typical deviation from the mean.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-077",
+            "prompt": "What does the range of repeated measurements show?",
+            "choices": [
+              "The true value",
+              "The spread of the data",
+              "The average only",
+              "The error in the balance"
+            ],
+            "correctIndex": 1,
+            "explanation": "The range is the difference between the largest and smallest values.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-078",
+            "prompt": "Why report the mean along with the number of trials?",
+            "choices": [
+              "So the units disappear",
+              "So the mean looks exact",
+              "So readers know how much data the average is based on",
+              "So the trials are hidden"
+            ],
+            "correctIndex": 2,
+            "explanation": "The number of trials shows how much data supports the mean.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-094",
+            "prompt": "What is a catalyst?",
+            "choices": [
+              "A substance that speeds up a reaction without being used up",
+              "A reactant",
+              "A product",
+              "A solvent"
+            ],
+            "correctIndex": 0,
+            "explanation": "Catalysts are recovered unchanged.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1380,118 @@
             "explanation": "Reading at eye level with the bottom of the meniscus gives the most accurate volume.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-024",
+            "prompt": "Why use a pipette instead of a beaker to measure a small exact volume?",
+            "choices": [
+              "Pipettes are always bigger",
+              "A pipette measures a small volume more precisely",
+              "Beakers are more accurate",
+              "Beakers weigh less"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pipettes are calibrated for small, precise volumes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-025",
+            "prompt": "What should you do to read a liquid meniscus correctly?",
+            "choices": [
+              "Read from the bottom of the container",
+              "Read the side of the glass",
+              "Read the top of the surface",
+              "Read the bottom of the curved surface at eye level"
+            ],
+            "correctIndex": 3,
+            "explanation": "The meniscus is read at its lowest point with the eye level to the liquid.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-026",
+            "prompt": "A pipette has a ±0.02 mL tolerance. If it delivers 5.00 mL, what is the smallest possible delivered volume?",
+            "choices": [
+              "4.98 mL",
+              "5.02 mL",
+              "5.10 mL",
+              "4.90 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "The smallest value is 5.00 − 0.02 = 4.98 mL.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-055",
+            "prompt": "Why is a volumetric flask more accurate than a beaker for preparing a solution of exact concentration?",
+            "choices": [
+              "It holds more liquid",
+              "It is calibrated for a specific volume",
+              "It is made of metal",
+              "It is always larger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Volumetric glassware has a precise calibration for a fixed volume.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-056",
+            "prompt": "A 25.00 mL pipette is used twice and delivers 25.02 mL and 24.98 mL. What is the average volume?",
+            "choices": [
+              "25.00 mL",
+              "25.02 mL",
+              "24.98 mL",
+              "50.00 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "Average = (25.02 + 24.98) ÷ 2 = 25.00 mL.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-079",
+            "prompt": "What should a pipette be rinsed with before use to avoid dilution?",
+            "choices": [
+              "The solution it will deliver",
+              "Acid",
+              "Any solvent",
+              "Tap water only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rinsing with the solution being measured prevents dilution of the sample.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-080",
+            "prompt": "A pipette is filled to the mark and the liquid drains quickly. Why should you check the drain time?",
+            "choices": [
+              "Drain time has no effect",
+              "Drain time creates gas",
+              "Drain time changes the mass",
+              "Some pipettes need a specified drain time for accuracy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Instructions specify drain times to ensure the delivered volume is correct.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-095",
+            "prompt": "What is an exothermic reaction?",
+            "choices": [
+              "One that releases heat",
+              "One that absorbs heat",
+              "One with no energy change",
+              "One that removes mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Exothermic reactions release energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1548,118 @@
             "explanation": "Clear labels prevent confusion about contents, which could lead to accidents.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-027",
+            "prompt": "What is the first safety rule in a lab?",
+            "choices": [
+              "Mix unknown chemicals to see what happens",
+              "Work alone without telling anyone",
+              "Eat snacks while working",
+              "Wear safety goggles"
+            ],
+            "correctIndex": 3,
+            "explanation": "Eye protection is a basic safety rule in most labs.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-028",
+            "prompt": "What should you do if a chemical splashes in your eye?",
+            "choices": [
+              "Rub the eye",
+              "Rinse with water right away and tell an adult",
+              "Wait for it to stop",
+              "Wipe it with a paper towel"
+            ],
+            "correctIndex": 1,
+            "explanation": "Flushing with water immediately reduces harm, and help should be called.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-029",
+            "prompt": "Why should you never taste chemicals in a lab?",
+            "choices": [
+              "It makes the lab equipment dirty",
+              "Tasting cools the solution",
+              "Taste changes the mass",
+              "Many chemicals are toxic even in small amounts"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many chemicals are harmful and can cause injury if ingested.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-057",
+            "prompt": "Why should you wear goggles when pouring chemicals?",
+            "choices": [
+              "Goggles make pouring faster",
+              "Goggles are only decorative",
+              "Liquids can splash into the eyes",
+              "Goggles change the chemical"
+            ],
+            "correctIndex": 2,
+            "explanation": "Eye protection blocks splashes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-058",
+            "prompt": "Why should lab coats be fastened when working with chemicals?",
+            "choices": [
+              "They change chemical reactions",
+              "They protect skin and clothing from spills",
+              "They replace goggles",
+              "They make hands warmer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fastened lab coats cover skin and reduce exposure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-081",
+            "prompt": "Why should you keep a spill kit near a chemistry bench?",
+            "choices": [
+              "To clean spills quickly and safely",
+              "To reduce glassware",
+              "To heat samples",
+              "To store sugar"
+            ],
+            "correctIndex": 0,
+            "explanation": "Prompt cleanup reduces exposure and hazards.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-082",
+            "prompt": "What is the purpose of a fume hood?",
+            "choices": [
+              "To remove hazardous vapors from the work area",
+              "To heat samples quickly",
+              "To measure mass",
+              "To store liquids"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fume hoods draw vapors away from the user.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-096",
+            "prompt": "What does conservation of mass state?",
+            "choices": [
+              "Mass is lost to heat",
+              "Mass changes with color",
+              "Mass always doubles",
+              "Mass is neither created nor destroyed in reactions"
+            ],
+            "correctIndex": 3,
+            "explanation": "Total mass stays constant.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1709,118 @@
             "explanation": "The range is the largest minus the smallest: 15 − 12 = 3 mL.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-030",
+            "prompt": "What belongs on a lab table while you work?",
+            "choices": [
+              "Bags and snacks",
+              "Extra unrelated chemicals",
+              "Only the materials needed for the experiment",
+              "Personal devices not in use"
+            ],
+            "correctIndex": 2,
+            "explanation": "A clear bench helps prevent spills and mix-ups.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-031",
+            "prompt": "Why should a lab table be wiped before and after an experiment?",
+            "choices": [
+              "To make the table hotter",
+              "To hide the data",
+              "To prevent contamination and spills",
+              "To change the experiment result"
+            ],
+            "correctIndex": 2,
+            "explanation": "Clean surfaces reduce contamination and help keep results accurate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-032",
+            "prompt": "Why should waste be placed in labeled containers?",
+            "choices": [
+              "So the waste can be reused for food",
+              "So hazardous materials are handled safely",
+              "So the lab looks neat only",
+              "So the waste weighs more"
+            ],
+            "correctIndex": 1,
+            "explanation": "Proper labeling helps people handle waste safely.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-059",
+            "prompt": "Why should sharp broken glass be placed in a separate container?",
+            "choices": [
+              "To prevent injuries to people handling waste",
+              "To change the glass chemistry",
+              "To make glass heavier",
+              "To protect the table only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Labeled sharps containers reduce cut risks.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-060",
+            "prompt": "Why should lab tables be cleared of bags before starting?",
+            "choices": [
+              "To prevent spills and contamination",
+              "To keep bags warm",
+              "To make the room bigger",
+              "To change experiment results"
+            ],
+            "correctIndex": 0,
+            "explanation": "Extra items can cause spills and mix-ups.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-083",
+            "prompt": "Where should an open bottle of chemical be stored after use?",
+            "choices": [
+              "In an unmarked cabinet",
+              "Left open on the bench",
+              "Under a bag",
+              "Closed and labeled in its designated place"
+            ],
+            "correctIndex": 3,
+            "explanation": "Closing and labeling reduce spills and mix-ups.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-084",
+            "prompt": "Why keep only the needed equipment on the bench?",
+            "choices": [
+              "It increases chemical reactions",
+              "It reduces clutter and the chance of accidents",
+              "It makes the bench heavier",
+              "It removes the need for notes"
+            ],
+            "correctIndex": 1,
+            "explanation": "A clear bench lowers accident risk.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-097",
+            "prompt": "What is a safety goggle used for?",
+            "choices": [
+              "Measuring mass",
+              "Heating liquids",
+              "Protecting the eyes",
+              "Mixing solutions"
+            ],
+            "correctIndex": 2,
+            "explanation": "Goggles protect eyes from splashes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1870,118 @@
             "explanation": "A careful claim notes the support and the need for more evidence.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-033",
+            "prompt": "What makes a conclusion strong?",
+            "choices": [
+              "It is based on one guess",
+              "It is supported by the data and mentions limits",
+              "It repeats the hypothesis only",
+              "It ignores the data"
+            ],
+            "correctIndex": 1,
+            "explanation": "A strong conclusion uses the evidence and states what the data cannot show.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-034",
+            "prompt": "Why should a conclusion mention experimental error?",
+            "choices": [
+              "It changes the data",
+              "It hides the best result",
+              "It is not important",
+              "It helps explain uncertainty in the results"
+            ],
+            "correctIndex": 3,
+            "explanation": "Naming error sources shows how reliable the results are.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-035",
+            "prompt": "Data show that a more concentrated salt solution dissolves solid faster. What is the best conclusion?",
+            "choices": [
+              "Concentration of the solution can affect dissolving rate, within the tested range",
+              "Dissolving never changes",
+              "Salt is the only solvent",
+              "All salt solutions dissolve everything instantly"
+            ],
+            "correctIndex": 0,
+            "explanation": "A conclusion should stay within the tested range and describe the observed relationship.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-061",
+            "prompt": "What makes a conclusion testable?",
+            "choices": [
+              "It repeats the title",
+              "It has no evidence",
+              "It can be checked by new data",
+              "It cannot be measured"
+            ],
+            "correctIndex": 2,
+            "explanation": "A testable conclusion makes a claim that evidence can support or reject.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-062",
+            "prompt": "A student concludes that \"salt always dissolves faster\" after testing only one salt. What is the problem?",
+            "choices": [
+              "The conclusion is exact",
+              "The conclusion goes beyond the evidence tested",
+              "The conclusion is a measurement",
+              "The test was perfect"
+            ],
+            "correctIndex": 1,
+            "explanation": "Claims about all salts need evidence from all salts.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-085",
+            "prompt": "What makes a lab conclusion credible?",
+            "choices": [
+              "It ignores errors",
+              "It matches the data and discusses uncertainty",
+              "It repeats the question",
+              "It uses no data"
+            ],
+            "correctIndex": 1,
+            "explanation": "Credible conclusions rely on evidence and state limits.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-086",
+            "prompt": "Two trials disagree strongly. What should a conclusion do?",
+            "choices": [
+              "State the trials agree",
+              "Acknowledge the disagreement and suggest further testing",
+              "Remove both trials",
+              "Pick one trial silently"
+            ],
+            "correctIndex": 1,
+            "explanation": "Disagreement must be addressed transparently.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-chemistry-lab-098",
+            "prompt": "What is an indicator in titration?",
+            "choices": [
+              "A substance that changes color at a certain pH",
+              "A pure metal",
+              "A solvent",
+              "A catalyst"
+            ],
+            "correctIndex": 0,
+            "explanation": "Indicators show endpoints.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

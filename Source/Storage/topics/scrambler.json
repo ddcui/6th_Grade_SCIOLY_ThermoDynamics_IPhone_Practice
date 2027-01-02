@@ -50,6 +50,118 @@
             "explanation": "More mass means more inertia, so the object is harder to start or stop.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-001",
+            "prompt": "Why does a passenger keep moving when a cart stops?",
+            "choices": [
+              "The seat pushes the passenger forward",
+              "Air pushes the passenger forward",
+              "Inertia keeps the passenger moving",
+              "Gravity pulls the passenger forward"
+            ],
+            "correctIndex": 2,
+            "explanation": "Objects keep their state of motion unless a net force acts on them.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-002",
+            "prompt": "What law describes the tendency of an object to keep moving?",
+            "choices": [
+              "Newton's first law",
+              "Ohm's law",
+              "Newton's second law",
+              "Newton's third law"
+            ],
+            "correctIndex": 0,
+            "explanation": "Newton's first law states that objects remain at rest or in uniform motion unless acted on by a net force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-003",
+            "prompt": "Why do seat belts matter when a car stops suddenly?",
+            "choices": [
+              "They apply a force that slows the passenger with the car",
+              "They stop inertia",
+              "They push the passenger backward only",
+              "They make the passenger lighter"
+            ],
+            "correctIndex": 0,
+            "explanation": "A seat belt provides the force needed to decelerate the passenger along with the vehicle.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-037",
+            "prompt": "Why does a ball in a moving bus roll forward when the bus brakes suddenly?",
+            "choices": [
+              "The ball keeps moving forward due to inertia",
+              "The floor pushes it",
+              "Gravity pulls it forward",
+              "Air pushes it forward"
+            ],
+            "correctIndex": 0,
+            "explanation": "Inertia keeps the ball moving in the original direction.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-038",
+            "prompt": "Why does a passenger lean sideways in a car that turns sharply?",
+            "choices": [
+              "Friction pulls passengers sideways",
+              "Inertia keeps the passenger moving straight while the car turns",
+              "Gravity pulls passengers sideways",
+              "The seat pushes the passenger sideways"
+            ],
+            "correctIndex": 1,
+            "explanation": "The body continues straight until a force from the seat or belt changes its motion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-061",
+            "prompt": "What is the purpose of a scrambler in this context?",
+            "choices": [
+              "To heat liquids",
+              "To store data",
+              "To measure mass",
+              "To mix or rearrange items by a set method"
+            ],
+            "correctIndex": 3,
+            "explanation": "A scrambler rearranges items according to a defined process.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-062",
+            "prompt": "Why must a scrambling method be reversible for a puzzle?",
+            "choices": [
+              "It removes the key",
+              "It replaces the answer",
+              "Solvers need to recover the original message",
+              "It makes the puzzle longer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reversibility allows the message to be recovered.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-093",
+            "prompt": "What is a cipher's plaintext?",
+            "choices": [
+              "The output length",
+              "The key",
+              "The original readable message",
+              "The encrypted message"
+            ],
+            "correctIndex": 2,
+            "explanation": "Plaintext is the original message.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "With zero net force, velocity stays the same.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-004",
+            "prompt": "What is a net force?",
+            "choices": [
+              "The force of a single push",
+              "The overall force after all forces are combined",
+              "The force of gravity alone",
+              "The largest single force only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Net force is the vector sum of all forces acting on an object.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-005",
+            "prompt": "A 15 N push to the right and a 5 N push to the left act on a cart. What is the net force?",
+            "choices": [
+              "20 N to the left",
+              "5 N to the right",
+              "20 N to the right",
+              "10 N to the right"
+            ],
+            "correctIndex": 3,
+            "explanation": "Net force is 15 N − 5 N = 10 N to the right.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-006",
+            "prompt": "Two equal forces act in opposite directions on a cart. What happens to its motion?",
+            "choices": [
+              "It gains mass",
+              "It accelerates strongly",
+              "It reverses at once",
+              "It keeps its motion unchanged"
+            ],
+            "correctIndex": 3,
+            "explanation": "Equal and opposite forces cancel, so the net force is zero.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-039",
+            "prompt": "Which forces act on a cart at constant velocity on a level track with friction?",
+            "choices": [
+              "Gravity is zero",
+              "Pushing force balances friction",
+              "Friction is zero",
+              "Pushing force is zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "Balanced forces keep constant velocity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-040",
+            "prompt": "Two forces of 8 N and 3 N act in the same direction on a 2 kg cart. What is the acceleration?",
+            "choices": [
+              "1.5 m/s²",
+              "5.5 m/s²",
+              "11 m/s²",
+              "2.5 m/s²"
+            ],
+            "correctIndex": 1,
+            "explanation": "Net force = 8 + 3 = 11 N, so a = 11 ÷ 2 = 5.5 m/s².",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-063",
+            "prompt": "What is a permutation?",
+            "choices": [
+              "A triangle",
+              "An arrangement of items in a particular order",
+              "A color code",
+              "A type of sum"
+            ],
+            "correctIndex": 1,
+            "explanation": "Permutations count and describe orderings.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-064",
+            "prompt": "How many ways can 4 distinct cards be ordered?",
+            "choices": [
+              "4",
+              "16",
+              "24",
+              "12"
+            ],
+            "correctIndex": 2,
+            "explanation": "4! = 24.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-094",
+            "prompt": "What is ciphertext?",
+            "choices": [
+              "The clear message",
+              "A key",
+              "A puzzle title",
+              "The scrambled message"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ciphertext is the encoded output.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "m = weight ÷ g = 500 N ÷ 10 m/s² = 50 kg.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-007",
+            "prompt": "Why do seat belts matter in a scrambler?",
+            "choices": [
+              "They remove gravity",
+              "They make the ride louder",
+              "They increase speed",
+              "They keep riders in place during sudden changes in motion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Restraints apply forces that keep riders from being thrown out of their seats.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-008",
+            "prompt": "Why do seat belts reduce injury in a sudden stop?",
+            "choices": [
+              "They spread the stopping force over a longer time",
+              "They make the rider heavier",
+              "They remove all force",
+              "They increase the stopping force"
+            ],
+            "correctIndex": 0,
+            "explanation": "Extending the stopping time reduces the peak force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-009",
+            "prompt": "Why is a rider more likely to be thrown forward in a sudden stop without a restraint?",
+            "choices": [
+              "The seat rotates",
+              "Inertia keeps the rider moving forward",
+              "Friction pushes the rider",
+              "Gravity pulls the rider forward"
+            ],
+            "correctIndex": 1,
+            "explanation": "The rider's body keeps moving forward while the vehicle slows.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-041",
+            "prompt": "What do seat belts do during a sudden stop?",
+            "choices": [
+              "They remove inertia",
+              "They push the passenger forward",
+              "They increase speed",
+              "They provide a force that stops the passenger with the vehicle"
+            ],
+            "correctIndex": 3,
+            "explanation": "A belt applies force to decelerate the passenger along with the vehicle.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-042",
+            "prompt": "A 70 kg rider stops in 0.5 s from 10 m/s. What average force is needed? (Assume constant deceleration)",
+            "choices": [
+              "2,800 N",
+              "700 N",
+              "1,400 N",
+              "140 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Change in momentum = 70 × 10 = 700 kg·m/s. Force = 700 ÷ 0.5 = 1,400 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-065",
+            "prompt": "What is a key in a cipher?",
+            "choices": [
+              "A color",
+              "Information needed to decode a message",
+              "A type of lock",
+              "A length of paper"
+            ],
+            "correctIndex": 1,
+            "explanation": "Keys allow authorized decoding.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-066",
+            "prompt": "Two messages use the same key. What is a risk?",
+            "choices": [
+              "Messages cannot be read",
+              "Patterns across messages may reveal the key",
+              "Messages become shorter",
+              "The key is destroyed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reused keys can expose patterns.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-095",
+            "prompt": "What is a substitution cipher?",
+            "choices": [
+              "Deleting letters",
+              "Adding numbers",
+              "Moving letters only",
+              "Replacing each symbol with another"
+            ],
+            "correctIndex": 3,
+            "explanation": "Substitution swaps symbols.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Momentum has both size and direction, so it is a vector.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-010",
+            "prompt": "What is momentum?",
+            "choices": [
+              "Mass divided by speed",
+              "Energy times distance",
+              "Mass times velocity",
+              "Force times time"
+            ],
+            "correctIndex": 2,
+            "explanation": "Momentum p = mv is a measure of motion.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-011",
+            "prompt": "A 50 kg cart moves at 4 m/s. What is its momentum?",
+            "choices": [
+              "12.5 kg·m/s",
+              "200 kg·m/s",
+              "54 kg·m/s",
+              "2,000 kg·m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "p = mv = 50 × 4 = 200 kg·m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-012",
+            "prompt": "Two carts have the same speed, but one has twice the mass. Which has more momentum?",
+            "choices": [
+              "The lighter cart",
+              "The heavier cart",
+              "They are equal",
+              "Neither has momentum"
+            ],
+            "correctIndex": 1,
+            "explanation": "Momentum is proportional to mass at the same speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-043",
+            "prompt": "What is the momentum of a 2 kg model moving at 3 m/s?",
+            "choices": [
+              "5 kg·m/s",
+              "6 kg·m/s",
+              "1.5 kg·m/s",
+              "9 kg·m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "p = mv = 2 × 3 = 6 kg·m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-044",
+            "prompt": "Two carts have the same momentum. One has mass 2 kg. The other has mass 4 kg. Which has the higher speed?",
+            "choices": [
+              "The 4 kg cart",
+              "The 2 kg cart",
+              "Neither moves",
+              "They have the same speed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Equal momentum with less mass means higher speed, since p = mv.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-067",
+            "prompt": "What does a block cipher do?",
+            "choices": [
+              "Encrypts one symbol at a time only",
+              "Encrypts fixed-size groups of symbols",
+              "Removes spaces",
+              "Adds numbers only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Block ciphers work on blocks of data.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-068",
+            "prompt": "A message has 10 symbols and the block size is 4. How many blocks are needed?",
+            "choices": [
+              "10",
+              "3",
+              "4",
+              "2"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ceil(10 ÷ 4) = 3 blocks.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-096",
+            "prompt": "What does a word search's hidden word do?",
+            "choices": [
+              "Must be drawn",
+              "Must be erased",
+              "Must be found in a grid",
+              "Must be colored"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hidden words are found by searching.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "The impulse-momentum theorem says impulse equals change in momentum.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-013",
+            "prompt": "What is impulse?",
+            "choices": [
+              "Mass times speed",
+              "Energy divided by mass",
+              "Force divided by time",
+              "Force times time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Impulse equals the change in momentum and equals force times time.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-014",
+            "prompt": "A force of 200 N acts for 0.5 s. What is the impulse?",
+            "choices": [
+              "400 N·s",
+              "100 N·s",
+              "200.5 N·s",
+              "0.0025 N·s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Impulse = force × time = 200 N × 0.5 s = 100 N·s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-015",
+            "prompt": "Why does a longer stopping time reduce the force on a rider?",
+            "choices": [
+              "The momentum is larger",
+              "The rider gains mass",
+              "The stop removes friction",
+              "The same change in momentum is spread over more time"
+            ],
+            "correctIndex": 3,
+            "explanation": "For the same impulse, a longer time means a smaller average force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-045",
+            "prompt": "An impulse of 30 N·s is applied to a 5 kg cart at rest. What is its final speed?",
+            "choices": [
+              "6 m/s",
+              "25 m/s",
+              "150 m/s",
+              "0.17 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Impulse equals change in momentum, so v = 30 ÷ 5 = 6 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-046",
+            "prompt": "A 10 N force acts for 2 s on a cart. What is the impulse?",
+            "choices": [
+              "5 N·s",
+              "20 N·s",
+              "12 N·s",
+              "200 N·s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Impulse = force × time = 10 × 2 = 20 N·s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-069",
+            "prompt": "What does a column transposition do?",
+            "choices": [
+              "Deletes letters",
+              "Repeats letters",
+              "Changes each letter to another letter",
+              "Rearranges letters by column order"
+            ],
+            "correctIndex": 3,
+            "explanation": "Transposition moves letters to new positions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-070",
+            "prompt": "A message of 12 letters is written in 3 columns of 4. After reading columns in a new order, what is preserved?",
+            "choices": [
+              "Nothing",
+              "The letters themselves",
+              "The original column order",
+              "Only the number of vowels"
+            ],
+            "correctIndex": 1,
+            "explanation": "Transposition keeps the letters but changes positions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-097",
+            "prompt": "What is an anagram?",
+            "choices": [
+              "A word with no vowels",
+              "A word in another language",
+              "A word with repeated letters",
+              "A rearrangement of letters to form a word"
+            ],
+            "correctIndex": 3,
+            "explanation": "Anagrams reorder letters.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Airbags increase the stopping time, reducing the average force on the passenger.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-016",
+            "prompt": "Why does a longer stop reduce the force?",
+            "choices": [
+              "A longer stop makes the cart heavier",
+              "A longer stop spreads the change in momentum over more time",
+              "A longer stop removes friction",
+              "A longer stop increases speed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Impulse stays the same, so a longer time gives a smaller average force.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-017",
+            "prompt": "A cart stops from 6 m/s in 0.2 s and another stops from 6 m/s in 0.6 s. Which has the smaller average force on a 60 kg rider?",
+            "choices": [
+              "They are equal",
+              "Neither has force",
+              "The 0.6 s stop",
+              "The 0.2 s stop"
+            ],
+            "correctIndex": 2,
+            "explanation": "The change in momentum is the same, so the longer time gives one third the average force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-018",
+            "prompt": "Why do padded surfaces reduce injury?",
+            "choices": [
+              "They add gravity",
+              "They lengthen the stopping time",
+              "They remove inertia",
+              "They increase momentum"
+            ],
+            "correctIndex": 1,
+            "explanation": "Padding extends the time over which the body stops, lowering the force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-047",
+            "prompt": "Why do crash pads reduce injury in a stop?",
+            "choices": [
+              "They add mass to the rider",
+              "They increase the force",
+              "They lengthen the time of the stop",
+              "They make the rider lighter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Longer stopping times reduce the average force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-048",
+            "prompt": "Two stops have the same change in momentum. One takes 0.1 s and one takes 0.4 s. Which has the larger average force?",
+            "choices": [
+              "They are equal",
+              "Neither has force",
+              "The 0.4 s stop",
+              "The 0.1 s stop"
+            ],
+            "correctIndex": 3,
+            "explanation": "Force is impulse divided by time, so shorter time means larger force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-071",
+            "prompt": "What is a shift cipher?",
+            "choices": [
+              "A cipher with no key",
+              "A cipher that moves each letter a fixed number of places",
+              "A cipher that deletes letters",
+              "A random number generator"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shift ciphers use a fixed shift.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-072",
+            "prompt": "Letter A becomes D in a shift cipher. What is the shift?",
+            "choices": [
+              "1",
+              "23",
+              "3",
+              "4"
+            ],
+            "correctIndex": 2,
+            "explanation": "A to D is three steps forward.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-098",
+            "prompt": "What does a solver need to unscramble a message?",
+            "choices": [
+              "The designer's name",
+              "The table size",
+              "The rule or key used",
+              "The puzzle's color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rules enable decoding.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "a = F ÷ m. Doubling mass halves acceleration.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-019",
+            "prompt": "What is Newton's second law?",
+            "choices": [
+              "Force equals mass divided by acceleration",
+              "Net force equals mass times acceleration",
+              "Acceleration equals mass times force",
+              "Force equals momentum times time"
+            ],
+            "correctIndex": 1,
+            "explanation": "F = ma is Newton's second law.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-020",
+            "prompt": "A 70 kg rider accelerates at 3 m/s². What net force acts on the rider?",
+            "choices": [
+              "210 N",
+              "0.04 N",
+              "700 N",
+              "23 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "F = ma = 70 kg × 3 m/s² = 210 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-021",
+            "prompt": "If the same net force acts on a heavier cart, what happens to its acceleration?",
+            "choices": [
+              "It is the same",
+              "It becomes zero",
+              "It is larger",
+              "It is smaller"
+            ],
+            "correctIndex": 3,
+            "explanation": "Acceleration is inversely proportional to mass for a fixed net force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-049",
+            "prompt": "What is the net force on a 1,000 kg vehicle accelerating at 2 m/s²?",
+            "choices": [
+              "500 N",
+              "1,000 N",
+              "2 N",
+              "2,000 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "F = ma = 1,000 × 2 = 2,000 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-050",
+            "prompt": "A 400 N net force acts on a 50 kg rider. What is the rider's acceleration?",
+            "choices": [
+              "20,000 m/s²",
+              "8 m/s²",
+              "0.125 m/s²",
+              "450 m/s²"
+            ],
+            "correctIndex": 1,
+            "explanation": "a = F ÷ m = 400 ÷ 50 = 8 m/s².",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-073",
+            "prompt": "What is a random sequence?",
+            "choices": [
+              "A repeated pattern",
+              "A sorted list",
+              "A message in English",
+              "An unpredictable order"
+            ],
+            "correctIndex": 3,
+            "explanation": "Random sequences lack predictable structure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-074",
+            "prompt": "Why do scramblers often need a seed value?",
+            "choices": [
+              "To make the sequence random every time",
+              "To produce the same sequence on repeat",
+              "To remove the message",
+              "To change the font"
+            ],
+            "correctIndex": 1,
+            "explanation": "A seed lets a pseudo-random generator reproduce results.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-099",
+            "prompt": "What does a test message with a known answer help check?",
+            "choices": [
+              "The solver's name",
+              "The puzzle color",
+              "Whether the method works",
+              "The date"
+            ],
+            "correctIndex": 2,
+            "explanation": "Known tests verify methods.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Weight is a force, so it is measured in newtons.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-022",
+            "prompt": "What is the unit of force?",
+            "choices": [
+              "Newton",
+              "Joule",
+              "Watt",
+              "Pascal"
+            ],
+            "correctIndex": 0,
+            "explanation": "The newton is the SI unit of force, equal to kg·m/s².",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-023",
+            "prompt": "What is one newton equal to in base SI units?",
+            "choices": [
+              "kg·m/s²",
+              "kg²·m/s²",
+              "kg·m/s",
+              "kg/m²"
+            ],
+            "correctIndex": 0,
+            "explanation": "One newton is one kilogram meter per second squared.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-024",
+            "prompt": "Why is a joule not the same as a newton?",
+            "choices": [
+              "A joule is a speed",
+              "A joule is force and a newton is energy",
+              "They are the same unit",
+              "A joule is energy and a newton is force"
+            ],
+            "correctIndex": 3,
+            "explanation": "Joules measure energy, while newtons measure force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-051",
+            "prompt": "What unit is used for momentum?",
+            "choices": [
+              "W",
+              "J",
+              "N",
+              "kg·m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Momentum is mass times velocity, measured in kg·m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-052",
+            "prompt": "What is the unit of impulse in base SI units?",
+            "choices": [
+              "kg/m",
+              "m/s²",
+              "kg·m²/s²",
+              "kg·m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Impulse equals force times time, which is kg·m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-075",
+            "prompt": "What is a checksum used for?",
+            "choices": [
+              "To draw a diagram",
+              "To detect transmission errors",
+              "To encrypt a message",
+              "To count words"
+            ],
+            "correctIndex": 1,
+            "explanation": "Checksums verify data integrity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-076",
+            "prompt": "A checksum does not match after transmission. What does this suggest?",
+            "choices": [
+              "The message is perfect",
+              "An error may have occurred",
+              "The message is empty",
+              "The key was lost"
+            ],
+            "correctIndex": 1,
+            "explanation": "A mismatch indicates possible data corruption.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-100",
+            "prompt": "What is a repeating pattern in ciphertext?",
+            "choices": [
+              "A clue about the plaintext structure",
+              "A random guess",
+              "A sign of error only",
+              "A key label"
+            ],
+            "correctIndex": 0,
+            "explanation": "Patterns can reveal structure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Smoother surfaces produce less friction, so the cart keeps more of its motion.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-025",
+            "prompt": "How does friction change acceleration?",
+            "choices": [
+              "Friction adds to motion always",
+              "Friction has no effect",
+              "Friction opposes motion and reduces net force",
+              "Friction increases mass"
+            ],
+            "correctIndex": 2,
+            "explanation": "Friction reduces the net force in the direction of motion.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-026",
+            "prompt": "A 10 N push is opposed by 4 N of friction on a 2 kg cart. What is the acceleration?",
+            "choices": [
+              "7 m/s²",
+              "14 m/s²",
+              "5 m/s²",
+              "3 m/s²"
+            ],
+            "correctIndex": 3,
+            "explanation": "Net force = 10 − 4 = 6 N, and a = 6 ÷ 2 = 3 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-027",
+            "prompt": "Why do braking systems use friction?",
+            "choices": [
+              "Friction adds speed",
+              "Friction removes inertia",
+              "Friction provides a force that opposes motion",
+              "Friction removes mass"
+            ],
+            "correctIndex": 2,
+            "explanation": "Brakes convert kinetic energy into heat through friction.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-053",
+            "prompt": "Why does friction slow a cart on a track?",
+            "choices": [
+              "Friction opposes the cart's motion",
+              "Friction pushes the cart forward",
+              "Friction removes the cart's mass",
+              "Friction has no direction"
+            ],
+            "correctIndex": 0,
+            "explanation": "Friction acts opposite to the motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-054",
+            "prompt": "A 5 N friction force acts on a 2.5 kg cart. What is its deceleration?",
+            "choices": [
+              "12.5 m/s²",
+              "0.5 m/s²",
+              "5 m/s²",
+              "2 m/s²"
+            ],
+            "correctIndex": 3,
+            "explanation": "a = F ÷ m = 5 ÷ 2.5 = 2 m/s².",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-077",
+            "prompt": "What is a puzzle hint?",
+            "choices": [
+              "A clue that helps solve the puzzle",
+              "A final answer",
+              "A type of paper",
+              "A secret key"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hints guide solvers without giving the answer.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-078",
+            "prompt": "A hint is so specific that it gives the answer. What is the problem?",
+            "choices": [
+              "It is illegal",
+              "It makes the puzzle longer",
+              "It removes the challenge",
+              "It changes the key"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hints should guide without spoiling the solution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-101",
+            "prompt": "What does a long message make easier to solve?",
+            "choices": [
+              "Frequency analysis",
+              "Random guessing",
+              "Key deletion",
+              "Sound detection"
+            ],
+            "correctIndex": 0,
+            "explanation": "More text gives better statistics.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Safety comes first, and the test can be repeated after fixing the problem.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-028",
+            "prompt": "What is a safe test setup for a scrambler model?",
+            "choices": [
+              "Secure the track and limit release speed",
+              "Run without restraints",
+              "Use unlimited speed",
+              "Stand on the track"
+            ],
+            "correctIndex": 0,
+            "explanation": "Safe testing secures equipment and limits forces.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-029",
+            "prompt": "Why should test personnel keep clear of a moving model?",
+            "choices": [
+              "It may move unpredictably",
+              "It removes friction",
+              "It makes the model heavier",
+              "It changes the force"
+            ],
+            "correctIndex": 0,
+            "explanation": "Keeping clear prevents injury from unexpected motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-030",
+            "prompt": "A model runs at a speed above what the track design supports. What should be done?",
+            "choices": [
+              "Increase the speed",
+              "Remove the restraints",
+              "Ignore the limit",
+              "Reduce the speed and retest"
+            ],
+            "correctIndex": 3,
+            "explanation": "Operating limits should be respected to keep the test safe and valid.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-055",
+            "prompt": "Why should the starting height and release method be the same across trials?",
+            "choices": [
+              "To shorten the track",
+              "To keep the starting conditions consistent",
+              "To make the cart heavier",
+              "To change friction"
+            ],
+            "correctIndex": 1,
+            "explanation": "Consistent release keeps the energy and motion fair between trials.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-056",
+            "prompt": "A scrambler model uses a higher speed than the track was built for. What should be done?",
+            "choices": [
+              "Remove the track rails",
+              "Reduce the speed to a safe level and test again",
+              "Increase the speed further",
+              "Ignore the problem"
+            ],
+            "correctIndex": 1,
+            "explanation": "Operating within design limits keeps testing safe.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-079",
+            "prompt": "What does \"brute force\" mean in decoding?",
+            "choices": [
+              "Using a known key",
+              "Trying all possible keys",
+              "Reading the message aloud",
+              "Guessing one letter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Brute force tests every option.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-080",
+            "prompt": "A key space has 1,000 keys and a solver tests 250 per hour. About how many hours are needed at most?",
+            "choices": [
+              "2 hours",
+              "4 hours",
+              "1,000 hours",
+              "250 hours"
+            ],
+            "correctIndex": 1,
+            "explanation": "1,000 ÷ 250 = 4 hours.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-102",
+            "prompt": "Why should a scrambler avoid exposing the key?",
+            "choices": [
+              "To keep the puzzle challenging",
+              "To make it longer",
+              "To change the font",
+              "To remove words"
+            ],
+            "correctIndex": 0,
+            "explanation": "Exposing keys removes the challenge.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "A consistent release keeps the starting speed constant between trials.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-031",
+            "prompt": "What should stay the same in a fair test of stopping distance?",
+            "choices": [
+              "The color of the cart only",
+              "The name of the tester",
+              "The starting speed and the surface",
+              "The room temperature only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Changing only the tested factor keeps the comparison fair.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-032",
+            "prompt": "Why should the surface be identical for each stopping test?",
+            "choices": [
+              "Surface changes alter friction",
+              "Surfaces change mass",
+              "Surfaces change gravity",
+              "Surfaces change momentum only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different friction changes the deceleration and stopping distance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-033",
+            "prompt": "Two tests change both starting speed and surface. What is the problem?",
+            "choices": [
+              "The test needs no data",
+              "Both changes cancel",
+              "The test is valid",
+              "The effects of speed and surface cannot be separated"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing two variables at once confounds the result.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-057",
+            "prompt": "What should stay the same in a stopping distance test?",
+            "choices": [
+              "The room color",
+              "The color of the cart",
+              "The starting speed and the braking surface",
+              "The name of the tester"
+            ],
+            "correctIndex": 2,
+            "explanation": "Changing only the tested factor keeps the test fair.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-058",
+            "prompt": "Stopping tests change both the starting speed and the surface. What is the best fix?",
+            "choices": [
+              "Change one factor at a time",
+              "Remove the surface",
+              "Average all results together",
+              "Keep both changing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing one factor at a time isolates its effect.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-081",
+            "prompt": "What is frequency analysis?",
+            "choices": [
+              "Timing a solver",
+              "Weighing paper",
+              "Counting how often symbols appear",
+              "Measuring sound"
+            ],
+            "correctIndex": 2,
+            "explanation": "Frequency analysis uses letter counts to break ciphers.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-082",
+            "prompt": "In a long English message, the most common letter is likely what?",
+            "choices": [
+              "J",
+              "Z",
+              "E",
+              "Q"
+            ],
+            "correctIndex": 2,
+            "explanation": "E is the most common letter in English text.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-103",
+            "prompt": "What is a letter pair?",
+            "choices": [
+              "A matching color",
+              "A punctuation mark",
+              "A key code",
+              "Two letters that appear together"
+            ],
+            "correctIndex": 3,
+            "explanation": "Letter pairs are analyzed in ciphers.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "Uncertainty shows how much the measured times can vary.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-034",
+            "prompt": "How do you report a stopping test?",
+            "choices": [
+              "Give only the result",
+              "Give only the final photo",
+              "Give only the name",
+              "Give the setup, measured stopping distances and conclusions"
+            ],
+            "correctIndex": 3,
+            "explanation": "A complete report describes method, data and conclusions.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-035",
+            "prompt": "Why should a stopping distance report include repeated trials?",
+            "choices": [
+              "To show the consistency of the results",
+              "To remove friction",
+              "To change the speed",
+              "To make the distance longer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeats reveal variation and support a reliable average.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-036",
+            "prompt": "Stopping distances are 2.1 m, 2.3 m and 2.2 m. What is a good summary?",
+            "choices": [
+              "Mean 6.6 m",
+              "Mean 0.2 m",
+              "Range 2.1 m only",
+              "Mean 2.2 m with a range of 0.2 m"
+            ],
+            "correctIndex": 3,
+            "explanation": "The mean is 6.6 ÷ 3 = 2.2 m and the range is 2.3 − 2.1 = 0.2 m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-059",
+            "prompt": "What is a good way to describe a stopping test result?",
+            "choices": [
+              "Give only the fastest trial",
+              "Give only the longest distance",
+              "Say it stopped",
+              "Give the mean distance and the range of the trials"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mean and range describe typical results and variation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-060",
+            "prompt": "Stopping distances are 1.8 m, 2.0 m and 2.2 m. What is the mean and range?",
+            "choices": [
+              "Mean 1.8 m, range 0.2 m",
+              "Mean 2.0 m, range 0.4 m",
+              "Mean 6.0 m, range 2.2 m",
+              "Mean 2.2 m, range 0.2 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mean = 6.0 ÷ 3 = 2.0 m and range = 2.2 − 1.8 = 0.4 m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-083",
+            "prompt": "What makes a scrambled puzzle fair?",
+            "choices": [
+              "The key is unknown",
+              "Solvers have no clues",
+              "The answer is hidden",
+              "Solvers have enough clues to recover the answer"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fair puzzles provide solvable information.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-084",
+            "prompt": "A puzzle has no valid solution with the given clues. What should be done?",
+            "choices": [
+              "Add unrelated words",
+              "Remove the answer key",
+              "Declare it solved",
+              "Revise the clues"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clues must lead to a unique solution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-104",
+            "prompt": "What makes a solution verified?",
+            "choices": [
+              "It is short",
+              "It reproduces the message exactly",
+              "It has a title",
+              "It uses many colors"
+            ],
+            "correctIndex": 1,
+            "explanation": "Verified solutions match the original.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "A heavier cart presses harder on the surface, which increases the friction force.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-085",
+            "prompt": "What is a cipher alphabet?",
+            "choices": [
+              "The substitute symbols used to replace letters",
+              "A sorted list of names",
+              "A list of numbers",
+              "The alphabet of a book"
+            ],
+            "correctIndex": 0,
+            "explanation": "A cipher alphabet maps plain letters to symbols.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-086",
+            "prompt": "A cipher alphabet maps two letters to the same symbol. What is the consequence?",
+            "choices": [
+              "Decoding becomes ambiguous",
+              "The cipher is stronger",
+              "The message is shorter",
+              "Decoding becomes easier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Duplicate mappings make decoding impossible.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "Doubling speed gives four times the energy, so the stopping distance is 4 × 1.5 = 6 m.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-087",
+            "prompt": "What does \"scramble\" mean in a word puzzle?",
+            "choices": [
+              "Copying a word",
+              "Rearranging letters of a word",
+              "Deleting a word",
+              "Translating a word"
+            ],
+            "correctIndex": 1,
+            "explanation": "Scrambling changes letter order.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-088",
+            "prompt": "A scrambled word is TEAP. Which word does it form?",
+            "choices": [
+              "PATE or PEAT",
+              "TAPE only",
+              "TEAM",
+              "None"
+            ],
+            "correctIndex": 0,
+            "explanation": "Both PATE and PEAT use the same letters.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "Constant velocity means no acceleration, so the net force must be zero.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-089",
+            "prompt": "Why should a scrambler keep track of the steps used?",
+            "choices": [
+              "To reduce letters",
+              "To change the answer",
+              "To make the puzzle longer",
+              "So the process can be reversed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Recorded steps allow decoding.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-090",
+            "prompt": "A scrambler uses a sequence of 3 steps. What must a solver do to undo it?",
+            "choices": [
+              "Reverse the steps in opposite order",
+              "Add a fourth step",
+              "Skip the steps",
+              "Repeat the same steps"
+            ],
+            "correctIndex": 0,
+            "explanation": "Inverting operations requires reversed order.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "Without the push, friction is the only force. It acts opposite the motion, so the cart slows down.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-scrambler-091",
+            "prompt": "What should a puzzle report describe?",
+            "choices": [
+              "Only the title",
+              "The method and the answer",
+              "Only the font",
+              "Only the cover"
+            ],
+            "correctIndex": 1,
+            "explanation": "Methods and answers allow verification.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-scrambler-092",
+            "prompt": "A puzzle designer reports a solution but not the method. What is the concern?",
+            "choices": [
+              "The puzzle is easier",
+              "The solution cannot be checked",
+              "The answer is hidden by law",
+              "The solution is always wrong"
+            ],
+            "correctIndex": 1,
+            "explanation": "Methods allow others to verify the result.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

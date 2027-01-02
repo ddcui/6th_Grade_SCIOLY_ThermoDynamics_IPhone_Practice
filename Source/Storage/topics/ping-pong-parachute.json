@@ -50,6 +50,118 @@
             "explanation": "Balanced forces give zero net force and no change in speed.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-001",
+            "prompt": "What is terminal velocity?",
+            "choices": [
+              "The speed at the start of a fall",
+              "The speed of light",
+              "The steady speed when drag equals weight",
+              "The fastest speed an object can ever reach"
+            ],
+            "correctIndex": 2,
+            "explanation": "At terminal velocity, the net force is zero, so the falling speed stays constant.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-002",
+            "prompt": "Why does a falling object stop accelerating at terminal velocity?",
+            "choices": [
+              "Air pressure becomes zero",
+              "Gravity stops",
+              "Mass disappears",
+              "Drag balances weight, so the net force is zero"
+            ],
+            "correctIndex": 3,
+            "explanation": "Once drag equals weight, the acceleration is zero.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-003",
+            "prompt": "A parachute has weight 2 N at terminal velocity. What is the drag force at that speed?",
+            "choices": [
+              "1 N",
+              "4 N",
+              "0 N",
+              "2 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "At terminal velocity drag equals weight, so drag is 2 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-037",
+            "prompt": "A falling object reaches terminal velocity when which two forces are equal?",
+            "choices": [
+              "Lift and thrust",
+              "Friction and normal force",
+              "Gravity and tension",
+              "Drag and weight"
+            ],
+            "correctIndex": 3,
+            "explanation": "At terminal velocity, drag equals weight and net force is zero.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-038",
+            "prompt": "Why does a heavier object usually reach a higher terminal velocity than a lighter one with the same shape?",
+            "choices": [
+              "It falls through a vacuum",
+              "Its drag is always zero",
+              "It needs more drag to balance its larger weight",
+              "It has less gravity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Higher weight must be balanced by greater drag, which happens at a higher speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-061",
+            "prompt": "What is the main force that slows a falling parachute?",
+            "choices": [
+              "Friction on the ground",
+              "Thrust",
+              "Air drag",
+              "Magnetism"
+            ],
+            "correctIndex": 2,
+            "explanation": "Drag from air resists the fall.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-062",
+            "prompt": "A parachute falls at constant speed. What is true about the forces?",
+            "choices": [
+              "Drag is greater than weight",
+              "Drag is zero",
+              "Weight is zero",
+              "Drag equals weight"
+            ],
+            "correctIndex": 3,
+            "explanation": "At terminal speed, the forces balance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-093",
+            "prompt": "What does a parachute's canopy do?",
+            "choices": [
+              "Creates drag to slow the fall",
+              "Stores electricity",
+              "Creates light",
+              "Adds thrust"
+            ],
+            "correctIndex": 0,
+            "explanation": "Canopies increase drag.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "Drag depends on speed squared, so doubling speed makes drag 2² = 4 times larger.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-004",
+            "prompt": "What is drag?",
+            "choices": [
+              "A force that pulls objects up",
+              "An air resistance force that opposes motion",
+              "Energy stored in a spring",
+              "Gravity on a small object"
+            ],
+            "correctIndex": 1,
+            "explanation": "Drag opposes the object's motion through air.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-005",
+            "prompt": "What increases the drag on a parachute?",
+            "choices": [
+              "A smaller area facing the air",
+              "A lower air density only",
+              "A larger area facing the air",
+              "A heavier load only"
+            ],
+            "correctIndex": 2,
+            "explanation": "More area pushes more air, which increases drag.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-006",
+            "prompt": "Why does a parachute with twice the area usually fall more slowly?",
+            "choices": [
+              "It has less mass",
+              "It has no air",
+              "It has more drag for the same weight",
+              "It has less gravity"
+            ],
+            "correctIndex": 2,
+            "explanation": "More drag at the same weight lowers the terminal velocity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-039",
+            "prompt": "Why does drag increase with speed?",
+            "choices": [
+              "Faster motion pushes more air per second",
+              "Mass increases with speed",
+              "Gravity increases with speed",
+              "Air becomes lighter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Drag grows as the object pushes air faster.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-040",
+            "prompt": "Doubling the speed of a falling object roughly does what to drag, for turbulent flow?",
+            "choices": [
+              "It roughly quadruples",
+              "It halves",
+              "It doubles",
+              "It stays the same"
+            ],
+            "correctIndex": 0,
+            "explanation": "For many objects at higher speeds, drag is approximately proportional to speed squared.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-063",
+            "prompt": "Why does a larger canopy usually fall more slowly?",
+            "choices": [
+              "It has no drag",
+              "It has greater air drag",
+              "It has less mass",
+              "It has less area"
+            ],
+            "correctIndex": 1,
+            "explanation": "A larger area increases drag.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-064",
+            "prompt": "Doubling a canopy's area roughly doubles drag at the same speed. If the mass stays the same, what happens to terminal speed?",
+            "choices": [
+              "It decreases",
+              "It stays the same",
+              "It increases",
+              "It doubles"
+            ],
+            "correctIndex": 0,
+            "explanation": "Higher drag at a given speed means a lower speed is needed to balance weight.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-094",
+            "prompt": "Why is the release height kept constant in tests?",
+            "choices": [
+              "So fall times are comparable",
+              "So the canopy is heavier",
+              "So the ball is colder",
+              "So drag is zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Constant height standardizes the test.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "A heavier object needs more drag to balance, which happens at a higher speed.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-007",
+            "prompt": "What is weight?",
+            "choices": [
+              "The speed of the fall",
+              "The volume of air displaced",
+              "The mass of an object in grams",
+              "The force of gravity on an object"
+            ],
+            "correctIndex": 3,
+            "explanation": "Weight equals mass times gravitational acceleration.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-008",
+            "prompt": "A 0.05 kg load has a weight of about how much on Earth? (Use g ≈ 10 m/s²)",
+            "choices": [
+              "0.005 N",
+              "5 N",
+              "50 N",
+              "0.5 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "Weight = 0.05 kg × 10 m/s² = 0.5 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-009",
+            "prompt": "Two loads differ in mass but fall with the same parachute. Which falls faster at terminal velocity?",
+            "choices": [
+              "They fall at the same speed",
+              "Neither falls",
+              "The lighter load",
+              "The heavier load"
+            ],
+            "correctIndex": 3,
+            "explanation": "A heavier load needs more drag to balance weight, so it reaches a higher terminal speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-041",
+            "prompt": "What is the weight of a 0.2 kg ball on Earth? (Use g = 10 m/s²)",
+            "choices": [
+              "0.02 N",
+              "2 N",
+              "20 N",
+              "0.2 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "Weight = mass × g = 0.2 kg × 10 m/s² = 2 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-042",
+            "prompt": "A parachute has a terminal speed of 4 m/s on Earth. On a planet with twice Earth's gravity, the same air density and the same canopy, about what is the new terminal speed?",
+            "choices": [
+              "8 m/s",
+              "2 m/s",
+              "About 5.7 m/s",
+              "4 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Terminal speed scales with the square root of weight, so 4 × √2 ≈ 5.7 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-065",
+            "prompt": "What does a heavier payload do to the fall time?",
+            "choices": [
+              "It stops the fall",
+              "It has no effect",
+              "It typically makes the fall faster",
+              "It makes the fall slower"
+            ],
+            "correctIndex": 2,
+            "explanation": "More weight increases the speed needed for balanced drag.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-066",
+            "prompt": "Two identical parachutes carry different masses. Which falls faster?",
+            "choices": [
+              "They fall at the same speed",
+              "The lighter payload",
+              "Neither falls",
+              "The heavier payload"
+            ],
+            "correctIndex": 3,
+            "explanation": "Terminal speed increases with weight.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-095",
+            "prompt": "What is a payload?",
+            "choices": [
+              "The string tension",
+              "The drop zone",
+              "The canopy material",
+              "The load a parachute carries"
+            ],
+            "correctIndex": 3,
+            "explanation": "The payload is the carried object.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "A larger surface can catch more wind, which can push it sideways.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-010",
+            "prompt": "Why does a wider parachute fall more slowly?",
+            "choices": [
+              "It has no air resistance",
+              "It produces more drag",
+              "It reduces gravity",
+              "It has less mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "A larger canopy catches more air and increases drag.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-011",
+            "prompt": "Doubling a parachute's diameter roughly increases its area by how much?",
+            "choices": [
+              "About 8 times",
+              "About 4 times",
+              "It does not change",
+              "About 2 times"
+            ],
+            "correctIndex": 1,
+            "explanation": "Area scales with diameter squared, so doubling the diameter quadruples area.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-012",
+            "prompt": "Why might a very large canopy still fall at a reasonable speed with a small load?",
+            "choices": [
+              "It has more mass than the load",
+              "It is not affected by air",
+              "It has high drag relative to its weight",
+              "It is powered"
+            ],
+            "correctIndex": 2,
+            "explanation": "A large canopy can balance a small weight at a low terminal speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-043",
+            "prompt": "Why does a parachute with a larger canopy reduce falling speed?",
+            "choices": [
+              "It has no area",
+              "It has less weight",
+              "It produces more drag at the same speed",
+              "It is lighter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Larger canopy area produces more drag, lowering terminal speed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-044",
+            "prompt": "Two parachutes have the same area but one has a hole at the top. What effect is expected?",
+            "choices": [
+              "The hole adds weight",
+              "The hole increases drag",
+              "The hole has no effect",
+              "The hole reduces pressure and drag, making the fall faster"
+            ],
+            "correctIndex": 3,
+            "explanation": "Air flowing through the hole reduces the pressure that resists the fall.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-067",
+            "prompt": "What is a ping-pong ball's role in this type of test?",
+            "choices": [
+              "A parachute string",
+              "A payload",
+              "A spring",
+              "A canopy"
+            ],
+            "correctIndex": 1,
+            "explanation": "The ball is usually the payload.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-068",
+            "prompt": "A ball is added to a parachute but the fall time barely changes. What might explain this?",
+            "choices": [
+              "The ball has no mass",
+              "Drag is infinite",
+              "The added mass is small relative to the total system",
+              "Gravity stopped"
+            ],
+            "correctIndex": 2,
+            "explanation": "Small added mass changes terminal speed only slightly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-096",
+            "prompt": "Why might a tight canopy fold matter?",
+            "choices": [
+              "It changes the clock",
+              "It changes gravity",
+              "It changes how it opens",
+              "It changes the ball's color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Packing affects deployment.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "Weight = 0.5 kg × 10 m/s² = 5 N, which equals drag at terminal velocity.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-013",
+            "prompt": "How does the load affect the fall?",
+            "choices": [
+              "A heavier load decreases the weight",
+              "A load has no effect",
+              "A load changes the gravity",
+              "A heavier load increases the weight and terminal speed"
+            ],
+            "correctIndex": 3,
+            "explanation": "More weight must be balanced by drag, which usually means a faster terminal speed.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-014",
+            "prompt": "Why should the load be the same for all parachute tests?",
+            "choices": [
+              "To change the gravity",
+              "To keep the weight constant",
+              "To make the parachute bigger",
+              "To reduce drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "Changing the load would change the force balance and make the tests unfair.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-015",
+            "prompt": "Two parachutes carry different loads but the same canopy. Which has a greater terminal speed?",
+            "choices": [
+              "The one with the lighter load",
+              "The one with the heavier load",
+              "They have the same speed",
+              "Neither can fall"
+            ],
+            "correctIndex": 1,
+            "explanation": "Greater weight requires greater drag, which occurs at a higher speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-045",
+            "prompt": "Which change would make a parachute fall faster?",
+            "choices": [
+              "Using a larger wind-catching shape",
+              "Adding more drag",
+              "Increasing canopy area",
+              "Adding more load"
+            ],
+            "correctIndex": 3,
+            "explanation": "A heavier load needs more drag to balance, so terminal speed rises.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-046",
+            "prompt": "Why should the load be held fixed when testing canopy size?",
+            "choices": [
+              "So the parachute is easier to fold",
+              "So the drag disappears",
+              "So the canopy is not affected",
+              "So the weight stays the same and the test is fair"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing weight changes the terminal speed independently of canopy design.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-069",
+            "prompt": "Why should drop height be the same in each trial?",
+            "choices": [
+              "So the canopy changes",
+              "So drag disappears",
+              "So timing is comparable",
+              "So the ball is heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Equal drop heights keep test conditions consistent.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-070",
+            "prompt": "Trials start from different heights. What is the problem?",
+            "choices": [
+              "Height changes mass",
+              "Height has no effect",
+              "Release height affects the time measured",
+              "Height changes color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Starting points must be standardized.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-097",
+            "prompt": "What does terminal velocity mean?",
+            "choices": [
+              "The speed at impact",
+              "The fastest possible speed",
+              "The speed at release",
+              "The steady speed when drag balances weight"
+            ],
+            "correctIndex": 3,
+            "explanation": "Terminal velocity is a balance point.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "6 m ÷ 2 s = 3 m/s, faster than 6 m ÷ 3 s = 2 m/s.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-016",
+            "prompt": "Why does shape matter for a parachute?",
+            "choices": [
+              "Shape changes how air flows and how much drag is produced",
+              "Shape changes the weight",
+              "Shape has no effect",
+              "Shape changes the color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different shapes disturb the air differently and change drag.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-017",
+            "prompt": "Why is a flat, open canopy often used in parachute designs?",
+            "choices": [
+              "It is the lightest shape",
+              "It catches more air",
+              "It removes the need for a load",
+              "It reduces air resistance"
+            ],
+            "correctIndex": 1,
+            "explanation": "An open canopy increases the area facing the air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-018",
+            "prompt": "Two shapes have the same area. One is a flat disk and one is a more tapered cone. Which can differ in drag?",
+            "choices": [
+              "Only in a vacuum",
+              "Yes, because air flows differently around them",
+              "Only if the weight changes",
+              "No, because area is the only factor"
+            ],
+            "correctIndex": 1,
+            "explanation": "Drag depends on shape as well as area, so the two shapes can differ.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-047",
+            "prompt": "How does a smooth, rounded shape affect drag?",
+            "choices": [
+              "It can reduce turbulent drag",
+              "It has no effect",
+              "It makes the object heavier",
+              "It always increases drag"
+            ],
+            "correctIndex": 0,
+            "explanation": "Streamlined shapes reduce the turbulent wake behind an object.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-048",
+            "prompt": "Why is a flat disk a poor shape for high-speed motion but useful for a parachute?",
+            "choices": [
+              "It minimizes drag to go faster",
+              "It maximizes drag to slow falling",
+              "It reduces weight",
+              "It has no drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "A flat disk catches air efficiently, which suits slowing descent.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-071",
+            "prompt": "What does a larger surface area do for a parachute?",
+            "choices": [
+              "Creates thrust",
+              "Increases drag",
+              "Decreases drag",
+              "Adds mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "More area pushes against more air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-072",
+            "prompt": "Why might a very large canopy be less practical?",
+            "choices": [
+              "It stops air resistance",
+              "It makes gravity stronger",
+              "It cannot generate drag",
+              "It may add mass and be harder to fold or launch"
+            ],
+            "correctIndex": 3,
+            "explanation": "Design trade-offs include mass and handling.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-098",
+            "prompt": "Why use a stopwatch with a consistent start?",
+            "choices": [
+              "To make the ball heavier",
+              "To avoid measuring",
+              "To change drag",
+              "To reduce timing error"
+            ],
+            "correctIndex": 3,
+            "explanation": "Consistent timing reduces error.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "A slower terminal speed reduces the impact when landing.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-019",
+            "prompt": "How do you find the fall speed of a parachute?",
+            "choices": [
+              "Multiply the time by the mass",
+              "Add the weight and drag",
+              "Multiply the area by the height",
+              "Divide the distance fallen by the time taken"
+            ],
+            "correctIndex": 3,
+            "explanation": "Average speed = distance ÷ time.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-020",
+            "prompt": "A parachute falls 6 m in 4 s. What is its average speed?",
+            "choices": [
+              "24 m/s",
+              "10 m/s",
+              "1.5 m/s",
+              "0.67 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "6 m ÷ 4 s = 1.5 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-021",
+            "prompt": "Why should fall speed be measured over the same distance in each test?",
+            "choices": [
+              "So the air is colder",
+              "So the parachute weighs more",
+              "So the average speed is comparable between trials",
+              "So the drag is higher"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comparing equal distances keeps the measurement consistent.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-049",
+            "prompt": "A parachute falls 12 m in 6 s. What is its speed?",
+            "choices": [
+              "18 m/s",
+              "72 m/s",
+              "2 m/s",
+              "0.5 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Speed = 12 m ÷ 6 s = 2 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-050",
+            "prompt": "A parachute takes 8 s to fall 20 m. Another takes 5 s to fall 20 m. Which has the slower average speed?",
+            "choices": [
+              "They are equal",
+              "The 5 s parachute",
+              "The 8 s parachute",
+              "Neither has speed"
+            ],
+            "correctIndex": 2,
+            "explanation": "Slower average speed corresponds to the longer time for the same distance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-073",
+            "prompt": "What is the unit most commonly used for fall speed in this test?",
+            "choices": [
+              "Liters",
+              "Meters per second",
+              "Newtons per kilogram",
+              "Kilograms per liter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Speed uses meters per second.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-074",
+            "prompt": "A parachute falls 4 m in 2 s. What is its average speed?",
+            "choices": [
+              "8 m/s",
+              "0.5 m/s",
+              "4 m/s",
+              "2 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Average speed = 4 ÷ 2 = 2 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-099",
+            "prompt": "What is a vent in a canopy?",
+            "choices": [
+              "A label",
+              "A string",
+              "A ball",
+              "An opening that can control airflow"
+            ],
+            "correctIndex": 3,
+            "explanation": "Vents change airflow and stability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "2 m ÷ 4.2 s ≈ 0.48 m/s.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-022",
+            "prompt": "Why drop from the same height?",
+            "choices": [
+              "To make the parachute heavier",
+              "So each trial starts under the same conditions",
+              "To remove gravity",
+              "To change the air density"
+            ],
+            "correctIndex": 1,
+            "explanation": "A constant starting height keeps the test fair.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-023",
+            "prompt": "Why should the release method also be consistent?",
+            "choices": [
+              "Different release methods can change the starting motion",
+              "Release has no effect",
+              "Release changes the weight",
+              "Release changes air density"
+            ],
+            "correctIndex": 0,
+            "explanation": "How the parachute is released can change initial motion and the measured result.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-024",
+            "prompt": "Trials from different heights are compared directly. What is the main problem?",
+            "choices": [
+              "The air gets colder",
+              "The parachute breaks",
+              "The results are too accurate",
+              "The results are not comparable"
+            ],
+            "correctIndex": 3,
+            "explanation": "Different start heights change the measured timing.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-051",
+            "prompt": "Why should the drop height be the same for each trial?",
+            "choices": [
+              "So the parachute is lighter",
+              "So the air changes",
+              "So the canopy is bigger",
+              "So the fall distance is identical"
+            ],
+            "correctIndex": 3,
+            "explanation": "A constant height keeps the distance the same.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-052",
+            "prompt": "A student drops one parachute from a balcony and another from a ladder. What is the problem?",
+            "choices": [
+              "The ladder has more drag",
+              "The balcony adds weight",
+              "The drop heights differ, so results cannot be compared directly",
+              "Both drops are fair"
+            ],
+            "correctIndex": 2,
+            "explanation": "Different starting heights change the measured times and comparisons.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-075",
+            "prompt": "What is the purpose of repeating a test?",
+            "choices": [
+              "To change the payload",
+              "To make the results disappear",
+              "To check consistency",
+              "To avoid timing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeats show variation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-076",
+            "prompt": "Fall times are 2.1 s, 2.4 s and 2.2 s. What is the mean?",
+            "choices": [
+              "2.4 s",
+              "6.7 s",
+              "2.23 s",
+              "2.1 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sum = 6.7 s; mean = 2.23 s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-100",
+            "prompt": "What should a test report state about the ball?",
+            "choices": [
+              "Its favorite color",
+              "Its owner",
+              "Its brand",
+              "Its mass and size"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mass and size affect the fall.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "(3.0 + 3.2) ÷ 2 = 3.1 s, after excluding the windy trial and recording the reason.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-025",
+            "prompt": "How do you handle an unusual drop?",
+            "choices": [
+              "Ignore the data silently",
+              "Change the height only",
+              "Record it and repeat the trial if the cause was an error",
+              "Replace all data"
+            ],
+            "correctIndex": 2,
+            "explanation": "Unusual results should be documented and rechecked.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-026",
+            "prompt": "A parachute tangles during a drop. What should you do?",
+            "choices": [
+              "Change the weight",
+              "Remove the parachute from the test",
+              "Record the tangle and repeat the trial",
+              "Average the tangled trial without comment"
+            ],
+            "correctIndex": 2,
+            "explanation": "A tangle is an error that should be noted and tested again.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-027",
+            "prompt": "One trial is much faster than the others because the parachute was folded badly. What is the best response?",
+            "choices": [
+              "Delete all trials",
+              "Document the cause and repeat the trial with proper folding",
+              "Change the load to hide it",
+              "Keep it in the mean with no note"
+            ],
+            "correctIndex": 1,
+            "explanation": "Documenting a known setup error and repeating the trial keeps the data honest.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-053",
+            "prompt": "What should you do if a parachute catches on a tree during a drop?",
+            "choices": [
+              "Change the load",
+              "Record the event and exclude or repeat the trial",
+              "Average it with all others",
+              "Ignore the event"
+            ],
+            "correctIndex": 1,
+            "explanation": "An unusual event should be documented and handled transparently.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-054",
+            "prompt": "A drop is affected by a strong gust. What should the report say?",
+            "choices": [
+              "The gust may have affected the trial and should be noted",
+              "The gust makes the parachute heavier",
+              "The trial is perfect",
+              "The gust did not matter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Uncontrolled wind can change results, so it should be recorded.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-077",
+            "prompt": "Why should a test record the canopy material?",
+            "choices": [
+              "Material removes air",
+              "Material changes gravity",
+              "Material affects mass and drag",
+              "Material sets the scoring rule"
+            ],
+            "correctIndex": 2,
+            "explanation": "Material choices change performance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-078",
+            "prompt": "Two canopies have equal area but different materials. What should the test do?",
+            "choices": [
+              "Ignore the material",
+              "Assume they are identical",
+              "Change the ball",
+              "Compare them as a controlled variable"
+            ],
+            "correctIndex": 3,
+            "explanation": "Material is a variable that can affect results.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-101",
+            "prompt": "What is a control in this test?",
+            "choices": [
+              "A standard setup for comparison",
+              "A fan",
+              "A brake",
+              "A label"
+            ],
+            "correctIndex": 0,
+            "explanation": "Controls provide a baseline.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Several changes at once make it impossible to know which one caused the result.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-028",
+            "prompt": "What is a control parachute?",
+            "choices": [
+              "A parachute with no canopy",
+              "A parachute that is always broken",
+              "A standard parachute used as a comparison",
+              "A parachute made of metal"
+            ],
+            "correctIndex": 2,
+            "explanation": "A control provides a baseline for comparing designs.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-029",
+            "prompt": "Why include a control parachute in a test?",
+            "choices": [
+              "It makes the tests shorter",
+              "It increases the load",
+              "It shows whether the new design performs differently from a known standard",
+              "It replaces the measurements"
+            ],
+            "correctIndex": 2,
+            "explanation": "A control lets you judge the effect of the design change.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-030",
+            "prompt": "A new design falls at 3 m/s and the control falls at 3 m/s. What can you conclude?",
+            "choices": [
+              "The test must be repeated forever",
+              "The new design is much better",
+              "The control is broken",
+              "The new design does not change the fall speed in this test"
+            ],
+            "correctIndex": 3,
+            "explanation": "If the control and new design match, the change did not affect the measured speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-055",
+            "prompt": "Why use a control parachute in a comparison test?",
+            "choices": [
+              "It adds weight",
+              "It gives a baseline for judging changes",
+              "It removes the need for measurement",
+              "It makes the drop higher"
+            ],
+            "correctIndex": 1,
+            "explanation": "A baseline shows whether the new design performs differently.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-056",
+            "prompt": "A control parachute falls at 2.5 m/s in one test and 3.5 m/s in another. What does this suggest?",
+            "choices": [
+              "The design is perfect",
+              "Test conditions varied, so results need caution",
+              "The control is heavier",
+              "The control is unchanged"
+            ],
+            "correctIndex": 1,
+            "explanation": "Variation in the control indicates uncontrolled conditions or measurement error.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-079",
+            "prompt": "Why do parachute strings need to be the same length?",
+            "choices": [
+              "To keep the canopy height consistent",
+              "To remove drag",
+              "To change the mass",
+              "To make the fall faster"
+            ],
+            "correctIndex": 0,
+            "explanation": "Equal string lengths keep the load position consistent.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-080",
+            "prompt": "One string is longer than the others. What effect might this have?",
+            "choices": [
+              "The canopy may tilt or spin differently",
+              "It increases the mass",
+              "It removes drag",
+              "It makes gravity weaker"
+            ],
+            "correctIndex": 0,
+            "explanation": "Uneven strings change stability.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-102",
+            "prompt": "Why does wind matter outdoors?",
+            "choices": [
+              "It changes the canopy color",
+              "It can change the fall path",
+              "It changes gravity",
+              "It changes the ball's mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Wind is an uncontrolled factor.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "The time saved is 0.6 s. 0.6 ÷ 4.2 ≈ 0.14, or about 14%.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-031",
+            "prompt": "What is a good record of a design change?",
+            "choices": [
+              "Only the date",
+              "The change, reason and result of the test",
+              "Only the new name",
+              "Only the color"
+            ],
+            "correctIndex": 1,
+            "explanation": "A design log explains what changed, why and what happened.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-032",
+            "prompt": "Why record the mass of each parachute design?",
+            "choices": [
+              "Mass replaces measurements",
+              "Mass affects weight and terminal speed",
+              "Mass changes the color",
+              "Mass is unimportant"
+            ],
+            "correctIndex": 1,
+            "explanation": "Weight changes the force balance, so mass must be tracked.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-033",
+            "prompt": "A parachute design changes both canopy size and load. Why is this a problem?",
+            "choices": [
+              "It makes the parachute lighter",
+              "It removes drag",
+              "It makes testing unnecessary",
+              "The effect of each change cannot be separated"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing two variables at once confounds the result.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-057",
+            "prompt": "What should a design log include for a parachute test?",
+            "choices": [
+              "Change made, reason and measured fall time",
+              "Only the date",
+              "Only the final design",
+              "Only the color"
+            ],
+            "correctIndex": 0,
+            "explanation": "A log connects changes to results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-058",
+            "prompt": "A design change is logged without a reason. Why is this a problem?",
+            "choices": [
+              "The log becomes shorter",
+              "It makes the fall faster",
+              "Later readers cannot learn why it was tried",
+              "The change is automatically wrong"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reasons explain design decisions and help future improvements.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-081",
+            "prompt": "What is stability in a parachute fall?",
+            "choices": [
+              "Keeping the canopy steady and upright",
+              "Making it colorful",
+              "Cutting the string",
+              "Making the canopy heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "A stable fall reduces tilting and spinning.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-082",
+            "prompt": "A parachute spins during the fall. What design change might help?",
+            "choices": [
+              "Add more payload on one side",
+              "Balance the load or add a vent",
+              "Remove the canopy",
+              "Make the strings uneven"
+            ],
+            "correctIndex": 1,
+            "explanation": "Balancing the load improves stability.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-103",
+            "prompt": "What is a good way to reduce random error?",
+            "choices": [
+              "Repeat trials",
+              "Skip measurements",
+              "Change everything at once",
+              "Use a different ball each time"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeats average out random error.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "Average and range together give a complete picture.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-034",
+            "prompt": "When is a parachute design good enough?",
+            "choices": [
+              "When no more tests are needed",
+              "When it is the largest design",
+              "When it falls at any speed",
+              "When it meets the goal reliably in repeated tests"
+            ],
+            "correctIndex": 3,
+            "explanation": "A design is good enough when it reliably meets the target performance.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-035",
+            "prompt": "Why should a design be tested repeatedly before it is considered good enough?",
+            "choices": [
+              "To change the goal",
+              "To confirm the performance is consistent",
+              "To remove variation",
+              "To make the design heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Repeated results show whether performance is reliable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-036",
+            "prompt": "A design meets the target in two trials but fails in a third. What is the best conclusion?",
+            "choices": [
+              "The third trial must be ignored",
+              "It is not yet reliable enough",
+              "The target was wrong",
+              "It is definitely perfect"
+            ],
+            "correctIndex": 1,
+            "explanation": "Inconsistent results mean more testing or improvement is needed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-059",
+            "prompt": "What is a good reason to accept a parachute design?",
+            "choices": [
+              "It falls on the first trial",
+              "It is the lightest ever",
+              "It looks the best",
+              "It meets the fall speed target across repeated trials"
+            ],
+            "correctIndex": 3,
+            "explanation": "Consistent success across trials shows the design is reliable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-060",
+            "prompt": "A design meets the target 8 out of 10 times. What is the best next step?",
+            "choices": [
+              "Change the target without reason",
+              "Declare it perfect",
+              "Investigate the failures and decide whether to improve the design",
+              "Ignore the 2 failures"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistency below 100% signals a need to understand the failures.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-083",
+            "prompt": "Why should the team record the conditions of the test?",
+            "choices": [
+              "So wind is removed",
+              "So the ball is lighter",
+              "So results can be interpreted",
+              "So the test is shorter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Conditions affect fall behavior.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-084",
+            "prompt": "A test is done outdoors on a windy day. What is the concern?",
+            "choices": [
+              "Wind makes the ball lighter",
+              "Wind adds mass",
+              "Wind removes gravity",
+              "Wind can change the fall path and time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Wind is an uncontrolled variable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-104",
+            "prompt": "What does a fall-time graph show?",
+            "choices": [
+              "The name of the team",
+              "How fall time changes with a design factor",
+              "The color of the canopy",
+              "The cost of the ball"
+            ],
+            "correctIndex": 1,
+            "explanation": "Graphs show relationships.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "A heavier payload needs more drag to balance its weight, so it must reach a higher speed before drag is large enough.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-085",
+            "prompt": "What is the best way to decide which canopy design is better?",
+            "choices": [
+              "Choose by color",
+              "Choose the largest canopy always",
+              "Choose the first trial only",
+              "Compare results from repeated, controlled trials"
+            ],
+            "correctIndex": 3,
+            "explanation": "Controlled repeated trials support fair comparisons.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-086",
+            "prompt": "Design A averages 2.0 s and Design B averages 2.6 s, but Design A has larger spread. What should be considered?",
+            "choices": [
+              "The average only",
+              "The spread only",
+              "Both average and variability",
+              "Neither measurement"
+            ],
+            "correctIndex": 2,
+            "explanation": "Both central value and spread matter for reliable conclusions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "To reach a given slow speed with a heavier load, the drag must rise, which usually requires a larger canopy.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-087",
+            "prompt": "What energy is lost as a parachute descends?",
+            "choices": [
+              "No energy is lost",
+              "Chemical energy is created",
+              "Kinetic energy is created",
+              "Gravitational potential energy converted to heat and sound"
+            ],
+            "correctIndex": 3,
+            "explanation": "Drag converts energy into heat and air motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-088",
+            "prompt": "Why does terminal speed mean the kinetic energy stays about constant?",
+            "choices": [
+              "The canopy stops moving",
+              "Gravity stops",
+              "Mass becomes zero",
+              "Energy from falling is balanced by drag losses"
+            ],
+            "correctIndex": 3,
+            "explanation": "At constant speed, the energy lost to drag equals the energy gained from falling.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "Sideways air movement changes the path and possibly the time, which makes results less consistent.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-089",
+            "prompt": "What is a reasonable hypothesis for this test?",
+            "choices": [
+              "Parachutes are useful.",
+              "A larger canopy will fall more slowly.",
+              "The ball will be blue.",
+              "Air is wet."
+            ],
+            "correctIndex": 1,
+            "explanation": "Testable hypotheses predict a measurable outcome.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-090",
+            "prompt": "A hypothesis is supported by data but one trial is an outlier. What should be done?",
+            "choices": [
+              "Ignore the hypothesis",
+              "Check the trial and repeat if needed",
+              "Declare the hypothesis false",
+              "Remove all data"
+            ],
+            "correctIndex": 1,
+            "explanation": "Outliers should be investigated, not discarded blindly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "An average summarizes the whole fall. Speed can change during the fall, and the average does not show each moment.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-091",
+            "prompt": "Why should a test report describe the canopy design?",
+            "choices": [
+              "So the ball is bigger",
+              "So others can reproduce and understand the test",
+              "So drag is removed",
+              "So the canopy is lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Design details allow replication.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-ping-pong-parachute-092",
+            "prompt": "A report gives fall times but not payload mass. What is missing?",
+            "choices": [
+              "A new color",
+              "A longer title",
+              "A photo only",
+              "The mass information needed to interpret the results"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mass affects terminal speed and must be reported.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

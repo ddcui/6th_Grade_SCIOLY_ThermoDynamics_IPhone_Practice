@@ -7,9 +7,10 @@ struct StorageChecks {
     static func checkRandomTest(_ study: Study) {
         let competition = study.randomQuestions(from: .competition)
         let ai = study.randomQuestions(from: .ai)
-        precondition(competition.count == 413 && ai.isEmpty)
+        precondition(competition.count == 413 && ai.count == 104)
         precondition(competition.allSatisfy { $0.source != "HeatLab" && !$0.source.contains("inspired") })
-        precondition(study.randomTest(count: 1, from: .ai) == nil)
+        precondition(study.randomTest(count: ai.count + 1, from: .ai) == nil)
+        precondition(study.randomTest(count: ai.count, from: .ai)!.questions.count == ai.count)
         precondition(study.randomTest(count: 0, from: .competition) == nil)
         precondition(study.randomTest(count: competition.count + 1, from: .competition) == nil)
         let session = study.randomTest(count: competition.count, from: .competition)!
@@ -466,7 +467,7 @@ struct StorageChecks {
         let restored = try await upgraded.study(.load, on: date)
         precondition(restored.problems == legacy && restored.dailySteps == 4 && restored.completed && restored.finishedSteps == 2)
         precondition(restored.responses["heat-0"] == [0] && restored.mistakes == ["heat-0"])
-        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 481)
+        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 585)
         let tomorrow = calendar.date(byAdding: .day, value: 1, to: date)!
         let second = try await upgraded.study(.load, on: tomorrow)
         precondition(second.lessonID == "scales")
@@ -526,9 +527,12 @@ struct StorageChecks {
         precondition(installed.generationRequest == nil && installed.randomTestRequest?.practiceTopics.count == 3)
         precondition(installed.generatedLesson == generated.lesson && installed.problems.dropLast() == initial.problems.dropLast())
         precondition(installed.problemCatalog[installed.problems.last!]?.source == "Cloud AI")
+        // The bundled AI-generated questions stay in the AI pool beside the installed batch.
+        let bundledAI = Set(initial.randomQuestions(from: .ai).map(\.id))
+        precondition(bundledAI.count == 104)
         let aiIDs = Set(installed.randomQuestions(from: .ai).map(\.id))
-        precondition(aiIDs == Set(installed.extraProblems + [installed.problems.last!]))
-        precondition(Set(installed.randomTest(count: 3, from: .ai)!.questions.map(\.id)) == aiIDs)
+        precondition(aiIDs == bundledAI.union(installed.extraProblems + [installed.problems.last!]))
+        precondition(Set(installed.randomTest(count: 3, from: .ai)!.questions.map(\.id)).isSubset(of: aiIDs))
         precondition(installed.randomQuestions(from: .competition).count == initial.randomQuestions(from: .competition).count)
         precondition(installed.extraProblems.count == 2 && installed.dailySteps == 6)
         let firstExtra = installed.extraProblems[0]

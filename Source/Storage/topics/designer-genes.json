@@ -50,6 +50,118 @@
             "explanation": "Most DNA is stored in the nucleus, where it is protected.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-001",
+            "prompt": "What does a gene do?",
+            "choices": [
+              "Provides instructions for making a protein or RNA product",
+              "Carries oxygen in blood",
+              "Stores water in a cell",
+              "Makes soil"
+            ],
+            "correctIndex": 0,
+            "explanation": "A gene is a segment of DNA that codes for a product, usually a protein.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-002",
+            "prompt": "Where in a cell is most DNA found?",
+            "choices": [
+              "Nucleus",
+              "Cell membrane",
+              "Vacuole",
+              "Ribosome"
+            ],
+            "correctIndex": 0,
+            "explanation": "In eukaryotic cells, most DNA is stored in the nucleus.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-003",
+            "prompt": "If a gene has a mutation that changes one amino acid in a protein, what might happen?",
+            "choices": [
+              "The trait always disappears",
+              "The protein's shape or function may change",
+              "The cell stops having a nucleus",
+              "The DNA is removed"
+            ],
+            "correctIndex": 1,
+            "explanation": "A single amino acid change can alter folding and function.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-037",
+            "prompt": "Why does a gene's DNA need to be copied before a cell divides?",
+            "choices": [
+              "Cells do not need genes",
+              "Each new cell needs a full set of genetic instructions",
+              "The cell membrane needs DNA to form",
+              "DNA is only used in the nucleus after division"
+            ],
+            "correctIndex": 1,
+            "explanation": "Copying DNA before division gives each daughter cell a complete set.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-038",
+            "prompt": "A mutation removes a single base in a gene. What is a likely effect?",
+            "choices": [
+              "The cell loses its nucleus",
+              "The gene is copied twice",
+              "A frameshift that changes every later amino acid",
+              "No effect is ever possible"
+            ],
+            "correctIndex": 2,
+            "explanation": "Removing one base shifts the reading frame, which changes the rest of the protein.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-061",
+            "prompt": "What process copies a cell's DNA before it divides?",
+            "choices": [
+              "Transcription only",
+              "Fermentation",
+              "Translation",
+              "DNA replication"
+            ],
+            "correctIndex": 3,
+            "explanation": "Replication makes a copy of each DNA strand before cell division.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-062",
+            "prompt": "Why is DNA replication described as semiconservative?",
+            "choices": [
+              "Both strands are always new",
+              "DNA is made of water",
+              "DNA is not copied",
+              "Each new DNA molecule keeps one original strand"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each daughter double helix contains one old strand and one new strand.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-085",
+            "prompt": "What is a chromosome?",
+            "choices": [
+              "A sugar",
+              "A structure carrying many genes",
+              "A type of protein",
+              "A cell membrane"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chromosomes hold DNA and genes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "Shape is linked to function, so a changed shape can change how well a protein does its job.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-004",
+            "prompt": "What do proteins do in cells?",
+            "choices": [
+              "Carry out many functions such as building structures and speeding reactions",
+              "Are used only as fuel",
+              "Make DNA copies only",
+              "Store only genetic information"
+            ],
+            "correctIndex": 0,
+            "explanation": "Proteins act as enzymes, structural parts, transporters and signals.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-005",
+            "prompt": "What is an enzyme?",
+            "choices": [
+              "A type of fat",
+              "A sugar that stores energy",
+              "A protein that speeds up a chemical reaction",
+              "A hormone made from salt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Enzymes are proteins that act as biological catalysts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-006",
+            "prompt": "Why can a change in one amino acid make an enzyme stop working?",
+            "choices": [
+              "It makes the enzyme heavier",
+              "It changes the cell's name",
+              "It can change the active site shape",
+              "It removes the DNA"
+            ],
+            "correctIndex": 2,
+            "explanation": "The active site must match the substrate, so a shape change can stop binding.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-039",
+            "prompt": "What do hemoglobin proteins do in red blood cells?",
+            "choices": [
+              "Make DNA",
+              "Carry oxygen",
+              "Store water",
+              "Digest food"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hemoglobin binds oxygen in the lungs and releases it in tissues.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-040",
+            "prompt": "Why can a protein's function change with temperature?",
+            "choices": [
+              "Heat makes proteins into DNA",
+              "Heat adds new genes",
+              "Heat can change the protein's shape",
+              "Heat removes amino acids"
+            ],
+            "correctIndex": 2,
+            "explanation": "Higher temperatures can unfold proteins and disrupt their activity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-063",
+            "prompt": "What is the role of messenger RNA?",
+            "choices": [
+              "Breaks down proteins",
+              "Carries instructions from DNA to the ribosome",
+              "Stores fat",
+              "Carries oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "mRNA is a template that ribosomes read to build proteins.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-064",
+            "prompt": "Why do cells need many different proteins?",
+            "choices": [
+              "Proteins carry out a wide range of functions",
+              "Proteins make DNA",
+              "Proteins are only for storage",
+              "Proteins are identical"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different proteins perform structural, catalytic and signaling roles.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-086",
+            "prompt": "What does a codon specify?",
+            "choices": [
+              "A chromosome",
+              "A cell wall",
+              "A lipid",
+              "An amino acid"
+            ],
+            "correctIndex": 3,
+            "explanation": "Three bases code for one amino acid.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Traits come from genes and environment together, so identical genes can still produce small differences.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-007",
+            "prompt": "Why do most body cells have the same genes?",
+            "choices": [
+              "They all came from the same fertilized egg",
+              "Genes are only in the brain",
+              "They all copy different DNA",
+              "Genes are only in the liver"
+            ],
+            "correctIndex": 0,
+            "explanation": "Most cells carry the same DNA, but different cells use different genes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-008",
+            "prompt": "What controls which genes are used in a cell?",
+            "choices": [
+              "Soil chemistry",
+              "Blood sugar only",
+              "Gene regulation",
+              "Seasons"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cells switch genes on and off, so skin and liver cells look and act differently.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-009",
+            "prompt": "Why do a liver cell and a skin cell differ even though they share DNA?",
+            "choices": [
+              "They have different chromosomes",
+              "One has no nucleus",
+              "They express different sets of genes",
+              "One lacks ribosomes"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cell type depends on which genes are active.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-041",
+            "prompt": "Why does a liver cell still carry genes for eye color?",
+            "choices": [
+              "Liver cells have no DNA",
+              "Most cells keep the full genome, but only certain genes are active",
+              "Genes are only in the eyes",
+              "Liver cells have eyes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Most cells contain the same genome; gene activity differs by cell type.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-042",
+            "prompt": "Which process turns a gene on or off in a cell?",
+            "choices": [
+              "Fermentation",
+              "Photosynthesis",
+              "Diffusion",
+              "Gene regulation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Regulatory proteins and signals control whether a gene is transcribed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-065",
+            "prompt": "Why do skin cells and nerve cells differ even though they share DNA?",
+            "choices": [
+              "They have no nucleus",
+              "They have different DNA sequences",
+              "They express different genes",
+              "They have different chromosome numbers only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cell type is determined by which genes are active.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-066",
+            "prompt": "Which term describes a cell's specialized gene expression pattern?",
+            "choices": [
+              "Recombination only",
+              "Fermentation",
+              "Differentiation",
+              "Mutation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Differentiation occurs when cells become specialized through gene expression differences.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-087",
+            "prompt": "What is a gene?",
+            "choices": [
+              "A cell organelle",
+              "A membrane protein",
+              "A DNA segment that codes for a product",
+              "A type of sugar"
+            ],
+            "correctIndex": 2,
+            "explanation": "Genes encode functional products.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "The letters show the genotype, which is the allele combination an organism carries.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-010",
+            "prompt": "What is an allele?",
+            "choices": [
+              "A version of a gene",
+              "A kind of protein",
+              "A chromosome pair",
+              "A type of cell"
+            ],
+            "correctIndex": 0,
+            "explanation": "Alleles are alternative forms of the same gene.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-011",
+            "prompt": "How many alleles does a person usually inherit for each gene?",
+            "choices": [
+              "One from the mother only",
+              "Twenty",
+              "Two, one from each parent",
+              "Three"
+            ],
+            "correctIndex": 2,
+            "explanation": "Diploid organisms inherit two copies of most genes, one from each parent.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-012",
+            "prompt": "A gene for eye color has two alleles: B and b. What is a possible genotype?",
+            "choices": [
+              "bbb",
+              "Bb",
+              "B only",
+              "BBB"
+            ],
+            "correctIndex": 1,
+            "explanation": "Genotypes for diploid organisms contain two alleles, such as Bb.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-043",
+            "prompt": "What is an allele for a trait that has two versions, such as tall and short?",
+            "choices": [
+              "One version of the gene that controls height",
+              "A cell type",
+              "A type of chromosome",
+              "A kind of protein"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tall and short result from different alleles of the same gene.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-044",
+            "prompt": "If a gene has three different alleles in a population, how many alleles can one person carry?",
+            "choices": [
+              "Only one",
+              "Four",
+              "Up to two",
+              "Three"
+            ],
+            "correctIndex": 2,
+            "explanation": "A diploid person carries two alleles, even if the population has more.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-067",
+            "prompt": "What is an allele that produces a functional protein called?",
+            "choices": [
+              "Dominant or recessive depending on the trait",
+              "Always dominant",
+              "A mutation only",
+              "Always recessive"
+            ],
+            "correctIndex": 0,
+            "explanation": "The dominance relationship depends on how alleles affect the phenotype.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-068",
+            "prompt": "A gene has a dominant allele A and recessive allele a. What is an individual with genotype aa?",
+            "choices": [
+              "Not a valid genotype",
+              "Homozygous dominant",
+              "Homozygous recessive",
+              "Heterozygous"
+            ],
+            "correctIndex": 2,
+            "explanation": "Two recessive alleles make the individual homozygous recessive.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-088",
+            "prompt": "What is a genotype?",
+            "choices": [
+              "The physical appearance",
+              "The diet",
+              "The habitat",
+              "The genetic makeup of an individual"
+            ],
+            "correctIndex": 3,
+            "explanation": "Genotype refers to alleles.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "The recessive trait appears only when both alleles are recessive: aa.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-013",
+            "prompt": "What does dominant mean?",
+            "choices": [
+              "The allele is always larger",
+              "The allele is always rare",
+              "The allele never shows",
+              "The allele shows its trait when present with another allele"
+            ],
+            "correctIndex": 3,
+            "explanation": "A dominant allele masks the effect of a recessive allele when both are present.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-014",
+            "prompt": "If B is dominant over b, what is the phenotype of Bb?",
+            "choices": [
+              "Dominant trait",
+              "Two traits at once always",
+              "No trait",
+              "Recessive trait"
+            ],
+            "correctIndex": 0,
+            "explanation": "The dominant allele determines the visible trait in the heterozygote.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-015",
+            "prompt": "Why can two parents with brown eyes have a child with blue eyes?",
+            "choices": [
+              "The child's eyes changed after birth",
+              "Both parents can carry a recessive allele for blue eyes",
+              "Genes do not matter for eyes",
+              "Blue eyes are dominant over brown"
+            ],
+            "correctIndex": 1,
+            "explanation": "Two carriers of a recessive allele can have a child with the recessive phenotype.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-045",
+            "prompt": "If a recessive allele is r, what is the genotype of a plant with a recessive trait?",
+            "choices": [
+              "R only",
+              "Rr",
+              "rr",
+              "RR"
+            ],
+            "correctIndex": 2,
+            "explanation": "A recessive trait needs two recessive alleles.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-046",
+            "prompt": "Why does a dominant allele mask a recessive allele in a heterozygote?",
+            "choices": [
+              "The recessive allele is removed",
+              "The dominant allele has more mass",
+              "The dominant allele produces enough function for the dominant trait",
+              "The recessive allele is never made"
+            ],
+            "correctIndex": 2,
+            "explanation": "Usually one functional copy is enough to produce the dominant phenotype.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-069",
+            "prompt": "What genotype is heterozygous for a dominant allele?",
+            "choices": [
+              "aaa",
+              "AA",
+              "aa",
+              "Aa"
+            ],
+            "correctIndex": 3,
+            "explanation": "A heterozygote carries one dominant and one recessive allele.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-070",
+            "prompt": "Why can a recessive allele persist in a population for many generations?",
+            "choices": [
+              "Recessive alleles never appear",
+              "Carriers do not show the recessive trait",
+              "Recessive alleles are always lethal",
+              "Dominant alleles remove recessive alleles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heterozygous carriers can pass alleles without showing the trait.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-089",
+            "prompt": "What is a phenotype?",
+            "choices": [
+              "Observable traits",
+              "A chromosome count",
+              "Hidden alleles only",
+              "DNA sequence only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Phenotypes are visible traits.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Half of the child’s alleles come from the aa parent, and half the children receive an a from the Aa parent, so 1/2 are aa.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-016",
+            "prompt": "What is a Punnett square used for?",
+            "choices": [
+              "Listing proteins",
+              "Measuring plant height",
+              "Predicting possible offspring genotypes",
+              "Counting cells"
+            ],
+            "correctIndex": 2,
+            "explanation": "A Punnett square shows how alleles from parents can combine.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-017",
+            "prompt": "In a cross Aa × Aa, what fraction of offspring are aa?",
+            "choices": [
+              "3/4",
+              "1/2",
+              "1/4",
+              "1"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each parent gives a with probability 1/2, so aa occurs with probability 1/2 × 1/2 = 1/4.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-018",
+            "prompt": "In a cross Bb × bb, what fraction of offspring are Bb?",
+            "choices": [
+              "1",
+              "3/4",
+              "1/2",
+              "1/4"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each cross gives Bb from Bb × bb with probability 1/2.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-047",
+            "prompt": "In a Punnett square for Tt × tt, what fraction of offspring are tt?",
+            "choices": [
+              "1",
+              "1/2",
+              "3/4",
+              "1/4"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each Tt parent gives t with probability 1/2, and the tt parent always gives t.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-048",
+            "prompt": "In a cross AaBb × AaBb, what fraction of offspring show both dominant traits?",
+            "choices": [
+              "3/4",
+              "9/16",
+              "1/4",
+              "1/16"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each trait gives 3/4 dominant, so (3/4) × (3/4) = 9/16.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-071",
+            "prompt": "In a cross Dd × dd, what fraction of offspring are dd?",
+            "choices": [
+              "1/4",
+              "1",
+              "3/4",
+              "1/2"
+            ],
+            "correctIndex": 3,
+            "explanation": "Half the gametes from Dd are d, and all gametes from dd are d.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-072",
+            "prompt": "In a cross AABb × aabb, what fraction of offspring are Aa for the A gene?",
+            "choices": [
+              "0",
+              "All offspring",
+              "1/4",
+              "1/2"
+            ],
+            "correctIndex": 1,
+            "explanation": "AA × aa gives only Aa offspring, so every offspring is Aa for that gene.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-090",
+            "prompt": "What is a sex-linked trait?",
+            "choices": [
+              "A trait with no genes",
+              "A trait only in plants",
+              "A trait tied to a sex chromosome",
+              "A trait in all cells"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sex-linked genes are on X or Y.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "A changed DNA letter can change the amino acid a protein uses, which can change its shape.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-019",
+            "prompt": "What is a mutation?",
+            "choices": [
+              "A change in the DNA sequence",
+              "A chemical used in DNA testing",
+              "A type of cell division",
+              "A protein found only in blood"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mutations are changes in a DNA sequence that can alter a gene.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-020",
+            "prompt": "Can a mutation be harmful, helpful or neutral?",
+            "choices": [
+              "Yes, it depends on the change and the environment",
+              "No, mutations never happen",
+              "No, all mutations are helpful",
+              "No, all mutations are harmful"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mutations vary in effect, from harmful to neutral or beneficial.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-021",
+            "prompt": "Why are mutations in sperm or egg cells important for inheritance?",
+            "choices": [
+              "They can be passed to offspring",
+              "They cannot change DNA",
+              "They always cause disease",
+              "They only affect the blood"
+            ],
+            "correctIndex": 0,
+            "explanation": "Germline mutations can be inherited by the next generation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-049",
+            "prompt": "A mutation changes a codon so that a stop signal appears early. What is a likely result?",
+            "choices": [
+              "A shortened protein",
+              "A new cell type",
+              "No change",
+              "A longer protein always"
+            ],
+            "correctIndex": 0,
+            "explanation": "An early stop codon ends translation early, often producing a shortened protein.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-050",
+            "prompt": "Why are most mutations in non-coding DNA less likely to affect a protein?",
+            "choices": [
+              "They carry the nucleus",
+              "They are not translated into amino acid sequences",
+              "They are always removed",
+              "They are made of protein"
+            ],
+            "correctIndex": 1,
+            "explanation": "Non-coding regions do not directly specify amino acids.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-073",
+            "prompt": "What is a point mutation?",
+            "choices": [
+              "A change in cell color",
+              "A change in a single base",
+              "A loss of the nucleus",
+              "A change in the whole chromosome"
+            ],
+            "correctIndex": 1,
+            "explanation": "A point mutation alters one base pair.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-074",
+            "prompt": "A point mutation changes a codon from GAA to GAG, which still codes for glutamate. What is this called?",
+            "choices": [
+              "A deletion",
+              "A silent mutation",
+              "A frameshift",
+              "A nonsense mutation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Silent mutations do not change the amino acid.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-091",
+            "prompt": "What is a deletion mutation?",
+            "choices": [
+              "Change in shape",
+              "Loss of water",
+              "Addition of color",
+              "Loss of DNA bases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Deletions remove bases.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Nutrition is an environmental factor that affects growth along with genes.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-022",
+            "prompt": "What is variation?",
+            "choices": [
+              "Differences among individuals in a population",
+              "A type of mutation only",
+              "A gene that never changes",
+              "The same trait in all individuals"
+            ],
+            "correctIndex": 0,
+            "explanation": "Variation is the difference in traits among individuals.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-023",
+            "prompt": "What causes variation in a population?",
+            "choices": [
+              "Only food",
+              "Only the sun",
+              "Only clothes",
+              "Genetic differences and environment"
+            ],
+            "correctIndex": 3,
+            "explanation": "Variation comes from genes and how they interact with the environment.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-024",
+            "prompt": "Why does genetic variation matter for a population?",
+            "choices": [
+              "It makes all members identical",
+              "It gives some individuals traits that help them survive changing conditions",
+              "It removes mutations",
+              "It stops evolution"
+            ],
+            "correctIndex": 1,
+            "explanation": "Variation provides the raw material for natural selection.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-051",
+            "prompt": "What creates variation among individuals in a population?",
+            "choices": [
+              "Only food intake",
+              "Mutations and the mixing of alleles in reproduction",
+              "Only the environment",
+              "Only age"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mutation and sexual reproduction both create genetic differences.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-052",
+            "prompt": "Why can a population lose variation over time?",
+            "choices": [
+              "Mutations always add variation",
+              "Reproduction creates identical offspring",
+              "Alleles never change",
+              "Selection or drift can remove some alleles"
+            ],
+            "correctIndex": 3,
+            "explanation": "Selection and random drift can reduce the number of alleles present.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-075",
+            "prompt": "What is genetic variation?",
+            "choices": [
+              "Differences in shoe size",
+              "Differences in DNA sequences among individuals",
+              "Identical DNA in all people",
+              "Changes to the environment only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Variation reflects differences in genetic sequences.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-076",
+            "prompt": "Why is genetic variation important in changing environments?",
+            "choices": [
+              "It prevents all change",
+              "It removes all mutations",
+              "It gives some individuals traits that may help them survive",
+              "It makes everyone identical"
+            ],
+            "correctIndex": 2,
+            "explanation": "Variation provides the raw material for adaptation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-092",
+            "prompt": "What is an insertion mutation?",
+            "choices": [
+              "Addition of light",
+              "Addition of DNA bases",
+              "Loss of cells",
+              "Removal of proteins"
+            ],
+            "correctIndex": 1,
+            "explanation": "Insertions add bases.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Brown beetles are eaten more, so fewer survive to reproduce, and green beetles become more common.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-025",
+            "prompt": "What is natural selection?",
+            "choices": [
+              "Individuals with helpful traits tend to survive and reproduce more",
+              "Genes change on purpose",
+              "Random events create all traits",
+              "Animals choose their own traits"
+            ],
+            "correctIndex": 0,
+            "explanation": "Natural selection favors traits that improve survival and reproduction in a given environment.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-026",
+            "prompt": "Why do bacteria evolve resistance to antibiotics?",
+            "choices": [
+              "Bacteria plan their mutations",
+              "Antibiotics make bacteria want resistance",
+              "Resistance comes from water",
+              "Resistant bacteria survive and reproduce when antibiotics are used"
+            ],
+            "correctIndex": 3,
+            "explanation": "Antibiotics act as a selective pressure that favors resistant bacteria.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-027",
+            "prompt": "Why does natural selection not act on individuals alone over their lifetime?",
+            "choices": [
+              "It changes the frequency of traits across generations",
+              "It only affects plants",
+              "It makes individuals change traits in one life",
+              "It works only on bones"
+            ],
+            "correctIndex": 0,
+            "explanation": "Natural selection changes traits in populations across many generations.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-053",
+            "prompt": "Why does a trait that helps survival often become more common over generations?",
+            "choices": [
+              "Individuals choose to gain the trait",
+              "Every individual changes the trait",
+              "Individuals with the trait leave more offspring",
+              "The environment is constant"
+            ],
+            "correctIndex": 2,
+            "explanation": "Natural selection favors reproduction of helpful traits.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-054",
+            "prompt": "Moths with dark coloring become more common after industrial pollution darkens tree bark. What is the best explanation?",
+            "choices": [
+              "The moths gained new genes on purpose",
+              "Pollution created new species",
+              "The moths chose darker colors",
+              "Natural selection favored camouflage in the new environment"
+            ],
+            "correctIndex": 3,
+            "explanation": "Selection can shift trait frequencies when the environment changes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-077",
+            "prompt": "What drives natural selection?",
+            "choices": [
+              "Conscious choice of traits",
+              "Random sorting of cells",
+              "Differences in survival and reproduction among variants",
+              "A fixed list of traits"
+            ],
+            "correctIndex": 2,
+            "explanation": "Variants that reproduce more leave more descendants.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-078",
+            "prompt": "Why do antibiotic-resistant bacteria become more common after repeated antibiotic use?",
+            "choices": [
+              "Bacteria choose to become resistant",
+              "Antibiotics make new species",
+              "Resistant bacteria survive and reproduce more than susceptible ones",
+              "Bacteria stop mutating"
+            ],
+            "correctIndex": 2,
+            "explanation": "Selection favors survivors with resistance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-093",
+            "prompt": "What is a frameshift mutation?",
+            "choices": [
+              "A silent change",
+              "A pH change",
+              "A color change",
+              "A change that shifts the reading frame"
+            ],
+            "correctIndex": 3,
+            "explanation": "Frameshifts alter downstream codons.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Comparing the same gene shows how closely organisms are related through shared ancestors.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-028",
+            "prompt": "What is a DNA sequence?",
+            "choices": [
+              "The number of genes in a cell",
+              "The amount of DNA in a cell",
+              "The color of DNA",
+              "The order of the bases along a DNA strand"
+            ],
+            "correctIndex": 3,
+            "explanation": "A sequence is the order of A, T, C and G bases.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-029",
+            "prompt": "Which bases pair in DNA?",
+            "choices": [
+              "A with C and G with T",
+              "A with A and T with T",
+              "A with T and C with G",
+              "A with G and C with T"
+            ],
+            "correctIndex": 2,
+            "explanation": "Adenine pairs with thymine and guanine pairs with cytosine.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-030",
+            "prompt": "A DNA strand reads ATGC. What is the complementary strand?",
+            "choices": [
+              "TACG",
+              "ATGC",
+              "CGTA",
+              "GCAT"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pairing A with T and G with C gives TACG when written in the matching direction.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-055",
+            "prompt": "Why do scientists use DNA sequences to compare species?",
+            "choices": [
+              "Similar sequences suggest shared ancestry",
+              "Sequences show the color of species",
+              "Sequences only show height",
+              "Sequences are identical in all species"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shared mutations and similarity suggest common ancestry.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-056",
+            "prompt": "A DNA sequence has 90% identity with another species. What does this suggest?",
+            "choices": [
+              "The species are identical",
+              "The species share no genes",
+              "The sequence is random",
+              "The species share a fairly recent common ancestor compared with less similar species"
+            ],
+            "correctIndex": 3,
+            "explanation": "Higher sequence identity generally reflects closer evolutionary relationships.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-079",
+            "prompt": "What do similar DNA sequences in two species suggest?",
+            "choices": [
+              "Identical habitats",
+              "No relationship",
+              "Identical diets",
+              "A shared ancestor"
+            ],
+            "correctIndex": 3,
+            "explanation": "Similarity suggests common ancestry.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-080",
+            "prompt": "Why do scientists use genes that evolve slowly to study distant species?",
+            "choices": [
+              "They retain signals of ancient relationships",
+              "They change too fast to compare",
+              "They are identical in all life",
+              "They are not DNA"
+            ],
+            "correctIndex": 0,
+            "explanation": "Slowly evolving genes preserve information about distant ancestry.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-094",
+            "prompt": "What is a genome?",
+            "choices": [
+              "A single gene",
+              "A cell",
+              "The complete set of an organism's DNA",
+              "A protein"
+            ],
+            "correctIndex": 2,
+            "explanation": "A genome is all the DNA.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "Shared alleles do not guarantee identical traits, because other genes and environment also matter.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-031",
+            "prompt": "Why are many traits harder to predict than single-gene traits?",
+            "choices": [
+              "Many traits involve many genes and the environment",
+              "Traits have no genes",
+              "Traits come from the sun only",
+              "Traits are random"
+            ],
+            "correctIndex": 0,
+            "explanation": "Polygenic traits depend on several genes and environmental effects.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-032",
+            "prompt": "What are traits controlled by many genes called?",
+            "choices": [
+              "Recessive traits",
+              "Sex-linked traits",
+              "Polygenic traits",
+              "Mitochondrial traits"
+            ],
+            "correctIndex": 2,
+            "explanation": "Polygenic traits show continuous variation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-033",
+            "prompt": "Why is height harder to predict with a simple Punnett square?",
+            "choices": [
+              "Height is always the same",
+              "Height has no genetic basis",
+              "Height is influenced by many genes and nutrition",
+              "Height depends on one gene only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Many genes and environmental factors make height a continuous trait.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-057",
+            "prompt": "Why can one trait be influenced by both genes and diet?",
+            "choices": [
+              "Diet replaces genes",
+              "Diet removes alleles",
+              "Genes do not matter",
+              "Genes set potential and the environment shapes the final trait"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many traits reflect gene-environment interactions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-058",
+            "prompt": "Identical twins raised apart sometimes show differences. What does this suggest?",
+            "choices": [
+              "Environment only affects bones",
+              "Genes are unimportant",
+              "Twins are never identical",
+              "Environment can influence traits even when genes are the same"
+            ],
+            "correctIndex": 3,
+            "explanation": "Shared genes do not fully determine all traits.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-081",
+            "prompt": "Why can two people with the same genes have different heights?",
+            "choices": [
+              "Height only depends on the year",
+              "Nutrition and environment affect growth",
+              "Height is set by color",
+              "Genes are not inherited"
+            ],
+            "correctIndex": 1,
+            "explanation": "Environment interacts with genes to shape traits.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-082",
+            "prompt": "Why is eye color not always predictable from one gene?",
+            "choices": [
+              "Other genes and factors can influence color",
+              "Eye color depends only on age",
+              "Eye color is set after birth only",
+              "Eye color has no genetic basis"
+            ],
+            "correctIndex": 0,
+            "explanation": "Multiple genes contribute to many traits.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-095",
+            "prompt": "What is a gene pool?",
+            "choices": [
+              "A swimming pool",
+              "A fish tank",
+              "All alleles in a population",
+              "A lab bench"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gene pools contain population alleles.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "3 × 1,200 = 3,600 base pairs.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-designer-genes-034",
+            "prompt": "What is a genetic test?",
+            "choices": [
+              "A test of blood type only",
+              "A test of temperature",
+              "An analysis of DNA or genes to learn about a condition or trait",
+              "A test of eye color only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Genetic tests examine DNA or gene products to look for specific variants.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-035",
+            "prompt": "Why should genetic test results be interpreted carefully?",
+            "choices": [
+              "Results are the same for everyone",
+              "Variants do not always mean a disease will develop",
+              "Tests are always wrong",
+              "Tests never use DNA"
+            ],
+            "correctIndex": 1,
+            "explanation": "A variant's effect can depend on other genes and the environment.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-036",
+            "prompt": "Why should a genetic test include a control?",
+            "choices": [
+              "To change the DNA sequence",
+              "To make the result bigger",
+              "To compare results against a known standard",
+              "To remove the need for samples"
+            ],
+            "correctIndex": 2,
+            "explanation": "A control confirms the test is working as expected.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-059",
+            "prompt": "Why might a genetic test report a risk rather than a certain outcome?",
+            "choices": [
+              "Tests are always random",
+              "Genetic tests never use DNA",
+              "Many conditions depend on genes and environment together",
+              "Risk is set by the test color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Most disease risks are probabilistic and depend on other factors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-060",
+            "prompt": "A genetic test finds a variant linked to a disorder. What is a reasonable next step?",
+            "choices": [
+              "Consult experts to interpret the result",
+              "Change the DNA immediately",
+              "Assume the disorder will occur",
+              "Ignore the result"
+            ],
+            "correctIndex": 0,
+            "explanation": "Genetic counseling helps explain what a variant means for a person.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-083",
+            "prompt": "What does a genetic test look for?",
+            "choices": [
+              "Only the size of the body",
+              "Only the blood pressure",
+              "Specific DNA variants or markers",
+              "Only the color of the cell"
+            ],
+            "correctIndex": 2,
+            "explanation": "Genetic tests examine DNA or products for defined variants.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-084",
+            "prompt": "Why should genetic test results be shared with a professional?",
+            "choices": [
+              "Professionals change the DNA",
+              "Results are always simple",
+              "Interpretation requires context about risk and family history",
+              "Results never need explanation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Experts help interpret the meaning and limits of results.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-designer-genes-096",
+            "prompt": "Why do sample sizes matter in genetics studies?",
+            "choices": [
+              "They make DNA heavier",
+              "They change alleles",
+              "They remove variation",
+              "Larger samples give more reliable results"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sample size improves power.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

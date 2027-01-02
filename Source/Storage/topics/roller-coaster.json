@@ -50,6 +50,118 @@
             "explanation": "As the car falls, potential energy converts to kinetic energy.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-001",
+            "prompt": "Where is a rolling ball fastest on a smooth downhill track?",
+            "choices": [
+              "At the starting point",
+              "At the lowest point",
+              "At a flat stop",
+              "At the highest point"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy conservation means the ball moves fastest where its height is lowest.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-002",
+            "prompt": "A ball starts from rest at 5 m height on a frictionless track. What is its speed at the bottom? (Use g = 10 m/s²)",
+            "choices": [
+              "5 m/s",
+              "10 m/s",
+              "50 m/s",
+              "2.5 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "v = √(2gh) = √(2 × 10 × 5) = 10 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-003",
+            "prompt": "Why does a ball rolling down a hill gain kinetic energy?",
+            "choices": [
+              "It converts gravitational potential energy into kinetic energy",
+              "It absorbs sunlight",
+              "It gains energy from the ground",
+              "It creates energy from friction"
+            ],
+            "correctIndex": 0,
+            "explanation": "As height decreases, potential energy becomes kinetic energy in an ideal system.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-037",
+            "prompt": "A ball released from rest rolls down a frictionless ramp that drops 2 m. What is its speed at the bottom? (Use g = 10 m/s²)",
+            "choices": [
+              "20 m/s",
+              "2 m/s",
+              "About 6.3 m/s",
+              "4 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "v = √(2gh) = √(2 × 10 × 2) = √40 ≈ 6.3 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-038",
+            "prompt": "Why does a ball on a frictionless track reach the same speed at a given height no matter the slope shape?",
+            "choices": [
+              "Curves remove gravity",
+              "Steep slopes add energy",
+              "Energy depends on height, not path shape",
+              "Speed depends only on mass"
+            ],
+            "correctIndex": 2,
+            "explanation": "With no friction, energy conservation sets speed by the height drop alone.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-061",
+            "prompt": "A cart at the top of a 20 m hill has gravitational potential energy. What happens to it as it descends?",
+            "choices": [
+              "It converts into kinetic energy",
+              "It disappears",
+              "It becomes mass",
+              "It becomes heat only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Potential energy converts to kinetic energy as height drops.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-062",
+            "prompt": "Ignoring friction, at what point is a roller coaster car fastest?",
+            "choices": [
+              "At the highest point",
+              "At the lowest point",
+              "At rest",
+              "At the top of the first hill"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lowest height means the most kinetic energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-093",
+            "prompt": "What is a coaster's track height?",
+            "choices": [
+              "The ride's name",
+              "The track's color",
+              "The vertical distance from the ground",
+              "The number of cars"
+            ],
+            "correctIndex": 2,
+            "explanation": "Height is measured vertically.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "Potential energy is proportional to mass, so the heavier cart has three times more.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-004",
+            "prompt": "What is the formula for gravitational potential energy?",
+            "choices": [
+              "PE = m/h",
+              "PE = mgh",
+              "PE = ½kx²",
+              "PE = mv²"
+            ],
+            "correctIndex": 1,
+            "explanation": "Potential energy depends on mass, gravity and height above a reference point.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-005",
+            "prompt": "A 2 kg cart is raised 3 m. What is its gravitational potential energy? (Use g = 10 m/s²)",
+            "choices": [
+              "6 J",
+              "600 J",
+              "20 J",
+              "60 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "PE = mgh = 2 × 10 × 3 = 60 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-006",
+            "prompt": "Two carts have the same height but one has twice the mass. How does their potential energy compare?",
+            "choices": [
+              "The heavier cart has twice the energy",
+              "The heavier cart has half the energy",
+              "The heavier cart has four times the energy",
+              "They are equal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Potential energy is proportional to mass, so doubling mass doubles energy at the same height.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-039",
+            "prompt": "What is the potential energy of a 500 kg coaster at 20 m above the bottom? (Use g = 10 m/s²)",
+            "choices": [
+              "100,000 J",
+              "500 J",
+              "1,000 J",
+              "10,000 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "PE = mgh = 500 × 10 × 20 = 100,000 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-040",
+            "prompt": "A coaster at 30 m is compared with one at 15 m, with the same mass. How does their potential energy compare?",
+            "choices": [
+              "The higher one has four times",
+              "They are equal",
+              "The higher one has twice the potential energy",
+              "The higher one has half"
+            ],
+            "correctIndex": 2,
+            "explanation": "Potential energy is proportional to height above the reference.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-063",
+            "prompt": "What is gravitational potential energy proportional to?",
+            "choices": [
+              "Speed only",
+              "Mass and height",
+              "Color",
+              "Time only"
+            ],
+            "correctIndex": 1,
+            "explanation": "PE = mgh depends on mass and height.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-064",
+            "prompt": "A 500 kg car is raised 10 m. What is its potential energy? (g = 9.8 m/s²)",
+            "choices": [
+              "98 J",
+              "49,000 J",
+              "500 J",
+              "5,000 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "PE = 500 × 9.8 × 10 = 49,000 J.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-094",
+            "prompt": "What does a drop mean on a coaster?",
+            "choices": [
+              "A steep downward section",
+              "A stop",
+              "A loop",
+              "A lift"
+            ],
+            "correctIndex": 0,
+            "explanation": "Drops convert height to speed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "The car needs enough starting energy to climb the height of the loop.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-007",
+            "prompt": "What is kinetic energy?",
+            "choices": [
+              "Energy stored in a spring",
+              "Energy of light",
+              "Energy of motion",
+              "Energy stored in height"
+            ],
+            "correctIndex": 2,
+            "explanation": "Kinetic energy depends on an object's mass and speed.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-008",
+            "prompt": "What is the formula for kinetic energy?",
+            "choices": [
+              "KE = mv",
+              "KE = ½mv²",
+              "KE = m/v",
+              "KE = mgh"
+            ],
+            "correctIndex": 1,
+            "explanation": "Kinetic energy is one half mass times speed squared.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-009",
+            "prompt": "A 500 kg coaster moves at 10 m/s. What is its kinetic energy?",
+            "choices": [
+              "25,000 J",
+              "500 J",
+              "50,000 J",
+              "5,000 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "KE = ½ × 500 × 10² = 25,000 J.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-041",
+            "prompt": "What is the kinetic energy of a 200 kg coaster moving at 12 m/s?",
+            "choices": [
+              "1,200 J",
+              "28,800 J",
+              "2,400 J",
+              "14,400 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "KE = ½ × 200 × 144 = 14,400 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-042",
+            "prompt": "A coaster doubles its speed. What happens to its kinetic energy?",
+            "choices": [
+              "It stays the same",
+              "It becomes four times larger",
+              "It doubles",
+              "It halves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Kinetic energy depends on speed squared.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-065",
+            "prompt": "Which form of energy is energy of motion?",
+            "choices": [
+              "Energy of position",
+              "Stored energy in a spring",
+              "Chemical energy",
+              "Energy of motion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Kinetic energy depends on motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-066",
+            "prompt": "Kinetic energy is KE = ½mv². If speed doubles, what happens to KE?",
+            "choices": [
+              "It stays the same",
+              "It quadruples",
+              "It halves",
+              "It doubles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Since v² increases by 4, KE quadruples.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-095",
+            "prompt": "Why must a coaster car keep contact with the track?",
+            "choices": [
+              "To gain mass",
+              "To change color",
+              "To reduce speed",
+              "To stay safely on the path"
+            ],
+            "correctIndex": 3,
+            "explanation": "Contact maintains control.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Energy is conserved, so the lost mechanical energy becomes thermal energy and sound.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-010",
+            "prompt": "Why can't a coaster return to its starting height?",
+            "choices": [
+              "Gravity increases on the way back",
+              "Friction and air drag remove energy",
+              "The track stores too much energy",
+              "Cars get heavier on the way"
+            ],
+            "correctIndex": 1,
+            "explanation": "Losses from friction and drag mean the coaster cannot reach its original energy again.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-011",
+            "prompt": "A coaster starts at 40 m. Friction removes 20% of its energy. What is the highest point it can reach?",
+            "choices": [
+              "About 32 m",
+              "40 m",
+              "80 m",
+              "20 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "With 80% of energy left, the height is 0.8 × 40 m = 32 m.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-012",
+            "prompt": "Why must the first hill of a coaster be the tallest?",
+            "choices": [
+              "The first hill must be the steepest only",
+              "Each later hill must be lower because energy is lost",
+              "Later hills must be taller to keep energy",
+              "Friction adds energy to the ride"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy losses from friction and drag mean later peaks cannot exceed the first hill's energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-043",
+            "prompt": "Why does a coaster lose energy on each hill?",
+            "choices": [
+              "The coaster gains mass",
+              "Friction and air drag convert some energy to heat",
+              "Gravity increases with each hill",
+              "The track adds energy"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy losses from friction and drag reduce the energy available later.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-044",
+            "prompt": "A coaster with 10% energy loss per hill starts with 100 J of total energy. About how much remains after two hills?",
+            "choices": [
+              "80 J",
+              "90 J",
+              "81 J",
+              "100 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "After one hill 90 J remains; after a second 10% loss, 81 J remains.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-067",
+            "prompt": "What does the term \"loop\" describe on a roller coaster?",
+            "choices": [
+              "A vertical circular path",
+              "A flat straight track",
+              "A seat type",
+              "A brake"
+            ],
+            "correctIndex": 0,
+            "explanation": "A loop is a vertical circle the car travels around.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-068",
+            "prompt": "Why must a loop have a minimum speed at the top?",
+            "choices": [
+              "Air must be heavy",
+              "Friction must be zero",
+              "Mass must decrease",
+              "Gravity must supply enough centripetal force"
+            ],
+            "correctIndex": 3,
+            "explanation": "The car needs enough speed so it stays on the track.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-096",
+            "prompt": "What is a banked curve?",
+            "choices": [
+              "A loop",
+              "A curve tilted toward its center",
+              "A flat straight",
+              "A stop"
+            ],
+            "correctIndex": 1,
+            "explanation": "Banking helps provide centripetal force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "100% − 80% = 20% lost.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-013",
+            "prompt": "How does a coaster's mass affect its speed at the bottom of a hill?",
+            "choices": [
+              "Heavier coasters always stop",
+              "Heavier coasters are always slower",
+              "Mass removes energy",
+              "Mass does not change speed in an ideal frictionless case"
+            ],
+            "correctIndex": 3,
+            "explanation": "In an ideal system, speed depends on height, not mass.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-014",
+            "prompt": "Why can mass change the results in a real coaster test?",
+            "choices": [
+              "Mass removes the track",
+              "Mass changes the height",
+              "Friction and drag can depend on the mass and contact",
+              "Mass changes gravity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Real systems have losses, so mass can affect performance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-015",
+            "prompt": "Two carts with different masses roll from the same height on a frictionless track. Which reaches the bottom faster?",
+            "choices": [
+              "The lighter cart",
+              "Neither reaches the bottom",
+              "They reach the same speed",
+              "The heavier cart"
+            ],
+            "correctIndex": 2,
+            "explanation": "Energy conservation gives the same speed from the same height.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-045",
+            "prompt": "How does a heavier coaster compare with a lighter coaster from the same height if friction is negligible?",
+            "choices": [
+              "The heavier is slower",
+              "The lighter is faster always",
+              "They have the same speed at the bottom",
+              "The heavier cannot move"
+            ],
+            "correctIndex": 2,
+            "explanation": "With negligible losses, speed depends on height, not mass.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-046",
+            "prompt": "Why can a heavier coaster sometimes have different behavior in a real track?",
+            "choices": [
+              "Greater mass means more friction and more energy to change direction",
+              "Mass always makes it stop",
+              "Mass removes gravity",
+              "Mass changes the track shape"
+            ],
+            "correctIndex": 0,
+            "explanation": "Real tracks have losses, and mass can interact with them.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-069",
+            "prompt": "What force keeps a car in a circular path on a curve?",
+            "choices": [
+              "Centripetal force",
+              "Magnetic force only",
+              "Buoyancy",
+              "Thrust"
+            ],
+            "correctIndex": 0,
+            "explanation": "Centripetal force directs the car toward the center of the curve.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-070",
+            "prompt": "A curve has a tighter radius. What happens to the needed centripetal force at the same speed?",
+            "choices": [
+              "It stays the same",
+              "It decreases",
+              "It becomes zero",
+              "It increases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Centripetal force is mv²/r, so a smaller radius requires more force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-097",
+            "prompt": "What happens to speed at the bottom of a hill with no friction?",
+            "choices": [
+              "It is greatest",
+              "It is unchanged",
+              "It is zero",
+              "It is least"
+            ],
+            "correctIndex": 0,
+            "explanation": "Kinetic energy is highest at the lowest point.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "40 × 0.85 × 0.85 = 28.9 m.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-016",
+            "prompt": "How do designers plan for energy loss?",
+            "choices": [
+              "By starting the ride higher than the minimum needed",
+              "By making the track shorter",
+              "By ignoring drag",
+              "By removing all friction"
+            ],
+            "correctIndex": 0,
+            "explanation": "Extra height provides energy to overcome losses from friction and drag.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-017",
+            "prompt": "A coaster needs 30 m/s at the bottom of a drop. Ignoring losses, what starting height is needed? (Use g = 10 m/s²)",
+            "choices": [
+              "90 m",
+              "45 m",
+              "15 m",
+              "30 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "h = v²/(2g) = 900 ÷ 20 = 45 m.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-018",
+            "prompt": "Why would a designer add a margin to the starting height?",
+            "choices": [
+              "To cover unknown losses and keep the ride safe",
+              "To remove the need for tests",
+              "To increase friction",
+              "To make the ride slower"
+            ],
+            "correctIndex": 0,
+            "explanation": "A margin gives room for variation and losses.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-047",
+            "prompt": "Why do designers use a safety factor on track heights?",
+            "choices": [
+              "To reduce the number of loops",
+              "To account for losses and variation in real conditions",
+              "To make the ride slower",
+              "To remove friction"
+            ],
+            "correctIndex": 1,
+            "explanation": "Safety factors cover unknown losses and variation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-048",
+            "prompt": "A design needs 20 m/s at the bottom of a drop. The measured losses are 15%. What starting height is needed? (Use g = 10 m/s²)",
+            "choices": [
+              "About 23.5 m",
+              "15 m",
+              "20 m",
+              "40 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ideal height is 20 m; with 15% losses, height = 20 ÷ 0.85 ≈ 23.5 m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-071",
+            "prompt": "What does a brake do to a roller coaster car?",
+            "choices": [
+              "Removes kinetic energy",
+              "Increases speed",
+              "Adds potential energy",
+              "Creates mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Brakes convert kinetic energy to heat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-072",
+            "prompt": "A car stops at the brake over 2 s from 10 m/s. What is its average deceleration?",
+            "choices": [
+              "20 m/s²",
+              "5 m/s²",
+              "0.2 m/s²",
+              "10 m/s²"
+            ],
+            "correctIndex": 1,
+            "explanation": "a = 10 ÷ 2 = 5 m/s².",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-098",
+            "prompt": "What does a coaster's mass affect in a simple energy model?",
+            "choices": [
+              "Track color",
+              "Kinetic energy for a given speed",
+              "Ride name",
+              "Park location"
+            ],
+            "correctIndex": 1,
+            "explanation": "KE depends on mass.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "At the top, the track pushes down toward the center of the loop.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-019",
+            "prompt": "Why do riders feel heavier at the bottom of a loop?",
+            "choices": [
+              "Gravity increases at the bottom",
+              "Their mass increases",
+              "They are falling through air",
+              "The track pushes them upward with greater force to change direction"
+            ],
+            "correctIndex": 3,
+            "explanation": "At the bottom the seat must accelerate riders upward, so it pushes harder on them.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-020",
+            "prompt": "Why do riders feel lighter at the top of a loop?",
+            "choices": [
+              "Gravity stops",
+              "Air pressure lifts them",
+              "The seat pushes less on them",
+              "Their mass decreases"
+            ],
+            "correctIndex": 2,
+            "explanation": "At the top the seat can push less while gravity and the track curve act together.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-021",
+            "prompt": "What does a rider's apparent weight at the bottom of a loop depend on?",
+            "choices": [
+              "Time of day",
+              "Color of the coaster",
+              "Speed and radius of the loop",
+              "Name of the park"
+            ],
+            "correctIndex": 2,
+            "explanation": "Centripetal acceleration depends on speed and radius, which changes the normal force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-049",
+            "prompt": "Why do riders feel pressed into their seats at the bottom of a drop or dip?",
+            "choices": [
+              "Gravity reverses",
+              "Acceleration upward increases the seat force on them",
+              "Their mass changes",
+              "The track pushes them out"
+            ],
+            "correctIndex": 1,
+            "explanation": "At a dip, the track accelerates riders upward, which increases the force on them.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-050",
+            "prompt": "Why would a rider feel lighter on a rapid hill crest?",
+            "choices": [
+              "Air removes weight",
+              "Their mass falls",
+              "Gravity stops",
+              "The seat pushes less as the rider accelerates downward"
+            ],
+            "correctIndex": 3,
+            "explanation": "Downward acceleration reduces the normal force.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-073",
+            "prompt": "What is the unit of energy?",
+            "choices": [
+              "Newton",
+              "Watt",
+              "Pascal",
+              "Joule"
+            ],
+            "correctIndex": 3,
+            "explanation": "The joule is the SI unit of energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-074",
+            "prompt": "A car has 12,000 J of kinetic energy and its mass is 300 kg. What is its speed?",
+            "choices": [
+              "8.9 m/s",
+              "2 m/s",
+              "40 m/s",
+              "200 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "v = √(2 × 12000 ÷ 300) = √80 ≈ 8.9 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-099",
+            "prompt": "What is a momentum change?",
+            "choices": [
+              "Change in name",
+              "Change in mass times velocity",
+              "Change in height only",
+              "Change in color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Momentum is mass times velocity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Without enough speed, the car cannot maintain the needed inward force.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-022",
+            "prompt": "What speed is needed at the top of a loop to keep riders on the track?",
+            "choices": [
+              "Enough speed that the track can push down on riders to provide centripetal force",
+              "Any speed works",
+              "Only very slow speeds",
+              "Zero speed"
+            ],
+            "correctIndex": 0,
+            "explanation": "At the top, gravity and the track together provide the centripetal force, so a minimum speed is required.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-023",
+            "prompt": "For a loop of radius 10 m, what is the minimum speed at the top? (Use g = 10 m/s²)",
+            "choices": [
+              "About 1 m/s",
+              "About 100 m/s",
+              "About 20 m/s",
+              "About 10 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "For minimum contact at the top, v = √(gr) = √(10 × 10) = 10 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-024",
+            "prompt": "Why does a smaller loop need a lower minimum speed at the top than a larger loop?",
+            "choices": [
+              "A smaller loop has more mass",
+              "A smaller loop has less gravity",
+              "Minimum top speed is √(gr), which decreases as the radius decreases",
+              "A smaller loop removes friction"
+            ],
+            "correctIndex": 2,
+            "explanation": "Minimum speed at the top equals √(gr), so a smaller radius needs a lower minimum speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-051",
+            "prompt": "Why must loops be large enough for safe riding?",
+            "choices": [
+              "Large loops add friction",
+              "Small loops always have no forces",
+              "Small loops require higher speeds to keep riders in contact",
+              "Small loops reduce speed to zero"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tight loops produce large accelerations that must be managed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-052",
+            "prompt": "What is the minimum speed at the top of a loop with a 20 m diameter? (Use g = 10 m/s²)",
+            "choices": [
+              "About 14 m/s",
+              "About 10 m/s",
+              "About 7 m/s",
+              "About 20 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "The radius is 10 m, so v = √(gr) = √(10 × 10) = 10 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-075",
+            "prompt": "What is the effect of friction on a roller coaster?",
+            "choices": [
+              "It makes the car heavier",
+              "It adds energy",
+              "It reduces mechanical energy",
+              "It creates height"
+            ],
+            "correctIndex": 2,
+            "explanation": "Friction converts energy into heat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-076",
+            "prompt": "A coaster reaches a lower height than its start. What happens to the missing energy?",
+            "choices": [
+              "It reappeared as height",
+              "It became mass",
+              "It was lost to friction and air resistance",
+              "It was destroyed completely"
+            ],
+            "correctIndex": 2,
+            "explanation": "Energy is conserved but converts to heat and sound.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-100",
+            "prompt": "What does \"g-force\" describe?",
+            "choices": [
+              "Length of track",
+              "Weight of the track",
+              "Number of cars",
+              "Acceleration relative to free fall"
+            ],
+            "correctIndex": 3,
+            "explanation": "G-force describes acceleration felt by riders.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "1,200 N ÷ 600 N = 2 times the rider’s normal weight.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-025",
+            "prompt": "How do you keep riders safe?",
+            "choices": [
+              "Use restraints and design forces within safe limits",
+              "Remove all restraints",
+              "Use the fastest speed possible",
+              "Skip testing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Safety uses restraints, safety margins and tested force limits.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-026",
+            "prompt": "Why should a ride design account for forces on riders?",
+            "choices": [
+              "Forces are always zero",
+              "Forces do not affect riders",
+              "Forces only affect the track",
+              "Large forces can injure riders"
+            ],
+            "correctIndex": 3,
+            "explanation": "Excessive acceleration can harm riders, so designs limit it.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-027",
+            "prompt": "A model coaster has a sharp turn and the cart leaves the track. What is the likely cause?",
+            "choices": [
+              "Too little mass",
+              "Too much light",
+              "Too high a battery voltage",
+              "Too much speed for the turn radius"
+            ],
+            "correctIndex": 3,
+            "explanation": "Excess speed in a tight curve can exceed the track's ability to keep the cart on the path.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-053",
+            "prompt": "Why do roller coasters use restraints?",
+            "choices": [
+              "To make the ride heavier",
+              "To increase drag",
+              "To remove gravity",
+              "To keep riders in place during large accelerations"
+            ],
+            "correctIndex": 3,
+            "explanation": "Restraints prevent riders from being thrown out during sudden changes in motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-054",
+            "prompt": "Why are forces in a ride limited by design codes?",
+            "choices": [
+              "To make the ride faster",
+              "To keep accelerations within levels that are safe for riders",
+              "To allow any acceleration",
+              "To remove restraints"
+            ],
+            "correctIndex": 1,
+            "explanation": "Design limits protect riders from injury.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-077",
+            "prompt": "What is a forward acceleration felt in a car called?",
+            "choices": [
+              "Zero acceleration",
+              "Positive acceleration in the direction of motion",
+              "Negative acceleration only",
+              "Gravity turned off"
+            ],
+            "correctIndex": 1,
+            "explanation": "Speeding up in the direction of motion is positive acceleration.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-078",
+            "prompt": "A rider feels pushed back into the seat while accelerating. Why?",
+            "choices": [
+              "Inertia resists the change in motion",
+              "The seat pushes the rider forward only",
+              "Friction disappears",
+              "Gravity stops"
+            ],
+            "correctIndex": 0,
+            "explanation": "Inertia makes the body keep its previous motion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-101",
+            "prompt": "Why do designers limit peak g-forces?",
+            "choices": [
+              "To raise ticket prices",
+              "For rider comfort and safety",
+              "To change colors",
+              "To remove lifts"
+            ],
+            "correctIndex": 1,
+            "explanation": "Limits protect riders.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Real tracks lose energy, so measured speeds are lower than ideal predictions.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-028",
+            "prompt": "How do you predict the speed at the bottom of a drop?",
+            "choices": [
+              "Guess from the color",
+              "Use energy conservation with the starting height",
+              "Use the rider's name",
+              "Use the ticket price"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without losses, the height drop gives the speed through energy conservation.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-029",
+            "prompt": "A drop is 20 m high. Ignoring losses, what speed is reached at the bottom? (Use g = 10 m/s²)",
+            "choices": [
+              "200 m/s",
+              "10 m/s",
+              "20 m/s",
+              "2 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "v = √(2gh) = √(2 × 10 × 20) = √400 = 20 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-030",
+            "prompt": "Measured speed at the bottom is 15 m/s instead of the predicted 20 m/s. What is a likely explanation?",
+            "choices": [
+              "Friction and drag removed some energy",
+              "The mass was zero",
+              "Gravity became stronger",
+              "The track added energy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy losses lower the measured speed compared with the ideal prediction.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-055",
+            "prompt": "How do you predict the speed at the bottom of a hill from a given height?",
+            "choices": [
+              "Set potential energy equal to kinetic energy",
+              "Divide the height by time",
+              "Multiply the height by the mass",
+              "Use the color of the hill"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy conservation gives v = √(2gh) in an ideal case.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-056",
+            "prompt": "A predicted speed of 18 m/s is measured as 15 m/s. What percentage of the predicted kinetic energy is left?",
+            "choices": [
+              "About 83%",
+              "About 50%",
+              "About 69%",
+              "About 100%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Kinetic energy scales with v²: (15/18)² ≈ 0.69, or about 69%.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-079",
+            "prompt": "What is a safety factor in a coaster design?",
+            "choices": [
+              "A ride name",
+              "A margin above the expected load",
+              "A color rule",
+              "A ticket price"
+            ],
+            "correctIndex": 1,
+            "explanation": "Safety factors guard against unexpected loads.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-080",
+            "prompt": "A design expects 2,000 N of load and uses a 2.5 safety factor. What strength is specified?",
+            "choices": [
+              "4,500 N",
+              "5,000 N",
+              "2,000 N",
+              "800 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "2,000 × 2.5 = 5,000 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-102",
+            "prompt": "What is a seat belt's role?",
+            "choices": [
+              "To keep riders secure",
+              "To store energy",
+              "To reduce height",
+              "To speed the car"
+            ],
+            "correctIndex": 0,
+            "explanation": "Restraints keep riders in place.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "(2.9 + 3.1 + 3.0) ÷ 3 = 3.0 m/s.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-031",
+            "prompt": "What makes a test model fair?",
+            "choices": [
+              "The surface changes each trial",
+              "Only the tested variable changes between trials",
+              "Every part is different",
+              "The height changes randomly"
+            ],
+            "correctIndex": 1,
+            "explanation": "A fair test holds other conditions constant.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-032",
+            "prompt": "Why should the starting height stay the same across trials of the same track?",
+            "choices": [
+              "To add friction",
+              "To change the mass",
+              "To make the track longer",
+              "To keep the energy input constant"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing height changes the energy, so comparisons would be unfair.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-033",
+            "prompt": "Two models have different masses and different release heights. Why is this a problem?",
+            "choices": [
+              "It makes the models heavier",
+              "It removes friction",
+              "Two variables are changed at once",
+              "It is always acceptable"
+            ],
+            "correctIndex": 2,
+            "explanation": "Changing both mass and height makes it impossible to isolate each effect.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-057",
+            "prompt": "Why should a model's release point be consistent across trials?",
+            "choices": [
+              "To change the mass",
+              "To hide the results",
+              "To make the track shorter",
+              "To keep the starting energy the same"
+            ],
+            "correctIndex": 3,
+            "explanation": "The same release height keeps the energy input constant.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-058",
+            "prompt": "Two trials use different release points. What should be done before comparing them?",
+            "choices": [
+              "Average them without notice",
+              "Change the track only",
+              "Account for the different starting heights in the analysis",
+              "Ignore the release point"
+            ],
+            "correctIndex": 2,
+            "explanation": "Different starting energy must be considered.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-081",
+            "prompt": "Why does a coaster use a chain lift hill?",
+            "choices": [
+              "To raise the car to a high starting point",
+              "To cool the car",
+              "To remove friction",
+              "To reduce mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "The lift stores potential energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-082",
+            "prompt": "A lift raises a car to a height that gives more energy than the brakes can handle. What is the concern?",
+            "choices": [
+              "The car gains mass",
+              "The car will float",
+              "Energy disappears",
+              "Excess speed could be unsafe"
+            ],
+            "correctIndex": 3,
+            "explanation": "Excess energy must be managed safely.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-103",
+            "prompt": "What is a coaster's brake run?",
+            "choices": [
+              "A loop",
+              "A hill that speeds it up",
+              "A section that slows the car",
+              "A tunnel"
+            ],
+            "correctIndex": 2,
+            "explanation": "Brake runs reduce speed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "Lower friction reduces energy loss and helps the car keep more speed.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-034",
+            "prompt": "How should a design report explain the results?",
+            "choices": [
+              "Compare predictions and measurements and explain differences",
+              "Avoid numbers",
+              "Show only the best result",
+              "Repeat the title"
+            ],
+            "correctIndex": 0,
+            "explanation": "A good report compares predictions with measurements and explains discrepancies.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-035",
+            "prompt": "Why should a report include both calculated and measured speeds?",
+            "choices": [
+              "To remove units",
+              "To hide losses",
+              "To show how close the model is to reality",
+              "To make the report longer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comparing calculation and measurement shows how well the model describes the system.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-036",
+            "prompt": "The measured speed is 80% of the predicted speed. What is a reasonable explanation for the report?",
+            "choices": [
+              "The prediction was exact and the measurement was wrong",
+              "Energy losses from friction and drag reduced the speed",
+              "The model was too heavy for its track",
+              "Gravity changed during the test"
+            ],
+            "correctIndex": 1,
+            "explanation": "Losses are the most common reason for measured speeds lower than ideal predictions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-059",
+            "prompt": "What should a design report include about measured speeds?",
+            "choices": [
+              "Only a photo",
+              "Only the predicted speed",
+              "Only the measured speed",
+              "The predicted and measured values with their difference"
+            ],
+            "correctIndex": 3,
+            "explanation": "Comparing predicted and measured speeds shows how well the model describes reality.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-060",
+            "prompt": "The measured speed is consistently 85% of the prediction. What is a reasonable conclusion?",
+            "choices": [
+              "The prediction is perfect",
+              "The track has no losses",
+              "The model is unusable",
+              "Losses are present and should be estimated"
+            ],
+            "correctIndex": 3,
+            "explanation": "A consistent ratio suggests a systematic loss that the model omitted.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-083",
+            "prompt": "What does a coaster's speed-time graph show?",
+            "choices": [
+              "Only mass",
+              "How speed changes over time",
+              "Only height",
+              "Only color"
+            ],
+            "correctIndex": 1,
+            "explanation": "A speed-time graph shows changes in speed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-084",
+            "prompt": "A graph shows speed rising steadily. What does this indicate?",
+            "choices": [
+              "Constant speed",
+              "Constant positive acceleration",
+              "Deceleration",
+              "Zero acceleration"
+            ],
+            "correctIndex": 1,
+            "explanation": "A straight line rising indicates constant acceleration.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-104",
+            "prompt": "What is the purpose of a model's prediction table?",
+            "choices": [
+              "To compare predicted and measured speeds",
+              "To track tickets",
+              "To name cars",
+              "To list colors"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tables compare predictions and data.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "Friction removes energy, so the car cannot return to its starting height.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-085",
+            "prompt": "What is mechanical energy?",
+            "choices": [
+              "Only heat",
+              "The sum of kinetic and potential energy",
+              "Only sound",
+              "Only chemical energy"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mechanical energy includes motion and position.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-086",
+            "prompt": "Without friction, mechanical energy of a coaster stays constant. What happens with friction?",
+            "choices": [
+              "It stays constant",
+              "It becomes zero instantly",
+              "It increases",
+              "It decreases over time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Friction converts mechanical energy to thermal energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "Mass cancels out when potential energy is set equal to kinetic energy, so speed depends only on height.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-087",
+            "prompt": "What does a rider's weight apparent feel like at the bottom of a dip?",
+            "choices": [
+              "Sideways",
+              "Lighter",
+              "Zero",
+              "Heavier"
+            ],
+            "correctIndex": 3,
+            "explanation": "Acceleration upward at the bottom makes riders feel heavier.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-088",
+            "prompt": "At the top of a hill, a rider feels lighter. Why?",
+            "choices": [
+              "Gravity stops",
+              "The rider's mass decreases",
+              "The seat pushes up less than the rider's weight",
+              "The seat pushes harder"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reduced normal force gives a lighter feeling.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "A gradual change reduces the sharp jolts riders feel and keeps forces within comfortable limits.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-089",
+            "prompt": "What is the purpose of a test track run?",
+            "choices": [
+              "To repaint the car",
+              "To check safety and performance",
+              "To sell tickets",
+              "To remove the brake"
+            ],
+            "correctIndex": 1,
+            "explanation": "Test runs confirm design performance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-090",
+            "prompt": "A test run shows higher speed than predicted. What is the best response?",
+            "choices": [
+              "Assume the model is perfect",
+              "Delete the data",
+              "Investigate the difference and update the model",
+              "Ignore it"
+            ],
+            "correctIndex": 2,
+            "explanation": "Unexpected results should be examined.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "Extra force per kg is v²/r = 100 ÷ 10 = 10 N/kg, which is the same as g, so the total is about 2 g.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-roller-coaster-091",
+            "prompt": "What should a coaster design report include?",
+            "choices": [
+              "Heights, speeds and safety factors",
+              "Only the name",
+              "Only ticket prices",
+              "Only colors"
+            ],
+            "correctIndex": 0,
+            "explanation": "Key numbers allow evaluation of design.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-roller-coaster-092",
+            "prompt": "A report lists speeds but no masses. What is missing?",
+            "choices": [
+              "Mass needed for energy calculations",
+              "A new color",
+              "A ticket price",
+              "A longer title"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy depends on mass, so it must be reported.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

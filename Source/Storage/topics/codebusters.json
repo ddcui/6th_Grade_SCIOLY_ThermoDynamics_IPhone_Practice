@@ -50,6 +50,118 @@
             "explanation": "A consistent rule means the same letter always maps to the same substitute.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-001",
+            "prompt": "What is a substitution cipher?",
+            "choices": [
+              "Each letter is replaced by another letter or symbol",
+              "Numbers are added to letters",
+              "Letters are rearranged only",
+              "Words are removed"
+            ],
+            "correctIndex": 0,
+            "explanation": "A substitution cipher replaces plaintext letters with other symbols using a fixed key.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-002",
+            "prompt": "In a Caesar shift of 3, what letter replaces A?",
+            "choices": [
+              "Z",
+              "D",
+              "X",
+              "C"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shifting A forward by 3 gives D.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-003",
+            "prompt": "What is the decryption of the Caesar shift 3 cipher letter D?",
+            "choices": [
+              "X",
+              "A",
+              "Z",
+              "C"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shifting D back by 3 gives A.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-036",
+            "prompt": "In a Caesar shift of 5, which cipher letter stands for plaintext letter K?",
+            "choices": [
+              "K",
+              "P",
+              "U",
+              "F"
+            ],
+            "correctIndex": 1,
+            "explanation": "K shifted forward by 5 is P.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-037",
+            "prompt": "A shift cipher maps A to G. What is the shift?",
+            "choices": [
+              "7",
+              "1",
+              "5",
+              "6"
+            ],
+            "correctIndex": 3,
+            "explanation": "G is six letters after A.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-038",
+            "prompt": "What property makes a simple substitution cipher easy to attack with frequency analysis?",
+            "choices": [
+              "Each plaintext letter always maps to the same cipher symbol",
+              "Letters change position randomly",
+              "Words are mixed up",
+              "Spaces are removed"
+            ],
+            "correctIndex": 0,
+            "explanation": "A fixed mapping keeps letter frequencies visible in the ciphertext.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-069",
+            "prompt": "What is the plaintext letter for cipher letter X in a Caesar shift of 3?",
+            "choices": [
+              "Y",
+              "U",
+              "A",
+              "Z"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shifting back by 3 from X gives U.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-070",
+            "prompt": "A cipher uses a reversed alphabet where A is Z. What is the plaintext for cipher letter B?",
+            "choices": [
+              "Z",
+              "A",
+              "C",
+              "Y"
+            ],
+            "correctIndex": 3,
+            "explanation": "In a reversed alphabet, A maps to Z and B maps to Y.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,132 @@
             "explanation": "Z is one of the least frequent letters in English.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-004",
+            "prompt": "Which letter is most common in English text?",
+            "choices": [
+              "Q",
+              "Z",
+              "J",
+              "E"
+            ],
+            "correctIndex": 3,
+            "explanation": "E is the most frequent letter in typical English text.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-005",
+            "prompt": "Which letter is the second most common in typical English text?",
+            "choices": [
+              "A",
+              "Z",
+              "S",
+              "T"
+            ],
+            "correctIndex": 3,
+            "explanation": "Common frequency order begins E, T, A, O, I and N in many samples.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-006",
+            "prompt": "Why are letter-frequency counts useful in codebusting?",
+            "choices": [
+              "They remove spaces",
+              "They reveal the cipher key directly",
+              "They make the message shorter",
+              "They suggest likely plaintext letters for frequent cipher symbols"
+            ],
+            "correctIndex": 3,
+            "explanation": "Frequent cipher symbols often correspond to common letters such as E or T.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-007",
+            "prompt": "A cipher message has 40 letters, and one symbol appears 8 times. Which guess makes sense first?",
+            "choices": [
+              "It must be the number 0",
+              "It could be a common letter such as E",
+              "It must be Z",
+              "It must be a space"
+            ],
+            "correctIndex": 1,
+            "explanation": "High frequency suggests a common letter, so testing E is a good first guess.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-039",
+            "prompt": "Which letter is the least common among the most frequent English letters?",
+            "choices": [
+              "E",
+              "T",
+              "A",
+              "Z"
+            ],
+            "correctIndex": 3,
+            "explanation": "Z is among the least frequent letters in typical English text.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-040",
+            "prompt": "Why do codebusters often look for the most common cipher symbol first?",
+            "choices": [
+              "It often stands for a frequently used letter",
+              "It is always a space",
+              "It is always the letter Q",
+              "It marks the end of the message"
+            ],
+            "correctIndex": 0,
+            "explanation": "Frequent symbols often correspond to frequent letters.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-041",
+            "prompt": "In a long ciphertext, the letter pair TH is frequent in English, so which cipher pair might be a good guess?",
+            "choices": [
+              "The last pair in the message",
+              "The pair appearing once",
+              "A random pair",
+              "The pair appearing most often"
+            ],
+            "correctIndex": 3,
+            "explanation": "High-frequency bigrams are strong clues.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-071",
+            "prompt": "Which letter is usually most common in English, after E?",
+            "choices": [
+              "T",
+              "X",
+              "Z",
+              "Q"
+            ],
+            "correctIndex": 0,
+            "explanation": "T is commonly the second most frequent letter in English text.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-072",
+            "prompt": "In a 100-letter message, one symbol appears 12 times and another appears 2 times. What is a good first assumption?",
+            "choices": [
+              "The 2-time symbol is E",
+              "The 12-time symbol is likely a common letter",
+              "Both are equally likely",
+              "Neither is a letter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Higher frequency suggests a more common letter.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +386,118 @@
             "explanation": "Repeated short words often match frequent English words, which helps a codebreaker guess.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-008",
+            "prompt": "Which short word is very common in English text?",
+            "choices": [
+              "Quartz",
+              "Jazz",
+              "Zebra",
+              "The"
+            ],
+            "correctIndex": 3,
+            "explanation": "The is one of the most common words in English.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-009",
+            "prompt": "Which two-letter words are common in English?",
+            "choices": [
+              "Of and to",
+              "Jk and vx",
+              "Xy and qz",
+              "Zz and qq"
+            ],
+            "correctIndex": 0,
+            "explanation": "Common short words include of, to, in and is.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-010",
+            "prompt": "A three-letter cipher word appears often in a message. Which plaintext word might it be?",
+            "choices": [
+              "The",
+              "Fox",
+              "Quiz",
+              "Jump"
+            ],
+            "correctIndex": 0,
+            "explanation": "The is extremely common, so a frequent three-letter word may be the.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-042",
+            "prompt": "What is a common short word that often ends a sentence and has three letters?",
+            "choices": [
+              "Jazz",
+              "The",
+              "Blix",
+              "Quiz"
+            ],
+            "correctIndex": 1,
+            "explanation": "The is one of the most common three-letter words.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-043",
+            "prompt": "Which word is a common two-letter English word?",
+            "choices": [
+              "Xz",
+              "It",
+              "Zo",
+              "Qu"
+            ],
+            "correctIndex": 1,
+            "explanation": "It is one of the most frequent two-letter words.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-044",
+            "prompt": "A cipher word with one repeated symbol in positions 1 and 3 is common. What is a good guess?",
+            "choices": [
+              "QUIZ",
+              "AND or THE pattern words",
+              "JAZZ",
+              "FOX"
+            ],
+            "correctIndex": 1,
+            "explanation": "Common patterns like ABA fit many short English words.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-073",
+            "prompt": "Which three-letter word is common in English?",
+            "choices": [
+              "Qua",
+              "And",
+              "Zap",
+              "Jinx"
+            ],
+            "correctIndex": 1,
+            "explanation": "And is among the most common three-letter words.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-074",
+            "prompt": "A cipher message contains the repeated pattern \"xyz\" often. Which English word might it be?",
+            "choices": [
+              "Quiz",
+              "Fix",
+              "The",
+              "Zip"
+            ],
+            "correctIndex": 2,
+            "explanation": "Common repeated three-letter words include \"the\".",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +554,104 @@
             "explanation": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-011",
+            "prompt": "How many arrangements are there of four distinct tiles?",
+            "choices": [
+              "4",
+              "16",
+              "24",
+              "12"
+            ],
+            "correctIndex": 2,
+            "explanation": "Arrangements of n distinct items is n!. For four tiles, 4! = 24.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-012",
+            "prompt": "How many ways can three distinct letters be arranged?",
+            "choices": [
+              "9",
+              "12",
+              "3",
+              "6"
+            ],
+            "correctIndex": 3,
+            "explanation": "Three distinct letters can be arranged in 3! = 6 ways.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-013",
+            "prompt": "How many ways can 5 distinct cards be arranged in a row?",
+            "choices": [
+              "240",
+              "25",
+              "120",
+              "60"
+            ],
+            "correctIndex": 2,
+            "explanation": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-045",
+            "prompt": "How many arrangements are there of the letters ABCD?",
+            "choices": [
+              "24",
+              "16",
+              "12",
+              "4"
+            ],
+            "correctIndex": 0,
+            "explanation": "4! = 24 distinct arrangements.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-046",
+            "prompt": "How many ways can 3 tiles be chosen from 5 distinct tiles in order?",
+            "choices": [
+              "60",
+              "125",
+              "15",
+              "10"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ordered choices: 5 × 4 × 3 = 60.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-075",
+            "prompt": "How many ways can 3 different tiles be arranged in a line?",
+            "choices": [
+              "3",
+              "27",
+              "6",
+              "9"
+            ],
+            "correctIndex": 2,
+            "explanation": "3! = 6.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-076",
+            "prompt": "How many ways can you arrange 6 different letters?",
+            "choices": [
+              "720",
+              "6",
+              "36",
+              "120"
+            ],
+            "correctIndex": 0,
+            "explanation": "6! = 720.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,90 @@
             "explanation": "4! ÷ 2! = 24 ÷ 2 = 12.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-014",
+            "prompt": "How many distinct arrangements are there of the letters in ABA?",
+            "choices": [
+              "1",
+              "6",
+              "2",
+              "3"
+            ],
+            "correctIndex": 3,
+            "explanation": "The arrangements are AAB, ABA and BAA, so there are 3 distinct arrangements.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-015",
+            "prompt": "How many distinct arrangements are there of the letters in BANANA?",
+            "choices": [
+              "36",
+              "120",
+              "60",
+              "720"
+            ],
+            "correctIndex": 2,
+            "explanation": "There are 6 letters with repeated A (3 times) and N (2 times). 6! ÷ (3! × 2!) = 60.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-047",
+            "prompt": "How many distinct arrangements are there of the letters in the word LEVEL?",
+            "choices": [
+              "30",
+              "60",
+              "20",
+              "120"
+            ],
+            "correctIndex": 0,
+            "explanation": "LEVEL has 5 letters with L and E each repeated twice. 5!/(2!×2!) = 30.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-048",
+            "prompt": "How many distinct arrangements exist for the letters in BOOK?",
+            "choices": [
+              "12",
+              "6",
+              "4",
+              "24"
+            ],
+            "correctIndex": 0,
+            "explanation": "BOOK has 4 letters with O repeated twice. 4!/2! = 12.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-077",
+            "prompt": "How many arrangements exist for the letters of the word NOON?",
+            "choices": [
+              "6",
+              "3",
+              "24",
+              "12"
+            ],
+            "correctIndex": 0,
+            "explanation": "NOON has 4 letters with O repeated twice and N twice, so 4! ÷ (2! × 2!) = 6.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-078",
+            "prompt": "How many distinct arrangements are there for the letters in MISSISSIPPI?",
+            "choices": [
+              "34,650",
+              "11",
+              "39,916,800",
+              "1,260"
+            ],
+            "correctIndex": 0,
+            "explanation": "MISSISSIPPI has 11 letters with I four times, S four times and P twice: 11! ÷ (4! × 4! × 2!) = 34,650.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +834,90 @@
             "explanation": "Knowing the total helps decide whether testing every option is practical or whether patterns are needed.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-016",
+            "prompt": "How many four-digit codes are possible using digits 0 to 9 with repetition allowed?",
+            "choices": [
+              "5,040",
+              "10,000",
+              "40",
+              "9,000"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each of four positions has 10 choices, so 10⁴ = 10,000.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-017",
+            "prompt": "How many codes of length 3 can be made from 26 letters with repetition?",
+            "choices": [
+              "17,576",
+              "676",
+              "15,600",
+              "26"
+            ],
+            "correctIndex": 0,
+            "explanation": "26³ = 17,576.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-049",
+            "prompt": "How many codes of length 2 can be made from 10 digits with repetition?",
+            "choices": [
+              "10",
+              "90",
+              "20",
+              "100"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each of two positions has 10 choices, so 10² = 100.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-050",
+            "prompt": "How many codes of length 3 can be made from 4 letters if no letter can repeat?",
+            "choices": [
+              "12",
+              "4",
+              "64",
+              "24"
+            ],
+            "correctIndex": 3,
+            "explanation": "Without repetition: 4 × 3 × 2 = 24.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-079",
+            "prompt": "How many codes of length 3 can be made from the digits 0 to 9, with repetition?",
+            "choices": [
+              "300",
+              "30",
+              "1,000",
+              "999"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each of three positions has 10 choices, so 10³ = 1,000.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-080",
+            "prompt": "How many two-letter codes can be made from 26 letters without repetition?",
+            "choices": [
+              "52",
+              "676",
+              "650",
+              "26"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without repetition: 26 × 25 = 650.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +974,132 @@
             "explanation": "Notes make the reasoning chain visible and easy to verify.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-018",
+            "prompt": "What is deduction in codebusting?",
+            "choices": [
+              "Reading the answer key",
+              "Guessing randomly",
+              "Using logic to rule out possibilities",
+              "Copying a shift"
+            ],
+            "correctIndex": 2,
+            "explanation": "Deduction uses rules and clues to eliminate options.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-019",
+            "prompt": "What does a cipher clue narrow down?",
+            "choices": [
+              "The message length only",
+              "The cipher type only",
+              "Possible letter or word assignments",
+              "The number of spaces"
+            ],
+            "correctIndex": 2,
+            "explanation": "A good clue limits which letters or words can fit.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-020",
+            "prompt": "A cipher letter cannot be E because a word pattern would fail. What kind of reasoning is this?",
+            "choices": [
+              "Substitution of words",
+              "Elimination by contradiction",
+              "Random guessing",
+              "Frequency counting"
+            ],
+            "correctIndex": 1,
+            "explanation": "When a choice leads to an inconsistency, it can be eliminated.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-051",
+            "prompt": "What does deduction give a codebuster?",
+            "choices": [
+              "A random guess",
+              "A frequency list only",
+              "A copy of the cipher",
+              "A conclusion that follows logically from clues"
+            ],
+            "correctIndex": 3,
+            "explanation": "Deduction links clues to conclusions through logical steps.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-052",
+            "prompt": "If a cipher letter must be a vowel and is already used as a consonant, what follows?",
+            "choices": [
+              "It cannot be that consonant",
+              "It must be a number",
+              "It cannot be decoded",
+              "It is a space"
+            ],
+            "correctIndex": 0,
+            "explanation": "A conflict eliminates the impossible option.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-053",
+            "prompt": "Clue A says a word has 4 letters. Clue B says the word starts with the same letter as the cipher symbol Q. What do you deduce first?",
+            "choices": [
+              "Narrow the candidates to words of 4 letters starting with Q's letter",
+              "The word has 3 letters",
+              "No word fits",
+              "Q must be Z"
+            ],
+            "correctIndex": 0,
+            "explanation": "Combining clues narrows possible answers.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-081",
+            "prompt": "What does a codebuster use to connect clues?",
+            "choices": [
+              "Copying the answer",
+              "Reading the title",
+              "Random guessing only",
+              "Logical deduction"
+            ],
+            "correctIndex": 3,
+            "explanation": "Connecting clues through logic builds a solution.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-082",
+            "prompt": "If a clue says a word begins with a vowel and the cipher symbol must be a consonant, what follows?",
+            "choices": [
+              "The symbol must be a vowel",
+              "The symbol cannot start the word",
+              "The word is invalid",
+              "The clue is ignored"
+            ],
+            "correctIndex": 1,
+            "explanation": "A conflict eliminates the impossible option.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-083",
+            "prompt": "Two clues point to two different letters for the same symbol. What does this mean?",
+            "choices": [
+              "The symbol has two letters",
+              "One clue is wrong or an assumption must be revised",
+              "The cipher is unsolvable",
+              "Both letters are correct"
+            ],
+            "correctIndex": 1,
+            "explanation": "A symbol maps to one letter in a simple substitution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1149,132 @@
             "explanation": "A correct solution must satisfy every clue, so a contradiction rules it out.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-021",
+            "prompt": "What is a contradiction in codebusting?",
+            "choices": [
+              "A conclusion that conflicts with a known clue",
+              "A word with no letters",
+              "An answer that is correct",
+              "A symbol that appears once"
+            ],
+            "correctIndex": 0,
+            "explanation": "If a guess leads to a conflict, that guess must be wrong.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-022",
+            "prompt": "Why is a contradiction useful?",
+            "choices": [
+              "It changes the message length",
+              "It proves a guess is right",
+              "It proves a guess is wrong",
+              "It hides the key"
+            ],
+            "correctIndex": 2,
+            "explanation": "A valid contradiction rules out the assumption that produced it.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-023",
+            "prompt": "If assuming X = A forces two different letters to equal A, what follows?",
+            "choices": [
+              "X must be A",
+              "The cipher is broken",
+              "The message is blank",
+              "X cannot be A"
+            ],
+            "correctIndex": 3,
+            "explanation": "Two different cipher letters cannot both map to the same plaintext letter in a simple substitution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-054",
+            "prompt": "Why is a contradiction a strong reason to reject a guess?",
+            "choices": [
+              "It is a surprise",
+              "It is a long word",
+              "The guess produces two incompatible results",
+              "It is a rare letter"
+            ],
+            "correctIndex": 2,
+            "explanation": "A valid guess must be consistent with all clues.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-055",
+            "prompt": "If assuming a cipher letter is E creates two different letters for the same symbol, what is the result?",
+            "choices": [
+              "E is wrong",
+              "E is right",
+              "The cipher is unbreakable",
+              "The message is blank"
+            ],
+            "correctIndex": 0,
+            "explanation": "A conflict from the assumption means it must be rejected.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-056",
+            "prompt": "Why must a substitution map be one-to-one?",
+            "choices": [
+              "Symbols can be blank",
+              "Letters can share symbols",
+              "Each cipher symbol represents only one letter",
+              "Each letter is used twice"
+            ],
+            "correctIndex": 2,
+            "explanation": "One-to-one mapping means no two symbols can share a letter in a simple substitution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-084",
+            "prompt": "What makes an assumption a poor choice in codebusting?",
+            "choices": [
+              "It is the most frequent symbol",
+              "It matches common letters",
+              "It is the shortest word",
+              "It produces a contradiction with known clues"
+            ],
+            "correctIndex": 3,
+            "explanation": "A contradiction shows the assumption is false.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-085",
+            "prompt": "Why does a contradiction help you narrow options?",
+            "choices": [
+              "It creates new letters",
+              "It makes the message shorter",
+              "It proves every option is correct",
+              "It removes assumptions that cannot fit all clues"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ruling out impossible choices narrows the search.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-086",
+            "prompt": "An assumed letter creates a word that is not in the dictionary. What is a good response?",
+            "choices": [
+              "Change the message",
+              "Treat the assumption as doubtful and test others",
+              "Ignore the word",
+              "Accept the nonsense word"
+            ],
+            "correctIndex": 1,
+            "explanation": "A word that does not fit suggests the assumption may be wrong.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1324,132 @@
             "explanation": "Strong clues make the search shorter.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-024",
+            "prompt": "How do you narrow down options in a cipher?",
+            "choices": [
+              "Try all keys in random order only",
+              "Use clues, patterns and frequencies together",
+              "Guess the final answer",
+              "Ignore patterns"
+            ],
+            "correctIndex": 1,
+            "explanation": "Combining clues narrows the possibilities quickly.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-025",
+            "prompt": "What pattern helps identify double letters in a word?",
+            "choices": [
+              "Longer words",
+              "Extra punctuation",
+              "Repeated cipher symbols",
+              "Repeated spaces"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeated symbols often represent repeated letters.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-026",
+            "prompt": "A word pattern is symbol X, Y, Y, X. Which English word fits?",
+            "choices": [
+              "Blue",
+              "Noon",
+              "Fish",
+              "Wave"
+            ],
+            "correctIndex": 1,
+            "explanation": "Noon has the pattern ABBA, which matches X, Y, Y, X.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-057",
+            "prompt": "What is a good way to narrow down letter choices?",
+            "choices": [
+              "Guess the last letter",
+              "Ignore the message length",
+              "Use patterns, frequency and word clues together",
+              "Try one letter at random"
+            ],
+            "correctIndex": 2,
+            "explanation": "Combining evidence limits the possibilities quickly.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-058",
+            "prompt": "Why do words with many repeated letters help codebusters?",
+            "choices": [
+              "They give strong patterns to match",
+              "They show the key directly",
+              "They are always easy",
+              "They remove the need for clues"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeated pattern structure narrows the word options.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-059",
+            "prompt": "Which English word has the letter pattern ABCA, where the first and last letters match?",
+            "choices": [
+              "Area",
+              "Book",
+              "Cool",
+              "Rest"
+            ],
+            "correctIndex": 0,
+            "explanation": "Area follows the pattern ABCA, with the first and last letters both A.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-087",
+            "prompt": "How can word length help narrow down a solution?",
+            "choices": [
+              "It limits the possible words that fit",
+              "It makes the cipher easier to read",
+              "It removes all clues",
+              "It gives the exact answer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Length is a useful constraint.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-088",
+            "prompt": "Which pattern suggests a word with double letters?",
+            "choices": [
+              "Two identical cipher symbols next to each other",
+              "A space",
+              "One symbol only",
+              "Two different symbols"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeated adjacent symbols often indicate double letters.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-089",
+            "prompt": "A four-letter cipher word has the pattern ABAB. Which English word fits?",
+            "choices": [
+              "Book",
+              "Tree",
+              "Ship",
+              "Papa"
+            ],
+            "correctIndex": 3,
+            "explanation": "Papa follows the ABAB pattern.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1506,132 @@
             "explanation": "Nine clues are satisfied and one is not.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-027",
+            "prompt": "How do you check a solution?",
+            "choices": [
+              "Check the title only",
+              "Count the letters only",
+              "Look only at the first word",
+              "Decode the full message and confirm it makes sense"
+            ],
+            "correctIndex": 3,
+            "explanation": "A complete solution must produce readable and consistent plaintext.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-028",
+            "prompt": "Why check a solution against the full message?",
+            "choices": [
+              "Partial matches are always correct",
+              "The key is never needed",
+              "A partial match can hide an error",
+              "Full messages are always shorter"
+            ],
+            "correctIndex": 2,
+            "explanation": "A wrong letter can fit one word but fail elsewhere.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-029",
+            "prompt": "After decoding, one word reads \"PLANT\" but the clue says the answer is a fruit. What should you do?",
+            "choices": [
+              "Accept the answer anyway",
+              "Recheck the letter mapping and look for a different answer",
+              "Stop without checking",
+              "Change the clue"
+            ],
+            "correctIndex": 1,
+            "explanation": "A mismatch means a letter or assumption needs review.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-060",
+            "prompt": "What is the final check of a cipher solution?",
+            "choices": [
+              "Confirm the whole message is readable and consistent",
+              "Look at the first letter only",
+              "Stop after one line",
+              "Count the words only"
+            ],
+            "correctIndex": 0,
+            "explanation": "A full check catches errors in any part of the message.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-061",
+            "prompt": "Why is a solution that reads well in one line still risky?",
+            "choices": [
+              "Short lines are always wrong",
+              "Other lines may reveal contradictions",
+              "Readable lines cannot be wrong",
+              "Lines do not matter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Errors can appear later in the message.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-062",
+            "prompt": "After solving a word, you find one letter conflicts with a clue later in the message. What is the best step?",
+            "choices": [
+              "Start over without notes",
+              "Keep the word and ignore the clue",
+              "Change the message",
+              "Review the mapping and correct the conflicting letter"
+            ],
+            "correctIndex": 3,
+            "explanation": "Evidence from later clues should guide the correction.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-090",
+            "prompt": "Why check a solution after decoding the whole message?",
+            "choices": [
+              "To make the message shorter",
+              "To ensure it reads consistently throughout",
+              "To change the cipher",
+              "To avoid needing clues"
+            ],
+            "correctIndex": 1,
+            "explanation": "Checking the full message catches inconsistencies.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-091",
+            "prompt": "Why is a partial solution not enough?",
+            "choices": [
+              "Partial solutions are always correct",
+              "Partial solutions remove the cipher",
+              "Errors may appear in sections not yet checked",
+              "Partial solutions are required by law"
+            ],
+            "correctIndex": 2,
+            "explanation": "A complete check is needed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-092",
+            "prompt": "A decoded sentence makes sense except for one name. What should you do?",
+            "choices": [
+              "Recheck the letters for that name",
+              "Ignore the name",
+              "Replace the sentence",
+              "Assume the name is correct"
+            ],
+            "correctIndex": 0,
+            "explanation": "An inconsistency suggests a mapping error.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,132 @@
             "explanation": "Explaining each step shows the logic rather than just the result.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-030",
+            "prompt": "What makes an explanation clear?",
+            "choices": [
+              "It shows the steps and clues used",
+              "It uses unrelated examples",
+              "It is written in code",
+              "It gives only the final answer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Clear explanations show how conclusions follow from clues.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-031",
+            "prompt": "Why should a codebuster explain each deduction?",
+            "choices": [
+              "To make the message longer",
+              "To hide the key",
+              "To prove it is random",
+              "So others can check the reasoning"
+            ],
+            "correctIndex": 3,
+            "explanation": "Explanations let others verify each step.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-032",
+            "prompt": "What is a good way to present an uncertain result?",
+            "choices": [
+              "State what is confirmed and what still needs checking",
+              "Change the cipher",
+              "Omit uncertain letters",
+              "State all guesses as facts"
+            ],
+            "correctIndex": 0,
+            "explanation": "Honest reporting separates confirmed steps from open questions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-063",
+            "prompt": "What should a codebuster show in a final explanation?",
+            "choices": [
+              "Only the decoded message",
+              "Only the cipher type",
+              "Only the decoder name",
+              "The key steps and evidence used"
+            ],
+            "correctIndex": 3,
+            "explanation": "Explanations show how the conclusion was reached.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-064",
+            "prompt": "Why write down rejected guesses?",
+            "choices": [
+              "They show which options were already ruled out",
+              "They hide the process",
+              "They are always correct",
+              "They replace the solution"
+            ],
+            "correctIndex": 0,
+            "explanation": "Recording eliminations prevents repeated work and shows reasoning.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-065",
+            "prompt": "Why is it valuable to state the evidence behind each deduction in a codebreaking report?",
+            "choices": [
+              "It shows how the conclusion follows from the evidence",
+              "It proves the cipher is easy",
+              "It removes the need for checks",
+              "It makes the solution shorter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stating the evidence lets others verify the reasoning.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-093",
+            "prompt": "What makes a codebreaking explanation strong?",
+            "choices": [
+              "It hides the clues",
+              "It lists only the answer",
+              "It shows each deduction and its evidence",
+              "It uses vague words"
+            ],
+            "correctIndex": 2,
+            "explanation": "Clear reasoning is easy to check.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-094",
+            "prompt": "Why note the clues used for each letter?",
+            "choices": [
+              "To make notes longer",
+              "To replace the solution",
+              "So others can verify the deductions",
+              "To hide the process"
+            ],
+            "correctIndex": 2,
+            "explanation": "Recorded clues allow checking.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-095",
+            "prompt": "A solution includes several deductions but no explanation of how they connect. What is the problem?",
+            "choices": [
+              "The answer is wrong",
+              "The solution is invalid",
+              "The deductions are random",
+              "Readers cannot follow or check the reasoning"
+            ],
+            "correctIndex": 3,
+            "explanation": "Linking steps is necessary for a convincing solution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1856,132 @@
             "explanation": "One correct option out of three equally likely options is 1/3.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-codebusters-033",
+            "prompt": "How do you handle more than one possible answer?",
+            "choices": [
+              "List the possibilities and test each against the clues",
+              "Erase all clues",
+              "Choose the first one you see",
+              "Assume the answer is random"
+            ],
+            "correctIndex": 0,
+            "explanation": "Keeping all possibilities until evidence rules some out is a careful method.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-034",
+            "prompt": "Why should you not stop at the first plausible answer?",
+            "choices": [
+              "The puzzle has no answer",
+              "Another possibility may also fit the clues",
+              "Plausible answers cannot be checked",
+              "The first answer is always wrong"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cipher problems can have alternatives that must be tested.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-035",
+            "prompt": "Two keys both decode the first line. What is the best next step?",
+            "choices": [
+              "Ignore the second key",
+              "Choose the shorter key",
+              "Use the rest of the message to decide between them",
+              "Delete the first line"
+            ],
+            "correctIndex": 2,
+            "explanation": "Later text usually contains clues that separate viable options.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-066",
+            "prompt": "When several answers fit the clues, what is a good practice?",
+            "choices": [
+              "Choose the longest option",
+              "Pick the first option",
+              "Keep all viable options until more clues rule some out",
+              "Erase all options"
+            ],
+            "correctIndex": 2,
+            "explanation": "Preserving options avoids premature conclusions.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-067",
+            "prompt": "Two words fit a pattern but only one fits the sentence meaning. Which should you choose?",
+            "choices": [
+              "Neither",
+              "The first word found",
+              "The word that fits the sentence and the other clues",
+              "The shorter word"
+            ],
+            "correctIndex": 2,
+            "explanation": "Context and multiple clues determine the best answer.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-068",
+            "prompt": "Which statement best describes an uncertain cipher solution?",
+            "choices": [
+              "It is certain and final",
+              "It is random noise",
+              "It is impossible to check",
+              "It is consistent with the clues but not yet confirmed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Partial solutions can be consistent without being fully confirmed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-096",
+            "prompt": "What should you do when two solutions both fit the first line?",
+            "choices": [
+              "Choose the longer solution",
+              "Choose the first one",
+              "Keep both until later clues decide",
+              "Erase one solution"
+            ],
+            "correctIndex": 2,
+            "explanation": "Later clues often separate viable options.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-097",
+            "prompt": "What does a consistent but unconfirmed answer mean?",
+            "choices": [
+              "It is random",
+              "It is certainly correct",
+              "It fits the clues but needs more checks",
+              "It cannot be tested"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistency is promising but not final.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-codebusters-098",
+            "prompt": "Which approach is most careful when the evidence is incomplete?",
+            "choices": [
+              "Guess the final line",
+              "State what is confirmed and what still needs testing",
+              "Stop without recording",
+              "Claim a full solution"
+            ],
+            "correctIndex": 1,
+            "explanation": "Careful reporting separates facts from open questions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

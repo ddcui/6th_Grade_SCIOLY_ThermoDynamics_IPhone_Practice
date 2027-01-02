@@ -203,6 +203,118 @@
             "explanation": "Sentinel-6B is the newest satellite in the Jason series of ocean altimetry missions.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-001",
+            "prompt": "What is remote sensing?",
+            "choices": [
+              "Looking at objects through a microscope",
+              "Gathering information about an object without direct contact",
+              "Sending a probe to collect rock samples only",
+              "Measuring something by touching it"
+            ],
+            "correctIndex": 1,
+            "explanation": "Remote sensing collects data from a distance, usually with sensors on aircraft or satellites.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-002",
+            "prompt": "Which platform is commonly used for remote sensing?",
+            "choices": [
+              "Bicycle",
+              "Satellite",
+              "Thermometer only",
+              "Hand lens"
+            ],
+            "correctIndex": 1,
+            "explanation": "Satellites and aircraft carry sensors that observe Earth from above.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-003",
+            "prompt": "Why is remote sensing useful for monitoring large areas?",
+            "choices": [
+              "It can cover wide regions repeatedly",
+              "It works only on small objects",
+              "It removes the need for any data",
+              "It measures only temperature"
+            ],
+            "correctIndex": 0,
+            "explanation": "Satellite sensors can repeatedly map large regions and track change over time.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-037",
+            "prompt": "What is the main difference between passive and active remote sensing?",
+            "choices": [
+              "Active sensors work only underwater",
+              "Passive sensors detect natural energy, while active sensors send their own signal",
+              "Active sensors use only visible light",
+              "Passive sensors cannot detect light"
+            ],
+            "correctIndex": 1,
+            "explanation": "Radar is an active sensor that emits its own microwave pulses.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-038",
+            "prompt": "Why is radar useful for monitoring storms?",
+            "choices": [
+              "It cannot detect precipitation",
+              "It works only at night",
+              "It can see through clouds and rain",
+              "It measures sound only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Microwave signals penetrate clouds better than visible light.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-061",
+            "prompt": "Which approach defines remote sensing?",
+            "choices": [
+              "Drawing maps by hand only",
+              "Collecting information about objects from a distance",
+              "Touching samples directly",
+              "Measuring only in a lab"
+            ],
+            "correctIndex": 1,
+            "explanation": "Remote sensing gathers data without direct contact.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-062",
+            "prompt": "Which platform is most commonly used for satellite remote sensing?",
+            "choices": [
+              "Hand-held ruler",
+              "Orbiting satellite",
+              "Submarine hull",
+              "Laboratory bench"
+            ],
+            "correctIndex": 1,
+            "explanation": "Satellites carry sensors to observe Earth from orbit.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-093",
+            "prompt": "What does an optical satellite sensor rely on?",
+            "choices": [
+              "Magnetic fields",
+              "Sound waves",
+              "Sunlight reflected from the surface",
+              "Its own light source"
+            ],
+            "correctIndex": 2,
+            "explanation": "Optical sensors detect reflected sunlight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -392,6 +504,118 @@
             "explanation": "CALIPSO, a lidar satellite that measures clouds and aerosols, launched in 2006.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-004",
+            "prompt": "What is the electromagnetic spectrum?",
+            "choices": [
+              "A map of Earth's oceans",
+              "A list of radio stations",
+              "The range of all types of electromagnetic radiation",
+              "A type of mineral"
+            ],
+            "correctIndex": 2,
+            "explanation": "The spectrum includes radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-005",
+            "prompt": "Which part of the spectrum is visible to humans?",
+            "choices": [
+              "Infrared",
+              "Ultraviolet",
+              "Microwaves",
+              "Visible light"
+            ],
+            "correctIndex": 3,
+            "explanation": "Visible light is the small band of wavelengths our eyes detect.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-006",
+            "prompt": "Why do longer wavelengths penetrate clouds better than visible light?",
+            "choices": [
+              "They are less strongly scattered by cloud droplets",
+              "They have more energy",
+              "They are stronger than visible light",
+              "They cannot be blocked by anything"
+            ],
+            "correctIndex": 0,
+            "explanation": "Longer wavelengths, such as radar and some infrared, are less affected by small particles.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-039",
+            "prompt": "What wavelength range is infrared?",
+            "choices": [
+              "Shorter than visible violet light",
+              "Longer than visible red light",
+              "Only radio waves",
+              "The same as X-rays"
+            ],
+            "correctIndex": 1,
+            "explanation": "Infrared wavelengths are longer than visible red.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-040",
+            "prompt": "Why are microwaves used in some remote sensing instruments?",
+            "choices": [
+              "They are visible to people",
+              "They are used only for sound",
+              "They penetrate clouds and vegetation in some conditions",
+              "They cannot interact with surfaces"
+            ],
+            "correctIndex": 2,
+            "explanation": "Microwave sensing can penetrate clouds and provide information about surface structure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-063",
+            "prompt": "What does electromagnetic radiation carry?",
+            "choices": [
+              "Mass only",
+              "Chemical bonds",
+              "Sound",
+              "Energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Electromagnetic waves transfer energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-064",
+            "prompt": "What is the relationship between wavelength and frequency for light?",
+            "choices": [
+              "Higher frequency means shorter wavelength",
+              "Frequency is always zero",
+              "They are unrelated",
+              "Higher frequency means longer wavelength"
+            ],
+            "correctIndex": 0,
+            "explanation": "Frequency and wavelength are inversely related for light.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-094",
+            "prompt": "What is the unit of wavelength often used for visible light?",
+            "choices": [
+              "Nanometers",
+              "Liters",
+              "Kilograms",
+              "Volts"
+            ],
+            "correctIndex": 0,
+            "explanation": "Visible wavelengths are measured in nanometers.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -581,6 +805,118 @@
             "explanation": "The Orbiting Carbon Observatory (OCO) failed to reach orbit when its rocket fairing did not separate in 2009.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-007",
+            "prompt": "Why are some wavelengths more useful for sensing than others?",
+            "choices": [
+              "They only travel in air",
+              "They interact differently with different materials",
+              "They are all equally useful",
+              "They have no interaction with materials"
+            ],
+            "correctIndex": 1,
+            "explanation": "Materials reflect, absorb and emit different wavelengths, which helps identify them.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-008",
+            "prompt": "Why do plants reflect near-infrared light strongly?",
+            "choices": [
+              "Leaf structure scatters near-infrared light strongly",
+              "Plants are made of glass",
+              "Plants emit visible light",
+              "Plants absorb all infrared light"
+            ],
+            "correctIndex": 0,
+            "explanation": "Healthy leaves have internal structures that scatter near-infrared light.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-009",
+            "prompt": "Which band is often used to tell healthy vegetation from bare soil?",
+            "choices": [
+              "Near-infrared and red",
+              "Radio waves only",
+              "Gamma rays",
+              "Ultraviolet only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Healthy plants absorb red light and reflect near-infrared, which makes them easy to distinguish.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-041",
+            "prompt": "Why can a dark, wet soil look different from dry soil in remote images?",
+            "choices": [
+              "Dry soil emits more sound",
+              "Wet soil has no color",
+              "Water reduces reflectance at many wavelengths",
+              "Water adds light"
+            ],
+            "correctIndex": 2,
+            "explanation": "Wet surfaces reflect less light than dry surfaces.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-042",
+            "prompt": "Why do scientists choose specific bands for a study of water?",
+            "choices": [
+              "Water only appears in radar",
+              "Water absorbs near-infrared strongly, so bands can highlight it",
+              "Water is invisible in all bands",
+              "Water reflects all wavelengths equally"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water strongly absorbs near-infrared, making it a distinct signal.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-065",
+            "prompt": "Why do healthy plants look green?",
+            "choices": [
+              "They reflect much green light and absorb red and blue",
+              "They emit green light only",
+              "They reflect only blue light",
+              "They absorb all green light"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chlorophyll absorbs red and blue light.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-066",
+            "prompt": "Healthy vegetation reflects strongly in near-infrared. What does this suggest about a dying plant?",
+            "choices": [
+              "Its near-infrared reflectance may drop",
+              "Plants cannot reflect infrared",
+              "Its reflectance will increase greatly",
+              "Near-infrared is unrelated"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stressed plants often reflect less near-infrared.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-095",
+            "prompt": "What is NDVI used to estimate?",
+            "choices": [
+              "Air pressure",
+              "Vegetation greenness",
+              "Soil salinity",
+              "Water depth"
+            ],
+            "correctIndex": 1,
+            "explanation": "NDVI compares red and near-infrared reflectance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -791,6 +1127,118 @@
             "explanation": "OCO-3 was launched from Cape Canaveral, Florida, and attached to the International Space Station.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-010",
+            "prompt": "Why do healthy leaves reflect near-infrared light?",
+            "choices": [
+              "They emit it as heat only",
+              "They have no cells",
+              "Their internal cell structures scatter it",
+              "They absorb it completely"
+            ],
+            "correctIndex": 2,
+            "explanation": "Healthy leaves have spongy tissue that reflects much near-infrared light.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-011",
+            "prompt": "What happens to near-infrared reflectance when a plant is stressed?",
+            "choices": [
+              "It always increases",
+              "It often decreases",
+              "It becomes zero",
+              "It changes to ultraviolet"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stressed or dying leaves lose internal structure, which reduces near-infrared reflectance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-012",
+            "prompt": "Why do healthy leaves look bright in near-infrared images but dark in visible red?",
+            "choices": [
+              "Chlorophyll reflects all visible light",
+              "Chlorophyll absorbs red light strongly",
+              "Leaves emit red light",
+              "Leaves do not interact with light"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chlorophyll absorbs red light, while near-infrared is strongly reflected.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-043",
+            "prompt": "What does healthy leaf tissue do to visible red light?",
+            "choices": [
+              "Emits it as heat only",
+              "Absorbs much of it",
+              "Turns it into sound",
+              "Reflects most of it"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chlorophyll absorbs red light strongly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-044",
+            "prompt": "Why does a drought-stressed crop reflect less near-infrared light?",
+            "choices": [
+              "It absorbs more red light only",
+              "It emits more visible light",
+              "Its leaves grow bigger",
+              "Its leaf structure is less healthy and scatters less light"
+            ],
+            "correctIndex": 3,
+            "explanation": "Loss of internal structure reduces near-infrared reflectance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-067",
+            "prompt": "What does a pixel represent in a satellite image?",
+            "choices": [
+              "A single object only",
+              "A small area on the ground",
+              "A cloud type",
+              "A tree"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each pixel covers a defined ground area.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-068",
+            "prompt": "A satellite image has 10 m resolution. What is the ground area of one pixel?",
+            "choices": [
+              "100 m²",
+              "10 m²",
+              "10,000 m²",
+              "1,000 m²"
+            ],
+            "correctIndex": 0,
+            "explanation": "10 m by 10 m = 100 m².",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-096",
+            "prompt": "What is a pixel's digital number?",
+            "choices": [
+              "The date of capture",
+              "The satellite's name",
+              "The recorded brightness value",
+              "The pixel's address"
+            ],
+            "correctIndex": 2,
+            "explanation": "Digital numbers store sensor values.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -980,6 +1428,118 @@
             "explanation": "Planck solved the blackbody problem by assuming energy comes in minimum packets. Setting a minimum energy for his standing waves started quantum physics.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-013",
+            "prompt": "What is a vegetation index?",
+            "choices": [
+              "A type of rain gauge",
+              "A map of soil color",
+              "A number that combines bands to describe plant health or density",
+              "A list of plant species"
+            ],
+            "correctIndex": 2,
+            "explanation": "Vegetation indices use reflectance values from multiple bands to summarize vegetation.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-014",
+            "prompt": "What does a higher NDVI value usually indicate?",
+            "choices": [
+              "Denser, healthier vegetation",
+              "Open water",
+              "Bare rock",
+              "Fresh snow"
+            ],
+            "correctIndex": 0,
+            "explanation": "NDVI is higher when vegetation is dense and healthy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-015",
+            "prompt": "Why is NDVI calculated from two bands instead of one?",
+            "choices": [
+              "Ratios of bands reduce the effect of overall brightness",
+              "Two bands are always required by law",
+              "One band cannot be measured",
+              "The second band changes the color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Combining bands highlights the difference in reflectance and reduces lighting effects.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-045",
+            "prompt": "What does a vegetation index use to compare bands?",
+            "choices": [
+              "The name of the satellite",
+              "The number of trees in a photo",
+              "The temperature of the air only",
+              "Ratios or differences of reflectance values"
+            ],
+            "correctIndex": 3,
+            "explanation": "Vegetation indices combine reflectance values from different wavelengths.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-046",
+            "prompt": "Why is a vegetation index sometimes less reliable in very dense forests?",
+            "choices": [
+              "It always increases without limit",
+              "It measures only soil",
+              "It can saturate and stop changing with increasing density",
+              "It ignores plants"
+            ],
+            "correctIndex": 2,
+            "explanation": "Many indices saturate at high vegetation density.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-069",
+            "prompt": "What is a spectral band?",
+            "choices": [
+              "A radio tower",
+              "A map border",
+              "A range of wavelengths recorded by a sensor",
+              "A type of cloud"
+            ],
+            "correctIndex": 2,
+            "explanation": "Bands capture specific wavelength ranges.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-070",
+            "prompt": "Why are multispectral images useful?",
+            "choices": [
+              "They remove clouds",
+              "They show sound",
+              "They record only one color",
+              "They record several bands that reveal different features"
+            ],
+            "correctIndex": 3,
+            "explanation": "Different bands highlight different materials.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-097",
+            "prompt": "What does a thermal band measure?",
+            "choices": [
+              "Soil moisture only",
+              "Cloud shape",
+              "Visible color",
+              "Emitted heat energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Thermal sensors detect heat radiation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1169,6 +1729,118 @@
             "explanation": "UV-A is the longest UV wavelength, so more of it passes through the ozone layer than UV-B or UV-C.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-016",
+            "prompt": "How can scientists track forests over time?",
+            "choices": [
+              "By comparing images from different dates",
+              "By measuring rainfall alone",
+              "By watching one photo only",
+              "By counting trees from the ground only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeated images show changes in forest cover, such as loss or regrowth.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-017",
+            "prompt": "Why must images from different dates be corrected before comparison?",
+            "choices": [
+              "Dates change the forest",
+              "Clouds make images identical",
+              "Images cannot be compared",
+              "Sun angle and atmosphere can change the brightness"
+            ],
+            "correctIndex": 3,
+            "explanation": "Corrections remove differences caused by lighting and atmosphere.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-018",
+            "prompt": "A forest image shows a sudden drop in NDVI over a small area. What should scientists do next?",
+            "choices": [
+              "Assume the forest has been destroyed",
+              "Remove the image from the record",
+              "Check with ground data before concluding",
+              "Ignore the change"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ground truth helps confirm the cause of a change.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-047",
+            "prompt": "What do long-term satellite records help scientists detect?",
+            "choices": [
+              "The speed of the wind",
+              "The color of rivers only",
+              "Gradual changes in forest cover",
+              "Only yesterday's weather"
+            ],
+            "correctIndex": 2,
+            "explanation": "Time series data show trends in land cover.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-048",
+            "prompt": "Why must changes in forest images be checked for cloud cover?",
+            "choices": [
+              "Clouds can hide the ground and create false change signals",
+              "Clouds have no effect",
+              "Clouds only appear in radar images",
+              "Clouds make the ground grow"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cloud shadows and cover can mimic land changes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-071",
+            "prompt": "What does a false-color image do?",
+            "choices": [
+              "Shows only true colors",
+              "Displays some bands with colors not seen by the eye",
+              "Removes all data",
+              "Makes images black and white only"
+            ],
+            "correctIndex": 1,
+            "explanation": "False color helps display invisible wavelengths.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-072",
+            "prompt": "Why might analysts use a false-color composite to map vegetation?",
+            "choices": [
+              "It makes vegetation disappear",
+              "It removes soils",
+              "It changes the sun's position",
+              "It can make healthy vegetation stand out"
+            ],
+            "correctIndex": 3,
+            "explanation": "Infrared bands highlight vegetation strongly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-098",
+            "prompt": "Why do image analysts correct for atmospheric effects?",
+            "choices": [
+              "Atmosphere removes bands",
+              "Atmosphere adds pixels",
+              "Haze and scattering alter measured values",
+              "Atmosphere changes the map projection"
+            ],
+            "correctIndex": 2,
+            "explanation": "Atmospheric correction improves accuracy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1379,6 +2051,118 @@
             "explanation": "Aqua is part of the A-train, not the GPM constellation. GPM's partner satellites include Suomi NPP, GCOM-W1 and Megha-Tropiques.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-019",
+            "prompt": "What does a thermal sensor detect?",
+            "choices": [
+              "Radio signals from the ground",
+              "Visible color only",
+              "Emitted infrared radiation related to temperature",
+              "Sound waves"
+            ],
+            "correctIndex": 2,
+            "explanation": "Thermal sensors measure heat emitted by objects.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-020",
+            "prompt": "Why do warmer objects appear brighter in a thermal image?",
+            "choices": [
+              "They have more mass",
+              "They absorb sound",
+              "They reflect more visible light",
+              "They emit more infrared radiation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Higher temperature increases emitted infrared energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-021",
+            "prompt": "Why might a thermal image show a warm spot on a roof?",
+            "choices": [
+              "Heat is escaping from inside the building",
+              "Sunlight is stored in the roof",
+              "The roof is made of metal only",
+              "The roof is always colder"
+            ],
+            "correctIndex": 0,
+            "explanation": "A warm spot can indicate heat loss or heat stored in the material.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-049",
+            "prompt": "Why is thermal imaging used to find leaks in pipes?",
+            "choices": [
+              "Thermal images show pipe weight",
+              "Thermal images show pipe length",
+              "Leaking water or heat can change surface temperatures",
+              "Thermal images show pipe color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Temperature differences can reveal hidden leaks.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-050",
+            "prompt": "Why do thermal images need calibration?",
+            "choices": [
+              "To convert sensor readings into accurate temperatures",
+              "To change the scene",
+              "To make images colorful",
+              "To remove the sun"
+            ],
+            "correctIndex": 0,
+            "explanation": "Calibration relates sensor signals to temperature.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-073",
+            "prompt": "What is a common way to detect water in satellite images?",
+            "choices": [
+              "Color blue only",
+              "Low reflectance in near-infrared",
+              "High reflectance in all bands",
+              "No bands"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water absorbs much near-infrared light.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-074",
+            "prompt": "A dark area appears in a near-infrared band. What might it be?",
+            "choices": [
+              "Water",
+              "Bright snow",
+              "Urban concrete",
+              "Dense healthy forest"
+            ],
+            "correctIndex": 0,
+            "explanation": "Water absorbs near-infrared and appears dark.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-099",
+            "prompt": "What is a scene in satellite imagery?",
+            "choices": [
+              "A type of sensor",
+              "A single image footprint",
+              "A color palette",
+              "A software menu"
+            ],
+            "correctIndex": 1,
+            "explanation": "A scene is one captured image area.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1568,6 +2352,118 @@
             "explanation": "Raman scattering is an inelastic form of scattering, where the light changes energy. Rayleigh scattering keeps the same energy.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-022",
+            "prompt": "Why does a thermal image show heat loss from buildings?",
+            "choices": [
+              "Heat loss reflects visible light",
+              "Heat loss is not detectable",
+              "Heat escaping through walls or roofs appears warm",
+              "Heat loss makes surfaces invisible"
+            ],
+            "correctIndex": 2,
+            "explanation": "Warm spots on the outside show where heat is escaping.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-023",
+            "prompt": "What building problem might a thermal image reveal?",
+            "choices": [
+              "Name of the owner",
+              "Number of windows only",
+              "Poor insulation or air leaks",
+              "Color of paint"
+            ],
+            "correctIndex": 2,
+            "explanation": "Thermal patterns show where heat escapes, which can signal insulation issues.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-024",
+            "prompt": "Why should thermal images be taken at a consistent time of day?",
+            "choices": [
+              "Sun and wind can change surface temperatures",
+              "Time changes the building's shape",
+              "Time affects the sensor color",
+              "Thermal sensors work only at noon"
+            ],
+            "correctIndex": 0,
+            "explanation": "Solar heating and wind can make results hard to compare if timing varies.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-051",
+            "prompt": "What does a cold spot on a warm wall in a thermal image suggest?",
+            "choices": [
+              "A perfect wall",
+              "Possible missing insulation or moisture",
+              "A surface made of metal",
+              "Strong heating from inside"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cold areas can indicate heat loss or moisture differences.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-052",
+            "prompt": "Why is a thermal image of a roof more useful after a night with little wind?",
+            "choices": [
+              "Wind removes heat from the sensor only",
+              "Wind creates heat",
+              "Wind makes roofs warmer",
+              "Wind can mix surface temperatures and hide differences"
+            ],
+            "correctIndex": 3,
+            "explanation": "Calm conditions make temperature differences easier to see.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-075",
+            "prompt": "What is a drawback of cloud cover for optical satellite images?",
+            "choices": [
+              "Clouds add detail",
+              "Clouds make the ground brighter",
+              "Clouds create the pixel",
+              "Clouds can block the ground view"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clouds obscure surface features.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-076",
+            "prompt": "A time series shows many cloudy scenes. What approach helps?",
+            "choices": [
+              "Use multiple dates or radar data",
+              "Ignore the site",
+              "Use only one cloudy image",
+              "Remove all imagery"
+            ],
+            "correctIndex": 0,
+            "explanation": "Combining dates or sensors reduces cloud gaps.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-100",
+            "prompt": "What does a georeferenced image contain?",
+            "choices": [
+              "Only sound",
+              "Coordinates linking pixels to locations",
+              "Only colors",
+              "Only text"
+            ],
+            "correctIndex": 1,
+            "explanation": "Georeferencing ties images to maps.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1756,6 +2652,118 @@
             "explanation": "The Rayleigh-Jeans law says blackbody radiation grows in proportion to temperature at long wavelengths.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-025",
+            "prompt": "What is a limit of thermal images?",
+            "choices": [
+              "They show all internal heat perfectly",
+              "They cannot detect warm objects",
+              "They show the chemical composition only",
+              "They show surface temperature, not the full interior"
+            ],
+            "correctIndex": 3,
+            "explanation": "A thermal image mainly shows surface emission, so interpretation needs care.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-026",
+            "prompt": "Why can reflective surfaces confuse thermal images?",
+            "choices": [
+              "They hide all heat",
+              "They emit heat only when dry",
+              "They never change",
+              "They reflect heat from other sources"
+            ],
+            "correctIndex": 3,
+            "explanation": "Reflections can make a surface look warmer or cooler than it is.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-027",
+            "prompt": "A shiny metal roof looks cool in a thermal image. What is a possible explanation?",
+            "choices": [
+              "It is not a roof",
+              "It emits only visible light",
+              "It reflects cold sky radiation",
+              "It has no heat at all"
+            ],
+            "correctIndex": 2,
+            "explanation": "Low-emissivity surfaces can appear misleadingly cool in thermal images.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-053",
+            "prompt": "Why can a thermal sensor give a misleading reading on a glossy surface?",
+            "choices": [
+              "Glossy surfaces emit no heat",
+              "Glossy surfaces are always warm",
+              "Reflections from other objects can change the apparent temperature",
+              "Glossy surfaces are invisible"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reflected radiation can distort apparent temperature readings.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-054",
+            "prompt": "What is a good way to check a thermal image on a surface with reflections?",
+            "choices": [
+              "Remove the sensor",
+              "Ignore the surface",
+              "Compare with a ground measurement or a known reference surface",
+              "Trust the color only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ground checks help confirm temperatures.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-077",
+            "prompt": "What does a land cover map show?",
+            "choices": [
+              "The types of surface across an area",
+              "Only the sea level",
+              "Only the weather",
+              "Only the population"
+            ],
+            "correctIndex": 0,
+            "explanation": "Land cover maps classify surface types.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-078",
+            "prompt": "A classified image mislabels water as shadow. What should be checked?",
+            "choices": [
+              "The map's color only",
+              "The training samples and band choices",
+              "The legend name only",
+              "The date of the map only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Classification depends on training data and bands.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-101",
+            "prompt": "What is a change detection analysis?",
+            "choices": [
+              "Coloring water blue",
+              "Comparing images from different dates",
+              "Removing clouds from maps",
+              "Measuring only one image"
+            ],
+            "correctIndex": 1,
+            "explanation": "Change detection finds differences over time.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1966,6 +2974,118 @@
             "explanation": "Argon makes up about 0.9% of the air, which is far more than a trace. CO₂, N₂O and H₂ are present in much smaller amounts.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-028",
+            "prompt": "What is ground truth?",
+            "choices": [
+              "A type of satellite",
+              "Data collected on the ground to check remote sensing results",
+              "Images taken from an airplane only",
+              "A map of underground rock"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ground truth confirms what the sensor shows at the surface.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-029",
+            "prompt": "Why is ground truth important?",
+            "choices": [
+              "It checks whether the remote data match reality",
+              "It makes the image colorful",
+              "It hides errors",
+              "It replaces the satellite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Comparison with field data validates the interpretation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-030",
+            "prompt": "An image classifies an area as forest, but field visits show farmland. What does this mean?",
+            "choices": [
+              "The farmland is a forest now",
+              "The classification needs correction",
+              "The field visit was wrong",
+              "The satellite is broken"
+            ],
+            "correctIndex": 1,
+            "explanation": "Disagreement with ground truth means the classification must be reviewed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-055",
+            "prompt": "What does a ground survey add to satellite data?",
+            "choices": [
+              "Colder sensors",
+              "Higher satellite orbit",
+              "Brighter images",
+              "Direct checks of what is on the surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "Field data verify what the satellite sees.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-056",
+            "prompt": "Why should ground truth samples cover several locations?",
+            "choices": [
+              "To capture variation across the study area",
+              "To collect only one point",
+              "To remove the need for satellites",
+              "To make the map smaller"
+            ],
+            "correctIndex": 0,
+            "explanation": "Several locations reveal whether results are consistent across the area.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-079",
+            "prompt": "What does resolution refer to in remote sensing?",
+            "choices": [
+              "The speed of the satellite",
+              "The color palette",
+              "The number of sensors",
+              "The detail an image can show"
+            ],
+            "correctIndex": 3,
+            "explanation": "Resolution describes detail.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-080",
+            "prompt": "A satellite has high spatial resolution but low temporal resolution. What does this mean?",
+            "choices": [
+              "It shows fine detail but revisits the site rarely",
+              "It has no resolution",
+              "It cannot image land",
+              "It revisits often but shows little detail"
+            ],
+            "correctIndex": 0,
+            "explanation": "Spatial and temporal resolution are different trade-offs.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-102",
+            "prompt": "What does a fire scar map show?",
+            "choices": [
+              "Cloud types",
+              "Population density",
+              "Areas burned over a period",
+              "Tree species"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fire scars mark burned areas.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2141,6 +3261,118 @@
             "explanation": "A-train is short for Afternoon Train, because its satellites cross the equator in the early afternoon.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-031",
+            "prompt": "How is remote sensing used in farming?",
+            "choices": [
+              "To replace all farm labor",
+              "To change weather",
+              "To monitor crop health and water stress",
+              "To make soil heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Farmers use images to find stressed fields and plan irrigation.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-032",
+            "prompt": "Why might a farmer use a drone image of a field?",
+            "choices": [
+              "To replace planting",
+              "To remove weeds by sight alone",
+              "To find areas that need water or fertilizer",
+              "To measure the farm's price"
+            ],
+            "correctIndex": 2,
+            "explanation": "High-resolution images show patterns in crop health across a field.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-033",
+            "prompt": "A field shows lower near-infrared reflectance in one corner. What is a reasonable next step?",
+            "choices": [
+              "Assume the sensor failed",
+              "Replace the entire field",
+              "Ignore the pattern",
+              "Inspect that corner on the ground for water or nutrient problems"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ground checks help identify whether the pattern reflects a real problem.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-057",
+            "prompt": "Which agricultural problem can remote sensing help detect early?",
+            "choices": [
+              "Farm ownership",
+              "Plant stress",
+              "Weather forecasts only",
+              "Soil color only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stress often changes reflectance before it is visible.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-058",
+            "prompt": "Why can drone imagery help a farmer more than a single satellite pass?",
+            "choices": [
+              "It can be flown when needed and can capture fine detail",
+              "It is cheaper than all satellites",
+              "It always has better global coverage",
+              "It has no detail"
+            ],
+            "correctIndex": 0,
+            "explanation": "Drones can target specific fields at flexible times.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-081",
+            "prompt": "What is a reference spectrum?",
+            "choices": [
+              "A map projection",
+              "A known spectral signature of a material",
+              "A satellite name",
+              "A spectrum of sound"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reference spectra help identify materials.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-082",
+            "prompt": "An unknown pixel's spectrum closely matches a known water spectrum. What is the best conclusion?",
+            "choices": [
+              "It is a cloud",
+              "It is definitely water in all cases",
+              "It is likely water",
+              "It is a mountain"
+            ],
+            "correctIndex": 2,
+            "explanation": "Spectral matching supports identification but has uncertainty.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-103",
+            "prompt": "What is a false positive in classification?",
+            "choices": [
+              "A sensor failure",
+              "A correct match",
+              "A pixel wrongly assigned to a class",
+              "A missing pixel"
+            ],
+            "correctIndex": 2,
+            "explanation": "False positives are incorrect assignments.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2316,6 +3548,118 @@
             "explanation": "A-train satellites use a sun-synchronous orbit, so they pass over each spot at about the same local time each day.",
             "difficulty": 2,
             "source": "2025 UChicago Invitational, Remote Sensing Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-remote-sensing-034",
+            "prompt": "Why combine several data sources?",
+            "choices": [
+              "Only one source is accurate",
+              "Combining sources removes all uncertainty",
+              "Each source reveals different information and can check the others",
+              "One source is always wrong"
+            ],
+            "correctIndex": 2,
+            "explanation": "Multiple sources reduce blind spots and increase confidence.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-035",
+            "prompt": "Why combine optical and thermal data for a study?",
+            "choices": [
+              "Optical data show only heat",
+              "Thermal data are identical to optical data",
+              "Optical shows surface patterns while thermal shows temperature",
+              "Thermal data show only color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Different sensors measure different properties of the same scene.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-036",
+            "prompt": "Satellite and ground data disagree about a lake's boundary. What is the best next step?",
+            "choices": [
+              "Choose the ground data automatically",
+              "Compare timing, resolution and methods to explain the difference",
+              "Choose the satellite data automatically",
+              "Delete both datasets"
+            ],
+            "correctIndex": 1,
+            "explanation": "Differences in timing, resolution and method can explain disagreement and should be examined.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-059",
+            "prompt": "Why combine radar and optical images in some studies?",
+            "choices": [
+              "Radar sees through clouds while optical images show surface color and patterns",
+              "Radar cannot detect surfaces",
+              "Combining adds weight",
+              "Optical images are always wrong"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different sensors complement each other under different conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-060",
+            "prompt": "An optical image is cloudy over a study area. What can a scientist use instead?",
+            "choices": [
+              "An older paper map only",
+              "Radar data that can see through clouds",
+              "No data",
+              "A photo from a phone only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Radar can provide information when clouds block optical sensors.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-083",
+            "prompt": "What is a sensor's field of view?",
+            "choices": [
+              "The area it observes at one time",
+              "The sensor's color",
+              "The number of pixels in the sensor",
+              "The satellite's name"
+            ],
+            "correctIndex": 0,
+            "explanation": "Field of view defines the observed area.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-084",
+            "prompt": "A wider field of view usually means what for image detail?",
+            "choices": [
+              "Only the color changes",
+              "Coverage is smaller and detail higher always",
+              "No change",
+              "Coverage is broader but detail may be lower"
+            ],
+            "correctIndex": 3,
+            "explanation": "Field of view and resolution trade off.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-104",
+            "prompt": "Why is a legend needed on a land cover map?",
+            "choices": [
+              "To explain the colors and classes",
+              "To list sensors",
+              "To show the date only",
+              "To show the satellite's path"
+            ],
+            "correctIndex": 0,
+            "explanation": "Legends translate colors to meaning.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2372,6 +3716,34 @@
             "explanation": "The forest spans 30 pixels by 30 pixels, so 30 × 30 = 900 pixels.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-remote-sensing-085",
+            "prompt": "Why do scientists calibrate sensors?",
+            "choices": [
+              "To remove clouds",
+              "To make measurements accurate",
+              "To set colors",
+              "To change the orbit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Calibration links sensor output to physical values.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-086",
+            "prompt": "A sensor reads 20 percent too high across all bands. What is this called?",
+            "choices": [
+              "Systematic error",
+              "No error",
+              "Random error",
+              "Spatial resolution"
+            ],
+            "correctIndex": 0,
+            "explanation": "A consistent offset is systematic error.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2421,6 +3793,34 @@
             "explanation": "Fast-changing events need frequent observation, even if each image has less detail.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-remote-sensing-087",
+            "prompt": "What does ground truth provide for image interpretation?",
+            "choices": [
+              "Field observations used to check remote sensing results",
+              "A color scale",
+              "A map projection",
+              "A type of satellite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ground truth validates image interpretation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-088",
+            "prompt": "Ground truth data were collected in a different season from the image. What is the concern?",
+            "choices": [
+              "Seasonal differences can change the surface appearance",
+              "The data are unusable always",
+              "Seasons do not affect vegetation",
+              "Ground truth is always same season"
+            ],
+            "correctIndex": 0,
+            "explanation": "Seasonal changes affect reflectance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2470,6 +3870,34 @@
             "explanation": "2 to the power of 10 equals 1024, so the sensor uses 10 bits per pixel.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-remote-sensing-089",
+            "prompt": "What is an advantage of repeated satellite images over time?",
+            "choices": [
+              "They can show change over time",
+              "They always show the same scene",
+              "They replace field data",
+              "They remove clouds"
+            ],
+            "correctIndex": 0,
+            "explanation": "Time series track changes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-090",
+            "prompt": "An image shows a lake shrinking over three years. What data is needed to support a conclusion?",
+            "choices": [
+              "One image only",
+              "A map of the lake's name",
+              "Consistent images taken at similar times of year",
+              "A photo from the ground only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Comparable dates reduce seasonal bias.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2526,6 +3954,34 @@
             "explanation": "Training areas are places with known land cover, which the classifier uses to learn each category's signature.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-remote-sensing-091",
+            "prompt": "What does a radar sensor do differently than an optical sensor?",
+            "choices": [
+              "It reads sound",
+              "It emits its own signal",
+              "It records only sunlight",
+              "It cannot see the ground"
+            ],
+            "correctIndex": 1,
+            "explanation": "Radar sends microwave signals and records returns.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-remote-sensing-092",
+            "prompt": "Why can radar work at night or through clouds?",
+            "choices": [
+              "It uses its own energy, not sunlight",
+              "It ignores the ground",
+              "It sees through all solid objects",
+              "It only works at noon"
+            ],
+            "correctIndex": 0,
+            "explanation": "Active sensors do not rely on the sun.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },

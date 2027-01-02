@@ -50,6 +50,118 @@
             "explanation": "A reference point gives the action a fixed place to start from.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-001",
+            "prompt": "What makes an instruction precise?",
+            "choices": [
+              "It uses only general hints",
+              "It leaves steps to the reader's guess",
+              "It gives exact actions, measurements and order",
+              "It is written without numbers"
+            ],
+            "correctIndex": 2,
+            "explanation": "Precise instructions say exactly what to do, how far, how long and in what order.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-002",
+            "prompt": "Which instruction is most precise?",
+            "choices": [
+              "Turn the knob 90 degrees clockwise",
+              "Do whatever feels correct",
+              "Adjust it until it looks right",
+              "Turn the knob a bit"
+            ],
+            "correctIndex": 0,
+            "explanation": "Exact angles and directions remove guesswork.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-003",
+            "prompt": "Why is \"about 5 cm\" less precise than \"5.0 cm\" in a procedure?",
+            "choices": [
+              "It allows more variation in the measurement",
+              "It is impossible to measure",
+              "It uses a different unit",
+              "It is longer to write"
+            ],
+            "correctIndex": 0,
+            "explanation": "A specified precision limits how much people can differ when following the steps.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-037",
+            "prompt": "Which instruction gives a precise direction for moving a cart?",
+            "choices": [
+              "Move the cart a bit",
+              "Go that way",
+              "Move the cart 20 cm forward along the track",
+              "Move it over there"
+            ],
+            "correctIndex": 2,
+            "explanation": "Distance and direction together make the step exact.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-038",
+            "prompt": "Which phrasing removes guesswork about where a marker goes?",
+            "choices": [
+              "Place it where it fits",
+              "Put it in a good spot",
+              "Place the marker 5.0 cm from the left edge of the paper",
+              "Place the marker near the edge"
+            ],
+            "correctIndex": 2,
+            "explanation": "Measurements and a fixed reference remove ambiguity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-061",
+            "prompt": "Which instruction is the most specific?",
+            "choices": [
+              "Adjust it",
+              "Turn the knob a bit",
+              "Make it work",
+              "Turn the knob one full turn clockwise"
+            ],
+            "correctIndex": 3,
+            "explanation": "Exact amount and direction are clear.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-062",
+            "prompt": "Which sentence best describes a position?",
+            "choices": [
+              "Place it nicely",
+              "Put the ruler over there",
+              "Place the ruler 2.0 cm from the edge, aligned with the tape",
+              "Place the ruler somewhere"
+            ],
+            "correctIndex": 2,
+            "explanation": "Measured distance and alignment remove guesswork.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-093",
+            "prompt": "Which instruction gives a direction and distance?",
+            "choices": [
+              "Walk a little",
+              "Head somewhere",
+              "Go over there",
+              "Walk 3 m north"
+            ],
+            "correctIndex": 3,
+            "explanation": "Direction and distance are explicit.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "The table edge stays in place and can serve as a reference.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-004",
+            "prompt": "What is a reference direction?",
+            "choices": [
+              "A map of the school",
+              "A fixed starting point that tells the reader where to begin a direction",
+              "A type of arrow",
+              "A list of compass points only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A reference direction tells the reader which way \"left\" or \"north\" means for the steps.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-005",
+            "prompt": "Why should instructions name a reference direction?",
+            "choices": [
+              "So \"left\" and \"right\" mean the same thing to every reader",
+              "So the reader can skip steps",
+              "So the paper is easier to fold",
+              "So the measurement is shorter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Without a reference, directions like left can be interpreted in different ways.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-006",
+            "prompt": "Which phrase gives the clearest reference direction for a robot that starts facing the wall?",
+            "choices": [
+              "Turn as needed",
+              "Go the usual direction",
+              "Turn that way",
+              "Turn to your right, as seen from the starting position facing the wall"
+            ],
+            "correctIndex": 3,
+            "explanation": "Stating the starting orientation and the side removes ambiguity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-039",
+            "prompt": "Which reference helps describe direction on a map?",
+            "choices": [
+              "North",
+              "A random point",
+              "The table leg",
+              "A favorite color"
+            ],
+            "correctIndex": 0,
+            "explanation": "A compass direction gives a fixed reference.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-040",
+            "prompt": "An instruction says \"turn left\" but does not say which way the robot faces. What is missing?",
+            "choices": [
+              "The battery brand",
+              "The robot's name",
+              "The robot's color",
+              "The starting orientation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Left is only meaningful relative to a known facing direction.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-063",
+            "prompt": "What is the best way to show a sequence of actions?",
+            "choices": [
+              "Random bullets",
+              "Only a picture",
+              "Numbered steps",
+              "One long paragraph"
+            ],
+            "correctIndex": 2,
+            "explanation": "Numbered steps show order clearly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-064",
+            "prompt": "An instruction says \"then add water\" but the previous step did not mention a container. What is missing?",
+            "choices": [
+              "The author",
+              "Which container to add water to",
+              "The water color",
+              "The date"
+            ],
+            "correctIndex": 1,
+            "explanation": "The container must be named for the step to be followed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-094",
+            "prompt": "What is a step number used for?",
+            "choices": [
+              "To show order",
+              "To show color",
+              "To show cost",
+              "To show size"
+            ],
+            "correctIndex": 0,
+            "explanation": "Numbers indicate sequence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Adding a direction and a distance gives a precise location.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-007",
+            "prompt": "Why should instructions avoid pronouns like \"it\" or \"there\"?",
+            "choices": [
+              "They can be unclear about what they refer to",
+              "They make sentences too short",
+              "They are always grammatically wrong",
+              "They are not allowed in science"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pronouns can point to the wrong object when several are mentioned.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-008",
+            "prompt": "Which version removes ambiguity?",
+            "choices": [
+              "Place the beaker on the tray, then place the flask next to the beaker.",
+              "Place this on that one.",
+              "Move it over there.",
+              "Put it there, then move that over."
+            ],
+            "correctIndex": 0,
+            "explanation": "Naming each object removes confusion about what is being moved.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-009",
+            "prompt": "In a procedure, what is the main risk of a vague word like \"this\"?",
+            "choices": [
+              "It changes the units",
+              "It removes the need for measurements",
+              "The reader may act on the wrong object",
+              "It lengthens the procedure"
+            ],
+            "correctIndex": 2,
+            "explanation": "Vague references can cause mistakes in setup or measurement.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-041",
+            "prompt": "Which sentence avoids a vague pronoun?",
+            "choices": [
+              "Place it on the tray.",
+              "Put that there.",
+              "Move this thing.",
+              "Place the red cup on the tray."
+            ],
+            "correctIndex": 3,
+            "explanation": "Naming the cup avoids confusion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-042",
+            "prompt": "Why is \"Place the block on it\" ambiguous when two blocks are present?",
+            "choices": [
+              "The sentence is too long",
+              "\"It\" could refer to either block",
+              "\"On\" is unclear only",
+              "\"It\" is always the block"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pronouns become unclear when more than one noun could fit.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-065",
+            "prompt": "Which word is the best replacement for \"it\" when the object is unclear?",
+            "choices": [
+              "The word \"thing\"",
+              "Nothing",
+              "A different pronoun",
+              "The name of the object"
+            ],
+            "correctIndex": 3,
+            "explanation": "Naming the object removes ambiguity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-066",
+            "prompt": "Why should a procedure define abbreviations?",
+            "choices": [
+              "So the text is shorter",
+              "So readers skip steps",
+              "So words look technical",
+              "So every reader understands them the same way"
+            ],
+            "correctIndex": 3,
+            "explanation": "Defined terms prevent confusion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-095",
+            "prompt": "What is an action verb?",
+            "choices": [
+              "A color",
+              "A word that tells what to do",
+              "A noun",
+              "A unit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Verbs name actions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "1 m = 100 cm, so 1.5 m = 150 cm.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-010",
+            "prompt": "What is the best unit for a small distance in an instruction?",
+            "choices": [
+              "Miles per hour",
+              "Kilometers",
+              "Millimeters",
+              "Light-years"
+            ],
+            "correctIndex": 2,
+            "explanation": "Millimeters give precise detail for small distances.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-011",
+            "prompt": "Which unit is most appropriate for measuring the mass of a small sample in a lab?",
+            "choices": [
+              "Grams",
+              "Tons",
+              "Kilometers",
+              "Liters"
+            ],
+            "correctIndex": 0,
+            "explanation": "Grams suit small laboratory masses.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-012",
+            "prompt": "Which unit fits a volume of liquid in a small beaker?",
+            "choices": [
+              "Milliliters",
+              "Light-years",
+              "Tons",
+              "Cubic kilometers"
+            ],
+            "correctIndex": 0,
+            "explanation": "Milliliters or liters are suitable volume units for liquids in a lab.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-043",
+            "prompt": "What is the best unit to write for a pencil length in a procedure?",
+            "choices": [
+              "Hours",
+              "Kilometers",
+              "Centimeters",
+              "Kilograms"
+            ],
+            "correctIndex": 2,
+            "explanation": "Centimeters suit small lengths.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-044",
+            "prompt": "Which unit is most appropriate for the volume of water in a cup?",
+            "choices": [
+              "Cubic kilometers",
+              "Tons",
+              "Light-years",
+              "Milliliters"
+            ],
+            "correctIndex": 3,
+            "explanation": "Milliliters are suited to small liquid volumes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-067",
+            "prompt": "Which unit is suitable for the length of a table?",
+            "choices": [
+              "Grams",
+              "Seconds",
+              "Meters",
+              "Milliliters"
+            ],
+            "correctIndex": 2,
+            "explanation": "Meters are suitable for tables.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-068",
+            "prompt": "What is the unit of time in \"heat for 90 s\"?",
+            "choices": [
+              "Seconds",
+              "Grams",
+              "Degrees",
+              "Liters"
+            ],
+            "correctIndex": 0,
+            "explanation": "s stands for seconds.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-096",
+            "prompt": "Which unit fits the mass of a small object?",
+            "choices": [
+              "Kilometers",
+              "Grams",
+              "Liters",
+              "Hours"
+            ],
+            "correctIndex": 1,
+            "explanation": "Grams are suited to small masses.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "0.2 m = 20 cm. 20 cm right − 30 cm left = 10 cm right.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-013",
+            "prompt": "Why include a unit with every number?",
+            "choices": [
+              "It makes the number's meaning clear",
+              "It changes the value",
+              "It makes the number larger",
+              "It is required only for big numbers"
+            ],
+            "correctIndex": 0,
+            "explanation": "Numbers without units can be misinterpreted.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-014",
+            "prompt": "Which instruction is clearest?",
+            "choices": [
+              "Add 25 mL of water.",
+              "Add 25 of something.",
+              "Add 25 of water.",
+              "Add water."
+            ],
+            "correctIndex": 0,
+            "explanation": "Including the unit specifies the amount exactly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-015",
+            "prompt": "A step says \"heat for 10\". What is missing?",
+            "choices": [
+              "The unit of time",
+              "The number of pages",
+              "The name of the student",
+              "The color of the beaker"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heating times need units such as minutes or seconds.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-045",
+            "prompt": "Which instruction includes a unit?",
+            "choices": [
+              "Heat the water hot.",
+              "Heat the water to 60.",
+              "Heat the water to 60 °C.",
+              "Heat the water to sixty."
+            ],
+            "correctIndex": 2,
+            "explanation": "The unit makes the target temperature clear.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-046",
+            "prompt": "What is missing from \"Wait 5\"?",
+            "choices": [
+              "The color",
+              "The location",
+              "The name of the person",
+              "The unit of time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Without a unit the reader cannot tell if it means seconds or minutes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-069",
+            "prompt": "Which phrase describes a measurement with a tolerance?",
+            "choices": [
+              "15 mL ± 0.5 mL",
+              "roughly 15 milliliters",
+              "some liquid",
+              "about 15"
+            ],
+            "correctIndex": 0,
+            "explanation": "A tolerance gives an allowed range.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-070",
+            "prompt": "A recipe says \"add flour until thick\". What is the problem?",
+            "choices": [
+              "It has no verb",
+              "Thickness is not measurable",
+              "Flour is not a food",
+              "Flour has no unit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Measurable criteria are clearer.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-097",
+            "prompt": "Why state the expected result of a step?",
+            "choices": [
+              "To make it longer",
+              "To change the unit",
+              "So readers can check their progress",
+              "To remove the step"
+            ],
+            "correctIndex": 2,
+            "explanation": "Expected results allow checking.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "4 ÷ 5 = 0.80, which is 80%.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-016",
+            "prompt": "How do you check an instruction?",
+            "choices": [
+              "Skip any step that seems odd",
+              "Read it once quickly",
+              "Follow it exactly as written and note any unclear step",
+              "Assume the author was clear"
+            ],
+            "correctIndex": 2,
+            "explanation": "Testing the instructions by following them reveals missing or unclear details.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-017",
+            "prompt": "Why should a reader test instructions with someone who has not seen them?",
+            "choices": [
+              "The author cannot read",
+              "A fresh reader can reveal hidden assumptions",
+              "Fresh readers make the instructions shorter",
+              "Outsiders remove the steps"
+            ],
+            "correctIndex": 1,
+            "explanation": "Someone new will notice unclear wording the author may overlook.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-018",
+            "prompt": "While testing, a reader cannot find the \"red wire\" in the kit. What should be fixed?",
+            "choices": [
+              "Ask the reader to guess",
+              "Remove the red wire from the instructions",
+              "Name the wire location or describe it more clearly",
+              "Change the wire to blue only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Clear identification of parts prevents confusion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-047",
+            "prompt": "How can you best check whether your instructions are clear?",
+            "choices": [
+              "Read them silently once",
+              "Assume they are clear",
+              "Have someone follow them without help",
+              "Ask a friend who wrote them"
+            ],
+            "correctIndex": 2,
+            "explanation": "A fresh reader reveals missing details.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-048",
+            "prompt": "A tester cannot find the second beaker. What should be changed?",
+            "choices": [
+              "Name the beaker and its location",
+              "Remove the beaker from the instructions",
+              "Use a different tester only",
+              "Ask the tester to guess"
+            ],
+            "correctIndex": 0,
+            "explanation": "Clear identification of objects prevents confusion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-071",
+            "prompt": "What should you check after writing steps?",
+            "choices": [
+              "Whether someone can follow them without help",
+              "Whether the font is big",
+              "Whether the title is long",
+              "Whether the page is color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Testing with a reader finds unclear parts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-072",
+            "prompt": "A reader asks which beaker to use. What should be fixed?",
+            "choices": [
+              "Remove the beakers",
+              "Identify the beaker clearly",
+              "Shorten the title",
+              "Add more color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Objects should be identified unambiguously.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-098",
+            "prompt": "What does \"repeat steps 3 to 5\" mean?",
+            "choices": [
+              "Skip them",
+              "Perform those steps again",
+              "Stop the test",
+              "Write them down only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Repeating is explicit.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "The final number is the last step.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-019",
+            "prompt": "Why number the steps?",
+            "choices": [
+              "To make the steps longer",
+              "To show the order and help readers track progress",
+              "To hide the steps",
+              "To remove the need for timing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Numbered steps allow readers to follow and return to the correct place.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-020",
+            "prompt": "What does a numbered step list help prevent?",
+            "choices": [
+              "Lost measurements only",
+              "Mass changes",
+              "Skipped or repeated steps",
+              "Color changes"
+            ],
+            "correctIndex": 2,
+            "explanation": "Numbers help the reader keep track of where they are.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-021",
+            "prompt": "Why should each numbered step contain one main action?",
+            "choices": [
+              "It makes the instructions shorter",
+              "It hides the results",
+              "It makes each step easier to follow and check",
+              "It removes the need for units"
+            ],
+            "correctIndex": 2,
+            "explanation": "One action per step reduces confusion and allows checking.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-049",
+            "prompt": "Why number steps in a procedure?",
+            "choices": [
+              "To hide the steps",
+              "To help people follow the order and find their place",
+              "To make steps longer",
+              "To remove timing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Numbers help track progress.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-050",
+            "prompt": "A step contains three separate actions. What is a better structure?",
+            "choices": [
+              "Remove the actions",
+              "Split it into three numbered steps",
+              "Combine it with the next step",
+              "Write it without numbers"
+            ],
+            "correctIndex": 1,
+            "explanation": "Single actions per step are easier to check.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-073",
+            "prompt": "What is a heading in a procedure?",
+            "choices": [
+              "A warning",
+              "A label that organizes sections",
+              "A conclusion",
+              "A measurement"
+            ],
+            "correctIndex": 1,
+            "explanation": "Headings help readers find sections.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-074",
+            "prompt": "A long procedure has no headings. What is the main effect?",
+            "choices": [
+              "Steps are removed",
+              "Readers read faster",
+              "Readers struggle to find sections",
+              "The procedure is more accurate"
+            ],
+            "correctIndex": 2,
+            "explanation": "Headings improve navigation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-099",
+            "prompt": "Why specify the starting point of a measurement?",
+            "choices": [
+              "To make measurements comparable",
+              "To hide the result",
+              "To change the scale",
+              "To make the ruler heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Reference points matter.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "The reference is the edge, from which the 4 cm distance is measured.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-022",
+            "prompt": "What makes a step complete?",
+            "choices": [
+              "It names the result only",
+              "It includes the action, the object and the measurement",
+              "It includes only the action",
+              "It includes only the object"
+            ],
+            "correctIndex": 1,
+            "explanation": "A complete step says what to do, to what, and how much.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-023",
+            "prompt": "Which step is complete?",
+            "choices": [
+              "Pour the water.",
+              "Pour 50 mL of water into the 100 mL graduated cylinder.",
+              "Fill something.",
+              "Add the liquid."
+            ],
+            "correctIndex": 1,
+            "explanation": "Naming the amount and container makes the step complete.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-024",
+            "prompt": "Which detail is missing from \"Stir the solution\"?",
+            "choices": [
+              "How long and how fast to stir",
+              "The color of the stirrer",
+              "The brand of the beaker",
+              "The name of the author"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stirring instructions should include duration and speed when they matter.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-051",
+            "prompt": "Which of these steps includes the amount, the container and the action?",
+            "choices": [
+              "Add vinegar.",
+              "Pour something.",
+              "Add 10 mL of vinegar to the beaker and stir for 30 s.",
+              "Stir it."
+            ],
+            "correctIndex": 2,
+            "explanation": "It names the amount, the container, and the action.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-052",
+            "prompt": "What is missing from \"Stir the mixture\"?",
+            "choices": [
+              "The table number",
+              "How long and how vigorously to stir",
+              "The mixture's color",
+              "The author's name"
+            ],
+            "correctIndex": 1,
+            "explanation": "Duration and intensity can change results.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-075",
+            "prompt": "Which step names a tool and its setting?",
+            "choices": [
+              "Wait",
+              "Start the timer",
+              "Use it",
+              "Set the timer to 2 minutes"
+            ],
+            "correctIndex": 3,
+            "explanation": "The setting and tool are clear.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-076",
+            "prompt": "A step says \"heat until it boils\". What is missing?",
+            "choices": [
+              "A color",
+              "The author's name",
+              "A length",
+              "A way to recognize boiling and safety notes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clear criteria and safety help readers complete the step.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-100",
+            "prompt": "What does a caution note do?",
+            "choices": [
+              "Warns of a possible problem",
+              "Lists materials",
+              "Gives the answer",
+              "Sets the title"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cautions prevent mistakes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "A real test reveals sequence problems that writing alone may miss.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-025",
+            "prompt": "Why check the order of steps?",
+            "choices": [
+              "Order does not matter",
+              "Some steps depend on earlier steps",
+              "Steps can be shuffled safely",
+              "Order only affects the font"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many procedures require a specific sequence to work correctly.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-026",
+            "prompt": "What is a dependency in a procedure?",
+            "choices": [
+              "A final result",
+              "A list of materials",
+              "A step that requires an earlier step to be finished",
+              "A step that has no effect"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dependencies show which steps must come first.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-027",
+            "prompt": "A step says to read the thermometer before the beaker is heated. What is the problem?",
+            "choices": [
+              "Thermometers must never be read",
+              "Steps cannot be reordered",
+              "The reading may need to happen after heating",
+              "Beakers cannot be heated"
+            ],
+            "correctIndex": 2,
+            "explanation": "Checking the dependency order prevents invalid measurements.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-053",
+            "prompt": "Why must steps be in a specific order?",
+            "choices": [
+              "Order is optional",
+              "Later steps may depend on earlier ones",
+              "Steps can be shuffled",
+              "Order only affects the font"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many procedures depend on sequence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-054",
+            "prompt": "A step says to measure a solution before it is mixed. What is the concern?",
+            "choices": [
+              "Measurement is always after mixing",
+              "The step is invalid",
+              "Mixing must come first in every case",
+              "Measuring before mixing may be the intended order, so the instruction must state the order clearly"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sequence must be clear so steps are done correctly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-077",
+            "prompt": "What is a prerequisite step?",
+            "choices": [
+              "A step that must happen before another",
+              "A warning only",
+              "A title",
+              "A final result"
+            ],
+            "correctIndex": 0,
+            "explanation": "Prerequisites set the order.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-078",
+            "prompt": "Step 5 needs a reagent prepared in step 2, but step 2 is missing. What should be done?",
+            "choices": [
+              "Guess the reagent",
+              "Add the missing step",
+              "Skip step 5",
+              "Delete step 5"
+            ],
+            "correctIndex": 1,
+            "explanation": "Missing prerequisites break the procedure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-101",
+            "prompt": "Why write instructions in the present tense?",
+            "choices": [
+              "To make them past events",
+              "To give clear commands",
+              "To change units",
+              "To hide actions"
+            ],
+            "correctIndex": 1,
+            "explanation": "Commands are usually present tense.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "A clear procedure allows others to repeat and check the work.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-028",
+            "prompt": "What should a procedure include?",
+            "choices": [
+              "Only the conclusion",
+              "Only the author's name",
+              "Materials, steps, safety notes and expected results",
+              "Only a picture"
+            ],
+            "correctIndex": 2,
+            "explanation": "A complete procedure gives the information needed to repeat the work safely.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-029",
+            "prompt": "Why list materials before the steps?",
+            "choices": [
+              "So materials are hidden",
+              "So the reader can gather everything before starting",
+              "So the steps are shorter",
+              "So the steps can be skipped"
+            ],
+            "correctIndex": 1,
+            "explanation": "A materials list prevents interruptions during the procedure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-030",
+            "prompt": "A procedure uses a chemical but gives no safety note. What should be added?",
+            "choices": [
+              "Appropriate safety precautions",
+              "A longer title",
+              "A different color",
+              "A second author"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hazardous materials require safety information.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-055",
+            "prompt": "What should a procedure list first?",
+            "choices": [
+              "The conclusion",
+              "The author's signature",
+              "The final photo",
+              "Materials needed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Listing materials prevents interruptions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-056",
+            "prompt": "A procedure includes heating liquids but no safety note. What should be added?",
+            "choices": [
+              "A heat and burn precaution",
+              "A color change note",
+              "A different author",
+              "A longer title"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hazards require safety information.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-079",
+            "prompt": "Why list all equipment at the start of a procedure?",
+            "choices": [
+              "So users can prepare before starting",
+              "So results change",
+              "So the procedure is longer",
+              "So steps are skipped"
+            ],
+            "correctIndex": 0,
+            "explanation": "Preparation prevents interruptions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-080",
+            "prompt": "Equipment is listed but one item is not named in any step. What should be done?",
+            "choices": [
+              "Check whether the item is needed and revise the list",
+              "Ignore the list",
+              "Delete the steps",
+              "Add it to every step"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lists should match what is used.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-102",
+            "prompt": "Which word best signals a condition?",
+            "choices": [
+              "If",
+              "Table",
+              "Three",
+              "Blue"
+            ],
+            "correctIndex": 0,
+            "explanation": "\"If\" introduces conditional steps.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "2 cm ÷ 10 cm = 0.20, which is 20%.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-031",
+            "prompt": "How do you describe a result?",
+            "choices": [
+              "Leave out numbers",
+              "Describe only what you expected",
+              "Use general words only",
+              "State what was observed with specific values and units"
+            ],
+            "correctIndex": 3,
+            "explanation": "Results should report observations precisely.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-032",
+            "prompt": "Which description of a result is clearest?",
+            "choices": [
+              "The water rose from 20.0 mL to 32.5 mL.",
+              "The water got bigger.",
+              "The water looked good.",
+              "The water changed a lot."
+            ],
+            "correctIndex": 0,
+            "explanation": "Specific values and units make a result measurable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-033",
+            "prompt": "A result says \"the plant grew tall\". What would improve it?",
+            "choices": [
+              "Give the height in centimeters and the number of days",
+              "Add a picture only",
+              "Remove the measurement",
+              "Use a brighter adjective"
+            ],
+            "correctIndex": 0,
+            "explanation": "Measured height and time make the result checkable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-057",
+            "prompt": "Which description of a result is most useful?",
+            "choices": [
+              "The temperature rose from 20.0 °C to 35.5 °C in 4 minutes.",
+              "The water was interesting.",
+              "The water got hot.",
+              "The water did something."
+            ],
+            "correctIndex": 0,
+            "explanation": "Specific values and units make the result clear.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-058",
+            "prompt": "A result says \"the paper was wet\". What would improve it?",
+            "choices": [
+              "Use a brighter color word",
+              "Add a picture only",
+              "Remove the measurement",
+              "State how much water was absorbed, in grams or milliliters"
+            ],
+            "correctIndex": 3,
+            "explanation": "Quantitative results are more useful.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-081",
+            "prompt": "What makes a result statement clear?",
+            "choices": [
+              "It omits the value",
+              "It uses only adjectives",
+              "It uses a guess",
+              "It includes a measured value and unit"
+            ],
+            "correctIndex": 3,
+            "explanation": "Values and units are needed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-082",
+            "prompt": "A result reads \"the plant grew a lot\". How can it be improved?",
+            "choices": [
+              "Give the height change with a unit",
+              "Add more adjectives",
+              "Remove the result",
+              "Change the plant"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quantitative language is more informative.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-103",
+            "prompt": "What is a data table used for in a procedure?",
+            "choices": [
+              "Setting prices",
+              "Recording results",
+              "Listing authors",
+              "Decorating the page"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tables organize results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "(9.8 + 10.2 + 10.0) ÷ 3 = 10.0 cm.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-034",
+            "prompt": "Why use precise words in a report?",
+            "choices": [
+              "So readers understand exactly what happened",
+              "So readers skip it",
+              "So the report is longer",
+              "So the report sounds more formal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Precise wording reduces misunderstanding.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-035",
+            "prompt": "Which word choice is more precise?",
+            "choices": [
+              "Fine",
+              "Bad",
+              "Mixed",
+              "Nice"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mixed specifies the result more precisely than vague words.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-036",
+            "prompt": "Which phrase is more precise than \"a lot of gas was produced\"?",
+            "choices": [
+              "Quite a bit of gas was made",
+              "Gas was produced in great amounts",
+              "About 250 mL of gas was collected",
+              "Plenty of gas appeared"
+            ],
+            "correctIndex": 2,
+            "explanation": "A measured volume replaces a vague quantity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-059",
+            "prompt": "Which phrase is most precise?",
+            "choices": [
+              "The sample changed a lot.",
+              "The sample got lighter.",
+              "The sample lost 2.5 g of mass.",
+              "The sample was different."
+            ],
+            "correctIndex": 2,
+            "explanation": "A measured change is precise.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-060",
+            "prompt": "Why use exact words in a report?",
+            "choices": [
+              "So the report hides results",
+              "So readers can understand and repeat the procedure",
+              "So the report sounds long",
+              "So readers skip the details"
+            ],
+            "correctIndex": 1,
+            "explanation": "Exact wording supports accurate understanding.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-083",
+            "prompt": "What should a conclusion do?",
+            "choices": [
+              "Connect the result to the question",
+              "List equipment",
+              "Name the author",
+              "Repeat the procedure"
+            ],
+            "correctIndex": 0,
+            "explanation": "Conclusions explain what the data show.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-084",
+            "prompt": "A conclusion says the procedure was perfect. What is the problem?",
+            "choices": [
+              "It names the author",
+              "It makes claims without evidence",
+              "It is too long",
+              "It is too short"
+            ],
+            "correctIndex": 1,
+            "explanation": "Claims should be supported by evidence and limitations.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-104",
+            "prompt": "What is the final part of a good procedure?",
+            "choices": [
+              "Only a title",
+              "Only a list of names",
+              "Only a photo",
+              "Clean-up and safety steps"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clean-up ensures safe ending.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "A key explains the meaning of symbols, such as dashed lines for hidden edges or paths.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-085",
+            "prompt": "What is a safety warning?",
+            "choices": [
+              "A statement that alerts readers to a hazard",
+              "A list of materials",
+              "A measurement",
+              "A title"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warnings protect users.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-086",
+            "prompt": "A step uses a sharp blade but has no warning. What should be added?",
+            "choices": [
+              "A color",
+              "A longer title",
+              "The author's name",
+              "A cutting hazard warning and safe handling advice"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hazards should be named and controlled.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "Each symbol should have one meaning, and the key should explain it clearly.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-087",
+            "prompt": "Why use the same term for the same object throughout?",
+            "choices": [
+              "To hide objects",
+              "To change units",
+              "To avoid confusion",
+              "To make the text longer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistent terms prevent misunderstanding.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-088",
+            "prompt": "A procedure calls the same container a \"cup\", \"beaker\" and \"vessel\". What is the risk?",
+            "choices": [
+              "The container changes",
+              "It is always clearer",
+              "A reader may think they are different containers",
+              "No risk exists"
+            ],
+            "correctIndex": 2,
+            "explanation": "Inconsistent names create confusion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "Testing with only the written words reveals the gaps a reader would face.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-089",
+            "prompt": "What is a checklist in a procedure?",
+            "choices": [
+              "A list of items to verify before or after steps",
+              "A list of authors",
+              "A list of colors",
+              "A list of prices"
+            ],
+            "correctIndex": 0,
+            "explanation": "Checklists help confirm readiness.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-090",
+            "prompt": "A checklist says \"check equipment\" only. How can it be improved?",
+            "choices": [
+              "List each item and what to verify",
+              "Change the font",
+              "Add more adjectives",
+              "Remove the checklist"
+            ],
+            "correctIndex": 0,
+            "explanation": "Specific checks are easier to complete.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "Specific, consistent names with a listed item prevent searching and confusion.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-091",
+            "prompt": "Why should instructions be tested before publication?",
+            "choices": [
+              "To find errors and unclear steps",
+              "To change units",
+              "To remove the steps",
+              "To make the text heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Testing finds problems.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-write-it-do-it-092",
+            "prompt": "A tester completes the procedure but gets a different result than expected. What is the best next step?",
+            "choices": [
+              "Compare steps with the expected method and revise any unclear parts",
+              "Ignore the result",
+              "Remove the result",
+              "Blame the tester"
+            ],
+            "correctIndex": 0,
+            "explanation": "Differences point to unclear steps or conditions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

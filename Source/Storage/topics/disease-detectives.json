@@ -50,6 +50,132 @@
             "explanation": "A rate divides by group size, so a large group and a small group can be compared on equal terms.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-001",
+            "prompt": "What is an attack rate?",
+            "choices": [
+              "The percent of exposed people who become ill",
+              "The number of doctors at a clinic",
+              "The percent of all people in a town",
+              "The speed of an epidemic"
+            ],
+            "correctIndex": 0,
+            "explanation": "Attack rate = ill exposed ÷ total exposed × 100%.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-002",
+            "prompt": "At a picnic, 30 of 50 people who ate potato salad got sick. What is the attack rate for potato salad eaters?",
+            "choices": [
+              "20%",
+              "50%",
+              "60%",
+              "30%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Attack rate = 30 ÷ 50 × 100% = 60%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-003",
+            "prompt": "Among 20 people who did not eat potato salad, 2 got sick. Which comparison is most useful?",
+            "choices": [
+              "Eating potato salad made no difference",
+              "Non-eaters were healthier by chance alone",
+              "The two groups had the same attack rate",
+              "Attack rates are 60% for eaters and 10% for non-eaters"
+            ],
+            "correctIndex": 3,
+            "explanation": "Comparing exposed and unexposed attack rates helps identify a likely cause.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-037",
+            "prompt": "At a school event, 12 of 40 students who ate the chicken got sick, while 3 of 60 who did not eat it got sick. What is the attack rate among those who ate chicken?",
+            "choices": [
+              "5%",
+              "12%",
+              "30%",
+              "40%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Attack rate = 12 ÷ 40 = 30%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-038",
+            "prompt": "Using the same data, what is the ratio of attack rates (ate chicken to did not eat)?",
+            "choices": [
+              "Ratio of 12 to 3",
+              "Ratio of 2 to 1",
+              "Ratio of 30% to 5%, or 6",
+              "Ratio of 40 to 60"
+            ],
+            "correctIndex": 2,
+            "explanation": "30% ÷ 5% = 6, so chicken eaters were about six times as likely to become ill.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-039",
+            "prompt": "What is the difference between an attack rate and a case count?",
+            "choices": [
+              "An attack rate divides cases by exposed people, while a count is just the number of cases",
+              "They are identical",
+              "A count uses percent",
+              "An attack rate includes only the unexposed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rates compare risk across groups of different sizes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-062",
+            "prompt": "In a study, 8 of 20 people who drank the punch got ill, and 2 of 20 who did not got ill. What is the risk difference in percentage points?",
+            "choices": [
+              "6 percentage points",
+              "30 percentage points",
+              "40 percentage points",
+              "10 percentage points"
+            ],
+            "correctIndex": 1,
+            "explanation": "Attack rates are 40% and 10%, so the difference is 30 percentage points.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-063",
+            "prompt": "Why is the attack rate more useful than a count of cases when groups differ in size?",
+            "choices": [
+              "It compares risk across groups of different sizes",
+              "It shows only deaths",
+              "It counts only the youngest people",
+              "It removes the need for denominators"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rates adjust for different group sizes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-086",
+            "prompt": "What is an incubation period?",
+            "choices": [
+              "Time from exposure to symptom onset",
+              "Time of testing",
+              "Time of recovery",
+              "Time of death"
+            ],
+            "correctIndex": 0,
+            "explanation": "Incubation is exposure to onset.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +225,118 @@
             "explanation": "Mild or unusual symptoms can hide real cases, so the case definition must be applied with judgment.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-004",
+            "prompt": "What is a case definition?",
+            "choices": [
+              "A map of the outbreak",
+              "A test result",
+              "A list of doctors",
+              "A set of criteria for deciding who counts as a case"
+            ],
+            "correctIndex": 3,
+            "explanation": "A case definition sets clear rules for including or excluding people.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-005",
+            "prompt": "Why do investigators use a consistent case definition?",
+            "choices": [
+              "So the outbreak ends",
+              "So more people are counted",
+              "So cases are counted the same way",
+              "So symptoms are hidden"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistency prevents counting errors and makes comparisons valid.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-006",
+            "prompt": "A definition counts anyone with fever as a case. Why might this cause a problem?",
+            "choices": [
+              "It may include people with other illnesses",
+              "It excludes all sick people",
+              "It prevents testing",
+              "It only counts children"
+            ],
+            "correctIndex": 0,
+            "explanation": "A broad definition can include unrelated cases and distort the investigation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-040",
+            "prompt": "Why is a case definition often updated during an outbreak?",
+            "choices": [
+              "New information can refine who should be counted",
+              "Updates make the outbreak disappear",
+              "Case definitions never change",
+              "Updates are required only after the end"
+            ],
+            "correctIndex": 0,
+            "explanation": "Investigators revise definitions as symptoms and tests become clearer.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-041",
+            "prompt": "Two definitions give 20 cases and 35 cases for the same outbreak. What should investigators do?",
+            "choices": [
+              "Report only the larger number",
+              "Report only the smaller number",
+              "Ignore both",
+              "State which definition was used and explain the difference"
+            ],
+            "correctIndex": 3,
+            "explanation": "Definitions must be reported with counts.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-064",
+            "prompt": "A case definition requires a lab-confirmed test. What is a likely effect on the count?",
+            "choices": [
+              "Fewer cases are counted, possibly missing some true cases",
+              "More cases are counted",
+              "Deaths increase",
+              "No effect"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stricter definitions generally reduce case counts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-065",
+            "prompt": "Why should investigators describe how a case definition was applied?",
+            "choices": [
+              "So the outbreak ends",
+              "So others can interpret and compare counts",
+              "So the cases can be hidden",
+              "So the count changes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Clear application makes results comparable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-087",
+            "prompt": "What is a carrier in disease spread?",
+            "choices": [
+              "A vehicle only",
+              "A person who can spread an infection without symptoms",
+              "A type of vaccine",
+              "A test"
+            ],
+            "correctIndex": 1,
+            "explanation": "Asymptomatic carriers can transmit.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +386,118 @@
             "explanation": "Onset 2 days after the meal fits a single exposure at that meal, so the meal is the likely source.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-007",
+            "prompt": "What does an epidemic curve show?",
+            "choices": [
+              "The map of animal routes",
+              "The number of vaccines sold",
+              "Number of cases by date of onset",
+              "The average age of patients"
+            ],
+            "correctIndex": 2,
+            "explanation": "An epidemic curve plots cases over time by onset date.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-008",
+            "prompt": "What does a sharp peak in an epidemic curve suggest?",
+            "choices": [
+              "A slow spread from person to person only",
+              "Only children were affected",
+              "A common source exposure",
+              "No outbreak"
+            ],
+            "correctIndex": 2,
+            "explanation": "A rapid rise and fall often points to a single exposure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-009",
+            "prompt": "An epidemic curve has cases spread over several weeks with a rise and fall. What does this pattern suggest?",
+            "choices": [
+              "Only weather caused it",
+              "No infectious cause",
+              "A single-time exposure",
+              "Person-to-person spread"
+            ],
+            "correctIndex": 3,
+            "explanation": "A long curve often suggests person-to-person spread or repeated exposures.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-042",
+            "prompt": "What does a point-source epidemic curve look like?",
+            "choices": [
+              "A fall before a rise",
+              "A series of random dots",
+              "A steady linear line",
+              "A rapid rise and drop over about one incubation period"
+            ],
+            "correctIndex": 3,
+            "explanation": "A single exposure leads to cases within a limited time window.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-043",
+            "prompt": "Cases appear in waves separated by about two weeks. What could this suggest?",
+            "choices": [
+              "Repeated exposures or a second source",
+              "A single exposure at one time",
+              "No outbreak at all",
+              "Only weather effects"
+            ],
+            "correctIndex": 0,
+            "explanation": "Waves suggest repeated sources or a pattern of exposure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-066",
+            "prompt": "An epidemic curve with a steep peak and quick drop suggests what?",
+            "choices": [
+              "Person-to-person spread over months",
+              "A vaccine failure only",
+              "Long-term climate change",
+              "A brief common source"
+            ],
+            "correctIndex": 3,
+            "explanation": "A short, sharp peak often points to a one-time exposure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-067",
+            "prompt": "What does the length of the epidemic curve indicate?",
+            "choices": [
+              "The time over which cases began",
+              "The number of investigators",
+              "The number of vaccines",
+              "The color of the map"
+            ],
+            "correctIndex": 0,
+            "explanation": "The span of onset dates reflects how long the exposure or spread lasted.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-088",
+            "prompt": "What is a vector?",
+            "choices": [
+              "A map tool",
+              "A vaccine",
+              "A type of test",
+              "An organism that carries a pathogen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mosquitoes are vectors for some diseases.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +554,118 @@
             "explanation": "A host is the organism that an infectious agent lives in or on, such as a person.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-010",
+            "prompt": "What is an infectious agent?",
+            "choices": [
+              "A type of food",
+              "A medicine used for treatment",
+              "A microorganism or other agent that can cause disease",
+              "A symptom of disease"
+            ],
+            "correctIndex": 2,
+            "explanation": "Infectious agents include bacteria, viruses, fungi and parasites.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-011",
+            "prompt": "Which group includes Salmonella?",
+            "choices": [
+              "Viruses",
+              "Fungi",
+              "Protists",
+              "Bacteria"
+            ],
+            "correctIndex": 3,
+            "explanation": "Salmonella is a bacterium often linked to contaminated food.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-012",
+            "prompt": "Why can a virus not be treated with antibiotics?",
+            "choices": [
+              "Antibiotics target bacteria, not viruses",
+              "Viruses have no genes",
+              "Antibiotics only work on fungi",
+              "Viruses are too large"
+            ],
+            "correctIndex": 0,
+            "explanation": "Antibiotics act on bacterial structures and processes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-044",
+            "prompt": "Which feature allows an agent to spread from person to person?",
+            "choices": [
+              "Weight",
+              "Transmissibility",
+              "Color",
+              "Shape"
+            ],
+            "correctIndex": 1,
+            "explanation": "Transmissibility describes how easily an agent moves between hosts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-045",
+            "prompt": "What is the incubation period?",
+            "choices": [
+              "Time between two outbreaks",
+              "Time between two meals",
+              "Time a vaccine lasts",
+              "Time between exposure and the first symptoms"
+            ],
+            "correctIndex": 3,
+            "explanation": "The incubation period is the gap between infection and symptoms.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-068",
+            "prompt": "What is an infectious dose?",
+            "choices": [
+              "The price of a medicine",
+              "A type of food",
+              "The amount of an agent needed to cause infection",
+              "The number of symptoms"
+            ],
+            "correctIndex": 2,
+            "explanation": "Infectious dose varies among agents.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-069",
+            "prompt": "Why can a small infectious dose be dangerous?",
+            "choices": [
+              "Few organisms are needed to cause illness",
+              "Small doses are never infectious",
+              "Large doses are always harmless",
+              "Small doses remove immunity"
+            ],
+            "correctIndex": 0,
+            "explanation": "Agents with low infectious doses can cause disease with little exposure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-089",
+            "prompt": "What does a reservoir host do?",
+            "choices": [
+              "Removes vectors",
+              "Maintains a pathogen",
+              "Makes vaccines",
+              "Cures disease"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reservoirs keep pathogens in nature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +715,118 @@
             "explanation": "Cross-contamination moves germs from raw meat to foods that are not cooked.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-013",
+            "prompt": "How does a food-borne illness often spread?",
+            "choices": [
+              "Only through touch",
+              "Through contaminated food or water",
+              "Only through the air",
+              "Only through insects"
+            ],
+            "correctIndex": 1,
+            "explanation": "Food-borne illnesses spread when people consume contaminated food or drinks.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-014",
+            "prompt": "Why are raw eggs a common source of Salmonella?",
+            "choices": [
+              "Eggs are always sterile",
+              "Eggs can carry Salmonella on the shell or inside",
+              "Salmonella only lives in fruit",
+              "Eggs contain only sugar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Salmonella can be present on shells and sometimes inside eggs.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-015",
+            "prompt": "A restaurant cook handles raw chicken and then prepares salad without washing hands. What risk is created?",
+            "choices": [
+              "No risk",
+              "Cross-contamination",
+              "Freezing of the salad",
+              "Increased vitamin content"
+            ],
+            "correctIndex": 1,
+            "explanation": "Transferring germs from raw meat to ready-to-eat food is cross-contamination.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-046",
+            "prompt": "Which food is commonly linked to Salmonella outbreaks?",
+            "choices": [
+              "Unsalted crackers",
+              "Raw or undercooked poultry or eggs",
+              "Dry rice cakes",
+              "Bottled water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Salmonella is often linked to raw or undercooked poultry and eggs.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-047",
+            "prompt": "Why can food-borne illness cases appear days after a meal?",
+            "choices": [
+              "Toxins are never absorbed",
+              "The incubation period can be several hours to days",
+              "Food stays in the body forever",
+              "Symptoms appear before eating"
+            ],
+            "correctIndex": 1,
+            "explanation": "The time from exposure to symptoms depends on the agent.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-070",
+            "prompt": "Which practice reduces the risk of food-borne illness at home?",
+            "choices": [
+              "Eating raw meat",
+              "Leaving food out all day",
+              "Using the same cutting board for raw meat and vegetables",
+              "Cooking food to a safe internal temperature"
+            ],
+            "correctIndex": 3,
+            "explanation": "Adequate cooking kills most pathogens.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-071",
+            "prompt": "A restaurant keeps cooked food at room temperature for many hours. What risk does this create?",
+            "choices": [
+              "Loss of salt",
+              "Bacterial growth to harmful levels",
+              "Vitamin increase",
+              "Freezing of food"
+            ],
+            "correctIndex": 1,
+            "explanation": "Warm holding temperatures allow microbes to multiply.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-090",
+            "prompt": "What is a zoonosis?",
+            "choices": [
+              "A disease passed from animals to humans",
+              "A lab test",
+              "A vaccine type",
+              "A plant disease"
+            ],
+            "correctIndex": 0,
+            "explanation": "Zoonoses cross species.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +876,118 @@
             "explanation": "900 ÷ 1,000 = 0.90, which is 90%.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-016",
+            "prompt": "How do vaccines help stop spread?",
+            "choices": [
+              "They build immunity that lowers the number of susceptible people",
+              "They make people stronger",
+              "They remove all symptoms forever",
+              "They kill all germs in the body"
+            ],
+            "correctIndex": 0,
+            "explanation": "Immunized people are less likely to become infected and spread disease.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-017",
+            "prompt": "What is herd immunity?",
+            "choices": [
+              "Immunity in the soil",
+              "Enough immune people protect those who are not immune",
+              "Only animals are immune",
+              "Immunity from a single vaccine dose only"
+            ],
+            "correctIndex": 1,
+            "explanation": "When most people are immune, the spread of disease slows, protecting others.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-018",
+            "prompt": "Why do vaccines not protect everyone perfectly?",
+            "choices": [
+              "Vaccines are for mosquitoes",
+              "Some people cannot respond fully, and no vaccine is 100% effective",
+              "Vaccines never work",
+              "Vaccines work only on animals"
+            ],
+            "correctIndex": 1,
+            "explanation": "Vaccines reduce risk, but protection varies with person and vaccine.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-048",
+            "prompt": "Why does vaccinating a portion of a group reduce spread to unvaccinated people?",
+            "choices": [
+              "Vaccines kill the agent in everyone",
+              "Unvaccinated people become immune",
+              "Vaccines remove the need for contact",
+              "Fewer infected people are present to pass the agent on"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fewer infections lower the chance of transmission.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-049",
+            "prompt": "A vaccine is 90% effective. Roughly what share of vaccinated people would be expected to be protected?",
+            "choices": [
+              "Exactly 100%",
+              "About 10%",
+              "About 90%",
+              "About 50%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Vaccine effectiveness is an estimate of protection among vaccinated people.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-072",
+            "prompt": "What is the effect of vaccination on the number of susceptible people?",
+            "choices": [
+              "It makes people infected",
+              "It reduces susceptible people",
+              "It has no effect",
+              "It increases susceptible people"
+            ],
+            "correctIndex": 1,
+            "explanation": "Vaccination moves people from susceptible to protected.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-073",
+            "prompt": "Why might a community with high vaccination still see occasional cases?",
+            "choices": [
+              "Vaccines are not perfectly effective and some people remain unprotected",
+              "Cases come only from animals",
+              "Vaccines cause disease",
+              "Cases are impossible"
+            ],
+            "correctIndex": 0,
+            "explanation": "Protection is not complete for every person.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-091",
+            "prompt": "Which term describes protection that arises when enough people are immune?",
+            "choices": [
+              "A hospital room",
+              "A cleaning method",
+              "Protection when enough people are immune",
+              "A type of test"
+            ],
+            "correctIndex": 2,
+            "explanation": "Immunity protects the group.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1044,118 @@
             "explanation": "2 ÷ 20 = 0.10, which is 10%. The potato salad group is much higher.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-019",
+            "prompt": "What is a risk factor?",
+            "choices": [
+              "A condition or behavior that increases the chance of disease",
+              "A type of test",
+              "A medicine that prevents disease",
+              "A symbol on a map"
+            ],
+            "correctIndex": 0,
+            "explanation": "Risk factors increase the chance of becoming ill, such as eating certain foods.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-020",
+            "prompt": "Why is a risk factor not always a cause?",
+            "choices": [
+              "It never affects people",
+              "It is always a gene",
+              "It always causes disease",
+              "It may be associated with disease without causing it directly"
+            ],
+            "correctIndex": 3,
+            "explanation": "A risk factor shows association, and causation needs further evidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-021",
+            "prompt": "Smoking and lung cancer are linked. What evidence helps show a causal relationship?",
+            "choices": [
+              "Consistent patterns, a dose response and biological plausibility",
+              "Only one observation",
+              "A person's opinion",
+              "A single study with no controls"
+            ],
+            "correctIndex": 0,
+            "explanation": "Causal inference relies on multiple lines of evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-050",
+            "prompt": "Which condition is a risk factor for infection with a food-borne pathogen?",
+            "choices": [
+              "Using a clean cutting board",
+              "Eating unpasteurized dairy",
+              "Wearing gloves",
+              "Walking outdoors"
+            ],
+            "correctIndex": 1,
+            "explanation": "Unpasteurized products can carry pathogens.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-051",
+            "prompt": "A study finds that a risk factor doubles the risk of illness. What does doubling mean?",
+            "choices": [
+              "Every exposed person gets sick",
+              "The exposure causes the outbreak",
+              "Risk in exposed people is about two times risk in unexposed people",
+              "The study is invalid"
+            ],
+            "correctIndex": 2,
+            "explanation": "A relative risk of 2 means exposed people are twice as likely to get ill.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-074",
+            "prompt": "Which factor increases the risk of severe illness from a respiratory infection?",
+            "choices": [
+              "Older age or weakened immunity",
+              "Reading a book",
+              "Wearing a coat",
+              "Drinking water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Some groups have higher risk of severe disease.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-075",
+            "prompt": "Why do risk factors need careful study before conclusions are drawn?",
+            "choices": [
+              "Risk factors can be linked to outcomes without causing them",
+              "Risk factors always cause disease",
+              "Risk factors are random",
+              "Risk factors have no relationship"
+            ],
+            "correctIndex": 0,
+            "explanation": "Association must be tested against alternative explanations.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-092",
+            "prompt": "What is a case fatality rate?",
+            "choices": [
+              "Deaths among total population only",
+              "Vaccinations per year",
+              "Deaths among cases",
+              "Tests per day"
+            ],
+            "correctIndex": 2,
+            "explanation": "CFR uses cases as the denominator.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1205,118 @@
             "explanation": "A very small comparison group can make rates unreliable, so investigators may need more people.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-022",
+            "prompt": "What is a control group?",
+            "choices": [
+              "A comparison group not exposed to the factor being studied",
+              "A group that makes the decisions",
+              "A group that is always sick",
+              "A group that receives the most exposure"
+            ],
+            "correctIndex": 0,
+            "explanation": "A control group allows researchers to compare outcomes with and without exposure.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-023",
+            "prompt": "Why is a control group important in an outbreak study?",
+            "choices": [
+              "It shows whether exposure made a difference",
+              "It makes the outbreak bigger",
+              "It replaces the case definition",
+              "It stops symptoms"
+            ],
+            "correctIndex": 0,
+            "explanation": "Comparing exposed and unexposed groups reveals which exposure is linked to illness.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-024",
+            "prompt": "If 90% of exposed people and 85% of unexposed people became ill, what does this suggest?",
+            "choices": [
+              "The exposure caused all illness",
+              "The control group was wrong",
+              "The exposure had little effect",
+              "The outbreak was not real"
+            ],
+            "correctIndex": 2,
+            "explanation": "A small difference suggests the exposure may not explain much of the illness.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-052",
+            "prompt": "Why should a control group match the study group in other ways?",
+            "choices": [
+              "So differences in outcome can be attributed to the exposure",
+              "So illness is prevented",
+              "So the control group is smaller",
+              "So the study is shorter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Matching reduces the influence of other factors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-053",
+            "prompt": "A control group has an illness rate of 20% and the exposed group has 50%. What is the difference?",
+            "choices": [
+              "30 percentage points",
+              "2.5 times",
+              "30%",
+              "70%"
+            ],
+            "correctIndex": 0,
+            "explanation": "50% − 20% = 30 percentage points.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-076",
+            "prompt": "What is the purpose of comparing a case group with a control group?",
+            "choices": [
+              "To identify exposures more common among cases",
+              "To skip data analysis",
+              "To create new cases",
+              "To make cases disappear"
+            ],
+            "correctIndex": 0,
+            "explanation": "Comparisons reveal exposures linked to illness.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-077",
+            "prompt": "In a matched case-control study, what is matching used for?",
+            "choices": [
+              "To increase the number of cases",
+              "To control for factors such as age or sex",
+              "To make controls sick",
+              "To remove exposure"
+            ],
+            "correctIndex": 1,
+            "explanation": "Matching reduces confounding by known factors.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-093",
+            "prompt": "Why wash hands before eating?",
+            "choices": [
+              "To raise temperature",
+              "To reduce pathogen transfer",
+              "To change taste",
+              "To remove vitamins"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hand hygiene reduces transmission.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1366,118 @@
             "explanation": "The well is a suspect because the sick group shared that exposure. Testing the water would confirm it.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-025",
+            "prompt": "Why is correlation not proof of cause?",
+            "choices": [
+              "Two things can move together because of a third factor or chance",
+              "Correlation proves a test is accurate",
+              "Correlation cannot be measured",
+              "Correlation always means causation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Confounding variables and chance can create associations without causation.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-026",
+            "prompt": "What is a confounding variable?",
+            "choices": [
+              "A variable that is always zero",
+              "A type of graph",
+              "A third factor linked to both the exposure and the outcome",
+              "A person's name"
+            ],
+            "correctIndex": 2,
+            "explanation": "Confounders can create a false association between exposure and outcome.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-027",
+            "prompt": "Ice cream sales and drownings both rise in summer. What is the likely confounder?",
+            "choices": [
+              "Hot weather",
+              "Drowning causes ice cream sales",
+              "Swimming pools are closed",
+              "Ice cream causes drowning"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hot weather increases both ice cream sales and swimming, so it links them.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-054",
+            "prompt": "What is a confounder in an outbreak study?",
+            "choices": [
+              "A symptom that appears late",
+              "A factor linked to both the exposure and the illness",
+              "A test result",
+              "A factor that is always measured last"
+            ],
+            "correctIndex": 1,
+            "explanation": "A confounder can create a misleading association.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-055",
+            "prompt": "Illness is linked to both ice cream and sunburn. What is a likely confounder?",
+            "choices": [
+              "Blood type",
+              "Hand washing",
+              "Vaccination",
+              "Hot weather"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hot weather can lead to both increased ice cream eating and sunburn.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-078",
+            "prompt": "What is the main concern with a study that does not account for confounders?",
+            "choices": [
+              "The study becomes larger",
+              "The study shows more cases",
+              "The study ends early",
+              "The association may be misleading"
+            ],
+            "correctIndex": 3,
+            "explanation": "Uncontrolled confounders can distort results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-079",
+            "prompt": "Smokers drink more coffee and have more lung disease. What is a reasonable explanation for an association with coffee?",
+            "choices": [
+              "Smoking may confound the association",
+              "Coffee directly causes lung disease in all cases",
+              "Coffee prevents smoking",
+              "Lung disease causes coffee"
+            ],
+            "correctIndex": 0,
+            "explanation": "Smoking can be a common cause of both exposures.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-094",
+            "prompt": "What is a quarantine?",
+            "choices": [
+              "Separating people who may be infected",
+              "A hospital bed",
+              "A lab test",
+              "A vaccine dose"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quarantine limits spread.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1534,118 @@
             "explanation": "Stopping the source early limits how many people are exposed.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-028",
+            "prompt": "What is an outbreak?",
+            "choices": [
+              "A laboratory test",
+              "A regular flu season",
+              "A type of vaccine",
+              "An unusual increase in cases of a disease in a place or group"
+            ],
+            "correctIndex": 3,
+            "explanation": "An outbreak is more cases than expected in a specific place or group.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-029",
+            "prompt": "What is the first step in investigating an outbreak?",
+            "choices": [
+              "Close all schools at once",
+              "Blame one food without evidence",
+              "Stop all testing",
+              "Confirm that an outbreak is occurring"
+            ],
+            "correctIndex": 3,
+            "explanation": "Investigators first verify that more cases than expected are happening.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-030",
+            "prompt": "Why should investigators collect data from many cases before naming a source?",
+            "choices": [
+              "To keep cases secret",
+              "To avoid drawing conclusions from too few observations",
+              "To prevent any testing",
+              "To make the outbreak bigger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Larger samples reduce the chance of a false conclusion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-056",
+            "prompt": "Why should investigators verify that an outbreak is real?",
+            "choices": [
+              "Outbreaks are always real",
+              "Some spikes reflect reporting changes or chance",
+              "Verification stops all illness",
+              "Verification replaces cases"
+            ],
+            "correctIndex": 1,
+            "explanation": "Checking rules out false alarms and reporting artifacts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-057",
+            "prompt": "Several unrelated people report similar symptoms in one city. What is the next step?",
+            "choices": [
+              "Declare the cause immediately",
+              "Compare cases and look for shared exposures",
+              "Stop all testing",
+              "Ignore the reports"
+            ],
+            "correctIndex": 1,
+            "explanation": "Comparing cases helps reveal a common source.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-080",
+            "prompt": "What is the first question when an unusual cluster of cases appears?",
+            "choices": [
+              "Are these cases more than expected?",
+              "Who should be blamed?",
+              "What is the cure?",
+              "Which vaccine is best?"
+            ],
+            "correctIndex": 0,
+            "explanation": "Confirming an unusual excess is the first step in outbreak investigation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-081",
+            "prompt": "Why should investigators check for a change in testing before declaring an outbreak?",
+            "choices": [
+              "Testing causes disease",
+              "Testing is always the same",
+              "Increased testing can make cases appear more common",
+              "Testing removes all cases"
+            ],
+            "correctIndex": 2,
+            "explanation": "Better detection can create the appearance of an outbreak.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-095",
+            "prompt": "What is a sentinel surveillance system?",
+            "choices": [
+              "A military base",
+              "Monitoring at selected sites",
+              "A weather station",
+              "A school bell"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sentinel sites detect trends.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1695,118 @@
             "explanation": "Onset date, places and food eaten are the clues that link cases to one exposure.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-031",
+            "prompt": "What information should a case record include?",
+            "choices": [
+              "Only the patient's favorite food",
+              "Name, symptoms, onset date, exposures and test results",
+              "Only the hospital's name",
+              "Only a photo of the patient"
+            ],
+            "correctIndex": 1,
+            "explanation": "Complete case records support analysis of who was affected and why.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-032",
+            "prompt": "Why should onset date be recorded for each case?",
+            "choices": [
+              "It allows an epidemic curve to be drawn",
+              "It shows the patient's weight",
+              "It replaces a test result",
+              "It changes the symptoms"
+            ],
+            "correctIndex": 0,
+            "explanation": "Onset dates are the basis for plotting the outbreak over time.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-033",
+            "prompt": "Why should investigators record exposures such as foods eaten?",
+            "choices": [
+              "To avoid contacting patients",
+              "To make the records longer",
+              "To make the food cold",
+              "To compare exposure rates between ill and well people"
+            ],
+            "correctIndex": 3,
+            "explanation": "Exposure data are used to calculate attack rates and find likely sources.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-058",
+            "prompt": "Why record the date each symptom began?",
+            "choices": [
+              "It changes the symptoms",
+              "It replaces the case definition",
+              "It makes records shorter",
+              "It allows the epidemic curve and timing to be analyzed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Onset dates reveal the time pattern of the outbreak.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-059",
+            "prompt": "Why collect information on travel and contacts for each case?",
+            "choices": [
+              "It helps find shared exposures and transmission routes",
+              "It makes the report bigger",
+              "It identifies the case's favorite color",
+              "It replaces testing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shared travel or contacts can reveal how the agent spread.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-082",
+            "prompt": "Why should case histories include prior illnesses?",
+            "choices": [
+              "They change the outbreak date",
+              "They replace symptoms",
+              "They may reveal shared risks or earlier exposures",
+              "They are not useful"
+            ],
+            "correctIndex": 2,
+            "explanation": "Medical and exposure history can help explain cases.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-083",
+            "prompt": "Why should interview records be standardized across investigators?",
+            "choices": [
+              "To make records shorter",
+              "To keep data consistent and comparable",
+              "To hide differences",
+              "To avoid interviews"
+            ],
+            "correctIndex": 1,
+            "explanation": "Consistent questions reduce variation from interviewer differences.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-096",
+            "prompt": "What is a positive predictive value?",
+            "choices": [
+              "Age of patient",
+              "Test price",
+              "Probability of disease given a positive test",
+              "Number of samples"
+            ],
+            "correctIndex": 2,
+            "explanation": "PPV depends on prevalence and test performance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1856,118 @@
             "explanation": "A sharp drop after removing the suspected source supports that source as the cause.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-disease-detectives-034",
+            "prompt": "Why is public warning important in an outbreak?",
+            "choices": [
+              "It stops the outbreak by itself",
+              "It increases panic without benefit",
+              "It replaces treatment",
+              "It helps people take steps to protect themselves"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clear warnings help people avoid exposure and seek care.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-035",
+            "prompt": "Why should warnings be specific?",
+            "choices": [
+              "They tell people what to avoid and what to do",
+              "They are always long",
+              "They replace the investigation",
+              "They hide the source"
+            ],
+            "correctIndex": 0,
+            "explanation": "Specific guidance, such as which product to avoid, protects people.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-036",
+            "prompt": "A recalled food is still sold in one store. What should investigators do?",
+            "choices": [
+              "Alert the store and the public with clear instructions",
+              "Change the case definition",
+              "Ignore it because it is one store",
+              "Wait for a month"
+            ],
+            "correctIndex": 0,
+            "explanation": "Immediate follow-up is needed when a known risk remains available.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-060",
+            "prompt": "Why should public warnings explain what to do, not only what happened?",
+            "choices": [
+              "Warnings are only for officials",
+              "Warnings should describe only numbers",
+              "Warnings should avoid advice",
+              "People need clear actions to protect themselves"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clear instructions help people respond effectively.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-061",
+            "prompt": "Which message is most useful in an outbreak warning?",
+            "choices": [
+              "Investigations are ongoing",
+              "Do not eat the recalled product and return it to the store",
+              "Some people may be concerned",
+              "An outbreak has occurred"
+            ],
+            "correctIndex": 1,
+            "explanation": "Specific guidance tells people what to do now.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-084",
+            "prompt": "What should a public health message include?",
+            "choices": [
+              "Only statistics",
+              "Only technical terms",
+              "Who is at risk and what they should do",
+              "Only the investigator's name"
+            ],
+            "correctIndex": 2,
+            "explanation": "Practical guidance helps people act.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-085",
+            "prompt": "Why should public messages be updated as the investigation changes?",
+            "choices": [
+              "Updates are not needed",
+              "New information may change the risk or advice",
+              "Messages never change",
+              "Updates create new diseases"
+            ],
+            "correctIndex": 1,
+            "explanation": "Accurate advice depends on current evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-disease-detectives-097",
+            "prompt": "Why report outbreaks to public health officials?",
+            "choices": [
+              "So they can respond quickly",
+              "So the outbreak ends automatically",
+              "So the pathogen changes",
+              "So the report is longer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Reporting enables action.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

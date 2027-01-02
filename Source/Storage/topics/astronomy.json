@@ -176,6 +176,132 @@
             "explanation": "A prism separates white light into a rainbow.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-001",
+            "prompt": "What is a light-year?",
+            "choices": [
+              "The speed of a star",
+              "The brightness of a galaxy",
+              "A unit of time for light",
+              "The distance light travels in one year"
+            ],
+            "correctIndex": 3,
+            "explanation": "A light-year is a distance, about 9.46 trillion kilometers.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-002",
+            "prompt": "About how far is one light-year in kilometers?",
+            "choices": [
+              "300,000 km per second",
+              "384,000 km",
+              "9.46 trillion km",
+              "150 million km"
+            ],
+            "correctIndex": 2,
+            "explanation": "Light travels about 300,000 km each second, which adds up to about 9.46 trillion km in a year.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-003",
+            "prompt": "Proxima Centauri is about 4.2 light-years away. About how long would light take to travel there?",
+            "choices": [
+              "4.2 hours",
+              "4.2 seconds",
+              "4.2 years",
+              "4.2 days"
+            ],
+            "correctIndex": 2,
+            "explanation": "A light-year is the distance light travels in one year, so light needs about 4.2 years.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-044",
+            "prompt": "How many kilometers are in one astronomical unit?",
+            "choices": [
+              "About 384,000",
+              "About 300,000",
+              "About 9.46 trillion",
+              "About 150 million"
+            ],
+            "correctIndex": 3,
+            "explanation": "One astronomical unit, the average Earth-Sun distance, is about 150 million kilometers.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-045",
+            "prompt": "Why are stars measured in light-years rather than kilometers?",
+            "choices": [
+              "Light-years measure brightness",
+              "Kilometers cannot measure space",
+              "Stars are made of light",
+              "Their distances are too large for convenient kilometer numbers"
+            ],
+            "correctIndex": 3,
+            "explanation": "Interstellar distances are enormous, so light-years give more manageable numbers.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-046",
+            "prompt": "A star is 50 light-years away. About how many kilometers is that?",
+            "choices": [
+              "About 9.46 trillion km",
+              "About 470 trillion km",
+              "About 150 million km",
+              "About 50 million km"
+            ],
+            "correctIndex": 1,
+            "explanation": "50 light-years × 9.46 trillion km per light-year ≈ 473 trillion km.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-071",
+            "prompt": "Which is the largest distance unit among these?",
+            "choices": [
+              "Meter",
+              "Astronomical unit",
+              "Light-year",
+              "Kilometer"
+            ],
+            "correctIndex": 2,
+            "explanation": "A light-year is about 63,000 astronomical units, so it is the largest of these units.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-072",
+            "prompt": "Why is the astronomical unit useful inside our solar system?",
+            "choices": [
+              "It is a unit of time",
+              "It is the average Earth-Sun distance",
+              "It measures star brightness",
+              "It measures the age of stars"
+            ],
+            "correctIndex": 1,
+            "explanation": "Distances between planets and the Sun are often expressed in AU.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-084",
+            "prompt": "How long does light from the Sun take to reach Earth, about?",
+            "choices": [
+              "About 8 hours",
+              "About 8 seconds",
+              "About 8 minutes",
+              "About 8 days"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Sun is about 150 million km away, and light travels about 300,000 km per second, so the trip takes about 8 minutes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -337,6 +463,146 @@
             "explanation": "Refracting telescopes bend light with lenses.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-004",
+            "prompt": "Why do telescopes help astronomers?",
+            "choices": [
+              "They turn stars into planets",
+              "They remove clouds from space",
+              "They collect more light than the eye can",
+              "They make stars move faster"
+            ],
+            "correctIndex": 2,
+            "explanation": "A larger mirror or lens gathers more light, so faint objects become visible.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-005",
+            "prompt": "What does a bigger telescope mirror allow?",
+            "choices": [
+              "Fainter objects to be seen",
+              "Stars to be closer",
+              "Light to slow down",
+              "Planets to become bigger"
+            ],
+            "correctIndex": 0,
+            "explanation": "A larger collecting area gathers more light and reveals fainter objects.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-006",
+            "prompt": "Why do astronomers often place telescopes high on mountains or in space?",
+            "choices": [
+              "The atmosphere blurs and absorbs some light",
+              "Air makes stars dimmer",
+              "Space makes planets orbit faster",
+              "Mountains make stars hotter"
+            ],
+            "correctIndex": 0,
+            "explanation": "The atmosphere causes twinkling and blocks some wavelengths, so high or space telescopes see more clearly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-007",
+            "prompt": "A telescope mirror is 4 times wider than another mirror. About how many times more light does it collect?",
+            "choices": [
+              "8 times",
+              "4 times",
+              "16 times",
+              "2 times"
+            ],
+            "correctIndex": 2,
+            "explanation": "Light collected depends on area. The area scales with diameter squared, so 4 × 4 = 16.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-047",
+            "prompt": "Why do telescopes need to be placed away from city lights?",
+            "choices": [
+              "City lights make stars bigger",
+              "Bright lights make faint objects harder to see",
+              "Lights make telescopes heavier",
+              "Telescopes cannot see at night"
+            ],
+            "correctIndex": 1,
+            "explanation": "Artificial light adds background glow that hides dim objects.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-048",
+            "prompt": "What is the main job of a telescope's objective lens or mirror?",
+            "choices": [
+              "Filter out ultraviolet light",
+              "Store images",
+              "Collect and focus light",
+              "Cool the instrument"
+            ],
+            "correctIndex": 2,
+            "explanation": "The objective gathers incoming light and brings it to focus.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-049",
+            "prompt": "Why do astronomers use radio telescopes?",
+            "choices": [
+              "To study radio waves from space that visible telescopes cannot detect",
+              "To block visible light",
+              "To see the inside of planets only",
+              "To make stars brighter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Radio telescopes detect long-wavelength radiation emitted by cold gas, pulsars and other objects.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-050",
+            "prompt": "A telescope has a 2 m mirror. Another has a 10 m mirror. Roughly how many times more light does the larger one collect?",
+            "choices": [
+              "10 times",
+              "5 times",
+              "25 times",
+              "2 times"
+            ],
+            "correctIndex": 2,
+            "explanation": "Area scales with diameter squared. (10 ÷ 2)² = 25.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-073",
+            "prompt": "Why do astronomers combine images from many telescopes?",
+            "choices": [
+              "To make the sky darker",
+              "To remove all stars",
+              "To change the color of planets",
+              "Each instrument reveals different wavelengths or details"
+            ],
+            "correctIndex": 3,
+            "explanation": "Multiple instruments observe different parts of the spectrum and give a fuller picture.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-085",
+            "prompt": "What is a major advantage of space telescopes over ground telescopes?",
+            "choices": [
+              "They never need power",
+              "They are always closer to stars",
+              "They see only radio waves",
+              "They avoid blurring from Earth's atmosphere"
+            ],
+            "correctIndex": 3,
+            "explanation": "Space telescopes view stars without atmospheric turbulence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -498,6 +764,104 @@
             "explanation": "A light-year is about 9.46 trillion km.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-008",
+            "prompt": "What does a spectrum tell us about a star?",
+            "choices": [
+              "Its name only",
+              "Its mass only",
+              "Its chemical makeup and temperature",
+              "Its exact distance only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Spectra show dark or bright lines from elements and reveal temperature and composition.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-009",
+            "prompt": "What do dark absorption lines in a star spectrum show?",
+            "choices": [
+              "The star is a galaxy",
+              "The star is moving backward",
+              "Elements in the star's outer layers absorbed certain wavelengths",
+              "The star has no atmosphere"
+            ],
+            "correctIndex": 2,
+            "explanation": "Atoms in a cooler gas absorb light at specific wavelengths, leaving dark lines.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-010",
+            "prompt": "Which tool splits starlight into its colors to create a spectrum?",
+            "choices": [
+              "Barometer",
+              "Seismograph",
+              "Spectrograph",
+              "Anemometer"
+            ],
+            "correctIndex": 2,
+            "explanation": "A spectrograph uses a prism or grating to spread light into a spectrum for study.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-051",
+            "prompt": "Why do some spectra show bright lines instead of dark lines?",
+            "choices": [
+              "The telescope is broken",
+              "The spectrum is upside down",
+              "The light source is cold and dark",
+              "A hot, thin gas emits light at specific wavelengths"
+            ],
+            "correctIndex": 3,
+            "explanation": "Emission lines occur when excited atoms release light at particular wavelengths.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-052",
+            "prompt": "What does the Doppler shift in a spectrum tell us?",
+            "choices": [
+              "The age of the universe only",
+              "The color of the object's surface",
+              "How large the object is",
+              "Whether an object is moving toward or away from us"
+            ],
+            "correctIndex": 3,
+            "explanation": "Spectral lines shift to shorter wavelengths when moving toward us and longer when moving away.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-074",
+            "prompt": "What does an absorption line in a spectrum indicate about a star's atmosphere?",
+            "choices": [
+              "The star is exactly the Sun",
+              "The star is a planet",
+              "Specific elements absorb particular wavelengths",
+              "The star has no atoms"
+            ],
+            "correctIndex": 2,
+            "explanation": "Elements in the cooler outer layer absorb light at known wavelengths.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-086",
+            "prompt": "Which instrument breaks light into its spectrum?",
+            "choices": [
+              "Spectrograph",
+              "Thermometer",
+              "Seismograph",
+              "Barometer"
+            ],
+            "correctIndex": 0,
+            "explanation": "A spectrograph spreads starlight into colors and lines for analysis.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -680,6 +1044,118 @@
             "explanation": "Supernovas release vast energy and spread elements.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-011",
+            "prompt": "How do stars make energy?",
+            "choices": [
+              "Chemical reactions in gas clouds",
+              "Burning wood",
+              "Nuclear fusion in their cores",
+              "Friction between planets"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stars fuse hydrogen into helium in their cores, releasing energy.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-012",
+            "prompt": "Which element is most often fused in the core of a main-sequence star like the Sun?",
+            "choices": [
+              "Hydrogen",
+              "Neon",
+              "Iron",
+              "Oxygen"
+            ],
+            "correctIndex": 0,
+            "explanation": "Main-sequence stars fuse hydrogen into helium in their cores.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-013",
+            "prompt": "Why does fusion in the core keep a star from collapsing?",
+            "choices": [
+              "The star spins too fast to fall",
+              "Outward pressure from energy balances gravity",
+              "Hydrogen makes the star lighter",
+              "Gravity is turned off"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy released by fusion pushes outward, balancing the inward pull of gravity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-014",
+            "prompt": "Fusion turns about 0.7% of the mass of hydrogen into energy when making helium. Why is this so powerful?",
+            "choices": [
+              "Mass converts to energy according to E = mc²",
+              "Fusion creates new elements from nothing",
+              "Light is a form of mass",
+              "Energy is stored in oxygen"
+            ],
+            "correctIndex": 0,
+            "explanation": "Even a tiny mass loss becomes a huge amount of energy because the speed of light squared is enormous.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-053",
+            "prompt": "What happens to a star's core when its hydrogen runs out?",
+            "choices": [
+              "It becomes a cold black hole immediately",
+              "It turns into a galaxy",
+              "It stops producing any energy",
+              "It contracts and heats up, starting to fuse helium"
+            ],
+            "correctIndex": 3,
+            "explanation": "When core hydrogen is gone, the core shrinks and heats, allowing helium fusion in many stars.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-054",
+            "prompt": "Why are massive stars short-lived compared with small stars?",
+            "choices": [
+              "They have no gravity",
+              "They burn their fuel much faster",
+              "They are closer to Earth",
+              "They do not fuse hydrogen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Massive stars have high core temperatures and burn fuel rapidly, so they live a shorter time.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-075",
+            "prompt": "What is the main energy source of our Sun?",
+            "choices": [
+              "Fusion of hydrogen into helium",
+              "Heat from Earth",
+              "Chemical reactions in rocks",
+              "Burning coal"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Sun's core fuses hydrogen into helium, releasing large amounts of energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-087",
+            "prompt": "Why does fusion in a star's core produce light that escapes slowly?",
+            "choices": [
+              "Photons are absorbed and re-emitted many times before reaching the surface",
+              "Photons move backward",
+              "Light cannot travel through stars",
+              "Light is trapped by planets"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Sun's dense interior scatters energy, so it can take thousands of years for light to reach the surface.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -841,6 +1317,118 @@
             "explanation": "Earth's rotation makes the sky appear to turn.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-015",
+            "prompt": "Why do stars have different colors?",
+            "choices": [
+              "Their surface temperatures differ",
+              "Their planets change color",
+              "Their distances from Earth differ",
+              "Their sizes are all the same"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hotter stars emit more blue light. Cooler stars look red or orange.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-016",
+            "prompt": "Which star color is usually the hottest?",
+            "choices": [
+              "Blue",
+              "Orange",
+              "Red",
+              "Yellow"
+            ],
+            "correctIndex": 0,
+            "explanation": "Blue stars are hotter than red or orange stars.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-017",
+            "prompt": "What color is a star with a surface temperature near that of the Sun?",
+            "choices": [
+              "Yellow-white",
+              "Blue-white",
+              "Deep red",
+              "Violet"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Sun is a yellow star, which is hotter than red stars and cooler than blue-white stars.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-018",
+            "prompt": "Wien's law says a hotter star's peak wavelength gets shorter. If one star is twice as hot as another, what happens to its peak wavelength?",
+            "choices": [
+              "It stays the same",
+              "It is about half as long",
+              "It doubles",
+              "It becomes infinitely long"
+            ],
+            "correctIndex": 1,
+            "explanation": "Peak wavelength is inversely proportional to temperature. Doubling the temperature halves the peak wavelength.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-055",
+            "prompt": "What color is a star that is cooler than the Sun?",
+            "choices": [
+              "Blue",
+              "White only",
+              "Violet",
+              "Orange or red"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cooler stars emit more red light, so they appear orange or red.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-056",
+            "prompt": "Why do astronomers use color index to estimate a star's temperature?",
+            "choices": [
+              "Bluer stars are hotter, so color difference reveals temperature",
+              "Color shows distance directly",
+              "Color changes only with age",
+              "Color depends on the star's name"
+            ],
+            "correctIndex": 0,
+            "explanation": "Comparing brightness in two colors gives a temperature estimate because hot stars emit more blue light.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-076",
+            "prompt": "What color does a star have if its surface temperature is about 10,000 K?",
+            "choices": [
+              "Blue-white",
+              "Yellow-orange",
+              "Orange",
+              "Deep red"
+            ],
+            "correctIndex": 0,
+            "explanation": "Surface temperatures near 10,000 K produce blue-white light.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-088",
+            "prompt": "What color is a star that is hotter than the Sun?",
+            "choices": [
+              "Red",
+              "Brown",
+              "Blue-white",
+              "Black"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stars hotter than the Sun tend to appear blue-white.",
+            "difficulty": 1,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1002,6 +1590,104 @@
             "explanation": "Light spreads out, so distant stars look dimmer.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-019",
+            "prompt": "What makes a star look bright from Earth?",
+            "choices": [
+              "Its name",
+              "Its age only",
+              "Its color only",
+              "Its luminosity and its distance"
+            ],
+            "correctIndex": 3,
+            "explanation": "Brightness seen from Earth depends on how much light a star emits and how far away it is.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-020",
+            "prompt": "If two stars give off the same light, which one looks dimmer?",
+            "choices": [
+              "The one with the larger name",
+              "The one farther away",
+              "The one closer to Earth",
+              "The one that is bluer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Light spreads out with distance. A farther star delivers less light to Earth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-021",
+            "prompt": "A star is 2 times farther away than another star with the same true brightness. About how much dimmer does it look?",
+            "choices": [
+              "One quarter as bright",
+              "One half as bright",
+              "Twice as bright",
+              "It looks the same"
+            ],
+            "correctIndex": 0,
+            "explanation": "Apparent brightness falls with the square of distance. Doubling the distance makes it one quarter as bright.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-057",
+            "prompt": "Which star looks brightest in the sky if all stars had the same true brightness?",
+            "choices": [
+              "The oldest star",
+              "The nearest star",
+              "The reddest star",
+              "The farthest star"
+            ],
+            "correctIndex": 1,
+            "explanation": "Closer objects receive more light, so they appear brighter.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-058",
+            "prompt": "A star appears 4 times dimmer than a similar star. About how many times farther away is it?",
+            "choices": [
+              "4 times farther",
+              "2 times farther",
+              "8 times farther",
+              "16 times farther"
+            ],
+            "correctIndex": 1,
+            "explanation": "Brightness falls with the square of distance, so 4 times dimmer means 2 times farther.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-077",
+            "prompt": "Why does a planet appear brighter than a distant star of similar size?",
+            "choices": [
+              "It is much closer and reflects sunlight",
+              "It has its own fusion",
+              "It has no atmosphere",
+              "It is hotter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Planets are close and reflect sunlight, so they can look brighter than distant stars.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-089",
+            "prompt": "What is apparent brightness?",
+            "choices": [
+              "The color of the object",
+              "How bright an object truly is",
+              "The mass of the object",
+              "How bright an object looks from Earth"
+            ],
+            "correctIndex": 3,
+            "explanation": "Apparent brightness depends on both the true brightness and the distance.",
+            "difficulty": 1,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1184,6 +1870,118 @@
             "explanation": "Galaxy clusters are groups of galaxies.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-022",
+            "prompt": "What force holds a galaxy's stars, gas and dust together?",
+            "choices": [
+              "A moon of a planet",
+              "A single star and its planets",
+              "A cloud of comet dust",
+              "A huge system of stars, gas and dust held together by gravity"
+            ],
+            "correctIndex": 3,
+            "explanation": "Galaxies contain millions to trillions of stars plus gas and dust bound by gravity.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-023",
+            "prompt": "Which galaxy contains the Sun and Earth?",
+            "choices": [
+              "Andromeda",
+              "The Whirlpool Galaxy",
+              "The Milky Way",
+              "The Large Magellanic Cloud"
+            ],
+            "correctIndex": 2,
+            "explanation": "Earth and the Sun are part of the Milky Way galaxy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-024",
+            "prompt": "Roughly how many stars are in a typical large galaxy?",
+            "choices": [
+              "Hundreds of billions",
+              "About one thousand",
+              "About ten",
+              "About a million"
+            ],
+            "correctIndex": 0,
+            "explanation": "Large galaxies often contain hundreds of billions of stars.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-025",
+            "prompt": "Why do astronomers say galaxies are separated by vast distances?",
+            "choices": [
+              "Galaxies form only near the Sun",
+              "Galaxies touch each other",
+              "Galaxies are inside each star",
+              "Space between galaxies is mostly empty"
+            ],
+            "correctIndex": 3,
+            "explanation": "The universe contains enormous empty gaps between galaxies, so distances are measured in millions of light-years.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-059",
+            "prompt": "What holds stars together in a galaxy?",
+            "choices": [
+              "Friction",
+              "Magnetism only",
+              "Gravity",
+              "Radio waves"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gravity binds the stars, gas and dust in a galaxy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-060",
+            "prompt": "Which term describes a cluster of stars bound together by gravity and formed at the same time?",
+            "choices": [
+              "Galactic arm",
+              "Nebula only",
+              "Planetary system",
+              "Star cluster"
+            ],
+            "correctIndex": 3,
+            "explanation": "Open and globular clusters are groups of stars bound together, often born from the same cloud.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-078",
+            "prompt": "How many stars do astronomers estimate a typical galaxy like the Milky Way contains?",
+            "choices": [
+              "About 1 million stars",
+              "About 100 stars",
+              "About 1 billion stars only",
+              "Roughly 100 to 400 billion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Estimates for the Milky Way range from about 100 to 400 billion stars.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-090",
+            "prompt": "What is the name for the disk-shaped part of the Milky Way where the Sun is found?",
+            "choices": [
+              "Galactic halo",
+              "Galactic disk",
+              "Galactic cloud",
+              "Galactic bulge"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Sun lies in the thin disk that holds most of the Milky Way's stars and gas.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1345,6 +2143,118 @@
             "explanation": "Artificial light drowns out faint stars.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-026",
+            "prompt": "What are the main galaxy shapes?",
+            "choices": [
+              "Hot, cold and warm",
+              "Solid, liquid and gas",
+              "Spiral, elliptical and irregular",
+              "Round, square and triangular"
+            ],
+            "correctIndex": 2,
+            "explanation": "Most galaxies are spiral, elliptical or irregular in shape.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-027",
+            "prompt": "Which galaxy type has a disk with arms and ongoing star formation?",
+            "choices": [
+              "Elliptical",
+              "Spiral",
+              "Irregular",
+              "Dwarf only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Spiral galaxies have a flat disk with arms where young stars form.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-028",
+            "prompt": "Which galaxy type is mostly older, rounder and has little gas left?",
+            "choices": [
+              "Young irregular",
+              "Elliptical",
+              "Spiral",
+              "Barred spiral"
+            ],
+            "correctIndex": 1,
+            "explanation": "Elliptical galaxies are smooth and round and usually contain older stars with little new star formation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-029",
+            "prompt": "Why do spiral arms look bright and blue?",
+            "choices": [
+              "They are made of ice",
+              "They contain young, hot stars",
+              "They are made of dust only",
+              "They are very far from Earth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Young massive stars are hot and blue, and they form in the spiral arms.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-061",
+            "prompt": "Which galaxy type has little dust and gas left and mostly old stars?",
+            "choices": [
+              "Irregular with bright nebulae",
+              "Spiral arm type",
+              "Elliptical",
+              "Dwarf irregular"
+            ],
+            "correctIndex": 2,
+            "explanation": "Elliptical galaxies have little gas left for new stars, so they are mostly old stars.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-062",
+            "prompt": "What causes the spiral arms of a spiral galaxy?",
+            "choices": [
+              "Planets pushing the arms apart",
+              "Density waves that compress gas and trigger star formation",
+              "A fixed magnetic grid",
+              "Stars painting the galaxy"
+            ],
+            "correctIndex": 1,
+            "explanation": "Density waves move through the disk, compressing gas and triggering new stars in the arms.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-079",
+            "prompt": "Which galaxy type has an elongated central bar?",
+            "choices": [
+              "Lenticular with no disk",
+              "Dwarf irregular",
+              "Elliptical",
+              "Barred spiral"
+            ],
+            "correctIndex": 3,
+            "explanation": "Barred spiral galaxies have a central bar of stars extending through the core.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-091",
+            "prompt": "What is the name of the round central region of a spiral galaxy?",
+            "choices": [
+              "Bulge",
+              "Halo",
+              "Arm",
+              "Gap"
+            ],
+            "correctIndex": 0,
+            "explanation": "The bulge is a dense, roughly spherical center containing older stars.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1506,6 +2416,104 @@
             "explanation": "Estimates suggest hundreds of billions of stars.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-030",
+            "prompt": "What does redshift show?",
+            "choices": [
+              "An object is a planet",
+              "An object is older than the Sun",
+              "An object is moving away from us",
+              "An object is getting hotter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Light from objects moving away is stretched to longer, redder wavelengths.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-031",
+            "prompt": "What do astronomers conclude when distant galaxies show redshift?",
+            "choices": [
+              "Galaxies are shrinking",
+              "The universe is expanding",
+              "Light is slowing down in space",
+              "Stars are all moving toward Earth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Redshift of distant galaxies, which grows with distance, is evidence that space is expanding.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-032",
+            "prompt": "A galaxy has a redshift that makes its light 2 times longer in wavelength than the light emitted. What does this imply about its distance?",
+            "choices": [
+              "It has no motion",
+              "It is far away and receding",
+              "It is exactly at the Sun's position",
+              "It is close and approaching"
+            ],
+            "correctIndex": 1,
+            "explanation": "A doubling of observed wavelength means the source is moving away at high speed and is very distant.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-063",
+            "prompt": "What does a redshift of zero mean?",
+            "choices": [
+              "The object is not moving relative to us",
+              "The object is a planet",
+              "The object is hotter than the Sun",
+              "The object is far away and receding"
+            ],
+            "correctIndex": 0,
+            "explanation": "No change in wavelength means no radial motion away from or toward the observer.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-064",
+            "prompt": "What is the name of the relationship that links galaxy distance and redshift?",
+            "choices": [
+              "Newton's law of gravity",
+              "Kepler's first law",
+              "Ohm's law",
+              "Hubble's law"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hubble's law states that galaxies farther away recede faster, which is shown by redshift.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-080",
+            "prompt": "If a galaxy's light is shifted to a longer wavelength, what is the galaxy doing?",
+            "choices": [
+              "Moving away from us",
+              "Falling into the Sun",
+              "Standing still",
+              "Moving toward us"
+            ],
+            "correctIndex": 0,
+            "explanation": "Redshift means a source is receding from the observer.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-092",
+            "prompt": "Why do astronomers measure redshift with spectral lines?",
+            "choices": [
+              "Lines show the age of the Sun",
+              "Shifts in known spectral lines reveal motion",
+              "Lines show planet size",
+              "Lines show the galaxy's name"
+            ],
+            "correctIndex": 1,
+            "explanation": "Comparing a known line's position with its observed wavelength gives the speed along the line of sight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1688,6 +2696,118 @@
             "explanation": "Moons orbit planets, and Earth has one large moon.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-033",
+            "prompt": "What force pulls a planet toward the Sun and bends its path into an orbit?",
+            "choices": [
+              "Friction",
+              "Gravity",
+              "Magnetism",
+              "Light pressure"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gravity pulls planets toward the Sun, while their sideways motion keeps them falling around it.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-034",
+            "prompt": "What happens if a planet moves too slowly in its orbit?",
+            "choices": [
+              "It stops the Sun from shining",
+              "It becomes a moon",
+              "It falls toward the Sun",
+              "It moves into a larger orbit"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without enough sideways speed, gravity pulls the planet inward toward the Sun.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-035",
+            "prompt": "Which force keeps the Moon in orbit around Earth?",
+            "choices": [
+              "Wind",
+              "Gravity",
+              "Friction",
+              "Electricity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Earth's gravity pulls the Moon toward Earth, keeping it in orbit.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-036",
+            "prompt": "What two things determine the speed a planet needs to stay in a circular orbit?",
+            "choices": [
+              "Color and temperature of the planet",
+              "Age of the planet",
+              "Size of the planet's moons",
+              "Mass of the star and distance from it"
+            ],
+            "correctIndex": 3,
+            "explanation": "For a circular orbit, speed depends on the central mass and the orbit radius.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-065",
+            "prompt": "What does the Sun's gravity primarily control in the solar system?",
+            "choices": [
+              "The orbits of planets",
+              "The magnetic field of Earth",
+              "The temperature of the moons",
+              "The color of the planets"
+            ],
+            "correctIndex": 0,
+            "explanation": "The Sun's gravity holds planets and other bodies in orbit around it.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-066",
+            "prompt": "Why do planets orbit in roughly the same plane?",
+            "choices": [
+              "Their orbits are pushed by light",
+              "They formed from a flattened spinning disk of gas and dust",
+              "Magnetic fields align them",
+              "They are attracted by Earth"
+            ],
+            "correctIndex": 1,
+            "explanation": "A rotating disk of material collapsed into the planetary orbits, which kept them nearly coplanar.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-081",
+            "prompt": "What is the name of the ball of gas that provides most of the gravity in our solar system?",
+            "choices": [
+              "Earth",
+              "The Moon",
+              "The Sun",
+              "Jupiter"
+            ],
+            "correctIndex": 2,
+            "explanation": "The Sun contains most of the mass in the solar system and dominates its gravity.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-093",
+            "prompt": "What is the name of the region beyond Neptune that contains many icy bodies?",
+            "choices": [
+              "Asteroid Belt",
+              "Oort Cloud only",
+              "Van Allen Belt",
+              "Kuiper Belt"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Kuiper Belt holds many small icy bodies beyond Neptune.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1849,6 +2969,118 @@
             "explanation": "A thick carbon dioxide atmosphere traps heat on Venus.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-037",
+            "prompt": "Which four planets are closest to the Sun?",
+            "choices": [
+              "Jupiter, Saturn, Uranus and Neptune",
+              "Pluto, Eris and Ceres",
+              "Mercury, Venus, Earth and Mars",
+              "Mars, Jupiter and Neptune"
+            ],
+            "correctIndex": 2,
+            "explanation": "The inner planets are rocky planets closest to the Sun.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-038",
+            "prompt": "What do the outer planets have in common?",
+            "choices": [
+              "They are closer to the Sun",
+              "They are made of iron only",
+              "They are mostly gas or ice and are larger",
+              "They have no moons"
+            ],
+            "correctIndex": 2,
+            "explanation": "Jupiter, Saturn, Uranus and Neptune are gas or ice giants with many moons.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-039",
+            "prompt": "Which planet has the most moons in our solar system?",
+            "choices": [
+              "Saturn",
+              "Venus",
+              "Earth",
+              "Mercury"
+            ],
+            "correctIndex": 0,
+            "explanation": "Saturn has more confirmed moons than any other planet.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-040",
+            "prompt": "Why are the inner planets rocky and small?",
+            "choices": [
+              "They have very strong magnetic fields",
+              "They are made of water",
+              "They formed closer to the Sun where it was hotter, so lighter gases could not stay",
+              "They were thrown out of the solar system"
+            ],
+            "correctIndex": 2,
+            "explanation": "Lighter gases and ices were driven away from the hot inner region, leaving rocky material to form small planets.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-067",
+            "prompt": "Which planet is the closest to the Sun?",
+            "choices": [
+              "Earth",
+              "Venus",
+              "Mercury",
+              "Mars"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mercury is the closest planet to the Sun.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-068",
+            "prompt": "Why do inner planets have few moons compared with outer planets?",
+            "choices": [
+              "Their moons were thrown into the Sun",
+              "They are closer to the Sun and are smaller with weaker gravitational capture",
+              "They are made of gas",
+              "They have no gravity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Small rocky planets and strong solar effects limited moon capture, while giant planets grew many moons.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-082",
+            "prompt": "Which planet is closest to Earth in size?",
+            "choices": [
+              "Venus",
+              "Neptune",
+              "Mercury",
+              "Mars"
+            ],
+            "correctIndex": 0,
+            "explanation": "Venus is similar to Earth in size, though it is much hotter.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-094",
+            "prompt": "What does the term \"terrestrial planet\" mean?",
+            "choices": [
+              "A planet with rings",
+              "A rocky planet",
+              "A planet far from the Sun",
+              "A planet made of gas"
+            ],
+            "correctIndex": 1,
+            "explanation": "Terrestrial planets such as Earth are rocky.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2010,6 +3242,104 @@
             "explanation": "Mercury has no moons and a magnetic field, though weak. Venus has no moons but no global magnetic field.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-astronomy-041",
+            "prompt": "What does Kepler's third law say?",
+            "choices": [
+              "Planets orbit in squares",
+              "Orbital period squared is proportional to orbit size cubed",
+              "Mass controls orbit shape only",
+              "Orbit speed is constant for all planets"
+            ],
+            "correctIndex": 1,
+            "explanation": "Kepler's third law relates a planet's orbital period squared to its average distance from the Sun cubed.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-042",
+            "prompt": "Mars is about 1.5 AU from the Sun. Roughly how many Earth years does it take to orbit the Sun?",
+            "choices": [
+              "About 365 years",
+              "About 8 years",
+              "About 1.8 years",
+              "About 1 year"
+            ],
+            "correctIndex": 2,
+            "explanation": "Using P² = a³ with a = 1.5 AU gives P² = 3.375, so P is about 1.84 years.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-043",
+            "prompt": "Jupiter's orbit is about 5.2 AU from the Sun. Using Kepler's third law, about how many Earth years is Jupiter's period?",
+            "choices": [
+              "About 5 years",
+              "About 12 years",
+              "About 26 years",
+              "About 52 years"
+            ],
+            "correctIndex": 1,
+            "explanation": "P² = a³ = 5.2³ ≈ 140.6, so P ≈ 11.9 years, about 12 years.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-069",
+            "prompt": "Which planet has the shortest orbital period?",
+            "choices": [
+              "Saturn",
+              "Jupiter",
+              "Neptune",
+              "Mercury"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mercury is closest to the Sun, so it has the shortest orbital period of the planets.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-070",
+            "prompt": "Halley's comet has a semimajor axis of about 17.8 AU. Using Kepler's third law, about how many years is its orbital period?",
+            "choices": [
+              "About 17.8 years",
+              "About 4.2 years",
+              "About 76 years",
+              "About 318 years"
+            ],
+            "correctIndex": 2,
+            "explanation": "P² = a³ = 17.8³ ≈ 5,640, so P ≈ 75 years, about 76 years.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-083",
+            "prompt": "Which planet spins in the opposite direction from most other planets?",
+            "choices": [
+              "Mercury",
+              "Venus",
+              "Mars",
+              "Earth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Venus rotates backward compared with most planets, so the Sun rises in the west there.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-astronomy-095",
+            "prompt": "Why do astronomers send probes to planets?",
+            "choices": [
+              "To make direct measurements of surfaces and atmospheres",
+              "To change the planets' orbits",
+              "To make stars brighter",
+              "To replace telescopes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Probes collect close-up data that telescopes cannot measure directly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

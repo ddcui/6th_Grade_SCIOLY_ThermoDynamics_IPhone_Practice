@@ -50,6 +50,132 @@
             "explanation": "Yeast is a single-celled living fungus.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-001",
+            "prompt": "Why does bread dough rise?",
+            "choices": [
+              "Flour releases oxygen that fills the dough",
+              "Water evaporates and lifts the dough",
+              "Yeast produces carbon dioxide gas that gets trapped in the dough",
+              "Salt makes the dough expand"
+            ],
+            "correctIndex": 2,
+            "explanation": "Yeast ferments sugars and releases carbon dioxide bubbles that expand the gluten network.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-002",
+            "prompt": "What does yeast use to make the gas that causes dough to rise?",
+            "choices": [
+              "Salt only",
+              "Sugars",
+              "Oil",
+              "Water only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Yeast breaks down sugars during fermentation and releases carbon dioxide.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-003",
+            "prompt": "Why does a warm place often help bread rise faster?",
+            "choices": [
+              "Heat kills the gas",
+              "Warm air removes gluten",
+              "Yeast becomes more active at warmer temperatures",
+              "Salt stops working"
+            ],
+            "correctIndex": 2,
+            "explanation": "Yeast activity increases with moderate warmth, speeding gas production.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-037",
+            "prompt": "What gas causes the holes in bread?",
+            "choices": [
+              "Oxygen",
+              "Helium",
+              "Nitrogen only",
+              "Carbon dioxide"
+            ],
+            "correctIndex": 3,
+            "explanation": "Carbon dioxide from yeast fermentation forms bubbles in the dough.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-038",
+            "prompt": "Why does adding a little sugar speed up dough rising?",
+            "choices": [
+              "Sugar removes water from yeast",
+              "Yeast ferments sugar into gas more quickly",
+              "Sugar kills yeast",
+              "Sugar makes the dough heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sugar provides a fuel source for fermentation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-039",
+            "prompt": "What happens to dough if yeast is left out?",
+            "choices": [
+              "It rises much less",
+              "It freezes",
+              "It becomes more sour",
+              "It rises faster"
+            ],
+            "correctIndex": 0,
+            "explanation": "Without yeast, little carbon dioxide is produced.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-062",
+            "prompt": "What gas is released when yeast ferments sugar?",
+            "choices": [
+              "Carbon dioxide",
+              "Nitrogen",
+              "Methane",
+              "Helium"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fermentation by yeast produces carbon dioxide and ethanol.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-063",
+            "prompt": "Which dough ingredient gives yeast the sugar it needs for fermentation?",
+            "choices": [
+              "Flour starch broken into sugars",
+              "Baking soda only",
+              "Oil",
+              "Salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Starch is broken into sugars that yeast ferments.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-086",
+            "prompt": "What is emulsification?",
+            "choices": [
+              "Mixing two immiscible liquids into a stable blend",
+              "Drying bread",
+              "Freezing fruit",
+              "Boiling water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Emulsifiers help oil and water mix.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +225,118 @@
             "explanation": "Yeast activity increases with warmth up to a point, so gas forms faster.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-004",
+            "prompt": "What is fermentation?",
+            "choices": [
+              "Drying food in sun",
+              "Cooking food in oil",
+              "Freezing food quickly",
+              "Microbes breaking down sugars without oxygen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fermentation is the anaerobic breakdown of sugars by microorganisms.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-005",
+            "prompt": "Which food product is made by fermentation of milk?",
+            "choices": [
+              "Sugar",
+              "Butter only",
+              "Yogurt",
+              "Bread crust"
+            ],
+            "correctIndex": 2,
+            "explanation": "Bacteria ferment lactose in milk to produce lactic acid, which thickens it into yogurt.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-006",
+            "prompt": "Why does fermentation create a sour taste in some foods?",
+            "choices": [
+              "Sugar turns into oil",
+              "Microbes produce salt",
+              "Microbes produce acids such as lactic acid",
+              "Heat makes acid from water"
+            ],
+            "correctIndex": 2,
+            "explanation": "Acids produced during fermentation give the sour taste.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-040",
+            "prompt": "Which food is commonly made by fermentation?",
+            "choices": [
+              "Plain boiled rice",
+              "Sauerkraut",
+              "Dried pasta",
+              "Butter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sauerkraut is fermented cabbage made by lactic acid bacteria.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-041",
+            "prompt": "Why do fermented foods often last longer?",
+            "choices": [
+              "Acid and other products from microbes inhibit spoilage microbes",
+              "Fermentation adds heat",
+              "Fermentation removes all microbes",
+              "Fermentation makes food frozen"
+            ],
+            "correctIndex": 0,
+            "explanation": "Low pH and competitive microbes slow spoilage.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-064",
+            "prompt": "What is the main acid produced by fermented milk?",
+            "choices": [
+              "Sulfuric acid",
+              "Lactic acid",
+              "Acetic acid only",
+              "Citric acid"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lactic acid bacteria convert lactose into lactic acid.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-065",
+            "prompt": "Why does vinegar form in fermented apple cider?",
+            "choices": [
+              "Salt makes apple cider sour",
+              "Sunlight creates vinegar",
+              "Acetic acid bacteria oxidize alcohol to acetic acid",
+              "Yeast turns vinegar into alcohol"
+            ],
+            "correctIndex": 2,
+            "explanation": "Acetic acid bacteria produce acetic acid from ethanol.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-087",
+            "prompt": "What does an emulsifier do?",
+            "choices": [
+              "Removes water",
+              "Stabilizes mixtures of oil and water",
+              "Creates sugar",
+              "Adds salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Emulsifiers reduce separation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +386,118 @@
             "explanation": "120 minutes ÷ 60 minutes = 2, so the warm dough rises twice as fast.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-007",
+            "prompt": "Why can very hot water stop yeast from rising dough?",
+            "choices": [
+              "Hot water removes sugar",
+              "Hot water adds salt",
+              "Extreme heat kills yeast cells",
+              "Hot water makes flour stronger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Temperatures above about 60 °C can kill yeast, so it cannot produce gas.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-008",
+            "prompt": "What is a typical temperature range in which yeast works best?",
+            "choices": [
+              "Exactly 100 °C",
+              "Below 0 °C",
+              "Above 80 °C",
+              "About 25 to 35 °C"
+            ],
+            "correctIndex": 3,
+            "explanation": "Yeast is most active in warm but not hot conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-009",
+            "prompt": "Why is cold dough slower to rise?",
+            "choices": [
+              "Yeast activity slows at low temperatures",
+              "Cold dough has no sugar",
+              "Cold dough loses all flour",
+              "Cold air adds salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower temperature slows enzyme and microbe activity, so gas production is slower.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-042",
+            "prompt": "At what temperature are yeast cells killed rapidly?",
+            "choices": [
+              "At 20 °C",
+              "Above about 60 °C",
+              "Below 0 °C",
+              "At 30 °C"
+            ],
+            "correctIndex": 1,
+            "explanation": "High temperatures destroy yeast cells, stopping fermentation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-043",
+            "prompt": "Why should yeast be mixed with warm, not boiling, water?",
+            "choices": [
+              "Boiling water can kill the yeast",
+              "Boiling water adds salt",
+              "Boiling water is too cold",
+              "Warm water removes sugar"
+            ],
+            "correctIndex": 0,
+            "explanation": "Yeast survives warm water but can be killed by very hot water.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-066",
+            "prompt": "At what temperature do most active dry yeasts work well?",
+            "choices": [
+              "Above boiling",
+              "At absolute zero",
+              "Warm, around 30 to 40 °C",
+              "Below freezing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Yeast is most active in warm conditions, but not extreme heat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-067",
+            "prompt": "Why is yeast dough left in a cold room slower to rise?",
+            "choices": [
+              "Cold slows yeast metabolism",
+              "Cold adds salt",
+              "Cold removes sugar",
+              "Cold kills yeast instantly"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower temperatures reduce the activity of yeast.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-088",
+            "prompt": "What is the Maillard reaction?",
+            "choices": [
+              "Freezing of water",
+              "Browning from reactions of sugars and amino acids",
+              "Melting of fat",
+              "Fermentation of yeast"
+            ],
+            "correctIndex": 1,
+            "explanation": "Maillard reactions create brown flavors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +554,118 @@
             "explanation": "Potatoes are rich in starch.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-010",
+            "prompt": "What is starch?",
+            "choices": [
+              "A mineral in salt",
+              "A protein in milk",
+              "A complex carbohydrate made of glucose units",
+              "A type of fat"
+            ],
+            "correctIndex": 2,
+            "explanation": "Starch is a polymer of glucose that plants use to store energy.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-011",
+            "prompt": "Where is starch commonly found in food?",
+            "choices": [
+              "Potatoes and grains",
+              "Only in oil",
+              "Only in salt",
+              "Only in meat"
+            ],
+            "correctIndex": 0,
+            "explanation": "Starch is abundant in potatoes, rice, wheat and other plant foods.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-012",
+            "prompt": "Why does bread get firm as it cools and stales?",
+            "choices": [
+              "Salt forms crystals only",
+              "Starch molecules recrystallize and harden",
+              "Bread loses all water instantly",
+              "Gluten melts"
+            ],
+            "correctIndex": 1,
+            "explanation": "Starch retrogradation causes stale bread to firm over time.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-044",
+            "prompt": "What is the main energy-storage carbohydrate in plants?",
+            "choices": [
+              "Glycogen",
+              "Starch",
+              "Chitin",
+              "Cellulose"
+            ],
+            "correctIndex": 1,
+            "explanation": "Plants store energy as starch, while cellulose is mainly structural.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-045",
+            "prompt": "Why is cellulose not digested by most people?",
+            "choices": [
+              "Cellulose is a protein",
+              "Cellulose is always frozen",
+              "Cellulose is made of fat",
+              "Humans lack enzymes that break cellulose's bonds"
+            ],
+            "correctIndex": 3,
+            "explanation": "Humans cannot break the bonds in cellulose efficiently.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-068",
+            "prompt": "What is the main structural carbohydrate in plant cell walls?",
+            "choices": [
+              "Starch only",
+              "Cellulose",
+              "Glycogen",
+              "Chitin only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cellulose is a structural polymer of glucose in cell walls.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-069",
+            "prompt": "Why does starch appear white when cooked into a paste?",
+            "choices": [
+              "Starch is colorless only",
+              "Starch turns into salt",
+              "Starch granules scatter light when swollen",
+              "Starch is dissolved in oil"
+            ],
+            "correctIndex": 2,
+            "explanation": "Swollen granules scatter light, giving a cloudy white appearance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-089",
+            "prompt": "What is caramelization?",
+            "choices": [
+              "Fermenting yeast",
+              "Browning of sugar by heat",
+              "Dissolving salt",
+              "Freezing sugar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Caramelization occurs with heat alone.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +715,118 @@
             "explanation": "4 × 300 = 1,200 glucose units.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-013",
+            "prompt": "What is glucose?",
+            "choices": [
+              "A starch molecule",
+              "A protein",
+              "A type of salt",
+              "A simple sugar that cells use for energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Glucose is a monosaccharide used by cells to make energy.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-014",
+            "prompt": "What are starch's glucose units linked by?",
+            "choices": [
+              "Glycosidic bonds",
+              "Ester bonds only",
+              "Ionic bonds",
+              "Peptide bonds"
+            ],
+            "correctIndex": 0,
+            "explanation": "Glucose units join through glycosidic bonds to form starch.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-015",
+            "prompt": "Why does yeast prefer glucose over some other sugars?",
+            "choices": [
+              "It is a protein",
+              "It cannot be fermented",
+              "It is easy for yeast to break down and use",
+              "It is salt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Glucose is directly usable in fermentation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-046",
+            "prompt": "Which sugar is the main sugar in blood?",
+            "choices": [
+              "Glucose",
+              "Sucrose",
+              "Lactose",
+              "Fructose"
+            ],
+            "correctIndex": 0,
+            "explanation": "Glucose circulates in blood and fuels cells.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-047",
+            "prompt": "Which sugar is generally perceived as sweeter than glucose?",
+            "choices": [
+              "Lactose",
+              "Fructose",
+              "Cellulose",
+              "Starch"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fructose tastes sweeter than glucose, while lactose is much less sweet.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-070",
+            "prompt": "What sugar is commonly called table sugar?",
+            "choices": [
+              "Lactose",
+              "Glucose",
+              "Fructose",
+              "Sucrose"
+            ],
+            "correctIndex": 3,
+            "explanation": "Table sugar is sucrose, made of glucose and fructose.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-071",
+            "prompt": "Why can fructose taste sweeter than glucose?",
+            "choices": [
+              "Fructose has no taste",
+              "Glucose is a protein",
+              "Fructose has more salt",
+              "Fructose interacts differently with taste receptors"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fructose is perceived as sweeter than glucose at many concentrations.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-090",
+            "prompt": "What is a water activity value?",
+            "choices": [
+              "Water temperature",
+              "Water mass",
+              "Available water for microbes",
+              "Water color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Water activity limits microbial growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +876,118 @@
             "explanation": "Starch is a common thickening ingredient.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-016",
+            "prompt": "Why does cooking change starch?",
+            "choices": [
+              "Heat turns starch into salt",
+              "Heat removes all starch",
+              "Heat causes starch granules to absorb water and swell",
+              "Heat makes starch cold"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gelatinization occurs when heated starch absorbs water and thickens.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-017",
+            "prompt": "What is starch gelatinization?",
+            "choices": [
+              "Separation of oil from starch",
+              "Swelling and thickening of starch granules with heat and water",
+              "Freezing of starch",
+              "Dissolving starch into salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooked starch thickens sauces as granules swell.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-018",
+            "prompt": "Why does a sauce thicken when flour is heated in liquid?",
+            "choices": [
+              "Salt forms a gel",
+              "Starch granules swell and hold water",
+              "Flour becomes protein only",
+              "Oil evaporates"
+            ],
+            "correctIndex": 1,
+            "explanation": "Swollen starch granules increase viscosity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-048",
+            "prompt": "What happens to starch when heated in water?",
+            "choices": [
+              "It becomes protein",
+              "It swells and thickens",
+              "It dissolves into salt",
+              "It turns into oil"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heat gelatinizes starch granules, so the mixture thickens.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-049",
+            "prompt": "Why does cooked pasta become softer than uncooked pasta?",
+            "choices": [
+              "Pasta gains salt",
+              "Pasta is cooled",
+              "Pasta loses its starch",
+              "Starch absorbs water and gelatinizes during cooking"
+            ],
+            "correctIndex": 3,
+            "explanation": "Gelatinization softens the starch structure as granules absorb water.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-072",
+            "prompt": "What does cooking do to starch structure in bread?",
+            "choices": [
+              "It freezes starch",
+              "It destroys all starch",
+              "It gelatinizes starch",
+              "It removes starch from bread"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heat gelatinizes starch, which helps structure form.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-073",
+            "prompt": "Why does cooling bread after baking change its texture over time?",
+            "choices": [
+              "Bread becomes protein",
+              "Starch molecules recrystallize and harden",
+              "Bread loses all water",
+              "Bread becomes sugar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Retrogradation causes firmer texture as starch recrystallizes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-091",
+            "prompt": "What is a sensory panel?",
+            "choices": [
+              "A food package",
+              "A lab shelf",
+              "A kitchen appliance",
+              "A group that evaluates food qualities"
+            ],
+            "correctIndex": 3,
+            "explanation": "Panels assess taste and texture.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1044,118 @@
             "explanation": "Warm temperatures speed up microbial growth.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-019",
+            "prompt": "Why does refrigeration keep food fresh?",
+            "choices": [
+              "It slows the growth of microbes and chemical reactions",
+              "It kills all microbes instantly",
+              "It removes all water",
+              "It adds preservatives"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cold temperatures slow microbial growth and spoilage reactions.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-020",
+            "prompt": "What temperature is commonly recommended for refrigerators?",
+            "choices": [
+              "About 40 °C",
+              "About 20 °C",
+              "About 60 °C",
+              "At or below 4 °C"
+            ],
+            "correctIndex": 3,
+            "explanation": "Keeping food at or below 4 °C slows bacterial growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-021",
+            "prompt": "Why can freezing preserve food for months?",
+            "choices": [
+              "It stops most microbial growth, though it may not kill all microbes",
+              "It kills every microbe and enzyme permanently",
+              "It makes food sterile forever",
+              "It adds salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Freezing slows microbial growth and chemical change to a near stop.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-050",
+            "prompt": "Why is a cold refrigerator slow to spoil meat?",
+            "choices": [
+              "Meat becomes salty",
+              "Microbes grow slowly at low temperatures",
+              "Microbes die instantly in the cold",
+              "Meat loses water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cold slows microbial growth but does not kill all microbes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-051",
+            "prompt": "Why should refrigerated leftovers be cooled quickly after cooking?",
+            "choices": [
+              "To prevent any cooling",
+              "To pass through the danger zone of microbial growth faster",
+              "To remove all nutrients",
+              "To freeze them solid"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fast cooling limits microbial growth in warm food.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-074",
+            "prompt": "Why does a refrigerator keep food safer than room temperature?",
+            "choices": [
+              "Cold adds preservatives",
+              "Cold removes water",
+              "Low temperatures slow microbial growth",
+              "Cold kills all microbes"
+            ],
+            "correctIndex": 2,
+            "explanation": "Slowing growth keeps food safe for longer.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-075",
+            "prompt": "Why should high-risk foods not stay in the danger zone for long?",
+            "choices": [
+              "Foods lose all nutrients",
+              "The danger zone is a type of fridge",
+              "Foods change color",
+              "Microbes can multiply quickly in that range"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bacteria grow rapidly between about 5 and 60 °C.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-092",
+            "prompt": "Why cool cooked food quickly?",
+            "choices": [
+              "To reduce microbial growth",
+              "To change color",
+              "To increase salt",
+              "To raise its pH"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rapid cooling limits growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1205,118 @@
             "explanation": "High salt or sugar concentrations pull water out of microbes, which slows their growth.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-022",
+            "prompt": "How does drying preserve food?",
+            "choices": [
+              "It freezes the food",
+              "It adds salt to all food",
+              "It removes water that microbes need to grow",
+              "It kills microbes with heat only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Microbes need water, so removing it slows spoilage.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-023",
+            "prompt": "Why are dried fruits shelf-stable?",
+            "choices": [
+              "They have no microbes",
+              "They are frozen",
+              "They contain no sugar",
+              "They have low water activity"
+            ],
+            "correctIndex": 3,
+            "explanation": "Low water activity prevents most microbes from growing.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-024",
+            "prompt": "Why can a food spoil after it is rehydrated?",
+            "choices": [
+              "Water returns and microbes can grow again",
+              "Rehydration freezes the food",
+              "Water kills enzymes",
+              "Drying creates new microbes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Adding water restores the conditions microbes need.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-052",
+            "prompt": "What does drying do to microbial growth?",
+            "choices": [
+              "It adds nutrients for microbes",
+              "It makes microbes larger",
+              "It reduces water available for microbes",
+              "It increases water activity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Low water availability limits microbial growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-053",
+            "prompt": "Why is salt used in drying fish?",
+            "choices": [
+              "Salt draws water out and limits microbes",
+              "Salt freezes fish",
+              "Salt adds water",
+              "Salt makes fish sweet"
+            ],
+            "correctIndex": 0,
+            "explanation": "Salt reduces water activity, slowing spoilage.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-076",
+            "prompt": "How does salt preserve meat?",
+            "choices": [
+              "It reduces water availability for microbes",
+              "It freezes meat",
+              "It makes meat sweet",
+              "It adds oxygen"
+            ],
+            "correctIndex": 0,
+            "explanation": "Salt draws water out and lowers available water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-077",
+            "prompt": "Why is dried food often stored in sealed containers?",
+            "choices": [
+              "To add sugar",
+              "To keep moisture out and prevent spoilage",
+              "To increase moisture",
+              "To raise temperature"
+            ],
+            "correctIndex": 1,
+            "explanation": "Moisture could allow microbes to grow again.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-093",
+            "prompt": "What is a food label's nutrition panel?",
+            "choices": [
+              "A picture of the food",
+              "A shipping address",
+              "A barcode only",
+              "A list of nutrient amounts"
+            ],
+            "correctIndex": 3,
+            "explanation": "Panels show nutrient data.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1366,118 @@
             "explanation": "1% of 10,000 = 100 microbes remain.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-025",
+            "prompt": "How does heating preserve food?",
+            "choices": [
+              "It removes all flavor",
+              "It forms ice",
+              "It adds water",
+              "It kills or inactivates microbes and enzymes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Heat treatments such as pasteurization reduce harmful microbes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-026",
+            "prompt": "What is pasteurization?",
+            "choices": [
+              "Adding sugar to food",
+              "Freezing food quickly",
+              "Heating food to a temperature that kills harmful microbes",
+              "Drying food in sunlight"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pasteurization uses controlled heat to reduce pathogens while keeping food safe.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-027",
+            "prompt": "Why is canning safe only when done correctly?",
+            "choices": [
+              "Cans always spoil",
+              "Bacteria can survive if heat is insufficient",
+              "Cans never need heat",
+              "Cans always contain air"
+            ],
+            "correctIndex": 1,
+            "explanation": "Proper heating and sealing are needed to destroy dangerous spores.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-054",
+            "prompt": "Why does canning require high temperatures?",
+            "choices": [
+              "To reduce the sugar",
+              "To destroy heat-resistant spores",
+              "To remove the label",
+              "To make cans lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Some spores survive lower temperatures and need high heat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-055",
+            "prompt": "Why must canned low-acid foods be pressure canned?",
+            "choices": [
+              "Pressure freezes the food",
+              "Boiling temperature is too low to destroy dangerous spores",
+              "Pressure adds flavor",
+              "Pressure removes water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Higher temperature under pressure is needed for safety.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-078",
+            "prompt": "How does pasteurization differ from sterilization?",
+            "choices": [
+              "Pasteurization reduces pathogens, while sterilization destroys nearly all microbes",
+              "Pasteurization kills all microbes",
+              "They are identical",
+              "Sterilization is cold treatment"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pasteurization is a milder heat process.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-079",
+            "prompt": "Why is pasteurized milk still refrigerated?",
+            "choices": [
+              "Cold makes milk sour",
+              "Pasteurized milk has no bacteria",
+              "Heat destroys fat",
+              "Some surviving microbes can still grow"
+            ],
+            "correctIndex": 3,
+            "explanation": "Pasteurization does not kill every microbe, so cold storage slows growth.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-094",
+            "prompt": "What is shelf life?",
+            "choices": [
+              "The time a product stays safe and acceptable",
+              "The time to make food",
+              "The time to ship food",
+              "The time to cook food"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shelf life is storage duration.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1534,118 @@
             "explanation": "A larger group gives a more reliable average.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-028",
+            "prompt": "What is a blind taste test?",
+            "choices": [
+              "A test of only color",
+              "A test with blindfolds",
+              "A test without any samples",
+              "A test where tasters do not know which sample is which"
+            ],
+            "correctIndex": 3,
+            "explanation": "Blind testing prevents the brand or label from influencing the result.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-029",
+            "prompt": "Why are taste tests often blind?",
+            "choices": [
+              "To remove the sample",
+              "To change the flavor",
+              "To make tasting harder",
+              "To reduce bias from knowing the sample's identity"
+            ],
+            "correctIndex": 3,
+            "explanation": "Blind tests prevent expectations from changing ratings.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-030",
+            "prompt": "In a blind test, testers know that one sample is sweeter but not which. What is the risk?",
+            "choices": [
+              "The taste test becomes a chemistry test",
+              "Their ratings could still be influenced by expectations",
+              "Nothing can go wrong",
+              "Sweetness becomes invisible"
+            ],
+            "correctIndex": 1,
+            "explanation": "Partial information can still create bias.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-056",
+            "prompt": "Why is a blind taste test often done with random sample codes?",
+            "choices": [
+              "To make samples taste different",
+              "To make samples harder to identify",
+              "To avoid biasing the results with labels",
+              "To remove the need for scoring"
+            ],
+            "correctIndex": 2,
+            "explanation": "Codes prevent expectations from affecting ratings.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-057",
+            "prompt": "A taster always rates the first sample highest. What should be considered?",
+            "choices": [
+              "The tester is unreliable forever",
+              "Order has no effect",
+              "The first sample is always best",
+              "Order effects may bias ratings"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sample order can bias responses, so it should be randomized.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-080",
+            "prompt": "Why are tasters often given samples in a random order?",
+            "choices": [
+              "To make tasting slower",
+              "To hide the flavor",
+              "To reduce order bias",
+              "To add salt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Random order prevents expectations about sequence from affecting ratings.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-081",
+            "prompt": "A taste test compares two cookies, but one is larger. What is the concern?",
+            "choices": [
+              "The cookies must be identical in every way",
+              "Size has no effect",
+              "Size may bias the ratings",
+              "The larger cookie is always worse"
+            ],
+            "correctIndex": 2,
+            "explanation": "Visual cues can influence ratings.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-095",
+            "prompt": "What is a control sample in food testing?",
+            "choices": [
+              "A reference for comparison",
+              "A container",
+              "A spoiled sample",
+              "A new flavor"
+            ],
+            "correctIndex": 0,
+            "explanation": "Controls check methods.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1695,118 @@
             "explanation": "A small difference may come from chance, so more trials are needed before claiming a real difference.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-031",
+            "prompt": "How do you score a taste test?",
+            "choices": [
+              "Score based on appearance only",
+              "Use a consistent scale such as 1 to 5 for each attribute",
+              "Score by guesswork",
+              "Score only the best sample"
+            ],
+            "correctIndex": 1,
+            "explanation": "A consistent scale allows fair comparison.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-032",
+            "prompt": "Why should all tasters use the same scoring scale?",
+            "choices": [
+              "So samples are hidden",
+              "So scores are bigger",
+              "So scores can be compared fairly",
+              "So the scale is longer"
+            ],
+            "correctIndex": 2,
+            "explanation": "A common scale makes results comparable across tasters.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-033",
+            "prompt": "Tasters rate sweetness from 1 to 10, but one person always uses 8 to 10. What does this suggest?",
+            "choices": [
+              "The scale is invalid for all tasks",
+              "Everyone agrees exactly",
+              "Sweetness cannot be rated",
+              "Scale use differs between people, so results need careful interpretation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Different scale habits can bias averages.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-058",
+            "prompt": "Why should tasters rinse their mouths between samples?",
+            "choices": [
+              "To reduce carryover flavor",
+              "To change the sample",
+              "To make the sample cooler",
+              "To add flavor"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rinsing limits carryover from the previous sample.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-059",
+            "prompt": "How should tasters score results if they use a scale from 1 to 9?",
+            "choices": [
+              "Score only the best sample",
+              "Skip scores that seem unusual",
+              "Use the same anchors and definitions for all samples",
+              "Choose a different scale per sample"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistent anchors make scores comparable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-082",
+            "prompt": "Why should tasters use the same words to describe each attribute?",
+            "choices": [
+              "To keep results comparable",
+              "To make results longer",
+              "To avoid scoring",
+              "To hide differences"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shared definitions improve consistency.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-083",
+            "prompt": "A taster gives every sample the highest score. What does this suggest?",
+            "choices": [
+              "The samples are perfect",
+              "The scale is invalid forever",
+              "The taster is a scientist",
+              "Ratings may not discriminate well"
+            ],
+            "correctIndex": 3,
+            "explanation": "Uniform high ratings suggest limited discrimination.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-096",
+            "prompt": "What does viscosity describe?",
+            "choices": [
+              "Weight",
+              "Salt content",
+              "Resistance to flow",
+              "Color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Viscosity is thickness.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1856,118 @@
             "explanation": "(80 + 82 + 81) ÷ 3 = 81.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-food-science-034",
+            "prompt": "What makes a food safety test trustworthy?",
+            "choices": [
+              "Guessing the result",
+              "Unlabeled containers",
+              "Controls, repeatable methods and clear records",
+              "Only one sample"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reliable tests use controls, repeated measurements and documented methods.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-035",
+            "prompt": "Why should a food safety test use a control sample?",
+            "choices": [
+              "To change the temperature",
+              "To make the food taste better",
+              "To remove microbes",
+              "To compare against a known safe standard"
+            ],
+            "correctIndex": 3,
+            "explanation": "Controls show the expected result under the same conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-036",
+            "prompt": "Why should food samples be kept at a safe temperature during testing?",
+            "choices": [
+              "Temperature changes can alter microbial counts",
+              "Temperature has no effect",
+              "Cold samples are always wrong",
+              "Warm samples are easier to label"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing temperature can change microbial growth and invalidate the measurement.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-060",
+            "prompt": "Why are food safety tests repeated on separate samples?",
+            "choices": [
+              "To check that results are consistent",
+              "To make the food spoil",
+              "To remove all microbes",
+              "To prevent any data"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeats show variation and reliability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-061",
+            "prompt": "A safety test has no negative control. What is the problem?",
+            "choices": [
+              "It removes the need for a sample",
+              "It makes the food spoil",
+              "It always shows false results",
+              "It cannot tell whether a positive result is due to the test method"
+            ],
+            "correctIndex": 3,
+            "explanation": "A negative control shows the method does not give false positives.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-084",
+            "prompt": "Why should a food safety test include a known reference sample?",
+            "choices": [
+              "To add flavor",
+              "To confirm the method works",
+              "To remove the sample",
+              "To make the test faster"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reference samples verify expected results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-085",
+            "prompt": "A food sample shows unexpected growth. What is the best next step?",
+            "choices": [
+              "Assume the food is safe",
+              "Ignore the growth",
+              "Discard all records",
+              "Repeat the test and check controls"
+            ],
+            "correctIndex": 3,
+            "explanation": "Repeats and controls help confirm whether the result is real.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-food-science-097",
+            "prompt": "What does a pH value tell about a food?",
+            "choices": [
+              "Its temperature only",
+              "Its acidity",
+              "Its sweetness only",
+              "Its color only"
+            ],
+            "correctIndex": 1,
+            "explanation": "pH measures acidity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

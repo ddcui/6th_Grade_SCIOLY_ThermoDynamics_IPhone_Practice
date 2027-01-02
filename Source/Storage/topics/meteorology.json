@@ -176,6 +176,118 @@
             "explanation": "Anemometers spin faster in stronger winds.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-001",
+            "prompt": "Why does warm air rise?",
+            "choices": [
+              "It is pulled down by gravity more",
+              "It is heavier than cold air",
+              "It is less dense than the cooler air around it",
+              "It has no molecules"
+            ],
+            "correctIndex": 2,
+            "explanation": "Warm air expands and becomes less dense, so buoyancy lifts it.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-002",
+            "prompt": "What process carries heat upward in the atmosphere through moving air?",
+            "choices": [
+              "Evaporation only",
+              "Conduction only",
+              "Convection",
+              "Radiation only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Convection moves heat by the bulk movement of fluids or air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-003",
+            "prompt": "Why does rising air often form clouds?",
+            "choices": [
+              "Rising air has no water",
+              "Rising air heats up and freezes",
+              "Rising air cools and water vapor condenses",
+              "Rising air removes water"
+            ],
+            "correctIndex": 2,
+            "explanation": "As air rises it expands and cools, and water vapor can condense into clouds.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-037",
+            "prompt": "Why does a hot-air balloon rise?",
+            "choices": [
+              "The balloon is pulled up by the ground",
+              "The air inside is heavier",
+              "The balloon is lighter than helium",
+              "The heated air inside is less dense than the surrounding air"
+            ],
+            "correctIndex": 3,
+            "explanation": "Buoyancy lifts the less dense warm air and balloon.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-038",
+            "prompt": "Why are thunderstorms often linked to strong rising air?",
+            "choices": [
+              "Warm moist air rises rapidly and forms tall clouds",
+              "Rain pushes air downward only",
+              "Ground heat falls upward",
+              "Cold air sinks through the storm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Strong convection can build towering cumulonimbus clouds.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-061",
+            "prompt": "What instrument measures atmospheric pressure?",
+            "choices": [
+              "Anemometer",
+              "Hygrometer",
+              "Thermometer",
+              "Barometer"
+            ],
+            "correctIndex": 3,
+            "explanation": "A barometer measures air pressure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-062",
+            "prompt": "Pressure falls quickly over a few hours. What weather change is often expected?",
+            "choices": [
+              "Colder temperatures only",
+              "Clear and calm weather for days",
+              "Stormy or unsettled weather",
+              "No change in weather"
+            ],
+            "correctIndex": 2,
+            "explanation": "Falling pressure often accompanies approaching storms.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-093",
+            "prompt": "What does a weather map's \"H\" symbol usually mark?",
+            "choices": [
+              "Hot temperature",
+              "High pressure",
+              "High rainfall",
+              "Hail"
+            ],
+            "correctIndex": 1,
+            "explanation": "H marks high pressure centers.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -337,6 +449,118 @@
             "explanation": "A hygrometer measures how much water vapor is in the air.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-004",
+            "prompt": "What causes wind?",
+            "choices": [
+              "Clouds moving in the sky",
+              "The color of the sky",
+              "Differences in air pressure",
+              "The speed of rain"
+            ],
+            "correctIndex": 2,
+            "explanation": "Air moves from high pressure toward low pressure, creating wind.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-005",
+            "prompt": "Why does wind blow from high to low pressure?",
+            "choices": [
+              "Air is pulled toward higher pressure",
+              "Air flows down the pressure gradient",
+              "Air stops at low pressure",
+              "Air has no mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pressure differences push air from high to low pressure areas.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-006",
+            "prompt": "Why is wind stronger when isobars are close together on a weather map?",
+            "choices": [
+              "The sky is darker",
+              "The air is wetter",
+              "The pressure gradient is steeper",
+              "The air is warmer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Closer isobars mean a steeper pressure gradient and stronger wind.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-039",
+            "prompt": "Which factor mainly determines the speed of wind?",
+            "choices": [
+              "Temperature of clouds only",
+              "Cloud color",
+              "Time of day only",
+              "Pressure difference over distance"
+            ],
+            "correctIndex": 3,
+            "explanation": "A steeper pressure gradient produces stronger wind.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-040",
+            "prompt": "Why is wind often stronger near the coast than inland?",
+            "choices": [
+              "Water blocks all wind",
+              "Coasts have no air",
+              "Land and water heat differently, which can create pressure differences",
+              "Inland air is colder only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Differential heating creates sea and land breezes and pressure gradients.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-063",
+            "prompt": "What does relative humidity measure?",
+            "choices": [
+              "The air temperature",
+              "The speed of wind",
+              "How close the air is to saturation",
+              "The amount of rainfall"
+            ],
+            "correctIndex": 2,
+            "explanation": "Relative humidity compares the water vapor present to the maximum possible.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-064",
+            "prompt": "Warm air holds more water vapor than cold air. What happens when warm humid air cools?",
+            "choices": [
+              "Relative humidity decreases",
+              "Relative humidity increases",
+              "Pressure doubles",
+              "Water vapor disappears"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooling brings air closer to saturation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-094",
+            "prompt": "What is humidity in the air?",
+            "choices": [
+              "Wind speed",
+              "Dust content",
+              "Salt content",
+              "Water vapor content"
+            ],
+            "correctIndex": 3,
+            "explanation": "Humidity refers to water vapor.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -498,6 +722,118 @@
             "explanation": "Less dense air inside the balloon is buoyant in the cooler air outside.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-007",
+            "prompt": "What does a barometer measure?",
+            "choices": [
+              "Rainfall",
+              "Air pressure",
+              "Wind speed",
+              "Humidity"
+            ],
+            "correctIndex": 1,
+            "explanation": "A barometer measures atmospheric pressure.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-008",
+            "prompt": "What does a falling barometer often suggest?",
+            "choices": [
+              "A storm or weather change may be coming",
+              "Cold air is leaving",
+              "No change in weather",
+              "Clear weather for days"
+            ],
+            "correctIndex": 0,
+            "explanation": "A falling pressure often indicates a low-pressure system approaching.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-009",
+            "prompt": "What unit is commonly used for atmospheric pressure?",
+            "choices": [
+              "Hectopascal or millibar",
+              "Degrees Fahrenheit",
+              "Kelvin",
+              "Meters per second"
+            ],
+            "correctIndex": 0,
+            "explanation": "Weather maps commonly show pressure in hectopascals or millibars.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-041",
+            "prompt": "Why must a barometer be read at a known altitude?",
+            "choices": [
+              "Altitude changes temperature only",
+              "Pressure increases with height",
+              "Altitude removes humidity",
+              "Pressure decreases with height"
+            ],
+            "correctIndex": 3,
+            "explanation": "Atmospheric pressure falls as altitude increases.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-042",
+            "prompt": "A barometer reading falls quickly over a few hours. What is a likely meaning?",
+            "choices": [
+              "The instrument is broken",
+              "A low-pressure system may be approaching",
+              "The air is becoming colder only",
+              "Clear skies are coming"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rapid pressure falls often indicate stormy weather ahead.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-065",
+            "prompt": "Which term names the temperature at which air becomes saturated?",
+            "choices": [
+              "The hottest daily temperature",
+              "The temperature at which air becomes saturated",
+              "The height of a cloud",
+              "The speed of dew"
+            ],
+            "correctIndex": 1,
+            "explanation": "At the dew point, condensation begins.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-066",
+            "prompt": "Air at 20 °C has a dew point of 12 °C. What would happen if the air cooled to 12 °C?",
+            "choices": [
+              "The air would become dry",
+              "Nothing would change",
+              "The air would warm",
+              "Condensation or fog could form"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cooling to the dew point causes saturation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-095",
+            "prompt": "What is a cold front's typical motion?",
+            "choices": [
+              "Stops completely",
+              "Moves away from all weather",
+              "Moves only north",
+              "Moves toward warmer air"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cold fronts advance into warmer air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -680,6 +1016,118 @@
             "explanation": "Stratus clouds form flat, gray layers.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-010",
+            "prompt": "What is relative humidity?",
+            "choices": [
+              "The temperature at which clouds form",
+              "The speed of wind",
+              "The amount of water vapor in air compared with the maximum it could hold at that temperature",
+              "The total mass of water in the air"
+            ],
+            "correctIndex": 2,
+            "explanation": "Relative humidity is a percentage of the air's water-holding capacity.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-011",
+            "prompt": "Why does relative humidity rise when air cools?",
+            "choices": [
+              "Cooling removes all vapor",
+              "Cooler air holds less water vapor",
+              "Cooling adds water to the air",
+              "Cooler air holds more water vapor"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooler air has lower capacity, so the same vapor gives a higher relative humidity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-012",
+            "prompt": "Air at 20 °C has relative humidity 50%. If the air cools without adding water, what happens to relative humidity?",
+            "choices": [
+              "It decreases",
+              "It stays the same",
+              "It becomes zero",
+              "It increases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lower temperature reduces the air's capacity, so the relative humidity rises.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-043",
+            "prompt": "Why does relative humidity decrease when air warms without adding water?",
+            "choices": [
+              "Warm air stops containing vapor",
+              "Warm air can hold more vapor, so its relative humidity falls",
+              "Warm air loses all its water",
+              "Warm air becomes denser"
+            ],
+            "correctIndex": 1,
+            "explanation": "The same vapor amount is a smaller fraction of a larger capacity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-044",
+            "prompt": "Air has a relative humidity of 100%. What does this mean?",
+            "choices": [
+              "It is extremely dry",
+              "It is saturated with water vapor",
+              "It contains no water",
+              "It is colder than freezing"
+            ],
+            "correctIndex": 1,
+            "explanation": "At 100% relative humidity the air holds its maximum vapor at that temperature.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-067",
+            "prompt": "Which instrument measures wind speed?",
+            "choices": [
+              "Anemometer",
+              "Barometer",
+              "Rain gauge",
+              "Hygrometer"
+            ],
+            "correctIndex": 0,
+            "explanation": "An anemometer measures wind speed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-068",
+            "prompt": "Wind blows from the north. What direction does it come from?",
+            "choices": [
+              "East",
+              "North",
+              "West",
+              "South"
+            ],
+            "correctIndex": 1,
+            "explanation": "Wind direction is named for where it comes from.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-096",
+            "prompt": "What is the unit of atmospheric pressure often used on weather maps?",
+            "choices": [
+              "Kilogram",
+              "Liter",
+              "Hectopascal",
+              "Volt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pressure is often reported in hectopascals or millibars.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -841,6 +1289,118 @@
             "explanation": "Most water vapor comes from oceans and other water surfaces.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-013",
+            "prompt": "What is the dew point?",
+            "choices": [
+              "The temperature of the sun",
+              "The height of a cloud",
+              "The temperature to which air must cool for condensation to begin",
+              "The speed of the wind"
+            ],
+            "correctIndex": 2,
+            "explanation": "At the dew point, air is saturated and condensation starts.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-014",
+            "prompt": "If the air temperature is 25 °C and the dew point is 15 °C, what does this say about the air?",
+            "choices": [
+              "The air is colder than the dew point",
+              "The air is drier than when the dew point equals the temperature",
+              "The air is saturated",
+              "The air has no water"
+            ],
+            "correctIndex": 1,
+            "explanation": "A larger gap between temperature and dew point means drier air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-015",
+            "prompt": "Why do dew and fog form on cold nights?",
+            "choices": [
+              "Sunlight creates dew",
+              "The air warms and releases water",
+              "The air cools to its dew point, causing condensation",
+              "The ground removes all vapor"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cooling overnight can bring air to its dew point, leading to dew or fog.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-045",
+            "prompt": "When the temperature and dew point are equal, what do you expect?",
+            "choices": [
+              "Strong winds only",
+              "Extreme dryness",
+              "Fog or saturation",
+              "No water vapor"
+            ],
+            "correctIndex": 2,
+            "explanation": "Saturated air forms dew, fog or clouds.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-046",
+            "prompt": "Why is a large difference between temperature and dew point a sign of dry air?",
+            "choices": [
+              "The air is full of clouds",
+              "The air has no temperature",
+              "The air holds much less water relative to its capacity",
+              "The air is saturated"
+            ],
+            "correctIndex": 2,
+            "explanation": "A wide gap indicates low relative humidity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-069",
+            "prompt": "What drives the movement of air we call wind?",
+            "choices": [
+              "Sun's light only",
+              "Rain falling",
+              "Clouds moving in one direction",
+              "Differences in air pressure"
+            ],
+            "correctIndex": 3,
+            "explanation": "Wind results from pressure gradients.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-070",
+            "prompt": "Isobars are closer together on a weather map. What does this indicate?",
+            "choices": [
+              "Lower temperatures only",
+              "Stronger pressure gradient and stronger winds",
+              "No wind",
+              "Weaker winds"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tightly packed isobars show a steeper pressure change.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-097",
+            "prompt": "Which direction does the Coriolis effect deflect winds in the northern hemisphere?",
+            "choices": [
+              "To the right",
+              "Not at all",
+              "To the left",
+              "Straight down"
+            ],
+            "correctIndex": 0,
+            "explanation": "Northern hemisphere winds deflect to the right.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1002,6 +1562,118 @@
             "explanation": "Overnight cooling can bring air to its dew point.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-016",
+            "prompt": "How do clouds form?",
+            "choices": [
+              "Water freezes out of the sky",
+              "Dust absorbs all sunlight",
+              "Rising moist air cools and water vapor condenses on particles",
+              "Wind pushes water upward only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Condensation onto tiny particles forms cloud droplets.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-017",
+            "prompt": "What do cloud droplets often form on?",
+            "choices": [
+              "Bare ice only",
+              "Large rocks",
+              "Tiny particles called condensation nuclei",
+              "Plant leaves only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Aerosol particles provide surfaces for water vapor to condense.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-018",
+            "prompt": "What happens when cloud droplets grow large enough?",
+            "choices": [
+              "They become warm",
+              "They stop forming",
+              "They may fall as precipitation",
+              "They disappear forever"
+            ],
+            "correctIndex": 2,
+            "explanation": "When droplets grow heavy, they fall as rain or other precipitation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-047",
+            "prompt": "What process forms most clouds?",
+            "choices": [
+              "Heating of soil only",
+              "Rising and cooling of moist air",
+              "Evaporation from cars",
+              "Sinking of dry air"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lifting air cools and water vapor condenses.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-048",
+            "prompt": "Why do cumulus clouds look puffy?",
+            "choices": [
+              "They are pushed by birds",
+              "They form in rising convective air",
+              "They form in still air",
+              "They are made of ice only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Convective updrafts create the rounded shapes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-071",
+            "prompt": "Which cloud type is often associated with fair, calm weather?",
+            "choices": [
+              "Cumulus with little vertical growth",
+              "Nimbostratus",
+              "Altostratus",
+              "Cumulonimbus"
+            ],
+            "correctIndex": 0,
+            "explanation": "Small cumulus clouds usually form in fair conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-072",
+            "prompt": "A tall cumulus cloud grows rapidly upward. What might it become?",
+            "choices": [
+              "A fog patch",
+              "A cumulonimbus storm cloud",
+              "A stratus layer",
+              "A cirrus wisp"
+            ],
+            "correctIndex": 1,
+            "explanation": "Strong updrafts can build cumulus into cumulonimbus.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-098",
+            "prompt": "What type of cloud forms in a thunderstorm?",
+            "choices": [
+              "Cumulonimbus",
+              "Cirrus",
+              "Stratus",
+              "Altostratus"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cumulonimbus clouds produce thunderstorms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1184,6 +1856,118 @@
             "explanation": "Thunderstorms need moisture, lift and unstable air.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-019",
+            "prompt": "What is an air mass?",
+            "choices": [
+              "A type of rain",
+              "A small cloud",
+              "A wind gust",
+              "A large body of air with fairly uniform temperature and humidity"
+            ],
+            "correctIndex": 3,
+            "explanation": "Air masses take on the properties of the surface they form over.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-020",
+            "prompt": "Why does an air mass from the ocean tend to be humid?",
+            "choices": [
+              "It lost all its water",
+              "It formed over deserts",
+              "It is always cold",
+              "It formed over water and gained moisture"
+            ],
+            "correctIndex": 3,
+            "explanation": "Air that forms over water picks up moisture from the surface.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-021",
+            "prompt": "A cold, dry air mass moves toward a warm, humid region. What is a likely result?",
+            "choices": [
+              "The air mass disappears",
+              "Clouds and precipitation may form at the boundary",
+              "The warm air becomes cold instantly",
+              "No weather change occurs"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fronts between contrasting air masses often bring clouds and rain.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-049",
+            "prompt": "An air mass that forms over a polar ice sheet is typically what?",
+            "choices": [
+              "Cold and humid",
+              "Cold and dry",
+              "Warm and dry",
+              "Warm and humid"
+            ],
+            "correctIndex": 1,
+            "explanation": "Polar air masses form over cold surfaces and tend to be dry.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-050",
+            "prompt": "A tropical maritime air mass moves inland. What happens to its properties over time?",
+            "choices": [
+              "It may be modified by the land surface",
+              "It stays exactly unchanged",
+              "It becomes polar immediately",
+              "It stops moving"
+            ],
+            "correctIndex": 0,
+            "explanation": "Air masses change as they move over new surfaces.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-073",
+            "prompt": "What is a front?",
+            "choices": [
+              "A type of cloud",
+              "The boundary between two air masses",
+              "A rain gauge",
+              "A wind speed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fronts separate air masses with different properties.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-074",
+            "prompt": "A cold front moves into warm air. What weather is commonly associated with it?",
+            "choices": [
+              "Long periods of fog",
+              "Calm clear skies",
+              "Steady snow across the region",
+              "Showers and thunderstorms"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cold fronts often bring heavy but short showers.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-099",
+            "prompt": "What does a barometer reading above 1,020 hPa often suggest?",
+            "choices": [
+              "Low pressure",
+              "Heavy snow",
+              "High pressure",
+              "Hurricane"
+            ],
+            "correctIndex": 2,
+            "explanation": "Readings above average often mean high pressure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1345,6 +2129,118 @@
             "explanation": "The eye is the calm center surrounded by the eyewall.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-022",
+            "prompt": "What is a cold front?",
+            "choices": [
+              "A type of ocean current",
+              "A region of calm air",
+              "A warm air mass moving slowly",
+              "The boundary where cold air advances and pushes warm air upward"
+            ],
+            "correctIndex": 3,
+            "explanation": "A cold front forces warmer air up, often creating storms.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-023",
+            "prompt": "What weather is often associated with a cold front?",
+            "choices": [
+              "Showers and thunderstorms",
+              "Dense fog only",
+              "Clear skies for days",
+              "Snow always"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rapid lifting of warm, moist air can produce strong storms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-024",
+            "prompt": "After a cold front passes, what often changes?",
+            "choices": [
+              "Temperature drops and pressure rises",
+              "Temperature rises and pressure falls",
+              "Winds stop completely",
+              "Nothing changes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cold air replaces warm air, cooling the region and raising pressure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-051",
+            "prompt": "What weather often develops behind a cold front?",
+            "choices": [
+              "Steady warm drizzle",
+              "Dense fog for days",
+              "Clearing skies and cooler temperatures",
+              "Hurricanes only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cold air behind the front usually brings drier, cooler weather.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-052",
+            "prompt": "Why can a cold front produce a narrow line of intense storms?",
+            "choices": [
+              "Cold air forces warm air up quickly",
+              "Cold fronts stop all lifting",
+              "Storms do not form",
+              "Warm air sinks under cold air"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fast lifting of warm air can produce strong convection.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-075",
+            "prompt": "What does a thermometer in a weather station measure?",
+            "choices": [
+              "Pressure",
+              "Wind direction",
+              "Cloud height",
+              "Air temperature"
+            ],
+            "correctIndex": 3,
+            "explanation": "Thermometers measure air temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-076",
+            "prompt": "A thermometer is placed in direct sunlight. Why might it give a misleading reading?",
+            "choices": [
+              "Sunlight cools the sensor",
+              "Direct sunlight can heat the sensor",
+              "Sunlight removes heat",
+              "Sunlight changes pressure"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shielding is used to measure the true air temperature.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-100",
+            "prompt": "What is a temperature inversion?",
+            "choices": [
+              "Warmer air above cooler air near the ground",
+              "A frozen lake",
+              "Equal temperatures at all heights",
+              "Cold air above warm air always"
+            ],
+            "correctIndex": 0,
+            "explanation": "Inversions trap cool air near the surface.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1506,6 +2402,118 @@
             "explanation": "Doppler data show whether air is moving toward or away from the radar.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-025",
+            "prompt": "What is a warm front?",
+            "choices": [
+              "A cold air mass moving quickly",
+              "A type of hurricane",
+              "The boundary where warm air advances over cooler air",
+              "A dry line in the desert"
+            ],
+            "correctIndex": 2,
+            "explanation": "Warm air slides up over cold air, producing gradual rain and clouds.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-026",
+            "prompt": "What weather often comes ahead of a warm front?",
+            "choices": [
+              "Sharp storms only",
+              "Hail only",
+              "Clear skies and high winds",
+              "Layered clouds and steady rain"
+            ],
+            "correctIndex": 3,
+            "explanation": "Warm fronts usually bring gradual cloud buildup and steady precipitation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-027",
+            "prompt": "Why is the rain from a warm front usually gentler than from a cold front?",
+            "choices": [
+              "Warm air rises gradually over the cold air",
+              "Warm fronts are always dry",
+              "Warm air has no moisture",
+              "Warm air falls quickly"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gradual lifting produces steadier precipitation over a longer period.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-053",
+            "prompt": "What weather often precedes a warm front?",
+            "choices": [
+              "Cirrus clouds and gradually thickening overcast",
+              "Sudden thunderstorms only",
+              "Hail storms only",
+              "Clear skies with strong winds"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warm fronts bring a progression of high to low clouds.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-054",
+            "prompt": "Why do warm fronts move more slowly than cold fronts?",
+            "choices": [
+              "Cold fronts are stationary",
+              "Warm air is lighter and rises slowly over cold air",
+              "Warm air has no mass",
+              "Warm air is colder"
+            ],
+            "correctIndex": 1,
+            "explanation": "Warm air rises gradually, so the frontal boundary moves slowly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-077",
+            "prompt": "What is precipitation?",
+            "choices": [
+              "A type of pressure",
+              "Water falling from clouds",
+              "Water rising from the ground only",
+              "Wind moving sand"
+            ],
+            "correctIndex": 1,
+            "explanation": "Precipitation includes rain, snow, sleet and hail.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-078",
+            "prompt": "A rain gauge collects 12 mm of water in one day. How much rain fell?",
+            "choices": [
+              "1.2 cm only if the gauge is tilted",
+              "120 mm",
+              "0.12 mm",
+              "12 mm"
+            ],
+            "correctIndex": 3,
+            "explanation": "A rain gauge reading of 12 mm means 12 mm of rain fell.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-101",
+            "prompt": "Why is a weather station's location important?",
+            "choices": [
+              "It has no effect",
+              "Nearby buildings can affect readings",
+              "It changes the pressure",
+              "It changes the wind"
+            ],
+            "correctIndex": 1,
+            "explanation": "Obstacles and surfaces influence measurements.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1688,6 +2696,118 @@
             "explanation": "Rainfall is measured as a depth of water.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-028",
+            "prompt": "What does a rain gauge measure?",
+            "choices": [
+              "Wind direction",
+              "Humidity",
+              "Amount of precipitation",
+              "Air pressure"
+            ],
+            "correctIndex": 2,
+            "explanation": "A rain gauge collects precipitation and measures its depth.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-029",
+            "prompt": "A rain gauge collects 25 mm in one day. What does this mean?",
+            "choices": [
+              "Air pressure was 25 mm",
+              "25 mm of snow fell",
+              "The temperature was 25 degrees",
+              "25 mm of water fell over the area"
+            ],
+            "correctIndex": 3,
+            "explanation": "Rainfall is typically reported as depth, such as millimeters.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-030",
+            "prompt": "Why should a rain gauge be placed in an open area?",
+            "choices": [
+              "Open areas have no wind",
+              "Buildings attract rain",
+              "Trees make rain fall upward",
+              "Trees and buildings can block rain and distort readings"
+            ],
+            "correctIndex": 3,
+            "explanation": "Obstacles can shelter the gauge and change the amount collected.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-055",
+            "prompt": "What instrument measures rainfall amount?",
+            "choices": [
+              "Barometer",
+              "Hygrometer",
+              "Rain gauge",
+              "Anemometer"
+            ],
+            "correctIndex": 2,
+            "explanation": "A rain gauge collects and measures precipitation depth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-056",
+            "prompt": "Why should a rain gauge be emptied after each rain event?",
+            "choices": [
+              "So the gauge is lighter",
+              "So the rain evaporates",
+              "So the next measurement counts only new rain",
+              "So the wind is measured"
+            ],
+            "correctIndex": 2,
+            "explanation": "Accumulated water from earlier events would distort the reading.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-079",
+            "prompt": "Why do clouds form?",
+            "choices": [
+              "Sunlight destroys vapor",
+              "Rising air cools and water vapor condenses",
+              "Air is pushed down to the ground",
+              "Wind melts ice"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cooling below the dew point allows condensation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-080",
+            "prompt": "Which process often lifts air to form clouds over mountains?",
+            "choices": [
+              "Orographic lift",
+              "Evaporation only",
+              "Subsidence",
+              "Radiation fog"
+            ],
+            "correctIndex": 0,
+            "explanation": "Air forced up a mountain cools and can form clouds.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-102",
+            "prompt": "What is a jet stream?",
+            "choices": [
+              "A river of water",
+              "A cloud type",
+              "A fast narrow air current high in the atmosphere",
+              "A type of rain"
+            ],
+            "correctIndex": 2,
+            "explanation": "Jet streams guide weather systems.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1849,6 +2969,118 @@
             "explanation": "Climate normals are averages used to compare current weather.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-031",
+            "prompt": "What do weather satellites observe?",
+            "choices": [
+              "Underground rocks",
+              "Ocean salt only",
+              "Clouds, temperature and moisture patterns",
+              "Tree growth only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Satellites observe clouds, heat and water vapor in the atmosphere.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-032",
+            "prompt": "Which satellite instrument helps show cloud cover?",
+            "choices": [
+              "Barometer only",
+              "Seismometer",
+              "Visible imager",
+              "Rain gauge"
+            ],
+            "correctIndex": 2,
+            "explanation": "Visible imagery shows cloud patterns during daylight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-033",
+            "prompt": "Why are infrared satellite images useful at night?",
+            "choices": [
+              "They show the color of the sky",
+              "They detect heat emitted from clouds and land",
+              "They measure wind speed directly",
+              "They use sunlight only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Infrared sensors measure emitted heat, which works without sunlight.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-057",
+            "prompt": "Which satellite instrument can measure water vapor?",
+            "choices": [
+              "Seismometer",
+              "Thermometer only",
+              "Water vapor channel",
+              "Rain gauge"
+            ],
+            "correctIndex": 2,
+            "explanation": "Water vapor sensing channels detect moisture in the upper atmosphere.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-058",
+            "prompt": "Why do satellites often give cloud images every few minutes?",
+            "choices": [
+              "Satellites are slow",
+              "Clouds do not move",
+              "Clouds and storms change quickly",
+              "The image is always identical"
+            ],
+            "correctIndex": 2,
+            "explanation": "Frequent images track fast-changing weather.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-081",
+            "prompt": "What is a high pressure system usually associated with?",
+            "choices": [
+              "Heavy snow always",
+              "Strong tornadoes",
+              "Rising air and storms",
+              "Sinking air and clear skies"
+            ],
+            "correctIndex": 3,
+            "explanation": "High pressure often brings settled conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-082",
+            "prompt": "Air in a high pressure system sinks and warms. What happens to the relative humidity?",
+            "choices": [
+              "It tends to decrease",
+              "It increases to saturation",
+              "It stays at 100%",
+              "It becomes negative"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warming lowers relative humidity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-103",
+            "prompt": "What does a frost warning mean?",
+            "choices": [
+              "Clouds will vanish",
+              "Heavy rain is coming",
+              "Wind will stop",
+              "Temperatures may fall below freezing"
+            ],
+            "correctIndex": 3,
+            "explanation": "Frost forms when surfaces drop below freezing.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2010,6 +3242,118 @@
             "explanation": "Partly cloudy means clouds cover a portion of the sky.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-034",
+            "prompt": "Why are forecasts less certain far in the future?",
+            "choices": [
+              "Small errors in the starting data grow over time",
+              "Forecasts ignore air",
+              "Satellites stop working",
+              "Weather is always predictable"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chaotic atmospheric systems amplify small errors, so long-range forecasts are less certain.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-035",
+            "prompt": "What is a forecast model?",
+            "choices": [
+              "A paper chart only",
+              "A weather instrument",
+              "A list of past weather",
+              "A computer-based approach that uses physics equations to predict weather"
+            ],
+            "correctIndex": 3,
+            "explanation": "Numerical models solve equations for atmospheric motion and energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-036",
+            "prompt": "Why do forecasters use ensemble forecasts?",
+            "choices": [
+              "To make forecasts exact",
+              "To remove uncertainty",
+              "To show a range of possible outcomes",
+              "To replace satellites"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ensembles run several slightly different forecasts to show uncertainty.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-059",
+            "prompt": "What does a forecast probability of 30% for rain mean?",
+            "choices": [
+              "It will rain for 30% of the day",
+              "Rain is expected in about 30% of similar situations",
+              "It will rain in 30% of the area only",
+              "Rain is impossible"
+            ],
+            "correctIndex": 1,
+            "explanation": "Probability forecasts describe the likelihood of an event under similar conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-060",
+            "prompt": "Why do forecasters update forecasts frequently?",
+            "choices": [
+              "New observations reduce uncertainty in the forecast",
+              "Updates make clouds disappear",
+              "Updates make weather stop",
+              "Forecasts never change"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fresh data improves the starting conditions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-083",
+            "prompt": "What is a weather forecast?",
+            "choices": [
+              "A record of past rainfall only",
+              "A prediction of future atmospheric conditions",
+              "A map of cloud colors",
+              "A list of record highs"
+            ],
+            "correctIndex": 1,
+            "explanation": "Forecasts estimate future weather.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-084",
+            "prompt": "A forecast gives a 30 percent chance of rain. What does this mean?",
+            "choices": [
+              "It will rain for 30 percent of the day",
+              "It will rain at 30 mm",
+              "Rain is expected in about 30 percent of similar situations",
+              "It will rain in 30 percent of the region"
+            ],
+            "correctIndex": 2,
+            "explanation": "Probability describes likelihood across similar conditions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-104",
+            "prompt": "What does dew form from?",
+            "choices": [
+              "Rain falling upward",
+              "Water vapor condensing on cool surfaces",
+              "Ice melting",
+              "Snow evaporating"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dew forms when vapor condenses.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2066,6 +3410,34 @@
             "explanation": "High clouds form above about 6,000 meters.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-085",
+            "prompt": "What instrument records the amount of water vapor in the air?",
+            "choices": [
+              "Barometer",
+              "Hygrometer",
+              "Anemometer",
+              "Rain gauge"
+            ],
+            "correctIndex": 1,
+            "explanation": "A hygrometer measures humidity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-086",
+            "prompt": "A wet-bulb and dry-bulb thermometer show a large difference. What does this indicate?",
+            "choices": [
+              "Fog",
+              "No water vapor",
+              "High humidity",
+              "Low humidity"
+            ],
+            "correctIndex": 3,
+            "explanation": "A large difference between dry and wet bulbs means air is dry.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2115,6 +3487,34 @@
             "explanation": "Stratus clouds are low and flat, and they often produce light drizzle or an overcast sky.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-087",
+            "prompt": "What is the main source of energy for weather systems?",
+            "choices": [
+              "The Sun",
+              "Earth's core",
+              "The Moon",
+              "Ocean salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Solar heating drives atmospheric circulation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-088",
+            "prompt": "The equator receives more direct sunlight than the poles. What results?",
+            "choices": [
+              "Heat is transported toward the poles by circulation",
+              "Heat is trapped in the equator only",
+              "Sunlight stops at the equator",
+              "The poles become warmer than the equator"
+            ],
+            "correctIndex": 0,
+            "explanation": "Atmospheric and ocean circulation move heat poleward.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2171,6 +3571,34 @@
             "explanation": "The same vapor content can give different humidity readings at different temperatures, so both values help explain the air.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-089",
+            "prompt": "What is a weather station's data used for besides forecasts?",
+            "choices": [
+              "Climate records",
+              "Moving clouds",
+              "Changing pressure",
+              "Making rain"
+            ],
+            "correctIndex": 0,
+            "explanation": "Long-term data reveal climate patterns.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-090",
+            "prompt": "Why should weather data be recorded at the same time each day?",
+            "choices": [
+              "To make the station warmer",
+              "To increase rainfall",
+              "To make data comparable over time",
+              "To change the pressure"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistent timing allows valid comparisons.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2220,6 +3648,34 @@
             "explanation": "A small difference between the wet and dry bulbs means evaporation is limited, which indicates humid air.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-meteorology-091",
+            "prompt": "Which tool shows the direction and strength of wind on a map?",
+            "choices": [
+              "Rain gauge",
+              "Wind vectors or barbs",
+              "Hygrometer",
+              "Barometer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Wind symbols show direction and speed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-meteorology-092",
+            "prompt": "Wind barbs point to the west with many flags. What does this mean?",
+            "choices": [
+              "Snow from the north",
+              "Strong wind from the west",
+              "Light wind from the east",
+              "No wind"
+            ],
+            "correctIndex": 1,
+            "explanation": "Flags indicate wind speed, and the barb shows the source direction.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

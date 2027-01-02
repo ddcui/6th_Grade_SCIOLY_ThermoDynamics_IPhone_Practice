@@ -50,6 +50,118 @@
             "explanation": "If the wheel slips, it turns without moving the full circumference forward.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-001",
+            "prompt": "How far does a wheel travel in one full turn?",
+            "choices": [
+              "Its area",
+              "Its diameter",
+              "Its circumference",
+              "Its radius"
+            ],
+            "correctIndex": 2,
+            "explanation": "One full rotation moves the wheel forward by its circumference.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-002",
+            "prompt": "A wheel has a diameter of 10 cm. What is its circumference? (Use π ≈ 3.14)",
+            "choices": [
+              "About 31.4 cm",
+              "About 314 cm",
+              "About 5 cm",
+              "About 78.5 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Circumference = π × diameter = 3.14 × 10 cm = 31.4 cm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-003",
+            "prompt": "A wheel with diameter 6.0 cm turns 20 times. About how far does it travel?",
+            "choices": [
+              "About 19 cm",
+              "About 377 cm",
+              "About 120 cm",
+              "About 754 cm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Distance = 20 × π × 6.0 cm ≈ 376.8 cm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-037",
+            "prompt": "A wheel has a radius of 0.25 m. How far does it travel in 10 full turns? (Use π ≈ 3.14)",
+            "choices": [
+              "15.7 m",
+              "78.5 m",
+              "2.5 m",
+              "0.79 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "Circumference = 2πr = 2 × 3.14 × 0.25 ≈ 1.57 m. Ten turns give about 15.7 m.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-038",
+            "prompt": "A wheel covers 12.56 m in 8 turns. What is its diameter? (Use π ≈ 3.14)",
+            "choices": [
+              "4 m",
+              "0.5 m",
+              "1.57 m",
+              "0.25 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Circumference = 12.56 ÷ 8 = 1.57 m, so diameter = 1.57 ÷ 3.14 = 0.5 m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-061",
+            "prompt": "A wheel has a diameter of 0.6 m. About how far does it travel in one turn? (Use π ≈ 3.14)",
+            "choices": [
+              "0.3 m",
+              "1.88 m",
+              "3.77 m",
+              "0.6 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Circumference = π × 0.6 ≈ 1.88 m.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-062",
+            "prompt": "A wheel needs 40 turns to cover 75 m. What is its circumference?",
+            "choices": [
+              "40 m",
+              "1.875 m",
+              "0.53 m",
+              "3,000 m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Circumference = 75 ÷ 40 = 1.875 m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-085",
+            "prompt": "What is the main function of an electric vehicle's battery?",
+            "choices": [
+              "Steer the car",
+              "Cool the wheels",
+              "Measure speed",
+              "Store energy for the motor"
+            ],
+            "correctIndex": 3,
+            "explanation": "The battery supplies energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "30 ÷ 15 = 2.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-004",
+            "prompt": "What is a gear ratio?",
+            "choices": [
+              "The ratio of teeth or turns between driving and driven gears",
+              "The ratio of voltage to current",
+              "The ratio of distance to time",
+              "The ratio of speed to mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gear ratio compares the number of teeth or turns of two gears.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-005",
+            "prompt": "A driving gear has 10 teeth and the driven gear has 30 teeth. What is the gear ratio driven to driving?",
+            "choices": [
+              "1:1",
+              "3:1",
+              "1:3",
+              "10:30 only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Driven teeth divided by driving teeth is 30 ÷ 10 = 3.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-006",
+            "prompt": "With a 3:1 gear ratio, how many turns does the driving gear make if the driven gear turns once?",
+            "choices": [
+              "9 turns",
+              "1 turn",
+              "3 turns",
+              "0.33 turns"
+            ],
+            "correctIndex": 2,
+            "explanation": "With a 3:1 ratio, the driving gear turns three times for each turn of the driven gear.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-039",
+            "prompt": "A motor gear with 12 teeth drives a wheel gear with 36 teeth. How many turns does the motor gear make for one wheel turn?",
+            "choices": [
+              "36",
+              "1",
+              "12",
+              "3"
+            ],
+            "correctIndex": 3,
+            "explanation": "The driven gear has three times as many teeth, so the driver must turn three times per driven turn.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-040",
+            "prompt": "A gear train has ratios 2:1 and 3:1 in sequence. What is the overall ratio?",
+            "choices": [
+              "1.5:1",
+              "5:1",
+              "6:1",
+              "2:3"
+            ],
+            "correctIndex": 2,
+            "explanation": "Multiply stage ratios: 2 × 3 = 6, so the final output turns once for every six input turns.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-063",
+            "prompt": "A gear with 20 teeth drives a gear with 10 teeth. What is the output speed relative to the input?",
+            "choices": [
+              "Zero",
+              "Equal speed",
+              "Half as fast",
+              "Twice as fast"
+            ],
+            "correctIndex": 3,
+            "explanation": "A smaller driven gear turns faster, by the ratio of teeth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-064",
+            "prompt": "A gear ratio of 4:1 means how many turns of the input per output turn?",
+            "choices": [
+              "0.25 turns",
+              "8 turns",
+              "4 turns",
+              "1 turn"
+            ],
+            "correctIndex": 2,
+            "explanation": "The input gear turns four times for each turn of the output gear.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-086",
+            "prompt": "What does regenerative braking do?",
+            "choices": [
+              "Adds friction",
+              "Heats the wheels",
+              "Stops the motor",
+              "Converts motion back into stored energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Regenerative braking recovers energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "The circumference is the forward distance for one full turn of a non-slipping wheel.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-007",
+            "prompt": "How do you find the number of wheel turns needed to cover a distance?",
+            "choices": [
+              "Divide the time by the mass",
+              "Multiply the distance by the diameter",
+              "Divide the distance by the wheel circumference",
+              "Add the wheel radius to the distance"
+            ],
+            "correctIndex": 2,
+            "explanation": "Turns = distance ÷ circumference.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-008",
+            "prompt": "A track is 9.42 m long and the wheel circumference is 0.942 m. How many turns are needed?",
+            "choices": [
+              "10 turns",
+              "1 turn",
+              "9 turns",
+              "0.1 turns"
+            ],
+            "correctIndex": 0,
+            "explanation": "9.42 ÷ 0.942 = 10 turns.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-009",
+            "prompt": "A 40 m track needs 50 wheel turns. What is the wheel circumference?",
+            "choices": [
+              "0.08 m",
+              "50 m",
+              "0.8 m",
+              "2 m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Circumference = distance ÷ turns = 40 m ÷ 50 = 0.8 m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-041",
+            "prompt": "How many turns does a wheel with a diameter of 0.5 m need to travel 10 m? (Use π ≈ 3.14)",
+            "choices": [
+              "20 turns",
+              "5 turns",
+              "10 turns",
+              "About 6.4 turns"
+            ],
+            "correctIndex": 3,
+            "explanation": "The circumference is π × 0.5 ≈ 1.57 m, so turns = 10 ÷ 1.57 ≈ 6.4.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-042",
+            "prompt": "A 2 m track must be covered by a wheel that turns 4 times. What is the wheel circumference?",
+            "choices": [
+              "2 m",
+              "8 m",
+              "0.5 m",
+              "0.25 m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Circumference = distance ÷ turns = 2 m ÷ 4 = 0.5 m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-065",
+            "prompt": "How many turns are needed for a 2 m wheel circumference to travel 50 m?",
+            "choices": [
+              "100 turns",
+              "2 turns",
+              "50 turns",
+              "25 turns"
+            ],
+            "correctIndex": 3,
+            "explanation": "Turns = 50 ÷ 2 = 25.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-066",
+            "prompt": "A car needs 200 wheel turns for a 300 m course. What is the wheel circumference?",
+            "choices": [
+              "60,000 m",
+              "0.67 m",
+              "500 m",
+              "1.5 m"
+            ],
+            "correctIndex": 3,
+            "explanation": "Circumference = 300 ÷ 200 = 1.5 m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-087",
+            "prompt": "What is a motor's torque?",
+            "choices": [
+              "Battery capacity",
+              "Speed limit",
+              "Turning force",
+              "Electric charge"
+            ],
+            "correctIndex": 2,
+            "explanation": "Torque turns the wheel.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Resistance and friction turn some energy into thermal energy, which is lost.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-010",
+            "prompt": "What does a battery change energy into?",
+            "choices": [
+              "Heat into water",
+              "Electrical energy into light only",
+              "Sound into chemical energy",
+              "Chemical energy into electrical energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Batteries convert stored chemical energy into electrical energy.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-011",
+            "prompt": "Which device changes electrical energy into mechanical motion?",
+            "choices": [
+              "Motor",
+              "Resistor only",
+              "Battery",
+              "Switch"
+            ],
+            "correctIndex": 0,
+            "explanation": "An electric motor converts electrical energy into kinetic energy of motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-012",
+            "prompt": "An electric car motor wastes some energy as heat. What does this mean for efficiency?",
+            "choices": [
+              "Efficiency is undefined",
+              "Efficiency is less than 100%",
+              "Efficiency is more than 100%",
+              "Efficiency is exactly 100%"
+            ],
+            "correctIndex": 1,
+            "explanation": "Some energy leaves as waste heat, so the useful output is less than the input.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-043",
+            "prompt": "What energy change happens inside an electric motor?",
+            "choices": [
+              "Electrical energy to kinetic energy",
+              "Kinetic energy to chemical energy",
+              "Heat to sound",
+              "Light to electricity"
+            ],
+            "correctIndex": 0,
+            "explanation": "A motor converts electrical energy into mechanical motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-044",
+            "prompt": "A battery stores 500 kJ of chemical energy. If 60% becomes electrical energy, how much electrical energy is available?",
+            "choices": [
+              "800 kJ",
+              "500 kJ",
+              "300 kJ",
+              "60 kJ"
+            ],
+            "correctIndex": 2,
+            "explanation": "0.60 × 500 kJ = 300 kJ.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-067",
+            "prompt": "What converts stored chemical energy into electrical energy in an electric vehicle?",
+            "choices": [
+              "The wheel",
+              "The motor only",
+              "The gear",
+              "The battery"
+            ],
+            "correctIndex": 3,
+            "explanation": "A battery stores chemical energy and supplies electrical energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-068",
+            "prompt": "An electric motor uses 120 J of electrical energy and produces 90 J of mechanical energy. What is the waste energy?",
+            "choices": [
+              "210 J",
+              "30 J",
+              "90 J",
+              "120 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Waste = input − useful = 120 J − 90 J = 30 J.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-088",
+            "prompt": "What does kilowatt-hour measure?",
+            "choices": [
+              "Resistance",
+              "Voltage",
+              "Power",
+              "Energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "kWh is a unit of energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "Real machines always lose some energy, usually as thermal energy.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-013",
+            "prompt": "What is efficiency?",
+            "choices": [
+              "Mass divided by volume",
+              "Power divided by time",
+              "Useful energy output divided by total energy input",
+              "Total energy divided by output"
+            ],
+            "correctIndex": 2,
+            "explanation": "Efficiency is useful output divided by input, often shown as a percent.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-014",
+            "prompt": "A motor receives 200 J and delivers 150 J of useful motion. What is its efficiency?",
+            "choices": [
+              "133%",
+              "75%",
+              "50%",
+              "25%"
+            ],
+            "correctIndex": 1,
+            "explanation": "Efficiency = 150 J ÷ 200 J × 100% = 75%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-015",
+            "prompt": "Why can an energy-efficient design still lose energy?",
+            "choices": [
+              "Efficiency removes energy losses",
+              "Energy is created by efficiency",
+              "Losses only happen in batteries",
+              "Friction and heat always waste some energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "No real device is perfectly efficient because friction and heat remove some energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-045",
+            "prompt": "A motor uses 50 J of electrical energy and produces 35 J of motion. What is its efficiency?",
+            "choices": [
+              "30%",
+              "35%",
+              "70%",
+              "50%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Efficiency = 35 ÷ 50 × 100% = 70%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-046",
+            "prompt": "Why is a 70% efficient motor unable to deliver 100% of its input energy as motion?",
+            "choices": [
+              "Motion uses no energy",
+              "Efficiency is always 100%",
+              "Some energy is lost as heat and sound",
+              "Motors create energy"
+            ],
+            "correctIndex": 2,
+            "explanation": "Friction and electrical resistance convert part of the input to heat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-069",
+            "prompt": "If a motor is 85% efficient and uses 200 J, how much useful energy is output?",
+            "choices": [
+              "200 J",
+              "30 J",
+              "170 J",
+              "235 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Useful output = 0.85 × 200 J = 170 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-070",
+            "prompt": "Why can a 90% efficient motor still waste energy?",
+            "choices": [
+              "Efficiency means no losses",
+              "Motors create energy",
+              "Waste only occurs in batteries",
+              "Losses from heat and friction remain"
+            ],
+            "correctIndex": 3,
+            "explanation": "Efficiency below 100% means some energy is lost.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-089",
+            "prompt": "What is the unit of power?",
+            "choices": [
+              "Joule",
+              "Watt",
+              "Volt",
+              "Ohm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Power is measured in watts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "270 ÷ 360 = 0.75, which is 75%.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-016",
+            "prompt": "How much energy does a device use?",
+            "choices": [
+              "Power times time",
+              "Mass times speed",
+              "Distance divided by power",
+              "Voltage divided by time"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy = power × time.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-017",
+            "prompt": "A 12 W motor runs for 5 s. How much energy does it use?",
+            "choices": [
+              "60 J",
+              "0.42 J",
+              "17 J",
+              "2.4 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy = 12 W × 5 s = 60 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-018",
+            "prompt": "A 12 W motor is 75% efficient and runs 5 s. About how much useful energy does it deliver?",
+            "choices": [
+              "80 J",
+              "45 J",
+              "60 J",
+              "15 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Useful energy = 0.75 × 60 J = 45 J.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-047",
+            "prompt": "A 20 W fan runs for 30 s. How much energy does it use?",
+            "choices": [
+              "0.67 J",
+              "20,000 J",
+              "600 J",
+              "50 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Energy = 20 W × 30 s = 600 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-048",
+            "prompt": "A 100 W device is 80% efficient and runs for 10 s. How much energy is lost as waste heat?",
+            "choices": [
+              "200 J",
+              "800 J",
+              "100 J",
+              "80 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Input energy = 1,000 J; useful = 800 J; waste = 200 J.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-071",
+            "prompt": "A 50 W motor runs for 20 s. How much energy does it use?",
+            "choices": [
+              "70 J",
+              "1,000 J",
+              "2.5 J",
+              "50,000 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy = 50 W × 20 s = 1,000 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-072",
+            "prompt": "Two motors use the same energy. One runs 10 s and the other 40 s. Which has the higher power?",
+            "choices": [
+              "The 40 s motor",
+              "The 10 s motor",
+              "Neither has power",
+              "They are equal"
+            ],
+            "correctIndex": 1,
+            "explanation": "Power equals energy divided by time, so shorter time means higher power.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-090",
+            "prompt": "Why do electric cars often use lightweight materials?",
+            "choices": [
+              "To reduce energy needed to move",
+              "To add mass",
+              "To reduce traction",
+              "To increase drag"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower mass reduces energy use.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "For a fixed distance, higher speed means less time.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-019",
+            "prompt": "How do you find average speed?",
+            "choices": [
+              "Distance divided by time",
+              "Time divided by distance",
+              "Mass times time",
+              "Power divided by voltage"
+            ],
+            "correctIndex": 0,
+            "explanation": "Average speed = distance ÷ time.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-020",
+            "prompt": "A car travels 30 m in 6 s. What is its average speed?",
+            "choices": [
+              "0.2 m/s",
+              "36 m/s",
+              "5 m/s",
+              "180 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "30 m ÷ 6 s = 5 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-021",
+            "prompt": "A car covers 20 m at 4 m/s and then 20 m at 2 m/s. What is its average speed for the whole trip?",
+            "choices": [
+              "2.0 m/s",
+              "About 2.7 m/s",
+              "6.0 m/s",
+              "3.0 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Total time = 5 s + 10 s = 15 s, so average speed = 40 m ÷ 15 s ≈ 2.7 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-049",
+            "prompt": "A car travels 120 m in 8 s. What is its average speed?",
+            "choices": [
+              "960 m/s",
+              "0.07 m/s",
+              "15 m/s",
+              "128 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Average speed = 120 m ÷ 8 s = 15 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-050",
+            "prompt": "A car travels 50 m at 10 m/s, then 50 m at 5 m/s. What is the average speed for the full trip?",
+            "choices": [
+              "5 m/s",
+              "About 6.7 m/s",
+              "7.5 m/s",
+              "10 m/s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Times are 5 s and 10 s, total 15 s; 100 m ÷ 15 s ≈ 6.7 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-073",
+            "prompt": "A car covers 90 m in 10 s. What is its average speed?",
+            "choices": [
+              "900 m/s",
+              "0.11 m/s",
+              "9 m/s",
+              "100 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "90 m ÷ 10 s = 9 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-074",
+            "prompt": "A car covers 30 m at 3 m/s and 30 m at 6 m/s. What is its average speed for the whole distance?",
+            "choices": [
+              "4 m/s",
+              "4.5 m/s",
+              "6 m/s",
+              "3 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Times are 10 s and 5 s; total 60 m in 15 s gives 4 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-091",
+            "prompt": "What is a differential in a vehicle?",
+            "choices": [
+              "A battery",
+              "A gear set letting wheels turn at different speeds",
+              "A wire",
+              "A brake pad"
+            ],
+            "correctIndex": 1,
+            "explanation": "Differentials allow cornering.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "More net force gives more acceleration.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-022",
+            "prompt": "What is acceleration?",
+            "choices": [
+              "Force divided by time",
+              "Distance divided by time",
+              "Power divided by time",
+              "Change in velocity divided by time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Acceleration measures how quickly velocity changes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-023",
+            "prompt": "A car speeds up from 0 to 4 m/s in 8 s. What is its acceleration?",
+            "choices": [
+              "32 m/s²",
+              "0.5 m/s²",
+              "2 m/s²",
+              "4 m/s²"
+            ],
+            "correctIndex": 1,
+            "explanation": "Acceleration = (4 − 0) ÷ 8 = 0.5 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-024",
+            "prompt": "Why do electric vehicles often accelerate quickly from rest?",
+            "choices": [
+              "Electric vehicles use gravity",
+              "Electric vehicles have no mass",
+              "Electric vehicles do not need energy",
+              "Electric motors can deliver high torque at low speed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Motors provide large torque at low speed, which helps rapid acceleration.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-051",
+            "prompt": "A car speeds up from 2 m/s to 10 m/s in 4 s. What is its acceleration?",
+            "choices": [
+              "8 m/s²",
+              "12 m/s²",
+              "0.5 m/s²",
+              "2 m/s²"
+            ],
+            "correctIndex": 3,
+            "explanation": "Acceleration = (10 − 2) ÷ 4 = 2 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-052",
+            "prompt": "Why do electric motors give strong low-speed torque?",
+            "choices": [
+              "They have no torque",
+              "They can produce large torque even when starting from rest",
+              "They only work at high speed",
+              "They use heat to start"
+            ],
+            "correctIndex": 1,
+            "explanation": "Electric motors often deliver high torque at low speeds, aiding acceleration.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-075",
+            "prompt": "A car accelerates from 0 to 12 m/s in 3 s. What is its acceleration?",
+            "choices": [
+              "36 m/s²",
+              "4 m/s²",
+              "0.25 m/s²",
+              "12 m/s²"
+            ],
+            "correctIndex": 1,
+            "explanation": "a = 12 ÷ 3 = 4 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-076",
+            "prompt": "Why do electric cars often feel quick off the line?",
+            "choices": [
+              "Electric motors do not need energy",
+              "Electric cars have no mass",
+              "Electric motors can deliver high torque at low speed",
+              "Electric cars use gravity to accelerate"
+            ],
+            "correctIndex": 2,
+            "explanation": "High low-speed torque gives strong initial acceleration.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-092",
+            "prompt": "How is a gear ratio defined?",
+            "choices": [
+              "The battery voltage",
+              "The relationship of teeth between gears",
+              "The steering angle",
+              "The car's color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gear ratios set speed and torque.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Small timing differences add up, so repeats give a more reliable average.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-025",
+            "prompt": "How do engineers time a test run?",
+            "choices": [
+              "Change the finish line each time",
+              "Use the color of the car",
+              "Guess the time by eye",
+              "Use a fixed start and finish line with a consistent method"
+            ],
+            "correctIndex": 3,
+            "explanation": "A fixed start and finish with the same timing method reduces error.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-026",
+            "prompt": "Why should test runs use the same starting point?",
+            "choices": [
+              "To keep the distance the same across trials",
+              "To reduce friction",
+              "To make the car lighter",
+              "To change the gear ratio"
+            ],
+            "correctIndex": 0,
+            "explanation": "A fixed start keeps the distance and conditions comparable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-027",
+            "prompt": "Timing gates are unavailable. What is the best way to reduce timing error?",
+            "choices": [
+              "Time only one run",
+              "Ignore the timing",
+              "Repeat the timing and average several runs",
+              "Use a different stopwatch each run"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeated timing and averaging reduces random error.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-053",
+            "prompt": "Why should a timing test run the same route each time?",
+            "choices": [
+              "To make the car heavier",
+              "To keep distance and conditions the same",
+              "To change the gear ratio",
+              "To remove the timer"
+            ],
+            "correctIndex": 1,
+            "explanation": "A fixed route gives comparable times.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-054",
+            "prompt": "Timing results are 9.8 s, 10.2 s and 10.0 s. What is the mean time?",
+            "choices": [
+              "10.2 s",
+              "30.0 s",
+              "10.0 s",
+              "9.8 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mean = 30.0 ÷ 3 = 10.0 s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-077",
+            "prompt": "Why should a test run start from a fixed line?",
+            "choices": [
+              "So every run covers the same distance",
+              "So the battery is warmer",
+              "So the wheels spin faster",
+              "So the car is heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "A fixed line keeps the course length constant.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-078",
+            "prompt": "Timing results are 12.4 s, 12.1 s and 12.7 s. What is the range?",
+            "choices": [
+              "0.3 s",
+              "1.0 s",
+              "12.4 s",
+              "0.6 s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Range = 12.7 − 12.1 = 0.6 s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-093",
+            "prompt": "Why should a vehicle test track be flat?",
+            "choices": [
+              "To change gears",
+              "To increase mass",
+              "To remove friction",
+              "To keep conditions consistent"
+            ],
+            "correctIndex": 3,
+            "explanation": "Flat tracks reduce variables.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Designers choose a balance that meets the whole challenge.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-028",
+            "prompt": "What trade-off does a gear choice make?",
+            "choices": [
+              "Time versus color",
+              "Color versus weight",
+              "Voltage versus color",
+              "Speed versus torque"
+            ],
+            "correctIndex": 3,
+            "explanation": "Low gear gives more torque and less speed, while high gear gives more speed and less torque.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-029",
+            "prompt": "Why would a low gear help a vehicle start from rest on a hill?",
+            "choices": [
+              "It provides more torque for starting",
+              "It reduces friction to zero",
+              "It provides more speed",
+              "It increases the battery voltage"
+            ],
+            "correctIndex": 0,
+            "explanation": "Low gears multiply torque, which helps overcome starting resistance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-030",
+            "prompt": "A design uses a gear ratio that increases top speed but reduces climbing ability. What is this an example of?",
+            "choices": [
+              "A proof of failure",
+              "A design trade-off",
+              "A perfect design",
+              "A measurement error"
+            ],
+            "correctIndex": 1,
+            "explanation": "Engineering often balances competing goals like speed and torque.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-055",
+            "prompt": "Why might a higher gear help on a flat, fast course?",
+            "choices": [
+              "It reduces drag to zero",
+              "It removes the need for a motor",
+              "It allows a higher top speed",
+              "It increases starting torque"
+            ],
+            "correctIndex": 2,
+            "explanation": "Higher gears trade torque for top speed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-056",
+            "prompt": "A car is faster on flat ground with a high gear but slower up a hill. What is this an example of?",
+            "choices": [
+              "A broken gear",
+              "A failed design",
+              "A design trade-off between speed and torque",
+              "A measurement error"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gear choices balance competing needs such as top speed and climbing ability.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-079",
+            "prompt": "Why would a lower gear help a car climb a hill?",
+            "choices": [
+              "It increases torque at the wheels",
+              "It removes gravity",
+              "It lowers the mass",
+              "It increases top speed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lower gears multiply torque, aiding climbs.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-080",
+            "prompt": "A high gear lets a car reach a higher top speed but makes starting slower. What does this show?",
+            "choices": [
+              "A broken transmission",
+              "An error in timing",
+              "A failure of the motor",
+              "A trade-off in gear design"
+            ],
+            "correctIndex": 3,
+            "explanation": "Gear choices trade acceleration for top speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-094",
+            "prompt": "What is a wheel's rolling resistance?",
+            "choices": [
+              "Resistance from tire deformation",
+              "Resistance from the gear",
+              "Resistance from the sun",
+              "Resistance from the battery"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rolling resistance slows wheels.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "(4.6 − 4.0) ÷ 4.0 = 0.15, which is 15%.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-031",
+            "prompt": "How do you test one change at a time?",
+            "choices": [
+              "Keep all other variables constant and change one thing",
+              "Run only one test",
+              "Change every part of the design",
+              "Use different tracks each time"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing one variable isolates its effect.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-032",
+            "prompt": "If two cars differ in both wheel size and battery, what is the problem?",
+            "choices": [
+              "The effect of each change cannot be separated",
+              "The test is automatically valid",
+              "Both changes always cancel",
+              "The battery cannot be measured"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing two variables together confounds the results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-033",
+            "prompt": "Why should the track surface be the same for all trials?",
+            "choices": [
+              "To change the battery voltage",
+              "To remove the need for timing",
+              "To avoid adding friction as a confounding variable",
+              "To make the car hotter"
+            ],
+            "correctIndex": 2,
+            "explanation": "A changed surface would change friction and affect speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-057",
+            "prompt": "Why should track surface stay the same between trials?",
+            "choices": [
+              "Surface changes alter friction and results",
+              "Surface changes the gear ratio",
+              "Surface changes the battery voltage",
+              "Surface has no effect"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different friction changes the speed and time.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-058",
+            "prompt": "Two changes, a new wheel size and a new battery, are tested together. What should be done next?",
+            "choices": [
+              "Test each change separately to find its effect",
+              "Remove both changes",
+              "Keep both and average",
+              "Assume both work equally"
+            ],
+            "correctIndex": 0,
+            "explanation": "Separate tests isolate each variable's effect.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-081",
+            "prompt": "Why keep the battery charge the same for each test?",
+            "choices": [
+              "To change the track",
+              "To reduce friction",
+              "To change the gear ratio",
+              "To avoid changing the energy available"
+            ],
+            "correctIndex": 3,
+            "explanation": "Different starting charge changes the energy and possibly the performance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-082",
+            "prompt": "Two tests change both the wheel size and the gear ratio. What is the best next step?",
+            "choices": [
+              "Discard all data",
+              "Change one at a time and retest",
+              "Keep both changes",
+              "Average the two tests"
+            ],
+            "correctIndex": 1,
+            "explanation": "Isolating one variable allows a clear conclusion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-095",
+            "prompt": "What does a voltage meter measure?",
+            "choices": [
+              "Speed",
+              "Distance",
+              "Mass",
+              "Potential difference"
+            ],
+            "correctIndex": 3,
+            "explanation": "Voltmeters measure voltage.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "25 m ÷ 4 s = 6.25 m/s, faster than 25 m ÷ 5 s = 5 m/s.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-034",
+            "prompt": "What should a design report include?",
+            "choices": [
+              "Only the final speed",
+              "Only a photo of the car",
+              "Only the team name",
+              "Design goals, method, data and conclusions"
+            ],
+            "correctIndex": 3,
+            "explanation": "A design report explains the goal, method, evidence and conclusions.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-035",
+            "prompt": "Why should a report include calculations with units?",
+            "choices": [
+              "To avoid using formulas",
+              "To make the report longer",
+              "So readers can check and understand the results",
+              "To hide the numbers"
+            ],
+            "correctIndex": 2,
+            "explanation": "Units and steps make results clear and checkable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-036",
+            "prompt": "A report says the car is 'fast' without data. What is the problem?",
+            "choices": [
+              "Data are not needed for engineering",
+              "The claim is correct by default",
+              "The word fast is required",
+              "The claim is not supported by measurement"
+            ],
+            "correctIndex": 3,
+            "explanation": "Claims should be supported by measured evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-059",
+            "prompt": "What should a design report show about energy?",
+            "choices": [
+              "Only the car's name",
+              "Input energy, useful output and efficiency",
+              "Only a photo",
+              "Only the car's color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy data show how well the design uses its input.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-060",
+            "prompt": "A report says the car is efficient but gives no energy values. What is missing?",
+            "choices": [
+              "More adjectives",
+              "A color photo",
+              "Measured energy input and output",
+              "A new title"
+            ],
+            "correctIndex": 2,
+            "explanation": "Efficiency claims need energy measurements.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-083",
+            "prompt": "What should a report include about energy use?",
+            "choices": [
+              "The energy input, the useful output and the efficiency",
+              "Only a photo",
+              "Only the car name",
+              "Only the color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy values show how well the design uses its input.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-084",
+            "prompt": "Why is efficiency calculated from measured values rather than guessed?",
+            "choices": [
+              "Efficiency is always 100%",
+              "Guesses are more accurate",
+              "Measurements are not needed",
+              "Measured data show the actual performance"
+            ],
+            "correctIndex": 3,
+            "explanation": "Measured inputs and outputs support reliable conclusions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-electric-vehicle-096",
+            "prompt": "What should a vehicle test log include?",
+            "choices": [
+              "Only color",
+              "Time, distance and conditions",
+              "Only the vehicle name",
+              "Only the driver's name"
+            ],
+            "correctIndex": 1,
+            "explanation": "Logs record the data needed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

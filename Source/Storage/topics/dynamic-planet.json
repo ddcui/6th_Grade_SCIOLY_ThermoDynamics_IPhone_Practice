@@ -176,6 +176,132 @@
             "explanation": "Plates ride on the softer part of the mantle below them.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-001",
+            "prompt": "What are Earth's main layers from outside to inside?",
+            "choices": [
+              "Mantle, crust, inner core, outer core",
+              "Crust, core, mantle, air",
+              "Crust, mantle, outer core, inner core",
+              "Core, mantle, crust, ocean"
+            ],
+            "correctIndex": 2,
+            "explanation": "Earth is layered into the crust, mantle, outer core and inner core.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-002",
+            "prompt": "Which layer is the source of most volcanic magma?",
+            "choices": [
+              "Upper mantle",
+              "Atmosphere",
+              "Ocean floor only",
+              "Inner core"
+            ],
+            "correctIndex": 0,
+            "explanation": "Partial melting in the mantle produces magma that can rise to form volcanoes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-003",
+            "prompt": "Why does the outer core produce Earth's magnetic field?",
+            "choices": [
+              "The crust is magnetic",
+              "Air carries the field",
+              "Solid rock stores magnetism",
+              "Moving liquid iron creates electric currents"
+            ],
+            "correctIndex": 3,
+            "explanation": "Convection in the liquid outer core generates electric currents that produce the magnetic field.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-037",
+            "prompt": "Which layer of Earth is solid but can flow slowly over long times?",
+            "choices": [
+              "Mantle",
+              "Outer core",
+              "Atmosphere",
+              "Ocean"
+            ],
+            "correctIndex": 0,
+            "explanation": "The mantle is solid rock that deforms slowly at high temperature and pressure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-038",
+            "prompt": "Why is the inner core solid even though it is very hot?",
+            "choices": [
+              "It has no heat",
+              "Extreme pressure keeps it solid",
+              "Its temperature is low",
+              "It is made of water"
+            ],
+            "correctIndex": 1,
+            "explanation": "High pressure raises the melting point, so the inner core stays solid.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-039",
+            "prompt": "Approximately how thick is Earth's crust under continents?",
+            "choices": [
+              "About 3 km",
+              "About 6,000 km",
+              "About 30 to 50 km",
+              "About 1,000 km"
+            ],
+            "correctIndex": 2,
+            "explanation": "Continental crust is typically 30 to 50 km thick.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-062",
+            "prompt": "Which layer of Earth is liquid and generates the magnetic field?",
+            "choices": [
+              "Mantle",
+              "Crust",
+              "Outer core",
+              "Inner core"
+            ],
+            "correctIndex": 2,
+            "explanation": "Convection in the liquid iron of the outer core produces the magnetic field.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-063",
+            "prompt": "Why is the mantle considered the largest layer by volume?",
+            "choices": [
+              "It is the smallest",
+              "It is only a thin shell",
+              "It is made of air",
+              "It extends from the base of the crust to the core"
+            ],
+            "correctIndex": 3,
+            "explanation": "The mantle lies between the crust and the core and forms most of Earth's volume.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-086",
+            "prompt": "Which layer is rigid and broken into tectonic plates?",
+            "choices": [
+              "The oceans",
+              "The rigid outer layer including the crust and upper mantle",
+              "The atmosphere",
+              "The outer core"
+            ],
+            "correctIndex": 1,
+            "explanation": "The lithosphere is rigid and broken into plates.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -337,6 +463,118 @@
             "explanation": "The inner core is hotter than the outer core, even though it is solid.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-004",
+            "prompt": "What are tectonic plates?",
+            "choices": [
+              "Clouds made of rock",
+              "Thin layers of air",
+              "Large rigid pieces of the lithosphere that move slowly",
+              "Parts of the ocean only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tectonic plates are large slabs of the crust and upper mantle that move over the asthenosphere.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-005",
+            "prompt": "What drives the movement of tectonic plates?",
+            "choices": [
+              "Mantle convection and slab pull",
+              "Wind on continents",
+              "Tides only",
+              "Sunlight on mountains"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat from Earth's interior drives convection, and sinking slabs pull plates along.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-006",
+            "prompt": "Plates move a few centimeters per year. About how far could they move in 1 million years?",
+            "choices": [
+              "About 1 km",
+              "About 1,000 km",
+              "About 1 m",
+              "About 10 to 50 km"
+            ],
+            "correctIndex": 3,
+            "explanation": "At 1 to 5 cm per year, 1 million years gives 10,000 to 50,000 m, or about 10 to 50 km.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-040",
+            "prompt": "Why are plates described as rigid?",
+            "choices": [
+              "They never move",
+              "They are made of liquid",
+              "They deform very little compared with the mantle",
+              "They are made of air"
+            ],
+            "correctIndex": 2,
+            "explanation": "Plates behave as rigid pieces that move as units.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-041",
+            "prompt": "What is the lithosphere?",
+            "choices": [
+              "The atmosphere",
+              "The inner core",
+              "The liquid layer beneath the oceans",
+              "The rigid outer shell made of crust and uppermost mantle"
+            ],
+            "correctIndex": 3,
+            "explanation": "The lithosphere is the rigid outer layer that is broken into plates.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-064",
+            "prompt": "What is the asthenosphere?",
+            "choices": [
+              "The atmosphere",
+              "The outer core",
+              "A weaker, partly molten layer beneath the lithosphere",
+              "A layer of ocean water"
+            ],
+            "correctIndex": 2,
+            "explanation": "The asthenosphere is a ductile layer on which plates move.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-065",
+            "prompt": "Why do plates move over the asthenosphere?",
+            "choices": [
+              "Plates are stuck to the core",
+              "Plates float on air",
+              "The asthenosphere is weak enough to allow slow flow",
+              "The asthenosphere is solid metal"
+            ],
+            "correctIndex": 2,
+            "explanation": "The asthenosphere deforms slowly, permitting plate motion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-087",
+            "prompt": "What is a fault?",
+            "choices": [
+              "A cloud",
+              "A fracture where rock blocks move",
+              "A river bend",
+              "A volcano"
+            ],
+            "correctIndex": 1,
+            "explanation": "Faults are fractures in rock.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -498,6 +736,118 @@
             "explanation": "The core-mantle boundary separates the rocky mantle from the metallic core.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-007",
+            "prompt": "What is the difference between crust and mantle?",
+            "choices": [
+              "Crust is hotter than the core",
+              "Mantle is made of water",
+              "Crust is the deepest layer",
+              "Crust is thinner and cooler, while the mantle is hotter and denser"
+            ],
+            "correctIndex": 3,
+            "explanation": "Continental and oceanic crust are rocky and cooler, while the mantle lies below and is denser.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-008",
+            "prompt": "Which part of Earth is thinnest?",
+            "choices": [
+              "Inner core",
+              "Oceanic crust",
+              "Mantle",
+              "Outer core"
+            ],
+            "correctIndex": 1,
+            "explanation": "Oceanic crust is generally thinner than continental crust.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-009",
+            "prompt": "Why does the mantle flow slowly over long periods even though it is solid?",
+            "choices": [
+              "Rock deforms slowly at high temperature and pressure",
+              "It is a liquid only",
+              "It has no heat",
+              "It is full of water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hot rock in the mantle can flow over millions of years.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-042",
+            "prompt": "Which part of the crust is oceanic crust made of?",
+            "choices": [
+              "Basalt",
+              "Marble only",
+              "Granite only",
+              "Sandstone only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Oceanic crust is mostly basalt, a dark igneous rock.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-043",
+            "prompt": "Why is oceanic crust denser than continental crust?",
+            "choices": [
+              "It is wet",
+              "It contains more iron and magnesium rich minerals",
+              "It contains more air",
+              "It is warmer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Basaltic oceanic crust is denser than granitic continental crust.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-066",
+            "prompt": "What is the Moho?",
+            "choices": [
+              "A volcano type",
+              "A layer in the atmosphere",
+              "A fault name",
+              "The boundary between the crust and the mantle"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Moho marks a change in seismic wave speed between crust and mantle.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-067",
+            "prompt": "Why do seismologists use changes in seismic speed to find the Moho?",
+            "choices": [
+              "Waves stop at the Moho",
+              "Waves never change speed",
+              "Waves speed up at the crust-mantle boundary",
+              "Waves turn into light"
+            ],
+            "correctIndex": 2,
+            "explanation": "Seismic velocity increases across the Moho.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-088",
+            "prompt": "What is the epicenter of an earthquake?",
+            "choices": [
+              "The fault line",
+              "The point on the surface above the focus",
+              "The center of Earth",
+              "The seismic wave"
+            ],
+            "correctIndex": 1,
+            "explanation": "The epicenter is on the surface.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -680,6 +1030,118 @@
             "explanation": "The Pacific plate sinks beneath the Mariana plate, forming the trench.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-010",
+            "prompt": "What happens at a divergent boundary?",
+            "choices": [
+              "Plates sink into the core",
+              "Plates move apart and new crust can form",
+              "Plates slide past each other",
+              "Plates collide and build mountains"
+            ],
+            "correctIndex": 1,
+            "explanation": "At divergent boundaries, magma rises to form new oceanic crust.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-011",
+            "prompt": "Where do divergent boundaries commonly form new oceanic crust?",
+            "choices": [
+              "Mid-ocean ridges",
+              "Glacier fronts",
+              "Deep ocean trenches",
+              "Continental shields"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mid-ocean ridges are divergent zones where new basalt crust forms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-012",
+            "prompt": "Iceland is growing because of a divergent boundary. What does that imply?",
+            "choices": [
+              "Ice is creating the land",
+              "Plates are colliding under Iceland",
+              "New crust forms as plates separate",
+              "The island sinks into the mantle"
+            ],
+            "correctIndex": 2,
+            "explanation": "Divergent boundaries add new material between separating plates.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-044",
+            "prompt": "What type of rock forms at a mid-ocean ridge?",
+            "choices": [
+              "Limestone",
+              "Basalt",
+              "Shale",
+              "Marble"
+            ],
+            "correctIndex": 1,
+            "explanation": "New oceanic crust cools from magma to form basalt.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-045",
+            "prompt": "Why are mid-ocean ridges often higher than the surrounding sea floor?",
+            "choices": [
+              "Ridges were pushed up by rivers",
+              "Ridges are made of ice",
+              "Hot rock is less dense and rises",
+              "Ridges have no water above them"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hot mantle material rises, forming elevated ridges.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-068",
+            "prompt": "Which feature forms at a divergent boundary on land?",
+            "choices": [
+              "A mountain range",
+              "A deep trench",
+              "A volcanic arc",
+              "A rift valley"
+            ],
+            "correctIndex": 3,
+            "explanation": "Continental rifts form where plates pull apart.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-069",
+            "prompt": "What happens to the ocean floor as it spreads from a ridge?",
+            "choices": [
+              "It becomes older and cooler with distance from the ridge",
+              "It melts into the mantle immediately",
+              "It stays the same age",
+              "It becomes younger with distance"
+            ],
+            "correctIndex": 0,
+            "explanation": "Crust ages as it moves away from the spreading center.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-089",
+            "prompt": "What causes a tsunami?",
+            "choices": [
+              "Strong winds only",
+              "Large displacement of water, often from an undersea quake",
+              "Melting ice only",
+              "Volcanic ash only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sudden seafloor motion displaces water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -841,6 +1303,118 @@
             "explanation": "Most volcanoes form where plates meet or over hot spots.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-013",
+            "prompt": "What happens at a convergent boundary?",
+            "choices": [
+              "Plates stay still",
+              "Plates slide past each other",
+              "Plates move apart",
+              "Plates move toward each other"
+            ],
+            "correctIndex": 3,
+            "explanation": "Convergent boundaries involve collision or subduction.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-014",
+            "prompt": "What forms when two continental plates collide?",
+            "choices": [
+              "Volcanic islands only",
+              "New ocean floor",
+              "Mountain ranges",
+              "Deep trenches only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Continental collision crumples crust into large mountain belts like the Himalayas.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-015",
+            "prompt": "When an oceanic plate sinks beneath another plate, what is this process called?",
+            "choices": [
+              "Transform faulting",
+              "Subduction",
+              "Spreading",
+              "Erosion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Subduction is when one plate sinks into the mantle beneath another.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-046",
+            "prompt": "What forms when an oceanic plate subducts beneath a continental plate?",
+            "choices": [
+              "A mid-ocean ridge",
+              "Flat plains only",
+              "A transform fault only",
+              "Volcanoes and a deep trench"
+            ],
+            "correctIndex": 3,
+            "explanation": "Subduction creates a trench and a volcanic arc on the overriding plate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-047",
+            "prompt": "Why do subduction zones produce strong earthquakes?",
+            "choices": [
+              "Plates stick and then slip suddenly",
+              "Plates are always liquid",
+              "Earthquakes are caused by rain",
+              "Plates never move"
+            ],
+            "correctIndex": 0,
+            "explanation": "Locked subduction interfaces store stress that releases suddenly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-070",
+            "prompt": "What forms where a dense oceanic plate sinks beneath a less dense plate?",
+            "choices": [
+              "A rift valley",
+              "A transform fault",
+              "A deep ocean trench",
+              "A flat plain"
+            ],
+            "correctIndex": 2,
+            "explanation": "Subduction creates trenches as the descending plate bends downward.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-071",
+            "prompt": "Why do continental collisions create high mountains?",
+            "choices": [
+              "Mountains form from water",
+              "Continents are made of air",
+              "Continental crust is thick and buoyant, so it thickens and uplifts",
+              "Collisions remove crust"
+            ],
+            "correctIndex": 2,
+            "explanation": "Thick continental crust crumples and rises when it collides.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-090",
+            "prompt": "What is a caldera?",
+            "choices": [
+              "A fault",
+              "A lake in a valley",
+              "A mountain range",
+              "A large volcanic depression"
+            ],
+            "correctIndex": 3,
+            "explanation": "Calderas form after collapse.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1002,6 +1576,118 @@
             "explanation": "Continental crust is lighter and thicker than oceanic crust.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-016",
+            "prompt": "What happens at a transform boundary?",
+            "choices": [
+              "Plates slide horizontally past each other",
+              "Plates move apart",
+              "Plates form mountains",
+              "Plates collide"
+            ],
+            "correctIndex": 0,
+            "explanation": "Transform faults are strike-slip boundaries where plates move sideways.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-017",
+            "prompt": "Which famous fault is a transform boundary?",
+            "choices": [
+              "Mid-Atlantic Ridge",
+              "Mariana Trench",
+              "Himalayan fault only",
+              "San Andreas Fault"
+            ],
+            "correctIndex": 3,
+            "explanation": "The San Andreas Fault is a transform boundary between the Pacific and North American plates.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-018",
+            "prompt": "Why do transform boundaries cause earthquakes?",
+            "choices": [
+              "Plates catch and slip suddenly when stress builds",
+              "Plates melt when they slide",
+              "Plates move upward only",
+              "Plates only form new crust"
+            ],
+            "correctIndex": 0,
+            "explanation": "Friction locks the plates until stress builds and releases as an earthquake.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-048",
+            "prompt": "Which type of fault motion is seen at transform boundaries?",
+            "choices": [
+              "Spreading apart only",
+              "Horizontal strike-slip motion",
+              "Vertical uplift only",
+              "Sinking only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Plates slide sideways past each other at transform faults.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-049",
+            "prompt": "A transform fault offsets a mid-ocean ridge. What kind of feature does this create?",
+            "choices": [
+              "A continental shield",
+              "Offset segments of the ridge",
+              "A volcanic mountain only",
+              "A new trench"
+            ],
+            "correctIndex": 1,
+            "explanation": "Transform faults shift ridge segments sideways.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-072",
+            "prompt": "What kind of earthquakes are common along transform faults?",
+            "choices": [
+              "No earthquakes",
+              "Volcanic explosions",
+              "Only deep earthquakes",
+              "Shallow earthquakes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Transform faults are usually shallow and generate frequent earthquakes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-073",
+            "prompt": "Why do transform faults often appear as straight lines on maps?",
+            "choices": [
+              "They follow roads",
+              "They are built by humans",
+              "They are made of ice",
+              "They follow the sideways motion of plates along fault zones"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sideways plate motion creates linear fault zones.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-091",
+            "prompt": "What is magma?",
+            "choices": [
+              "Cold rock",
+              "Molten rock below the surface",
+              "Ice",
+              "Sediment"
+            ],
+            "correctIndex": 1,
+            "explanation": "Magma is molten rock underground.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1184,6 +1870,118 @@
             "explanation": "Low-silica lava flows easily and spreads into broad mounds.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-019",
+            "prompt": "What causes most earthquakes?",
+            "choices": [
+              "Volcanic gases",
+              "Meteors hitting the ground",
+              "Wind blowing on mountains",
+              "Sudden movement along faults"
+            ],
+            "correctIndex": 3,
+            "explanation": "Most earthquakes result from stress release along faults.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-020",
+            "prompt": "What is the focus of an earthquake?",
+            "choices": [
+              "The point on the surface directly above",
+              "The center of the Earth",
+              "The highest mountain nearby",
+              "The point in the crust where rupture begins"
+            ],
+            "correctIndex": 3,
+            "explanation": "The focus is the underground point of rupture, and the epicenter is the surface point above it.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-021",
+            "prompt": "Why do buildings on soft sediments sometimes shake more than buildings on bedrock?",
+            "choices": [
+              "Buildings are heavier in sediment",
+              "Soft sediments can amplify seismic waves",
+              "Sediment absorbs all waves",
+              "Bedrock makes quakes bigger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Soft ground can amplify shaking and increase damage.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-050",
+            "prompt": "Where does an earthquake's rupture begin, underground?",
+            "choices": [
+              "The point underground where slip starts",
+              "The point where the wind begins",
+              "The highest peak nearby",
+              "The point on the surface above"
+            ],
+            "correctIndex": 0,
+            "explanation": "The focus is the underground origin of the seismic waves.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-051",
+            "prompt": "Why do earthquakes at great depth often cause less surface damage?",
+            "choices": [
+              "Depth makes quakes stronger",
+              "Deep earthquakes have no waves",
+              "Depth removes all shaking",
+              "Waves lose energy as they travel farther from the focus"
+            ],
+            "correctIndex": 3,
+            "explanation": "Greater distance from the focus spreads and weakens shaking at the surface.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-074",
+            "prompt": "What measurement describes the size of an earthquake?",
+            "choices": [
+              "Magnitude",
+              "Color",
+              "Temperature",
+              "Density"
+            ],
+            "correctIndex": 0,
+            "explanation": "Magnitude measures the energy released by an earthquake.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-075",
+            "prompt": "Why is an earthquake felt strongly far from its epicenter in some cases?",
+            "choices": [
+              "Distant places have no waves",
+              "Earthquakes move closer to people",
+              "Waves speed up at distance",
+              "Soft soils can amplify shaking"
+            ],
+            "correctIndex": 3,
+            "explanation": "Soft sediments can amplify ground motion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-092",
+            "prompt": "What is lava?",
+            "choices": [
+              "Gravel",
+              "Molten rock that reaches the surface",
+              "Groundwater",
+              "Sand"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lava erupts onto the surface.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1345,6 +2143,118 @@
             "explanation": "Subduction zones create gas-rich magma that erupts explosively.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-022",
+            "prompt": "Where do most volcanoes form?",
+            "choices": [
+              "Only on the Moon",
+              "At plate boundaries and hot spots",
+              "Only in deserts",
+              "Only in lakes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Most volcanoes are at subduction zones, divergent ridges and hot spots.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-023",
+            "prompt": "What type of volcano often forms at subduction zones?",
+            "choices": [
+              "Shield volcano only",
+              "Stratovolcano",
+              "Mud dome",
+              "Crater lake"
+            ],
+            "correctIndex": 1,
+            "explanation": "Subduction zones produce explosive stratovolcanoes with viscous magma.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-024",
+            "prompt": "Why are Hawaiian volcanoes usually shield-shaped?",
+            "choices": [
+              "They form in glaciers",
+              "Their lava is runny and flows far",
+              "They are very old",
+              "Their lava is very viscous"
+            ],
+            "correctIndex": 1,
+            "explanation": "Low-viscosity basaltic lava spreads out and builds broad shield volcanoes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-052",
+            "prompt": "Where are most volcanoes found in the Pacific?",
+            "choices": [
+              "Only on ice sheets",
+              "Along the Ring of Fire",
+              "Only on the Equator",
+              "In the middle of deserts only"
+            ],
+            "correctIndex": 1,
+            "explanation": "The Ring of Fire lies around the Pacific where plates converge.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-053",
+            "prompt": "Why do some volcanoes form in the middle of plates?",
+            "choices": [
+              "Winds build the volcano",
+              "Mantle plumes can rise to create hot spots",
+              "Plates collide there",
+              "Rivers carry magma"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hot spots are places where plumes of hot mantle material reach the surface.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-076",
+            "prompt": "Which landform is commonly created by a hot spot under a plate?",
+            "choices": [
+              "A volcanic island chain",
+              "A transform fault",
+              "A rift valley",
+              "A deep trench"
+            ],
+            "correctIndex": 0,
+            "explanation": "As a plate moves over a hot spot, a chain of volcanoes forms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-077",
+            "prompt": "Why do hot spot volcano chains get older away from the active volcano?",
+            "choices": [
+              "The plate carries older volcanoes away from the hot spot",
+              "Volcanoes are all the same age",
+              "Volcanoes grow younger over time",
+              "The hot spot moves backward"
+            ],
+            "correctIndex": 0,
+            "explanation": "Plate motion moves earlier volcanoes away from the source.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-093",
+            "prompt": "What is a fumarole?",
+            "choices": [
+              "A fault line",
+              "A mountain peak",
+              "A vent releasing steam and gas",
+              "A rock layer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fumaroles release volcanic gases.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1506,6 +2416,118 @@
             "explanation": "Movement happens between blocks of rock on either side of a fault.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-025",
+            "prompt": "How do seismic waves differ?",
+            "choices": [
+              "S waves are faster than P waves",
+              "Surface waves are the fastest",
+              "P waves never travel through rock",
+              "P waves are faster and compressional, while S waves are slower and shear the ground"
+            ],
+            "correctIndex": 3,
+            "explanation": "P waves compress and expand material, while S waves move material side to side.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-026",
+            "prompt": "Which seismic wave can travel through liquids?",
+            "choices": [
+              "None of them",
+              "P waves",
+              "Surface waves only",
+              "S waves"
+            ],
+            "correctIndex": 1,
+            "explanation": "P waves can travel through liquid, while S waves cannot.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-027",
+            "prompt": "Why are S-wave shadows used to infer the outer core is liquid?",
+            "choices": [
+              "S waves are faster in liquid",
+              "S waves are stopped by air",
+              "S waves cannot pass through liquid",
+              "S waves pass through only solid ice"
+            ],
+            "correctIndex": 2,
+            "explanation": "The absence of S waves on the far side of Earth suggests a liquid outer core.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-054",
+            "prompt": "Why do seismic waves travel at different speeds?",
+            "choices": [
+              "Speed depends on the material's stiffness and density",
+              "Speed depends on the wind",
+              "Speed depends on the color",
+              "Speed depends on time of day"
+            ],
+            "correctIndex": 0,
+            "explanation": "Waves travel faster in denser and stiffer materials.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-055",
+            "prompt": "How do seismologists use the time difference between P and S waves?",
+            "choices": [
+              "To find the color of rock",
+              "To determine wind speed",
+              "To estimate the distance to an earthquake",
+              "To measure rainfall"
+            ],
+            "correctIndex": 2,
+            "explanation": "The time gap grows with distance from the focus.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-078",
+            "prompt": "Which seismic wave arrives first at a seismometer?",
+            "choices": [
+              "S wave",
+              "P wave",
+              "Surface wave",
+              "Rayleigh wave only"
+            ],
+            "correctIndex": 1,
+            "explanation": "P waves are the fastest seismic waves and arrive first.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-079",
+            "prompt": "If the time gap between P and S waves is 20 s, what does this suggest?",
+            "choices": [
+              "A moderate distance from the earthquake",
+              "No earthquake occurred",
+              "A distance of zero",
+              "A distance of 10,000 km"
+            ],
+            "correctIndex": 0,
+            "explanation": "The larger the gap, the farther the station is from the quake.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-094",
+            "prompt": "What is liquefaction?",
+            "choices": [
+              "Rock melting",
+              "Soil losing strength during shaking",
+              "Ice forming",
+              "Sand drying"
+            ],
+            "correctIndex": 1,
+            "explanation": "Liquefaction can cause ground failure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1688,6 +2710,118 @@
             "explanation": "Minerals form crystals as molten rock cools and hardens.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-028",
+            "prompt": "How does igneous rock form?",
+            "choices": [
+              "By pressure on old sediment",
+              "By layers of shells",
+              "By heat and pressure on rock",
+              "By cooling and solidifying from magma or lava"
+            ],
+            "correctIndex": 3,
+            "explanation": "Igneous rocks form when molten material cools and hardens.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-029",
+            "prompt": "What distinguishes intrusive from extrusive igneous rock?",
+            "choices": [
+              "Extrusive is always older",
+              "Intrusive cools underground, and extrusive cools at the surface",
+              "Intrusive cools in the sky",
+              "Intrusive is always made of ice"
+            ],
+            "correctIndex": 1,
+            "explanation": "Intrusive rocks cool slowly underground, with larger crystals; extrusive rocks cool quickly at the surface.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-030",
+            "prompt": "Why is basalt fine grained while granite is coarse grained?",
+            "choices": [
+              "Granite has no minerals",
+              "Basalt is older",
+              "Granite cooled in the air",
+              "Basalt cooled quickly at the surface, while granite cooled slowly underground"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fast cooling forms small crystals, and slow cooling forms larger crystals.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-056",
+            "prompt": "What process forms igneous rock from magma that cools underground?",
+            "choices": [
+              "Slow crystallization",
+              "Weathering",
+              "Rapid cooling",
+              "Compaction"
+            ],
+            "correctIndex": 0,
+            "explanation": "Slow cooling underground produces large crystals.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-057",
+            "prompt": "Why does lava cool quickly at the surface?",
+            "choices": [
+              "It is colder than rock",
+              "It is exposed to air and cools rapidly",
+              "It is insulated by rock",
+              "It has no heat"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fast cooling forms small crystals or glass.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-080",
+            "prompt": "What rock forms when magma cools slowly under a surface?",
+            "choices": [
+              "Basalt",
+              "Granite",
+              "Obsidian",
+              "Pumice"
+            ],
+            "correctIndex": 1,
+            "explanation": "Slow cooling underground forms coarse-grained granite.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-081",
+            "prompt": "Obsidian is a glassy igneous rock. What does this tell you about its cooling?",
+            "choices": [
+              "It cooled very quickly",
+              "It formed from metamorphic rock",
+              "It cooled very slowly",
+              "It formed from sediment"
+            ],
+            "correctIndex": 0,
+            "explanation": "Glassy textures form when lava cools too quickly for crystals to grow.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-095",
+            "prompt": "What is a fold in rock layers?",
+            "choices": [
+              "A cave",
+              "A bend in layers from compression",
+              "A fossil",
+              "A crack"
+            ],
+            "correctIndex": 1,
+            "explanation": "Folds form under compression.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1849,6 +2983,118 @@
             "explanation": "Any rock can be weathered, buried, melted or changed.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-031",
+            "prompt": "How does sedimentary rock form?",
+            "choices": [
+              "Sediments are compacted and cemented",
+              "Heat changes existing rock",
+              "Magma cools quickly",
+              "Shells harden in the sun"
+            ],
+            "correctIndex": 0,
+            "explanation": "Layers of sediment are pressed and cemented into rock.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-032",
+            "prompt": "Which sedimentary rock forms mostly from shells and skeletons?",
+            "choices": [
+              "Granite",
+              "Limestone",
+              "Basalt",
+              "Marble"
+            ],
+            "correctIndex": 1,
+            "explanation": "Limestone is often made from the remains of marine organisms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-033",
+            "prompt": "Why do sedimentary rocks often contain fossils?",
+            "choices": [
+              "Fossils form from magma",
+              "Fossils are made of ice only",
+              "Organisms can be buried in sediment and preserved",
+              "Fossils appear after metamorphism only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Burial in sediment can preserve the remains of plants and animals.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-058",
+            "prompt": "What is the main cementing process in sedimentary rock formation?",
+            "choices": [
+              "Grains are pushed into magma",
+              "Minerals precipitate between grains",
+              "Grains are frozen in ice only",
+              "Grains melt together at high temperature"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dissolved minerals can cement grains into solid rock.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-059",
+            "prompt": "Why are sedimentary rocks layered?",
+            "choices": [
+              "Magma forms layers",
+              "Pressure creates stripes only",
+              "Wind makes layers in rock",
+              "Sediments settle in successive layers over time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each layer records a period of deposition.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-082",
+            "prompt": "Which rock is commonly made of layers of sand or mud cemented together?",
+            "choices": [
+              "Marble",
+              "Sandstone",
+              "Granite",
+              "Basalt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sandstone forms from cemented sand grains.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-083",
+            "prompt": "Why do sedimentary layers become harder over time?",
+            "choices": [
+              "Heat melts them instantly",
+              "Water removes minerals",
+              "Compaction and cementation bind the grains",
+              "Wind hardens them"
+            ],
+            "correctIndex": 2,
+            "explanation": "Burial and cementation turn loose sediment into rock.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-096",
+            "prompt": "What is a geyser?",
+            "choices": [
+              "A river delta",
+              "A glacier",
+              "A sand dune",
+              "A hot spring that erupts periodically"
+            ],
+            "correctIndex": 3,
+            "explanation": "Geysers erupt water and steam.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2010,6 +3256,118 @@
             "explanation": "Limestone is made mainly of calcite, calcium carbonate.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-034",
+            "prompt": "How does metamorphic rock form?",
+            "choices": [
+              "Ice melts and hardens",
+              "Sediment is deposited in layers",
+              "Magma cools at the surface",
+              "Existing rock changes due to heat and pressure"
+            ],
+            "correctIndex": 3,
+            "explanation": "Metamorphic rocks form from older rocks altered without melting.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-035",
+            "prompt": "What does marble form from?",
+            "choices": [
+              "Limestone",
+              "Granite",
+              "Basalt",
+              "Shale only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Limestone changed by heat and pressure becomes marble.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-036",
+            "prompt": "Why does slate split into thin sheets?",
+            "choices": [
+              "It melts into layers",
+              "Its minerals align under pressure",
+              "It was deposited in water",
+              "It contains no minerals"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pressure aligns the flat minerals, which creates cleavage that splits the rock into sheets.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-060",
+            "prompt": "What mineral in quartzite makes it so hard?",
+            "choices": [
+              "Gypsum",
+              "Quartz",
+              "Calcite",
+              "Halite"
+            ],
+            "correctIndex": 1,
+            "explanation": "Quartzite forms from sandstone rich in quartz, which is very hard.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-061",
+            "prompt": "Why does marble react with acid while quartzite does not?",
+            "choices": [
+              "Quartzite contains salt",
+              "Marble is made of calcite, which reacts with acid",
+              "Marble has no minerals",
+              "Quartzite is organic"
+            ],
+            "correctIndex": 1,
+            "explanation": "Calcite reacts with acid to release carbon dioxide; quartz does not.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-084",
+            "prompt": "Which rock can form from shale under heat and pressure?",
+            "choices": [
+              "Limestone",
+              "Slate",
+              "Pumice",
+              "Basalt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shale metamorphoses into slate at low grade.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-085",
+            "prompt": "Why does metamorphism typically happen deep in the crust?",
+            "choices": [
+              "Magma cools there only",
+              "Heat and pressure are higher there",
+              "Sediments are deposited there",
+              "Ice forms there"
+            ],
+            "correctIndex": 1,
+            "explanation": "Metamorphic conditions need heat and pressure from burial or tectonic forces.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-dynamic-planet-097",
+            "prompt": "What is uplift?",
+            "choices": [
+              "Sinking of the sea",
+              "Melting of snow",
+              "Rising of the land surface",
+              "Falling rain"
+            ],
+            "correctIndex": 2,
+            "explanation": "Uplift raises land.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

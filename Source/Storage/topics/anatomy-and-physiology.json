@@ -65,6 +65,132 @@
             "explanation": "Motor neurons release acetylcholine at the neuromuscular junction, which signals a muscle fiber to contract.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-001",
+            "prompt": "Which blood vessels carry blood away from the heart?",
+            "choices": [
+              "Veins",
+              "Capillaries",
+              "Arteries",
+              "Nerves"
+            ],
+            "correctIndex": 2,
+            "explanation": "Arteries carry blood away from the heart. Veins return blood toward the heart.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-002",
+            "prompt": "Why do artery walls have thick, elastic layers?",
+            "choices": [
+              "They make red blood cells",
+              "They digest food",
+              "They handle high pressure from each heartbeat",
+              "They store minerals from bone"
+            ],
+            "correctIndex": 2,
+            "explanation": "Blood leaves the heart under high pressure, so artery walls stretch and recoil to keep blood moving.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-003",
+            "prompt": "Where do the smallest blood vessels exchange gases and nutrients with body cells?",
+            "choices": [
+              "Aorta",
+              "Arteries",
+              "Veins",
+              "Capillaries"
+            ],
+            "correctIndex": 3,
+            "explanation": "Capillaries have very thin walls, so oxygen, carbon dioxide and nutrients pass between blood and tissues.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-004",
+            "prompt": "Why can you feel a pulse in your wrist?",
+            "choices": [
+              "A vein pumps blood toward the hand",
+              "An artery near the skin expands with each heartbeat",
+              "A nerve sends electricity to the skin",
+              "Muscles squeeze the wrist"
+            ],
+            "correctIndex": 1,
+            "explanation": "Each heartbeat sends a pressure wave through the arteries. An artery near the surface lets you feel that wave.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-005",
+            "prompt": "Why is the aorta the largest artery?",
+            "choices": [
+              "It stores blood for emergencies",
+              "It carries only waste from the liver",
+              "It receives the full output of the left ventricle",
+              "It connects the lungs to the brain"
+            ],
+            "correctIndex": 2,
+            "explanation": "Blood pumped from the left ventricle leaves through the aorta, so it must carry the whole body's supply.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-060",
+            "prompt": "Which vessel type has the highest pressure after the heart pumps blood?",
+            "choices": [
+              "Artery near the heart",
+              "Capillary in the fingertip",
+              "Vein near the feet",
+              "Venule near the toes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pressure is highest right after the left ventricle pumps blood into the aorta, then drops along the circulation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-061",
+            "prompt": "Why do capillaries exchange materials more easily than arteries?",
+            "choices": [
+              "They carry blood under higher pressure",
+              "They are closed at both ends",
+              "They have the thickest walls",
+              "Their walls are only one cell thick"
+            ],
+            "correctIndex": 3,
+            "explanation": "Capillary walls are a single layer of endothelial cells, so diffusion distances are very short.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-062",
+            "prompt": "Why do arteries lose their elasticity with age in some people?",
+            "choices": [
+              "Arteries absorb more oxygen",
+              "Artery walls stiffen, raising blood pressure",
+              "Arteries stop carrying blood",
+              "Arteries shrink to the size of capillaries"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stiffer arteries cannot stretch as well, so pressure rises with each heartbeat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-090",
+            "prompt": "What is the innermost layer of an artery or vein wall?",
+            "choices": [
+              "Bone",
+              "Endothelium",
+              "Adventitia",
+              "Cartilage"
+            ],
+            "correctIndex": 1,
+            "explanation": "The endothelium is a thin lining that touches the blood in all vessels.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -129,6 +255,118 @@
             "explanation": "ALS destroys both upper motor neurons in the brain and lower motor neurons in the spinal cord.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-006",
+            "prompt": "What happens to heart rate during exercise?",
+            "choices": [
+              "It stays exactly the same",
+              "It stops",
+              "It decreases",
+              "It increases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Active muscles need more oxygen, so the heart beats faster to deliver more blood.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-007",
+            "prompt": "Why does the body need a faster pulse during exercise?",
+            "choices": [
+              "Muscles need more oxygen and glucose delivered quickly",
+              "Exercise removes the need for blood",
+              "Muscles make their own blood",
+              "The lungs stop working"
+            ],
+            "correctIndex": 0,
+            "explanation": "Active muscles use oxygen and glucose faster, so the heart pumps more blood each minute.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-008",
+            "prompt": "What is the term for the number of heartbeats per minute?",
+            "choices": [
+              "Heart rate",
+              "Stroke volume",
+              "Respiration rate",
+              "Blood pressure"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heart rate counts beats per minute. Blood pressure is the force of blood against artery walls.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-009",
+            "prompt": "A resting heart beats 70 times per minute and pumps 70 mL per beat. About how many liters does it pump in one minute?",
+            "choices": [
+              "0.7 L",
+              "49 L",
+              "700 L",
+              "4.9 L"
+            ],
+            "correctIndex": 3,
+            "explanation": "70 beats per minute × 70 mL per beat = 4,900 mL, which is 4.9 L.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-010",
+            "prompt": "During a sprint, heart rate rises from 70 to 150 beats per minute while stroke volume stays at 70 mL. By about how much does cardiac output increase?",
+            "choices": [
+              "About 10 times",
+              "About 1.1 times",
+              "It does not change",
+              "About 2.1 times"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cardiac output is heart rate × stroke volume. Going from 70 to 150 beats per minute gives 150 ÷ 70, about 2.1 times more output.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-063",
+            "prompt": "Why does the heart beat faster when you stand up quickly?",
+            "choices": [
+              "The heart turns off for a moment",
+              "Leg muscles stop the heart",
+              "Blood pressure drops, and baroreceptors trigger a faster heart rate",
+              "Blood moves upward without pressure"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sensors in the arteries detect a pressure drop and send signals that increase heart rate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-064",
+            "prompt": "Resting heart rate is 60 beats per minute and stroke volume is 70 mL. During a run, cardiac output is 15 L per minute. What is the heart rate if stroke volume stays at 70 mL?",
+            "choices": [
+              "About 105 beats per minute",
+              "About 60 beats per minute",
+              "About 150 beats per minute",
+              "About 214 beats per minute"
+            ],
+            "correctIndex": 3,
+            "explanation": "15,000 mL ÷ 70 mL per beat ≈ 214 beats per minute.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-091",
+            "prompt": "What do muscles need during exercise that the heart helps deliver?",
+            "choices": [
+              "Iron only",
+              "Calcium only",
+              "Salt",
+              "Oxygen"
+            ],
+            "correctIndex": 3,
+            "explanation": "The heart delivers oxygenated blood that muscles use for cellular respiration.",
+            "difficulty": 1,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -193,6 +431,146 @@
             "explanation": "The gracile fasciculus carries proprioception, vibration and fine touch from the lower body to the brain.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-011",
+            "prompt": "Which blood vessels carry blood back toward the heart?",
+            "choices": [
+              "Veins",
+              "Capillaries",
+              "Arteries",
+              "Bronchi"
+            ],
+            "correctIndex": 0,
+            "explanation": "Veins bring blood back to the heart. Many veins have valves that keep blood moving in one direction.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-012",
+            "prompt": "Why do veins in the legs have one-way valves?",
+            "choices": [
+              "To make blood flow faster than the heart pumps",
+              "To keep blood from flowing backward toward the feet",
+              "To filter out germs",
+              "To store extra oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Valves stop blood from falling back down the leg when the leg muscles relax.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-013",
+            "prompt": "Which vessel carries oxygen-poor blood from the heart to the lungs?",
+            "choices": [
+              "Pulmonary vein",
+              "Coronary artery",
+              "Pulmonary artery",
+              "Aorta"
+            ],
+            "correctIndex": 2,
+            "explanation": "The pulmonary artery leaves the right ventricle and carries oxygen-poor blood to the lungs. The pulmonary veins return oxygen-rich blood.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-014",
+            "prompt": "Blood from the body returns to the heart first through which chamber?",
+            "choices": [
+              "Aorta",
+              "Pulmonary vein",
+              "Right atrium",
+              "Left ventricle"
+            ],
+            "correctIndex": 2,
+            "explanation": "The vena cavae bring blood from the body into the right atrium, then it moves to the right ventricle.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-015",
+            "prompt": "Why does blood in veins move slowly compared with blood in arteries?",
+            "choices": [
+              "Veins are closed to blood flow",
+              "Veins are wider than the heart",
+              "Veins have lower pressure and rely on muscle squeezing and valves",
+              "Veins carry only air"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without the strong pump pressure of the heart, venous blood depends on muscle pumps and one-way valves.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-065",
+            "prompt": "Which chamber of the heart pumps blood to the whole body?",
+            "choices": [
+              "Right ventricle",
+              "Right atrium",
+              "Left atrium",
+              "Left ventricle"
+            ],
+            "correctIndex": 3,
+            "explanation": "The left ventricle pumps oxygen-rich blood into the aorta for circulation around the body.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-066",
+            "prompt": "What is the function of the heart's valves?",
+            "choices": [
+              "To produce blood cells",
+              "To prevent backflow of blood",
+              "To make blood pressure higher",
+              "To store oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Valves open and close so that blood moves in one direction through the heart.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-067",
+            "prompt": "In which vessel does blood return to the heart from the lungs?",
+            "choices": [
+              "Coronary vein",
+              "Vena cava",
+              "Pulmonary artery",
+              "Pulmonary vein"
+            ],
+            "correctIndex": 3,
+            "explanation": "Pulmonary veins carry oxygen-rich blood from the lungs to the left atrium.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-068",
+            "prompt": "Why does a heart valve sound like a \"lub\" or \"dub\" when it closes?",
+            "choices": [
+              "Blood pressure causes the valve flaps to snap shut",
+              "Valves make sound when they open",
+              "The heart muscle crackles",
+              "Air pushes the valves"
+            ],
+            "correctIndex": 0,
+            "explanation": "Closing of valves causes vibrations that produce the heart sounds.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-092",
+            "prompt": "Which veins are deep in the body and often carry blood from the legs?",
+            "choices": [
+              "Deep veins of the legs",
+              "Pulmonary capillaries",
+              "Hepatic portal veins only",
+              "Coronary veins only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Deep leg veins return blood from the lower body toward the heart.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -264,6 +642,132 @@
             "explanation": "Ruffini endings are slow-adapting receptors that respond to sustained pressure and stretch.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-016",
+            "prompt": "Which tiny air sacs are the main site of gas exchange in the lungs?",
+            "choices": [
+              "Alveoli",
+              "Trachea",
+              "Larynx",
+              "Diaphragm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Alveoli are tiny air sacs with thin walls surrounded by capillaries. Oxygen enters the blood there.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-017",
+            "prompt": "Which gas leaves the blood in the alveoli to be breathed out?",
+            "choices": [
+              "Oxygen",
+              "Carbon dioxide",
+              "Hydrogen",
+              "Nitrogen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Blood carries carbon dioxide from cells to the lungs. It diffuses into the alveoli and is exhaled.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-018",
+            "prompt": "Why do the lungs have millions of alveoli?",
+            "choices": [
+              "They give a very large surface area for fast diffusion",
+              "They store blood cells",
+              "They filter dust out of the nose",
+              "They move food through the body"
+            ],
+            "correctIndex": 0,
+            "explanation": "Many tiny alveoli create a large surface area, which speeds the exchange of gases.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-019",
+            "prompt": "Gas moves by diffusion from high concentration to low concentration. Where is oxygen concentration highest in the alveolar system?",
+            "choices": [
+              "In the blood arriving at the lungs",
+              "Equal in air and blood",
+              "In the trachea only",
+              "In the air inside the alveoli"
+            ],
+            "correctIndex": 3,
+            "explanation": "Air in the alveoli has more oxygen than the blood arriving from the body, so oxygen diffuses into the blood.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-020",
+            "prompt": "Why must alveolar walls be very thin?",
+            "choices": [
+              "So the lungs can float",
+              "So mucus can be made",
+              "So the blood can clot",
+              "So gases can cross quickly"
+            ],
+            "correctIndex": 3,
+            "explanation": "Short diffusion distances let oxygen and carbon dioxide cross quickly between air and blood.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-069",
+            "prompt": "Why does the blood leaving the alveoli contain more oxygen than the blood entering them?",
+            "choices": [
+              "Oxygen is pumped from the heart",
+              "Oxygen diffuses from alveolar air into the blood",
+              "Oxygen enters through the skin",
+              "Oxygen is made in the lungs"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gas moves down its concentration gradient into the pulmonary capillaries.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-070",
+            "prompt": "What does the trachea do during breathing?",
+            "choices": [
+              "Makes gas exchange happen",
+              "Stores carbon dioxide",
+              "Pumps blood to the lungs",
+              "Carries air to the bronchi"
+            ],
+            "correctIndex": 3,
+            "explanation": "The trachea is the windpipe, which conducts air into the bronchi.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-071",
+            "prompt": "Why does smoking damage alveoli?",
+            "choices": [
+              "It adds salt to the blood",
+              "It destroys the thin walls, reducing the surface area for gas exchange",
+              "It increases the number of alveoli",
+              "It makes the heart beat slower"
+            ],
+            "correctIndex": 1,
+            "explanation": "Damaged alveolar walls lose surface area, which reduces oxygen uptake.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-093",
+            "prompt": "What is the main job of the bronchioles?",
+            "choices": [
+              "Make bile",
+              "Store mucus",
+              "Pump blood to the heart",
+              "Carry air to alveoli"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bronchioles branch from bronchi and deliver air to alveolar sacs.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -328,6 +832,104 @@
             "explanation": "The periaqueductal gray in the midbrain is the main relay that controls pain modulation.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-021",
+            "prompt": "Which large muscle below the lungs helps pull air into them?",
+            "choices": [
+              "Heart",
+              "Tongue",
+              "Diaphragm",
+              "Biceps"
+            ],
+            "correctIndex": 2,
+            "explanation": "The diaphragm contracts and moves downward, increasing chest volume so air flows in.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-022",
+            "prompt": "When you inhale, what happens to the pressure inside the chest?",
+            "choices": [
+              "It rises, so air flows in",
+              "It becomes zero",
+              "It drops, so air flows in",
+              "It stays the same"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chest volume increases, pressure drops, and air moves from higher pressure outside to lower pressure inside.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-023",
+            "prompt": "Which muscles between the ribs help expand the chest?",
+            "choices": [
+              "Abdominal muscles only",
+              "Masseter",
+              "Facial muscles",
+              "Intercostal muscles"
+            ],
+            "correctIndex": 3,
+            "explanation": "Intercostal muscles lift the ribs and help enlarge the chest during inhalation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-024",
+            "prompt": "Why does a deep breath make the chest larger?",
+            "choices": [
+              "The heart pushes air into the lungs",
+              "The lungs grow bigger on their own",
+              "The diaphragm and rib muscles increase the chest volume",
+              "The trachea stretches"
+            ],
+            "correctIndex": 2,
+            "explanation": "Contracting the diaphragm and intercostal muscles enlarges the chest cavity, lowering pressure inside.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-072",
+            "prompt": "Why does breathing feel harder at high altitude?",
+            "choices": [
+              "The diaphragm stops at high altitude",
+              "Carbon dioxide rises in the air",
+              "Air has less oxygen per breath, so each breath delivers less oxygen",
+              "Air is warmer there"
+            ],
+            "correctIndex": 2,
+            "explanation": "At altitude the air pressure is lower, so each inhale contains fewer oxygen molecules.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-073",
+            "prompt": "During forced exhalation, which muscles help push air out?",
+            "choices": [
+              "Only the diaphragm",
+              "Biceps and triceps",
+              "Abdominal muscles and internal intercostals",
+              "Facial muscles"
+            ],
+            "correctIndex": 2,
+            "explanation": "Forced exhalation uses abdominal and internal intercostal muscles to raise the pressure in the chest.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-094",
+            "prompt": "Which muscle relaxes during normal exhalation?",
+            "choices": [
+              "The diaphragm",
+              "The biceps",
+              "The masseter",
+              "The facial muscles"
+            ],
+            "correctIndex": 0,
+            "explanation": "During normal quiet exhalation the diaphragm relaxes and moves upward, decreasing chest volume.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -392,6 +994,118 @@
             "explanation": "Astrocytes help form the blood–brain barrier by wrapping blood vessels and controlling what passes through.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-025",
+            "prompt": "Why do you keep breathing while you sleep?",
+            "choices": [
+              "Your heart pumps air",
+              "Sleep stops the lungs",
+              "Your brain controls breathing automatically",
+              "You must think about every breath"
+            ],
+            "correctIndex": 2,
+            "explanation": "The brain stem controls breathing without conscious thought.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-026",
+            "prompt": "Which part of the brain mainly controls breathing rate?",
+            "choices": [
+              "Medulla oblongata",
+              "Cerebellum",
+              "Thalamus",
+              "Cerebrum"
+            ],
+            "correctIndex": 0,
+            "explanation": "The medulla senses blood chemistry and adjusts the breathing rate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-027",
+            "prompt": "Why does breathing speed up after you hold your breath for a long time?",
+            "choices": [
+              "Carbon dioxide builds up in the blood",
+              "Oxygen builds up in the blood",
+              "Nerves stop working",
+              "The heart stops"
+            ],
+            "correctIndex": 0,
+            "explanation": "Carbon dioxide rises, and the brain signals the lungs to breathe faster.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-028",
+            "prompt": "If carbon dioxide in the blood rises, how does the body usually respond?",
+            "choices": [
+              "Breathing stops",
+              "Breathing rate decreases",
+              "Breathing rate increases",
+              "Blood pressure falls to zero"
+            ],
+            "correctIndex": 2,
+            "explanation": "Higher carbon dioxide triggers the medulla to increase breathing, which removes the extra gas.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-029",
+            "prompt": "Why is a person who hyperventilates at risk of feeling dizzy?",
+            "choices": [
+              "Too much oxygen is stored in blood",
+              "The heart beats too slowly",
+              "Too much carbon dioxide is exhaled, lowering blood carbon dioxide",
+              "Blood volume doubles"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fast breathing removes carbon dioxide, which changes blood chemistry and can reduce blood flow to the brain.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-074",
+            "prompt": "What is the main stimulus for the drive to breathe in a healthy person?",
+            "choices": [
+              "Low blood iron",
+              "Rising carbon dioxide and falling pH in the blood",
+              "Low blood sugar",
+              "High body temperature"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chemoreceptors detect changes in blood carbon dioxide and pH, which drive breathing.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-075",
+            "prompt": "Why do some people with certain brain injuries stop breathing during sleep?",
+            "choices": [
+              "Their heart pumps too fast",
+              "They have too much oxygen",
+              "The brain stem does not send the signal to breathe",
+              "Their lungs are too large"
+            ],
+            "correctIndex": 2,
+            "explanation": "Breathing relies on neural commands from the brain stem. Damage can interrupt these signals.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-095",
+            "prompt": "Which body system adjusts breathing when you exercise?",
+            "choices": [
+              "The digestive system",
+              "The respiratory control center in the brain stem",
+              "The skeletal system",
+              "The immune system"
+            ],
+            "correctIndex": 1,
+            "explanation": "The brain stem responds to changes in carbon dioxide and other signals during exercise.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -463,6 +1177,132 @@
             "explanation": "Calcium ions trigger the release of neurotransmitter from synaptic vesicles at the presynaptic terminal.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-030",
+            "prompt": "What does cellular respiration release from glucose?",
+            "choices": [
+              "Nitrogen",
+              "Oxygen",
+              "Energy",
+              "Salt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cells break down glucose with oxygen and release energy that is stored as ATP.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-031",
+            "prompt": "Which gas is needed for cellular respiration?",
+            "choices": [
+              "Helium",
+              "Nitrogen",
+              "Argon",
+              "Oxygen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cells use oxygen to release energy from food molecules.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-032",
+            "prompt": "Which waste gas does cellular respiration release?",
+            "choices": [
+              "Oxygen",
+              "Ozone",
+              "Hydrogen",
+              "Carbon dioxide"
+            ],
+            "correctIndex": 3,
+            "explanation": "Carbon dioxide is a waste product of cellular respiration.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-033",
+            "prompt": "Glucose plus oxygen makes carbon dioxide, water and energy. What is the relationship to photosynthesis?",
+            "choices": [
+              "Cellular respiration makes oxygen",
+              "Cellular respiration happens only in bones",
+              "Cellular respiration needs carbon dioxide as its fuel",
+              "Cellular respiration is roughly the reverse of photosynthesis"
+            ],
+            "correctIndex": 3,
+            "explanation": "Photosynthesis stores energy in glucose while respiration releases it, so the two reactions are roughly reverse processes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-034",
+            "prompt": "Which organelle is the main site of cellular respiration?",
+            "choices": [
+              "Mitochondrion",
+              "Ribosome",
+              "Nucleus",
+              "Cell membrane"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mitochondria carry out most of the steps that release energy from glucose in aerobic respiration.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-076",
+            "prompt": "How many ATP molecules are produced from one glucose in the full process of aerobic cellular respiration?",
+            "choices": [
+              "About 30 to 32",
+              "Exactly 6",
+              "Exactly 2",
+              "About 100"
+            ],
+            "correctIndex": 0,
+            "explanation": "Aerobic respiration makes about 30 to 32 ATP from glucose, much more than glycolysis alone.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-077",
+            "prompt": "Where does glycolysis occur in a cell?",
+            "choices": [
+              "Ribosome",
+              "Nucleus",
+              "Cytoplasm",
+              "Mitochondrial matrix"
+            ],
+            "correctIndex": 2,
+            "explanation": "Glycolysis splits glucose in the cytoplasm before the mitochondria are involved.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-078",
+            "prompt": "Why does cellular respiration need oxygen?",
+            "choices": [
+              "Oxygen is needed to make the cell wall",
+              "Oxygen forms glucose",
+              "Oxygen stores energy",
+              "Oxygen accepts electrons at the end of the electron transport chain"
+            ],
+            "correctIndex": 3,
+            "explanation": "Oxygen is the final electron acceptor, and without it the chain stops working.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-096",
+            "prompt": "Which molecule carries most of the energy released during respiration for cell use?",
+            "choices": [
+              "Water",
+              "Carbon dioxide",
+              "ATP",
+              "Oxygen"
+            ],
+            "correctIndex": 2,
+            "explanation": "ATP stores energy in its phosphate bonds and is used by cells.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -527,6 +1367,118 @@
             "explanation": "Parasympathetic ganglia sit near or inside the organs they control, unlike sympathetic ganglia, which line the spinal cord.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-035",
+            "prompt": "Which tissue pulls bones to make them move?",
+            "choices": [
+              "Smooth muscle",
+              "Nerve tissue",
+              "Cartilage",
+              "Skeletal muscle"
+            ],
+            "correctIndex": 3,
+            "explanation": "Skeletal muscles attach to bones by tendons and contract to move joints.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-036",
+            "prompt": "What connects a muscle to a bone?",
+            "choices": [
+              "Ligament",
+              "Tendon",
+              "Cartilage",
+              "Nerve"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tendons attach muscle to bone. Ligaments connect bone to bone.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-037",
+            "prompt": "Which statement about muscles is correct?",
+            "choices": [
+              "They can only pull, not push",
+              "They can only push, not pull",
+              "They do not need energy to work",
+              "They push and pull equally well"
+            ],
+            "correctIndex": 0,
+            "explanation": "Muscles contract and pull. They work in pairs to move a joint in both directions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-038",
+            "prompt": "Why do the biceps and triceps work as a pair?",
+            "choices": [
+              "They pull a joint in opposite directions",
+              "They store energy in the joint",
+              "They make bones longer",
+              "They both pull the same direction"
+            ],
+            "correctIndex": 0,
+            "explanation": "When one contracts, the other relaxes or stretches, so the elbow bends and straightens.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-039",
+            "prompt": "What is the job of a ligament?",
+            "choices": [
+              "It carries blood to muscle",
+              "It moves air into the lungs",
+              "It makes new bone cells",
+              "It connects bone to bone and stabilizes a joint"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ligaments are tough bands that hold bones together at a joint.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-079",
+            "prompt": "Which type of muscle tissue makes up the heart?",
+            "choices": [
+              "Smooth muscle only",
+              "Cardiac muscle",
+              "Connective tissue",
+              "Skeletal muscle"
+            ],
+            "correctIndex": 1,
+            "explanation": "The heart is made of cardiac muscle, which contracts automatically and rhythmically.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-080",
+            "prompt": "What type of muscle lines the walls of the intestines?",
+            "choices": [
+              "Smooth muscle",
+              "Skeletal muscle",
+              "Cardiac muscle",
+              "Tendon"
+            ],
+            "correctIndex": 0,
+            "explanation": "Smooth muscle moves food through the digestive tract without conscious control.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-097",
+            "prompt": "What do tendons do?",
+            "choices": [
+              "Connect muscles to bones",
+              "Store fat",
+              "Connect bones to bones",
+              "Carry blood"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tendons are tough bands that attach muscle to bone.",
+            "difficulty": 1,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -590,6 +1542,118 @@
             "explanation": "Bipolar neurons carry special senses signals, such as sight and smell, with one axon on each side of the cell body.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-040",
+            "prompt": "Why does your heart beat faster during exercise?",
+            "choices": [
+              "Blood becomes lighter",
+              "Muscles need more oxygen and nutrients",
+              "Heart valves stop working",
+              "Exercise makes the heart too cold"
+            ],
+            "correctIndex": 1,
+            "explanation": "Faster heartbeats deliver more oxygen and glucose to working muscles.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-041",
+            "prompt": "Which hormone raises heart rate during exercise or stress?",
+            "choices": [
+              "Melatonin",
+              "Insulin",
+              "Thyroxine",
+              "Adrenaline"
+            ],
+            "correctIndex": 3,
+            "explanation": "Adrenaline, released by the adrenal glands, increases heart rate and blood flow to active muscles.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-042",
+            "prompt": "What is stroke volume?",
+            "choices": [
+              "The number of breaths per minute",
+              "The amount of oxygen in one red blood cell",
+              "The amount of blood the heart pumps in one beat",
+              "The length of an artery"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stroke volume is the blood pumped per beat. Multiplying it by heart rate gives cardiac output.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-043",
+            "prompt": "A heart pumps 80 mL per beat at 120 beats per minute. What is its cardiac output?",
+            "choices": [
+              "200 mL per minute",
+              "12,000 mL per minute",
+              "960 mL per minute",
+              "9,600 mL per minute"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cardiac output = stroke volume × heart rate = 80 mL × 120 beats per minute = 9,600 mL per minute.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-044",
+            "prompt": "At rest a heart pumps 5 L per minute with a heart rate of 70 beats per minute. What is the stroke volume?",
+            "choices": [
+              "About 7 mL per beat",
+              "About 350 mL per beat",
+              "About 14 mL per beat",
+              "About 71 mL per beat"
+            ],
+            "correctIndex": 3,
+            "explanation": "5 L = 5,000 mL. Dividing by 70 beats gives about 71 mL per beat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-081",
+            "prompt": "What does the sympathetic nervous system do to the heart during stress?",
+            "choices": [
+              "It stops the heart",
+              "It slows heart rate",
+              "It removes blood from the heart",
+              "It speeds up heart rate"
+            ],
+            "correctIndex": 3,
+            "explanation": "The sympathetic system releases signals that increase heart rate and contraction strength.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-082",
+            "prompt": "Why does the heart rate slow during rest and sleep?",
+            "choices": [
+              "Blood becomes thicker",
+              "Parasympathetic signals from the vagus nerve slow the heart",
+              "The heart runs out of energy",
+              "Valves close permanently"
+            ],
+            "correctIndex": 1,
+            "explanation": "The vagus nerve releases acetylcholine that slows the sinoatrial node.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-098",
+            "prompt": "What is the name for the heart's natural pacemaker?",
+            "choices": [
+              "Adrenal gland",
+              "Sinoatrial node",
+              "Pituitary gland",
+              "Thymus"
+            ],
+            "correctIndex": 1,
+            "explanation": "The sinoatrial node in the right atrium starts each heartbeat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -661,6 +1725,132 @@
             "explanation": "Too much parathyroid hormone pulls calcium out of bones, which can worsen osteoporosis.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-045",
+            "prompt": "Where does most nutrient absorption happen?",
+            "choices": [
+              "Small intestine",
+              "Mouth",
+              "Stomach",
+              "Large intestine"
+            ],
+            "correctIndex": 0,
+            "explanation": "The small intestine has villi and microvilli that greatly increase surface area for absorbing nutrients.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-046",
+            "prompt": "Why do villi increase absorption?",
+            "choices": [
+              "They add salt to food",
+              "They increase surface area",
+              "They break down starch only",
+              "They produce red blood cells"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many tiny finger-like villi give the small intestine a huge surface area for absorption.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-047",
+            "prompt": "Which vessels in a villus take up amino acids and simple sugars into the blood?",
+            "choices": [
+              "Bones",
+              "Tendons",
+              "Capillaries",
+              "Cartilage"
+            ],
+            "correctIndex": 2,
+            "explanation": "Capillaries in the villi absorb sugars and amino acids, which the blood carries to the liver.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-048",
+            "prompt": "Why does the large intestine absorb less than the small intestine?",
+            "choices": [
+              "It has no blood supply",
+              "Most nutrients are already absorbed before it",
+              "It produces all digestive enzymes",
+              "It only removes oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "By the large intestine most nutrients are gone, so it mainly absorbs water and stores waste.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-049",
+            "prompt": "Which nutrients are absorbed into lacteals, the lymph vessels in villi?",
+            "choices": [
+              "Water",
+              "Glucose",
+              "Amino acids",
+              "Fats"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lacteals absorb fatty acids and glycerol that are packaged in lipid particles.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-083",
+            "prompt": "Why is the surface of the small intestine folded into villi and microvilli?",
+            "choices": [
+              "To make the intestine heavier",
+              "To produce red blood cells",
+              "To increase the surface area for absorption",
+              "To store gas"
+            ],
+            "correctIndex": 2,
+            "explanation": "Folds increase the surface area, allowing more nutrients to be absorbed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-084",
+            "prompt": "Which organ stores bile that helps digest fats?",
+            "choices": [
+              "Pancreas",
+              "Stomach",
+              "Gallbladder",
+              "Spleen"
+            ],
+            "correctIndex": 2,
+            "explanation": "The gallbladder stores and concentrates bile from the liver, releasing it into the small intestine.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-085",
+            "prompt": "Why do fats need bile before they can be digested well?",
+            "choices": [
+              "Bile makes fats dissolve in salt",
+              "Bile breaks large fat droplets into smaller pieces",
+              "Bile turns fats into sugar",
+              "Bile stops fat from entering the blood"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bile emulsifies fat so lipase can act on a larger surface area.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-099",
+            "prompt": "What fluid carries digested nutrients away from the villi into the blood?",
+            "choices": [
+              "Saliva",
+              "Blood",
+              "Bile",
+              "Urine"
+            ],
+            "correctIndex": 1,
+            "explanation": "Absorbed nutrients enter capillaries in the villi and travel in blood.",
+            "difficulty": 1,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -725,6 +1915,118 @@
             "explanation": "When oxygen is low, the kidneys release erythropoietin, which tells the bone marrow to make more red blood cells.",
             "difficulty": 2,
             "source": "2026 USC Invitational, Anatomy and Physiology Division C (adapted from the official test and key)"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-050",
+            "prompt": "What does amylase do?",
+            "choices": [
+              "Breaks down fats into acids",
+              "Makes red blood cells",
+              "Breaks down starch into sugars",
+              "Breaks down proteins into amino acids"
+            ],
+            "correctIndex": 2,
+            "explanation": "Amylase is an enzyme in saliva and the pancreas that digests starch into simpler sugars.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-051",
+            "prompt": "Where is amylase made?",
+            "choices": [
+              "Kidneys only",
+              "Liver and gallbladder",
+              "Heart and lungs",
+              "Salivary glands and pancreas"
+            ],
+            "correctIndex": 3,
+            "explanation": "Salivary glands and the pancreas produce amylase.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-052",
+            "prompt": "Why does chewing bread for a while make it taste sweeter?",
+            "choices": [
+              "Bread gets colder",
+              "Bread makes more sugar in the teeth",
+              "Amylase in saliva starts breaking down starch into sugar",
+              "Teeth remove salt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Saliva amylase breaks starch into maltose, which tastes sweet.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-053",
+            "prompt": "What molecule does amylase break apart?",
+            "choices": [
+              "Starch",
+              "Cholesterol",
+              "Cellulose",
+              "Protein"
+            ],
+            "correctIndex": 0,
+            "explanation": "Amylase breaks the bonds in starch. Humans cannot digest cellulose well.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-054",
+            "prompt": "Which enzyme breaks down proteins in the small intestine?",
+            "choices": [
+              "Lipase only",
+              "Amylase",
+              "Lactase only",
+              "Trypsin"
+            ],
+            "correctIndex": 3,
+            "explanation": "Trypsin from the pancreas continues protein digestion started by pepsin in the stomach.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-086",
+            "prompt": "Which enzyme breaks down fats?",
+            "choices": [
+              "Lactase",
+              "Amylase",
+              "Pepsin",
+              "Lipase"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lipase splits fats into fatty acids and glycerol.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-087",
+            "prompt": "Which enzyme breaks down lactose into glucose and galactose?",
+            "choices": [
+              "Maltase only",
+              "Lactase",
+              "Sucrase only",
+              "Pepsin"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lactase, made by the small intestine, splits lactose into its two simple sugars.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-100",
+            "prompt": "Which enzyme is found in the mouth?",
+            "choices": [
+              "Amylase",
+              "Trypsin",
+              "Pepsin",
+              "Lipase only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Salivary amylase begins starch digestion in the mouth.",
+            "difficulty": 1,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -774,6 +2076,104 @@
             "explanation": "50 g × 4 kcal/g = 200 kcal.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-055",
+            "prompt": "What is the job of stomach acid?",
+            "choices": [
+              "Break down food and kill many germs",
+              "Pump blood to the brain",
+              "Make red blood cells",
+              "Absorb water into the blood"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stomach acid helps break down food and kills many bacteria swallowed with food.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-056",
+            "prompt": "What is the approximate pH of stomach acid?",
+            "choices": [
+              "1 to 3",
+              "13 to 14",
+              "10 to 12",
+              "7 to 8"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stomach acid is strongly acidic, with pH about 1 to 3.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-057",
+            "prompt": "What protects the stomach lining from its own acid?",
+            "choices": [
+              "Fat layer",
+              "Bone layer",
+              "Muscle layer only",
+              "Mucus layer"
+            ],
+            "correctIndex": 3,
+            "explanation": "A thick mucus layer shields the stomach wall from acid and digestive enzymes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-058",
+            "prompt": "Why is stomach acid important for protein digestion?",
+            "choices": [
+              "It activates pepsin, an enzyme that breaks down proteins",
+              "It produces insulin",
+              "It makes amylase",
+              "It dissolves fats"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stomach acid converts pepsinogen to pepsin, which begins protein digestion.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-059",
+            "prompt": "What happens to a person who takes a long-term drug that lowers stomach acid?",
+            "choices": [
+              "Blood becomes more acidic",
+              "Digestion speeds up greatly",
+              "Red blood cells increase",
+              "Food may be digested less completely and the stomach may be more exposed to infection"
+            ],
+            "correctIndex": 3,
+            "explanation": "Less acid reduces protein breakdown and germ killing, so the body has less protection in the stomach.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-088",
+            "prompt": "What is the role of pepsin in the stomach?",
+            "choices": [
+              "Break down starch",
+              "Break down proteins",
+              "Break down fats",
+              "Make red blood cells"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pepsin is a protease that breaks proteins into smaller peptides.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-anatomy-and-physiology-089",
+            "prompt": "Why does stomach acid help protect the body from food-borne germs?",
+            "choices": [
+              "Acid makes germs grow faster",
+              "Acid removes all germs from the blood",
+              "Acid absorbs nutrients from germs",
+              "Acid kills many bacteria swallowed with food"
+            ],
+            "correctIndex": 3,
+            "explanation": "Low pH inactivates many harmful microorganisms entering the stomach.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

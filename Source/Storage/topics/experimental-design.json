@@ -50,6 +50,118 @@
             "explanation": "A controlled variable stays the same across trials.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-001",
+            "prompt": "What is an independent variable?",
+            "choices": [
+              "The variable measured as the result",
+              "A variable held constant",
+              "The variable the experimenter changes on purpose",
+              "The conclusion of the experiment"
+            ],
+            "correctIndex": 2,
+            "explanation": "The independent variable is changed deliberately to see its effect.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-002",
+            "prompt": "In a test of how fertilizer affects plant height, what is the independent variable?",
+            "choices": [
+              "Day of measurement",
+              "Plant height",
+              "Amount of fertilizer",
+              "Pot color"
+            ],
+            "correctIndex": 2,
+            "explanation": "The amount of fertilizer is the factor the experimenter changes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-003",
+            "prompt": "Why should only one independent variable be changed at a time?",
+            "choices": [
+              "So the experiment takes less time",
+              "So any change in the result can be attributed to that variable",
+              "So data tables are shorter",
+              "So measurements are not needed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Changing one factor at a time isolates its effect.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-037",
+            "prompt": "In a test of how water temperature affects dissolving time, which variable is the independent variable?",
+            "choices": [
+              "Water temperature",
+              "Stirring speed",
+              "Amount of sugar",
+              "Dissolving time"
+            ],
+            "correctIndex": 0,
+            "explanation": "Temperature is the variable the experimenter sets and changes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-038",
+            "prompt": "Why is the dependent variable measured rather than set?",
+            "choices": [
+              "It is the outcome that responds to the independent variable",
+              "It is the same as the control",
+              "It is chosen before the test",
+              "It is always fixed at zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "The dependent variable shows the response to changes in the independent variable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-061",
+            "prompt": "In a test of how light affects seed sprouting, what is the dependent variable?",
+            "choices": [
+              "Type of soil",
+              "Number of seeds that sprout",
+              "Room temperature",
+              "Amount of light"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sprouting is the outcome measured in response to the light treatment.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-062",
+            "prompt": "Why should the independent variable have at least two levels?",
+            "choices": [
+              "Two levels remove the dependent variable",
+              "A comparison needs more than one condition",
+              "Levels change the controls",
+              "One level is always enough"
+            ],
+            "correctIndex": 1,
+            "explanation": "Comparing conditions reveals an effect.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-085",
+            "prompt": "Which best describes a hypothesis?",
+            "choices": [
+              "A testable prediction",
+              "A materials list",
+              "A final conclusion",
+              "A data table"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hypotheses are testable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "Water is kept the same, while light is the independent variable.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-004",
+            "prompt": "What is a controlled variable?",
+            "choices": [
+              "The measured result",
+              "The hypothesis",
+              "A factor that is changed on purpose",
+              "A factor kept the same across all trials"
+            ],
+            "correctIndex": 3,
+            "explanation": "Controlled variables are kept constant to make the test fair.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-005",
+            "prompt": "In the fertilizer test, which is a controlled variable?",
+            "choices": [
+              "Number of leaves counted",
+              "Amount of fertilizer",
+              "Type of soil",
+              "Plant height"
+            ],
+            "correctIndex": 2,
+            "explanation": "Soil type should be the same for all plants, so it is controlled.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-006",
+            "prompt": "A student uses different light levels and different water amounts in the same test. What is the problem?",
+            "choices": [
+              "Two variables are changed, so the cause is unclear",
+              "Water cannot be measured",
+              "There is no problem",
+              "Light is always unimportant"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing two variables at once confounds the result.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-039",
+            "prompt": "In a test of paper airplane distance, which factor should be controlled?",
+            "choices": [
+              "Launch height",
+              "Launch force",
+              "Wing shape",
+              "Paper type"
+            ],
+            "correctIndex": 1,
+            "explanation": "Launch force should stay the same so that distance differences come from the tested factor.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-040",
+            "prompt": "Why should the same stopwatch be used for all trials?",
+            "choices": [
+              "To prevent measurement differences from affecting the comparison",
+              "To remove the control",
+              "To change the dependent variable",
+              "To make timing slower"
+            ],
+            "correctIndex": 0,
+            "explanation": "Using one instrument reduces measurement variation between instruments.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-063",
+            "prompt": "In a test of paper towel absorption, what should stay the same across trials?",
+            "choices": [
+              "The brand of water test",
+              "The color of the bowl only",
+              "The name of the tester",
+              "The size of the paper towel"
+            ],
+            "correctIndex": 3,
+            "explanation": "Keeping the paper size constant makes absorption comparable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-064",
+            "prompt": "A student changes the water volume and the towel type together. What is the problem?",
+            "choices": [
+              "The test is complete",
+              "The results are reliable",
+              "The variables are controlled",
+              "The two changes cannot be separated"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing two factors together confounds the result.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-086",
+            "prompt": "What is a variable?",
+            "choices": [
+              "A factor that can change in an experiment",
+              "A report title",
+              "A fixed measurement only",
+              "A safety rule"
+            ],
+            "correctIndex": 0,
+            "explanation": "Variables can change.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Consistently shorter distances on taller ramps contradict the prediction.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-007",
+            "prompt": "What is a hypothesis?",
+            "choices": [
+              "A list of materials",
+              "A testable prediction about the relationship between variables",
+              "A final summary of data",
+              "A random guess with no reason"
+            ],
+            "correctIndex": 1,
+            "explanation": "A hypothesis states what you expect to happen and why.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-008",
+            "prompt": "Which statement is a testable hypothesis?",
+            "choices": [
+              "Science is fun.",
+              "If plants get more light, they will grow taller.",
+              "Light is important forever.",
+              "Plants are nice."
+            ],
+            "correctIndex": 1,
+            "explanation": "A testable hypothesis makes a prediction that can be measured.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-009",
+            "prompt": "Why should a hypothesis be written before collecting data?",
+            "choices": [
+              "To make the graph colorful",
+              "To avoid changing the prediction to fit the results",
+              "To make data easier to collect",
+              "To remove the need for controls"
+            ],
+            "correctIndex": 1,
+            "explanation": "Writing the prediction first helps keep the test honest.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-041",
+            "prompt": "Which statement is a good hypothesis for a plant growth test?",
+            "choices": [
+              "Growth is measured in centimeters.",
+              "Plants are green and nice.",
+              "If plants receive more light, then they will grow taller.",
+              "Light is the best thing ever."
+            ],
+            "correctIndex": 2,
+            "explanation": "A good hypothesis predicts a relationship between measurable variables.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-042",
+            "prompt": "A hypothesis predicted a result that was not observed. What is the appropriate response?",
+            "choices": [
+              "Revise the hypothesis and explain the evidence",
+              "Claim the prediction was correct",
+              "Change the data to match",
+              "Discard the experiment"
+            ],
+            "correctIndex": 0,
+            "explanation": "Scientific reasoning revises ideas when evidence disagrees.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-065",
+            "prompt": "Which statement is a testable prediction?",
+            "choices": [
+              "Water is wet.",
+              "Towels are nice.",
+              "Bigger paper towels will absorb more water.",
+              "Paper towels are useful."
+            ],
+            "correctIndex": 2,
+            "explanation": "A testable hypothesis predicts a measurable relationship.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-066",
+            "prompt": "A hypothesis is supported by one trial only. What should be said?",
+            "choices": [
+              "It is proven",
+              "It is false",
+              "It cannot be discussed",
+              "It is a tentative result that needs more testing"
+            ],
+            "correctIndex": 3,
+            "explanation": "A single trial is limited evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-087",
+            "prompt": "What is a constant?",
+            "choices": [
+              "A result",
+              "A factor kept the same",
+              "An outcome",
+              "A changing factor"
+            ],
+            "correctIndex": 1,
+            "explanation": "Constants are controlled.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Range = 4.6 − 4.2 = 0.4 s.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-010",
+            "prompt": "Why use repeated trials?",
+            "choices": [
+              "To make the data disappear",
+              "To avoid a control",
+              "To measure variation and improve reliability",
+              "To change the variable each time"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeated trials show how much results vary.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-011",
+            "prompt": "Why is one trial usually not enough?",
+            "choices": [
+              "One result may be affected by chance",
+              "One trial is always accurate",
+              "Graphs require only one trial",
+              "Trials cannot be averaged"
+            ],
+            "correctIndex": 0,
+            "explanation": "A single trial can be misleading because of random variation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-012",
+            "prompt": "Five trials give results of 12, 14, 13, 30 and 12 cm. What should you do with the 30 cm result?",
+            "choices": [
+              "Average it without checking",
+              "Ignore all the data",
+              "Remove all other results",
+              "Check it for an error and explain how it was handled"
+            ],
+            "correctIndex": 3,
+            "explanation": "An outlier should be checked, and any decision about it should be explained.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-043",
+            "prompt": "Why do repeated trials help when measurements fluctuate?",
+            "choices": [
+              "They reveal the average and range of results",
+              "They make the data unnecessary",
+              "They change the variable each trial",
+              "They eliminate all error"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeats show typical values and spread.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-044",
+            "prompt": "A student runs each trial only once but reports a precise average. What is the problem?",
+            "choices": [
+              "The average is always correct",
+              "Averages require no data",
+              "One trial cannot show variation, so the precision claim is unsupported",
+              "Students should never average"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without repeats, the uncertainty is unknown.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-067",
+            "prompt": "What is the purpose of repeating a measurement?",
+            "choices": [
+              "To make the data worse",
+              "To shorten the experiment",
+              "To remove the control",
+              "To estimate variability"
+            ],
+            "correctIndex": 3,
+            "explanation": "Repeated measurements show the spread of results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-068",
+            "prompt": "Five repeated masses are 10.2, 10.1, 10.3, 10.2 and 10.2 g. What is the mean?",
+            "choices": [
+              "10.0 g",
+              "51.0 g",
+              "10.2 g",
+              "10.5 g"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sum = 51.0 g, and 51.0 ÷ 5 = 10.2 g.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-088",
+            "prompt": "What is bias in an experiment?",
+            "choices": [
+              "A hypothesis",
+              "A systematic error that skews results",
+              "A control",
+              "A random error"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bias distorts results consistently.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "14 cm − 10 cm = 4 cm more growth.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-013",
+            "prompt": "What is a control group?",
+            "choices": [
+              "A group that receives the most treatment",
+              "A group that makes the conclusion",
+              "A group that has no data",
+              "A group that does not receive the treatment"
+            ],
+            "correctIndex": 3,
+            "explanation": "The control group is a baseline for comparison.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-014",
+            "prompt": "In a medicine test, the control group receives a placebo. Why?",
+            "choices": [
+              "To compare results with people who do not get the active treatment",
+              "To make the test shorter",
+              "To make the medicine stronger",
+              "To avoid collecting data"
+            ],
+            "correctIndex": 0,
+            "explanation": "A placebo control helps separate the effect of the treatment from other factors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-015",
+            "prompt": "Why can a missing control group make a conclusion unreliable?",
+            "choices": [
+              "Control groups are only for animals",
+              "Controls are always harmful",
+              "Controls make results random",
+              "Without a baseline, effects cannot be compared"
+            ],
+            "correctIndex": 3,
+            "explanation": "Comparing with a baseline is needed to judge whether the treatment made a difference.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-045",
+            "prompt": "In a test of a new fertilizer, what should the control group receive?",
+            "choices": [
+              "Double fertilizer",
+              "No fertilizer, but the same care otherwise",
+              "A different plant type",
+              "A different light level"
+            ],
+            "correctIndex": 1,
+            "explanation": "The control is a baseline that differs only by the treatment.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-046",
+            "prompt": "Why is a placebo sometimes used in experiments on people?",
+            "choices": [
+              "To separate the effect of the treatment from the effect of expectation",
+              "To make the treatment stronger",
+              "To change the dosage",
+              "To avoid collecting data"
+            ],
+            "correctIndex": 0,
+            "explanation": "Placebos help detect effects of expectations and attention.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-069",
+            "prompt": "What is a positive control?",
+            "choices": [
+              "A condition with no effect",
+              "A random group",
+              "A condition known to produce the expected effect",
+              "A group that is ignored"
+            ],
+            "correctIndex": 2,
+            "explanation": "A positive control confirms the method can detect the effect.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-070",
+            "prompt": "Why might an experiment include both a positive and a negative control?",
+            "choices": [
+              "To remove variables",
+              "To show the method detects effects and does not create false effects",
+              "To replace the hypothesis",
+              "To make the experiment longer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Both controls check method performance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-089",
+            "prompt": "What is a blind test?",
+            "choices": [
+              "A test with no controls",
+              "A test with no data",
+              "A test where participants do not know the treatment",
+              "A test in the dark"
+            ],
+            "correctIndex": 2,
+            "explanation": "Blinding reduces bias.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Outliers should be checked for errors before deciding what to do with them.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-016",
+            "prompt": "How many trials are enough?",
+            "choices": [
+              "Exactly one",
+              "Only the number the teacher gives",
+              "Always ten",
+              "Enough to see a consistent pattern and estimate variation"
+            ],
+            "correctIndex": 3,
+            "explanation": "The right number depends on the variation, but enough trials should show a consistent pattern.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-017",
+            "prompt": "Why should you increase the number of trials when results vary a lot?",
+            "choices": [
+              "More trials give a better estimate of the average",
+              "More trials hide variation",
+              "More trials remove the control",
+              "More trials always change the variable"
+            ],
+            "correctIndex": 0,
+            "explanation": "When variability is high, more trials reduce uncertainty in the mean.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-018",
+            "prompt": "Why might 10 trials be more convincing than 3 trials?",
+            "choices": [
+              "Three trials are always wrong",
+              "The average is more stable with more data",
+              "Ten trials prove the hypothesis",
+              "The data become bigger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Larger samples reduce the influence of random variation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-047",
+            "prompt": "A pilot test shows large variation. What should be done in the main study?",
+            "choices": [
+              "Reduce the number of trials",
+              "Stop the study",
+              "Use only one trial",
+              "Increase the number of trials"
+            ],
+            "correctIndex": 3,
+            "explanation": "More trials reduce uncertainty when variation is large.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-048",
+            "prompt": "How can a researcher estimate whether the number of trials is enough?",
+            "choices": [
+              "Stop after one trial",
+              "Count the pages",
+              "Check whether the average changes little when more trials are added",
+              "Use the largest value"
+            ],
+            "correctIndex": 2,
+            "explanation": "A stable average suggests enough trials for the purpose.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-071",
+            "prompt": "What is a sign that a trial number is too small?",
+            "choices": [
+              "There is no variation",
+              "Results match exactly every time",
+              "The mean is always zero",
+              "Results change a lot with each new trial"
+            ],
+            "correctIndex": 3,
+            "explanation": "Large changes indicate more trials are needed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-072",
+            "prompt": "A pilot study has 3 trials per group and a large spread. What should a final study consider?",
+            "choices": [
+              "More trials per group",
+              "No repeats",
+              "Fewer trials per group",
+              "A single group only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Higher variability needs larger samples for a stable average.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-090",
+            "prompt": "What does a replicate mean?",
+            "choices": [
+              "A control group",
+              "A conclusion",
+              "A different variable",
+              "A repeated trial"
+            ],
+            "correctIndex": 3,
+            "explanation": "Replicates repeat trials.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "Listing the changed variable first makes it easy to see how the results change.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-019",
+            "prompt": "What makes a data table clear?",
+            "choices": [
+              "Only numbers with no labels",
+              "No title",
+              "Labeled columns with units",
+              "Many colors"
+            ],
+            "correctIndex": 2,
+            "explanation": "Clear tables have labels, units and titles so that readers can interpret the data.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-020",
+            "prompt": "What should each column heading in a data table include?",
+            "choices": [
+              "The variable name and its units",
+              "Only a color",
+              "Nothing",
+              "The name of the experimenter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Units make the values understandable and comparable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-021",
+            "prompt": "Why should a data table list each raw measurement, not just the average?",
+            "choices": [
+              "Raw data remove errors",
+              "Averages cannot be calculated",
+              "Raw data allow others to check the calculations",
+              "Tables need only one value"
+            ],
+            "correctIndex": 2,
+            "explanation": "Showing the raw data lets readers evaluate variation and recalculate results.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-049",
+            "prompt": "Which table feature helps readers compare groups quickly?",
+            "choices": [
+              "Missing units",
+              "Random colors",
+              "Consistent units and headings",
+              "Hidden column labels"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistent headings make comparison straightforward.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-050",
+            "prompt": "A table gives averages but not the number of trials. What is missing?",
+            "choices": [
+              "The author's name",
+              "The title of the report",
+              "The color scale",
+              "The sample size for each average"
+            ],
+            "correctIndex": 3,
+            "explanation": "The number of trials affects how reliable each average is.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-073",
+            "prompt": "Why should every column in a data table have a title?",
+            "choices": [
+              "So the table is bigger",
+              "So the data are hidden",
+              "So units are removed",
+              "So readers know what each column contains"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clear column headings make values understandable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-074",
+            "prompt": "A data table records temperatures without units. Why is this a problem?",
+            "choices": [
+              "The table is more precise",
+              "Temperatures do not need units",
+              "Readers cannot interpret the values correctly",
+              "Units make the values wrong"
+            ],
+            "correctIndex": 2,
+            "explanation": "Units are necessary to interpret the measurements.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-091",
+            "prompt": "What is mean?",
+            "choices": [
+              "The most common value",
+              "The range",
+              "The middle value",
+              "The average of values"
+            ],
+            "correctIndex": 3,
+            "explanation": "The mean is the sum divided by count.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Extra digits falsely claim precision the instrument does not have.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-022",
+            "prompt": "What are significant figures?",
+            "choices": [
+              "Digits after the decimal point only",
+              "Digits that show the precision of a measurement",
+              "Numbers that are always whole",
+              "The number of trials only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Significant figures indicate the precision of a recorded measurement.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-023",
+            "prompt": "How many significant figures are in 0.0320?",
+            "choices": [
+              "3",
+              "2",
+              "5",
+              "4"
+            ],
+            "correctIndex": 0,
+            "explanation": "Leading zeros are not significant, but the zeros after 32 are significant, so 0.0320 has 3.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-024",
+            "prompt": "A ruler gives readings to the nearest millimeter. Which record shows the appropriate precision?",
+            "choices": [
+              "45.0 mm",
+              "45.000 mm",
+              "45 mm",
+              "45.00 mm"
+            ],
+            "correctIndex": 2,
+            "explanation": "A reading to the nearest millimeter should not claim extra digits of precision.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-051",
+            "prompt": "Why are significant figures used in lab reports?",
+            "choices": [
+              "To show the precision of measurements",
+              "To make the values bigger",
+              "To hide uncertainty",
+              "To change units"
+            ],
+            "correctIndex": 0,
+            "explanation": "Significant figures tell readers how precise a measured value is.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-052",
+            "prompt": "A calculation uses 2.5 (two significant figures) and 3.1416. How many significant figures should the product have?",
+            "choices": [
+              "Two",
+              "Six",
+              "Five",
+              "Three"
+            ],
+            "correctIndex": 0,
+            "explanation": "The result is limited by the least precise value, which has two significant figures.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-075",
+            "prompt": "How many significant figures does 0.000450 have?",
+            "choices": [
+              "5",
+              "3",
+              "2",
+              "6"
+            ],
+            "correctIndex": 1,
+            "explanation": "Leading zeros are not significant, so 450 has three significant figures.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-076",
+            "prompt": "A length of 2.50 m is multiplied by 3.1 m. What is the result to the correct significant figures?",
+            "choices": [
+              "8 m²",
+              "7.8 m²",
+              "7.75 m²",
+              "7.750 m²"
+            ],
+            "correctIndex": 1,
+            "explanation": "The answer has two significant figures because 3.1 has two.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-092",
+            "prompt": "What is a median?",
+            "choices": [
+              "The largest value",
+              "The smallest value",
+              "The middle value of ordered data",
+              "The average"
+            ],
+            "correctIndex": 2,
+            "explanation": "The median is the middle.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Graphs make trends visible at a glance.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-025",
+            "prompt": "How do you show a pattern in data?",
+            "choices": [
+              "Use only one color",
+              "Read only the first value",
+              "Average the units",
+              "Plot the data on a graph and look for a trend"
+            ],
+            "correctIndex": 3,
+            "explanation": "A graph reveals trends that may be hard to see in a table.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-026",
+            "prompt": "Which graph type best shows the relationship between two numerical variables?",
+            "choices": [
+              "Pictograph only",
+              "Bar chart for continuous variables only",
+              "Scatter plot",
+              "Pie chart"
+            ],
+            "correctIndex": 2,
+            "explanation": "Scatter plots show how one numerical variable changes with another.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-027",
+            "prompt": "Data points rise steadily from left to right. What does this suggest?",
+            "choices": [
+              "The data are random",
+              "A positive relationship",
+              "No relationship",
+              "A negative relationship always"
+            ],
+            "correctIndex": 1,
+            "explanation": "Values increasing together show a positive relationship between the variables.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-053",
+            "prompt": "Why is a scatter plot useful in experimental design?",
+            "choices": [
+              "It shows no trend",
+              "It shows only averages",
+              "It shows only categories",
+              "It shows how two numerical variables are related"
+            ],
+            "correctIndex": 3,
+            "explanation": "Scatter plots show relationships between measured variables.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-054",
+            "prompt": "Points on a scatter plot form a curve that rises and then levels off. What does this suggest?",
+            "choices": [
+              "The data are random",
+              "The relationship may reach a limit",
+              "The variables are unrelated",
+              "The graph is wrong"
+            ],
+            "correctIndex": 1,
+            "explanation": "A curve that levels off indicates diminishing effects.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-077",
+            "prompt": "Which graph type best compares average results across categories?",
+            "choices": [
+              "Line graph with no labels",
+              "Pie chart for continuous data only",
+              "Scatter plot only",
+              "Bar graph"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bar graphs compare categories clearly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-078",
+            "prompt": "A line graph shows a steep rise followed by a plateau. What does the plateau suggest?",
+            "choices": [
+              "The variable stopped being measured",
+              "The experiment ended",
+              "The data are random",
+              "The effect levels off at higher values"
+            ],
+            "correctIndex": 3,
+            "explanation": "A plateau indicates diminishing change.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-093",
+            "prompt": "What is a mode?",
+            "choices": [
+              "The most frequent value",
+              "The range",
+              "The midpoint",
+              "The average"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mode is the most common value.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Overstatement can mislead readers about what was actually shown.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-028",
+            "prompt": "What should a conclusion do?",
+            "choices": [
+              "State whether the data support the hypothesis and why",
+              "Hide the limits",
+              "Repeat the procedure",
+              "Invent new data"
+            ],
+            "correctIndex": 0,
+            "explanation": "A conclusion connects the results to the hypothesis with evidence.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-029",
+            "prompt": "What should a conclusion avoid?",
+            "choices": [
+              "Mention of limits",
+              "Claims the data do not support",
+              "Clear reasoning",
+              "Reference to the data"
+            ],
+            "correctIndex": 1,
+            "explanation": "Conclusions should not claim more than the evidence shows.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-030",
+            "prompt": "Results support the hypothesis for the tested range only. What is the best conclusion wording?",
+            "choices": [
+              "The hypothesis is false",
+              "The hypothesis is supported within the range tested",
+              "The hypothesis is proven for all conditions",
+              "No conclusion can be made"
+            ],
+            "correctIndex": 1,
+            "explanation": "Conclusions should match the range and conditions of the data.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-055",
+            "prompt": "What should the conclusion say about unexpected results?",
+            "choices": [
+              "Claim they prove the hypothesis",
+              "Remove them silently",
+              "Ignore them",
+              "Explain possible reasons and what further tests could show"
+            ],
+            "correctIndex": 3,
+            "explanation": "Unexpected data deserve discussion and follow-up.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-056",
+            "prompt": "The experiment shows a correlation but no direct test of cause. What should the conclusion state?",
+            "choices": [
+              "The data show a relationship, but cause is not established",
+              "The data prove nothing",
+              "The variable causes the result",
+              "The conclusion should be omitted"
+            ],
+            "correctIndex": 0,
+            "explanation": "Correlation alone does not establish causation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-079",
+            "prompt": "What should a conclusion say about the hypothesis?",
+            "choices": [
+              "Only the materials",
+              "Nothing about the hypothesis",
+              "Only the procedure",
+              "Whether the data supported it and why"
+            ],
+            "correctIndex": 3,
+            "explanation": "Conclusions connect evidence to the hypothesis.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-080",
+            "prompt": "Results are mixed across trials. What conclusion is best?",
+            "choices": [
+              "The evidence is inconsistent, so more testing is needed",
+              "The data are unusable",
+              "The hypothesis is false",
+              "The hypothesis is proven"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mixed results call for caution and more data.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-094",
+            "prompt": "What is a scatter plot used for?",
+            "choices": [
+              "Showing parts of a whole",
+              "Showing time only",
+              "Showing colors",
+              "Showing relationships between two variables"
+            ],
+            "correctIndex": 3,
+            "explanation": "Scatter plots compare two variables.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "14 ÷ 20 = 0.70, which is 70%.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-031",
+            "prompt": "What are limits of an experiment?",
+            "choices": [
+              "The experiment's color",
+              "The teacher's schedule",
+              "The number of pages in the report",
+              "Factors that restrict how far the results can be trusted or applied"
+            ],
+            "correctIndex": 3,
+            "explanation": "Limits include small samples, specific conditions and measurement uncertainty.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-032",
+            "prompt": "Why should a report state the limits of an experiment?",
+            "choices": [
+              "So the hypothesis is removed",
+              "So the data can be ignored",
+              "So readers understand how far the results apply",
+              "So the report is shorter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stating limits prevents overgeneralization.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-033",
+            "prompt": "A test used only one type of plant. What is a reasonable limit to report?",
+            "choices": [
+              "Results apply to all living things",
+              "Results may not apply to other plant types",
+              "The test had no limits",
+              "The plant type does not matter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Using one species restricts how broadly results can be applied.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-057",
+            "prompt": "Why should an experiment note limits related to sample size?",
+            "choices": [
+              "Sample size does not matter",
+              "Small samples may not represent the full population",
+              "Sample size only affects color",
+              "Large samples are always wrong"
+            ],
+            "correctIndex": 1,
+            "explanation": "Small samples can produce unreliable conclusions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-058",
+            "prompt": "An experiment used only one soil type. What limit should be stated?",
+            "choices": [
+              "Soil type is unimportant",
+              "Soil has no effect",
+              "Results apply to all soils",
+              "Results may not apply to other soil types"
+            ],
+            "correctIndex": 3,
+            "explanation": "The conclusion should be limited to the conditions tested.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-081",
+            "prompt": "What limits should an experiment state about the sample?",
+            "choices": [
+              "The time of day only",
+              "The color of the bench",
+              "How many subjects were tested and whether they represent others",
+              "The teacher's name"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sample size and representativeness limit generalization.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-082",
+            "prompt": "A study used only young plants. What is a reasonable limit?",
+            "choices": [
+              "Results may not apply to older plants",
+              "Age has no effect",
+              "Results apply to all plants",
+              "Plants are identical"
+            ],
+            "correctIndex": 0,
+            "explanation": "Age-related differences may change the outcome.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-095",
+            "prompt": "Why state the sample size?",
+            "choices": [
+              "To make the report longer",
+              "To hide the result",
+              "To show how much data supports the results",
+              "To change the units"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sample size affects reliability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "Changing only one variable keeps the new test fair and easy to interpret.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-experimental-design-034",
+            "prompt": "What is a good next experiment?",
+            "choices": [
+              "One that tests a new question raised by the results",
+              "A test with unknown variables",
+              "A test with no controls",
+              "A repeat with no changes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Good follow-up experiments build on the findings.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-035",
+            "prompt": "Why can an unexpected result lead to a good next experiment?",
+            "choices": [
+              "It proves the first test was perfect",
+              "It points to a question the first test did not answer",
+              "It ends the investigation",
+              "It removes the need for data"
+            ],
+            "correctIndex": 1,
+            "explanation": "Unexpected results often reveal new variables to investigate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-036",
+            "prompt": "Fertilizer increased growth, but only in sandy soil. What is a good next experiment?",
+            "choices": [
+              "Test fertilizer across different soil types",
+              "Use fertilizer only in sand again",
+              "Test only the pot color",
+              "Stop testing fertilizer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Testing another soil type addresses the new question about soil interaction.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-059",
+            "prompt": "What makes a follow-up experiment useful?",
+            "choices": [
+              "It tests a specific question raised by the results",
+              "It removes the control",
+              "It repeats the first test exactly",
+              "It changes every variable"
+            ],
+            "correctIndex": 0,
+            "explanation": "Good follow-up questions come from patterns or surprises in data.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-060",
+            "prompt": "The original test found an effect only at high temperature. Which follow-up makes the most sense?",
+            "choices": [
+              "Test only at room temperature again",
+              "Test the effect at several temperatures",
+              "Stop testing temperature",
+              "Change the color of the containers"
+            ],
+            "correctIndex": 1,
+            "explanation": "Testing a range of temperatures reveals where the effect appears.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-083",
+            "prompt": "What is a good next experiment after finding a strong effect?",
+            "choices": [
+              "Stop all testing",
+              "Repeat the same test forever",
+              "Change the hypothesis after the data",
+              "Test whether it holds under different conditions"
+            ],
+            "correctIndex": 3,
+            "explanation": "Testing under new conditions checks generality.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-084",
+            "prompt": "An effect appeared for one type of soil only. What next test makes the most sense?",
+            "choices": [
+              "Compare several soil types directly",
+              "Ignore soil type",
+              "Change the plant name",
+              "Test soil type once more"
+            ],
+            "correctIndex": 0,
+            "explanation": "A direct comparison tests the soil interaction.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-experimental-design-096",
+            "prompt": "What does a limitation in a study describe?",
+            "choices": [
+              "A hypothesis",
+              "A strength only",
+              "A safety note",
+              "A factor that constrains conclusions"
+            ],
+            "correctIndex": 3,
+            "explanation": "Limitations restrict claims.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

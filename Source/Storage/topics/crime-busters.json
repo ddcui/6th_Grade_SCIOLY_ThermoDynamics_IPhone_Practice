@@ -50,6 +50,132 @@
             "explanation": "Gloves prevent the investigator’s own fibers and skin from mixing with the evidence.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-001",
+            "prompt": "Why should evidence be recorded carefully at a scene?",
+            "choices": [
+              "So the evidence looks better",
+              "So the scene is darker",
+              "So it can be sold",
+              "So its location and condition can be trusted later"
+            ],
+            "correctIndex": 3,
+            "explanation": "Careful records preserve where evidence was found and how it looked.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-002",
+            "prompt": "What is the best first step when photographing evidence?",
+            "choices": [
+              "Pick up the evidence first",
+              "Take a wide photo showing its location before close-ups",
+              "Remove a label",
+              "Clean the area"
+            ],
+            "correctIndex": 1,
+            "explanation": "A wide view shows context, and close-ups show detail.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-003",
+            "prompt": "A fingerprint is found on a glass. Why should the glass be photographed before it is moved?",
+            "choices": [
+              "To make the fingerprint disappear",
+              "Because glass cannot be moved",
+              "To preserve its original position and context",
+              "To prove the glass is new"
+            ],
+            "correctIndex": 2,
+            "explanation": "The original position helps show how evidence relates to the scene.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-037",
+            "prompt": "Why should investigators avoid touching evidence with bare hands?",
+            "choices": [
+              "Gloves change the color of evidence",
+              "Bare hands erase fingerprints on purpose",
+              "Skin oils and cells can contaminate it",
+              "Bare hands make evidence heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Transferred DNA and oils can contaminate the sample.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-038",
+            "prompt": "Why note the exact time and place where evidence was found?",
+            "choices": [
+              "Time only matters for cameras",
+              "Location and time give context for interpreting the evidence",
+              "Times prove guilt alone",
+              "Places change the evidence"
+            ],
+            "correctIndex": 1,
+            "explanation": "Context explains how the evidence relates to the event.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-039",
+            "prompt": "What is the purpose of a scene sketch?",
+            "choices": [
+              "To show the locations of evidence relative to landmarks",
+              "To show chemical formulas",
+              "To replace photographs",
+              "To list suspects"
+            ],
+            "correctIndex": 0,
+            "explanation": "A sketch records relative positions that photos may not capture clearly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-064",
+            "prompt": "Why must an investigator note the condition of evidence when it is found?",
+            "choices": [
+              "To show whether it changed before collection",
+              "To change its label",
+              "To make the evidence heavier",
+              "To hide contamination"
+            ],
+            "correctIndex": 0,
+            "explanation": "Condition records show the state of evidence at the start.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-065",
+            "prompt": "A fiber is found under a table. Why should its exact position be recorded?",
+            "choices": [
+              "Position determines its color",
+              "Position changes its chemistry",
+              "Position is irrelevant",
+              "Its position can help show how it got there"
+            ],
+            "correctIndex": 3,
+            "explanation": "Location can show how evidence relates to a person or object.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-088",
+            "prompt": "What is a crime scene log?",
+            "choices": [
+              "A copy of the law",
+              "A record of who entered and what was done",
+              "A map of the city",
+              "A list of suspects' names only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Logs track access and actions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +225,132 @@
             "explanation": "A control sample helps show whether differences come from the evidence or from the test.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-004",
+            "prompt": "What is contamination in forensic work?",
+            "choices": [
+              "Removing a sample from a scene",
+              "Unwanted material added to evidence",
+              "Labeling evidence",
+              "Photographing a scene"
+            ],
+            "correctIndex": 1,
+            "explanation": "Contamination is any unwanted material that mixes with evidence and can mislead.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-005",
+            "prompt": "Why should investigators wear gloves and use clean tools?",
+            "choices": [
+              "To avoid adding their own material to the evidence",
+              "To make the evidence heavier",
+              "To change the color of evidence",
+              "To speed up the chromatogram"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gloves and clean tools reduce the chance of transferring outside material.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-006",
+            "prompt": "A hair is found in a lab sample, but the hair matches the investigator. What is the most likely explanation?",
+            "choices": [
+              "The hair is from the evidence bag",
+              "The sample was alive",
+              "The suspect was in the lab",
+              "Contamination from the investigator"
+            ],
+            "correctIndex": 3,
+            "explanation": "Matching an investigator suggests transfer during handling rather than crime-scene evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-040",
+            "prompt": "Which action could cause contamination at a crime scene?",
+            "choices": [
+              "Photographing the area first",
+              "Labeling bags",
+              "Walking across the area without a plan",
+              "Using clean tools"
+            ],
+            "correctIndex": 2,
+            "explanation": "Uncontrolled movement can transfer material or disturb evidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-041",
+            "prompt": "Why should separate tools be used for each sample?",
+            "choices": [
+              "To make tools heavier",
+              "To avoid transferring material from one sample to another",
+              "To change the sample chemistry",
+              "To hide evidence"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cross-contamination between samples can lead to false matches.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-042",
+            "prompt": "What is a blank or control swab used for?",
+            "choices": [
+              "To collect suspect DNA",
+              "To mark the scene",
+              "To show whether materials in the collection process contaminate the sample",
+              "To store evidence"
+            ],
+            "correctIndex": 2,
+            "explanation": "A control detects contamination from the collection materials.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-066",
+            "prompt": "Why should a scene be secured after investigators arrive?",
+            "choices": [
+              "To notify the media",
+              "To make the scene brighter",
+              "To prevent new contamination or disturbance",
+              "To remove all evidence"
+            ],
+            "correctIndex": 2,
+            "explanation": "Securing limits people entering and disturbing evidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-067",
+            "prompt": "An investigator touches a surface before photographing it. What is the concern?",
+            "choices": [
+              "The surface is no longer evidence",
+              "The photo will be darker",
+              "The surface may be altered before documentation",
+              "The investigator becomes a suspect automatically"
+            ],
+            "correctIndex": 2,
+            "explanation": "Touching before recording can change the evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-089",
+            "prompt": "Why photograph evidence before moving it?",
+            "choices": [
+              "To remove fingerprints",
+              "To make it heavier",
+              "To record its original position",
+              "To change its color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Photos document the original state.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +400,132 @@
             "explanation": "A log records each handler, date and storage location.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-007",
+            "prompt": "What is chain of custody?",
+            "choices": [
+              "A method for ink analysis",
+              "A list of suspects",
+              "The steps for fingerprint dusting",
+              "A written record of who handled evidence and when"
+            ],
+            "correctIndex": 3,
+            "explanation": "Chain of custody records the handling of evidence from collection to analysis.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-008",
+            "prompt": "Why does a gap in chain of custody matter?",
+            "choices": [
+              "It automatically proves guilt",
+              "It makes the evidence heavier",
+              "It can make evidence harder to trust in court",
+              "It removes the need for labels"
+            ],
+            "correctIndex": 2,
+            "explanation": "A gap leaves uncertainty about whether evidence was changed or contaminated.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-009",
+            "prompt": "A sample is signed out at 9:00 and signed in at 9:45 with no record between. What should be reported?",
+            "choices": [
+              "A perfect sample",
+              "A confirmed match",
+              "A new suspect",
+              "A gap in chain of custody"
+            ],
+            "correctIndex": 3,
+            "explanation": "Missing records create uncertainty about handling, which must be reported honestly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-043",
+            "prompt": "What information belongs on an evidence label?",
+            "choices": [
+              "Case number, description, date, collector's name",
+              "Only the location",
+              "Only the color of the bag",
+              "Only the suspect's name"
+            ],
+            "correctIndex": 0,
+            "explanation": "Labels should identify the item and the person who handled it.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-044",
+            "prompt": "Why must each handoff of evidence be signed?",
+            "choices": [
+              "It documents who had the evidence at each point",
+              "It replaces testing",
+              "It changes the evidence",
+              "It makes the bag heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Signatures create a traceable record of possession.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-045",
+            "prompt": "An evidence bag is opened in a lab without recording the reason. What is the concern?",
+            "choices": [
+              "The reason for access may be unknown and may affect evidence integrity",
+              "The bag is automatically invalid",
+              "Nothing is wrong",
+              "The lab cannot test evidence"
+            ],
+            "correctIndex": 0,
+            "explanation": "Unrecorded access makes it hard to confirm the evidence remained unchanged.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-068",
+            "prompt": "What happens if evidence has no signed transfer record?",
+            "choices": [
+              "It is destroyed",
+              "It becomes proof of guilt",
+              "It becomes invalid in every case",
+              "It is harder to prove who handled it"
+            ],
+            "correctIndex": 3,
+            "explanation": "Missing signatures weaken the documented chain.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-069",
+            "prompt": "Why should evidence be sealed in a tamper-evident container?",
+            "choices": [
+              "To make it lighter",
+              "To show whether the package was opened",
+              "To prevent all testing",
+              "To change its chemistry"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tamper-evident seals reveal unauthorized access.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-090",
+            "prompt": "What is a latent fingerprint?",
+            "choices": [
+              "A print in ink",
+              "A print not visible without treatment",
+              "A print on paper only",
+              "A print made by a machine"
+            ],
+            "correctIndex": 1,
+            "explanation": "Latent prints require enhancement.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +582,118 @@
             "explanation": "If the sample starts below the solvent, it washes off instead of separating.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-010",
+            "prompt": "How does paper chromatography separate a mixture?",
+            "choices": [
+              "Components dissolve in light",
+              "Components repel each other in a solid",
+              "Components travel at different rates with the solvent",
+              "Components melt at different temperatures"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each component moves with the solvent at a different rate based on attraction to paper and solvent.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-011",
+            "prompt": "Why must the pencil line be above the solvent level in chromatography?",
+            "choices": [
+              "So the paper floats",
+              "So the ink is lighter",
+              "So the solvent evaporates faster",
+              "So the sample does not dissolve into the solvent pool"
+            ],
+            "correctIndex": 3,
+            "explanation": "A sample above the solvent stays separated and moves up the paper.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-012",
+            "prompt": "Two inks separate into spots at different heights on the same chromatogram. What does this suggest?",
+            "choices": [
+              "The inks have different components or interactions",
+              "The solvent is the same",
+              "The paper is wet",
+              "The inks are identical"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different spot positions show different components in the mixture.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-046",
+            "prompt": "In chromatography, why should the solvent be kept below the starting line?",
+            "choices": [
+              "So the sample does not wash into the solvent",
+              "So the paper dries faster",
+              "So the spots become colored",
+              "So the solvent is hidden"
+            ],
+            "correctIndex": 0,
+            "explanation": "If the sample is submerged, it dissolves into the pool and is lost.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-047",
+            "prompt": "Two spots on a chromatogram have identical Rf values under the same conditions. What can you say?",
+            "choices": [
+              "They are definitely the same compound",
+              "They are different compounds",
+              "The test was invalid",
+              "They may be the same compound, but more tests are needed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Matching Rf values are supportive but not proof alone.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-070",
+            "prompt": "What does the solvent front mark on a chromatogram?",
+            "choices": [
+              "The end of the paper",
+              "The starting pencil line",
+              "The location of the sample spot",
+              "The farthest point the solvent traveled"
+            ],
+            "correctIndex": 3,
+            "explanation": "The solvent front shows how far the solvent moved.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-071",
+            "prompt": "Why can two colors in a dye separate at different distances in chromatography?",
+            "choices": [
+              "They are the same dye",
+              "They have different masses only",
+              "Dye colors do not move",
+              "They have different attraction to the paper and solvent"
+            ],
+            "correctIndex": 3,
+            "explanation": "Different components travel at different rates.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-091",
+            "prompt": "What does an evidence bag do?",
+            "choices": [
+              "Makes evidence bigger",
+              "Heats evidence",
+              "Dries evidence",
+              "Protects and labels evidence"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bags protect items.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +743,118 @@
             "explanation": "Different band patterns indicate that the inks contain different dyes.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-013",
+            "prompt": "What does a black ink chromatogram often show?",
+            "choices": [
+              "One single color always",
+              "Several colored components",
+              "No components",
+              "Only the paper's fibers"
+            ],
+            "correctIndex": 1,
+            "explanation": "Black ink can contain multiple dyes that separate into different colors.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-014",
+            "prompt": "Two black inks show the same spot pattern. What is the best conclusion?",
+            "choices": [
+              "The inks are definitely from the same pen",
+              "The inks are impossible to compare",
+              "The inks may be similar, though tests are needed",
+              "The solvent caused the match"
+            ],
+            "correctIndex": 2,
+            "explanation": "Matching patterns suggest similarity but do not prove identity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-015",
+            "prompt": "A suspect ink shows three spots, while a known pen shows two. What does this suggest?",
+            "choices": [
+              "The suspect ink is colorless",
+              "The inks are identical",
+              "The solvent failed",
+              "The inks differ, at least under these conditions"
+            ],
+            "correctIndex": 3,
+            "explanation": "A different number of components indicates the inks are not the same under the test conditions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-048",
+            "prompt": "What does a chromatogram with one spot for a sample and one spot for a control suggest?",
+            "choices": [
+              "Both may contain the same component under the test conditions",
+              "They are completely different",
+              "The sample is empty",
+              "The control is broken"
+            ],
+            "correctIndex": 0,
+            "explanation": "Matching spots suggest similarity for the tested components.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-049",
+            "prompt": "Why should a suspect ink be run alongside known inks on the same sheet?",
+            "choices": [
+              "So the inks mix",
+              "So the paper becomes stronger",
+              "So the spots can be compared under identical conditions",
+              "So the solvent changes"
+            ],
+            "correctIndex": 2,
+            "explanation": "Side-by-side runs control for solvent and paper variation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-072",
+            "prompt": "What does a chromatogram with more spots in a suspect ink suggest?",
+            "choices": [
+              "The suspect ink is colorless",
+              "The test has failed",
+              "The inks are identical",
+              "The inks may differ in composition"
+            ],
+            "correctIndex": 3,
+            "explanation": "More spots suggest more components in the sample.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-073",
+            "prompt": "Why keep the sample above the solvent in a chromatogram?",
+            "choices": [
+              "So the sample moves with the solvent through the paper",
+              "So the sample dries faster",
+              "So the solvent changes color",
+              "So the paper floats"
+            ],
+            "correctIndex": 0,
+            "explanation": "The sample must be carried upward by the solvent, not submerged.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-092",
+            "prompt": "What is a control sample in forensics?",
+            "choices": [
+              "A ruined sample",
+              "An unknown sample",
+              "A fake sample",
+              "A known reference sample"
+            ],
+            "correctIndex": 3,
+            "explanation": "Controls provide a comparison baseline.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +904,118 @@
             "explanation": "Different solvents or paper change travel distances, so Rf values are only comparable under the same conditions.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-016",
+            "prompt": "What does an Rf value describe?",
+            "choices": [
+              "The number of spots on a paper",
+              "Distance traveled by a spot relative to the solvent front",
+              "The mass of a spot",
+              "The temperature of a solvent"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rf equals distance traveled by the spot divided by distance traveled by the solvent front.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-017",
+            "prompt": "A spot moves 3 cm and the solvent front moves 6 cm. What is the Rf?",
+            "choices": [
+              "0.5",
+              "2",
+              "3",
+              "0.33"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rf = 3 cm ÷ 6 cm = 0.5.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-018",
+            "prompt": "Two compounds have Rf values of 0.42 and 0.58 under the same conditions. Why is this useful?",
+            "choices": [
+              "It helps compare them under identical conditions",
+              "It shows their masses",
+              "It changes their color",
+              "It removes the solvent"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rf values are comparable when the solvent and paper are the same.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-050",
+            "prompt": "A spot moves 2.4 cm and the solvent front moves 8.0 cm. What is the Rf?",
+            "choices": [
+              "0.24",
+              "3.33",
+              "0.30",
+              "0.80"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rf = 2.4 ÷ 8.0 = 0.30.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-051",
+            "prompt": "Why must Rf values be compared only under the same solvent and paper?",
+            "choices": [
+              "Rf depends on the room size",
+              "Rf depends on the solvent and stationary phase",
+              "Rf changes with the investigator's name",
+              "Rf depends only on color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Changing conditions changes the distances moved.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-074",
+            "prompt": "An Rf value of 0.75 means what?",
+            "choices": [
+              "The spot is 75 percent pure",
+              "The spot moved 75% of the solvent front distance",
+              "The spot is 75 cm tall",
+              "The spot weighs 0.75 g"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rf is the ratio of spot distance to solvent front distance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-075",
+            "prompt": "Rf values for two compounds are 0.30 and 0.70 in one solvent. What would you expect in a different solvent?",
+            "choices": [
+              "The values are equal",
+              "The values become zero",
+              "The values might change",
+              "The values are fixed forever"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rf depends on solvent and conditions, so it can change.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-093",
+            "prompt": "What is blood spatter used to estimate?",
+            "choices": [
+              "Direction and force of impact",
+              "Color of clothing",
+              "Age of the victim",
+              "Size of the room"
+            ],
+            "correctIndex": 0,
+            "explanation": "Spatter patterns reveal impact dynamics.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1072,118 @@
             "explanation": "Powder sticks to the oils left by fingers and reveals the print.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-019",
+            "prompt": "What are the three main fingerprint patterns?",
+            "choices": [
+              "Dots, dashes and lines",
+              "Loops, whorls and arches",
+              "Ridges, valleys and pores only",
+              "Circles, squares and triangles"
+            ],
+            "correctIndex": 1,
+            "explanation": "The common patterns are loop, whorl and arch.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-020",
+            "prompt": "Why are fingerprint ridges important for identification?",
+            "choices": [
+              "Ridge details vary between people and can be compared",
+              "Ridges change each day",
+              "Ridges show blood type",
+              "Ridges are identical for everyone"
+            ],
+            "correctIndex": 0,
+            "explanation": "Minutiae, such as ridge endings and bifurcations, help compare prints.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-021",
+            "prompt": "Why might a latent fingerprint be hard to read?",
+            "choices": [
+              "It may be partial, smudged or low contrast",
+              "It is always perfectly clear",
+              "It has no ridges",
+              "It always matches everyone"
+            ],
+            "correctIndex": 0,
+            "explanation": "Partial or damaged prints can make comparison uncertain.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-052",
+            "prompt": "Why is a fingerprint lifted with powder and tape useful?",
+            "choices": [
+              "It changes the ridge pattern",
+              "It replaces the suspect",
+              "It removes all ridges",
+              "It makes faint ridges visible for comparison"
+            ],
+            "correctIndex": 3,
+            "explanation": "Powder adheres to moisture and oils on ridges, making them visible.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-053",
+            "prompt": "A fingerprint has many matching minutiae with a known print but one area is smudged. What is the best conclusion?",
+            "choices": [
+              "The match is certain",
+              "The print belongs to another person",
+              "The print cannot be analyzed at all",
+              "The match is supported, but limited by the smudge"
+            ],
+            "correctIndex": 3,
+            "explanation": "Partial smudging limits confidence and should be stated.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-076",
+            "prompt": "Why is a fingerprint's ridge pattern useful evidence?",
+            "choices": [
+              "It shows a person's height",
+              "It shows a person's age",
+              "It can be compared with known prints",
+              "It shows a person's blood type"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ridge details can be compared between prints.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-077",
+            "prompt": "A latent print shows a partial pattern with few minutiae. What is the best conclusion?",
+            "choices": [
+              "The print is worthless",
+              "The print is definitely the suspect's",
+              "The print matches everyone",
+              "The evidence may be too limited for a firm match"
+            ],
+            "correctIndex": 3,
+            "explanation": "Limited detail constrains what can be concluded.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-094",
+            "prompt": "What is a witness statement?",
+            "choices": [
+              "A person's account of events",
+              "A fingerprint",
+              "A chemical",
+              "A forensic test"
+            ],
+            "correctIndex": 0,
+            "explanation": "Statements describe observations.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1233,118 @@
             "explanation": "A known sample provides a direct comparison to judge whether the fibers could match.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-022",
+            "prompt": "How are fibers compared?",
+            "choices": [
+              "By looking at color, shape and other properties",
+              "By tasting them",
+              "By weighing only",
+              "By burning them at a scene"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fibers are compared using microscopy and other properties such as color and structure.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-023",
+            "prompt": "Why should fibers from a suspect be compared with fibers from a scene?",
+            "choices": [
+              "To change their color",
+              "To confirm the scene was clean",
+              "To see whether they share measurable properties",
+              "To prove they came from the same person"
+            ],
+            "correctIndex": 2,
+            "explanation": "Matching properties can support an association but not prove a single source.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-024",
+            "prompt": "Two fibers look similar, but one is wool and one is nylon. What does this show?",
+            "choices": [
+              "They are different fibers",
+              "They came from the same sweater",
+              "They are identical",
+              "The test was invalid"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different material types show that the fibers do not match.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-054",
+            "prompt": "Why are fiber samples compared under a microscope?",
+            "choices": [
+              "To identify the scene's date",
+              "To see structural features such as shape and surface",
+              "To measure the suspect's height",
+              "To measure sound"
+            ],
+            "correctIndex": 1,
+            "explanation": "Microscopy reveals structural details that help compare fibers.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-055",
+            "prompt": "Two fibers have the same color but different cross sections. What does this suggest?",
+            "choices": [
+              "They are identical fibers",
+              "They are probably not the same fiber",
+              "Color is the only evidence",
+              "The cross section is unimportant"
+            ],
+            "correctIndex": 1,
+            "explanation": "Different structural features suggest different sources.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-078",
+            "prompt": "What do fiber comparisons often examine?",
+            "choices": [
+              "Height of the room",
+              "Color and structure",
+              "Weight of the person",
+              "Time of day"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fiber analysis considers visible and microscopic properties.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-079",
+            "prompt": "Why is a fiber common in clothing not strong evidence alone?",
+            "choices": [
+              "Many people can share similar fibers",
+              "Clothing fibers are illegal",
+              "Fibers never match",
+              "Fibers always change color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Common materials produce coincidental matches.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-095",
+            "prompt": "What does DNA profiling compare?",
+            "choices": [
+              "Shoe sizes",
+              "Room temperatures",
+              "Genetic markers",
+              "Clothing colors"
+            ],
+            "correctIndex": 2,
+            "explanation": "DNA profiles compare markers.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1394,118 @@
             "explanation": "One out of fifty is 1/50.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-025",
+            "prompt": "Why is a match not proof on its own?",
+            "choices": [
+              "Matching never helps",
+              "Many people or objects can share similar features",
+              "Matches are always random",
+              "Evidence cannot be compared"
+            ],
+            "correctIndex": 1,
+            "explanation": "A match supports a link but must be weighed with other evidence and uncertainty.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-026",
+            "prompt": "Why should investigators avoid saying a match is certain?",
+            "choices": [
+              "Analyses have limits and uncertainty",
+              "Science never gives results",
+              "Matches are always incorrect",
+              "Juries must decide colors"
+            ],
+            "correctIndex": 0,
+            "explanation": "Honest statements describe the strength and limits of the comparison.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-027",
+            "prompt": "A fingerprint match is found, but the print was smudged. What is the best wording?",
+            "choices": [
+              "The print belongs to nobody",
+              "The print is impossible to compare",
+              "The print is consistent with the suspect, with limitations noted",
+              "The print proves guilt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reports should state consistency and limitations rather than overstate certainty.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-056",
+            "prompt": "Why should investigators avoid saying a match proves guilt?",
+            "choices": [
+              "Courts require no evidence",
+              "A match always proves guilt",
+              "A match shows a link but does not establish who did the act",
+              "Matches never link to people"
+            ],
+            "correctIndex": 2,
+            "explanation": "Evidence must be combined with other facts before conclusions about people are drawn.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-057",
+            "prompt": "A match is found between a suspect fiber and a scene fiber, but the fiber is common in the area. What should be reported?",
+            "choices": [
+              "The match with its limits, including how common the fiber is",
+              "The match as proof of presence",
+              "Nothing about the match",
+              "That the fiber is unique"
+            ],
+            "correctIndex": 0,
+            "explanation": "Commonness affects the strength of the match.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-080",
+            "prompt": "What is a reason a match may not prove a person was at a scene?",
+            "choices": [
+              "Matches never happen",
+              "Scenes never have evidence",
+              "Matches always prove presence",
+              "The evidence may have been transferred at another time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Evidence can move between places and times.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-081",
+            "prompt": "Why should transfer and persistence be considered in trace evidence?",
+            "choices": [
+              "Evidence never moves",
+              "Evidence can move and remain in places for different durations",
+              "Trace evidence is always permanent",
+              "Trace evidence is unrelated to people"
+            ],
+            "correctIndex": 1,
+            "explanation": "Transfer and persistence affect how evidence should be interpreted.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-096",
+            "prompt": "Why should an analyst avoid contaminating samples?",
+            "choices": [
+              "To keep results valid",
+              "To make labels fade",
+              "To change the case",
+              "To speed the lab"
+            ],
+            "correctIndex": 0,
+            "explanation": "Contamination invalidates results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1562,118 @@
             "explanation": "The solvent changes the separation, so the comparison is not fair.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-028",
+            "prompt": "What is a fair test in crime investigation?",
+            "choices": [
+              "One that changes only the variable being studied",
+              "A test with unknown controls",
+              "A test with many changes at once",
+              "A test done without records"
+            ],
+            "correctIndex": 0,
+            "explanation": "A fair test changes one variable and keeps others constant.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-029",
+            "prompt": "Why should a control sample be run in a chromatography test?",
+            "choices": [
+              "To reduce the solvent",
+              "To compare the result with a known standard",
+              "To hide errors",
+              "To make the spot larger"
+            ],
+            "correctIndex": 1,
+            "explanation": "A control shows how a known material behaves under the same conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-030",
+            "prompt": "Why should test conditions be written down for each chromatogram?",
+            "choices": [
+              "So the solvent is colored",
+              "So the paper is heavier",
+              "So the spots move faster",
+              "So results can be repeated and compared"
+            ],
+            "correctIndex": 3,
+            "explanation": "Recorded conditions make results reproducible.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-058",
+            "prompt": "Why should a fair test be designed before data are collected?",
+            "choices": [
+              "To make the data disappear",
+              "To avoid changing the test to fit the result",
+              "To skip controls",
+              "To reduce cost only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Planning beforehand prevents biased choices during analysis.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-059",
+            "prompt": "A method is changed after seeing the first results. What is the concern?",
+            "choices": [
+              "The data become invalid automatically",
+              "The method is always better",
+              "The change has no effect",
+              "The comparison may be biased toward the desired outcome"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing methods after seeing outcomes can bias conclusions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-082",
+            "prompt": "What makes a test fair in a forensic comparison?",
+            "choices": [
+              "The controls are removed",
+              "The known sample is hidden",
+              "Only the unknown is tested",
+              "Known and unknown samples are treated the same way"
+            ],
+            "correctIndex": 3,
+            "explanation": "Identical treatment avoids bias.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-083",
+            "prompt": "A known sample is tested at a different temperature than the unknown. What is the concern?",
+            "choices": [
+              "The known sample is safer",
+              "Temperature differences could change the results",
+              "The unknown sample is heavier",
+              "Temperature has no effect"
+            ],
+            "correctIndex": 1,
+            "explanation": "Differences in conditions can create false differences.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-097",
+            "prompt": "What does a chain-of-custody form record?",
+            "choices": [
+              "Who handled the evidence and when",
+              "The suspect's height",
+              "The weather forecast",
+              "The price of equipment"
+            ],
+            "correctIndex": 0,
+            "explanation": "It documents handling.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1723,118 @@
             "explanation": "Consistent repeated results support the reliability of the test.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-031",
+            "prompt": "Why keep a detailed lab record?",
+            "choices": [
+              "It makes the notebook thicker",
+              "It hides mistakes",
+              "It replaces the test",
+              "It lets others repeat and check the work"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clear records support reproducibility and accountability.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-032",
+            "prompt": "What should a lab record include for each test?",
+            "choices": [
+              "Only a photograph",
+              "Date, procedure, materials and observations",
+              "Only the final answer",
+              "Only the investigator's name"
+            ],
+            "correctIndex": 1,
+            "explanation": "A good record lets another scientist follow the steps.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-033",
+            "prompt": "An observation is recorded only after the analyst remembers it a week later. What is the problem?",
+            "choices": [
+              "Memory may be inaccurate, so it should be recorded at the time",
+              "Observations cannot be recorded",
+              "The observation is automatically wrong",
+              "The record is too detailed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Notes made at the time are more reliable than later recollections.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-060",
+            "prompt": "Why should lab records be written during the analysis?",
+            "choices": [
+              "To make them longer later",
+              "To capture details accurately while they are fresh",
+              "To avoid reviews",
+              "To replace the measurements"
+            ],
+            "correctIndex": 1,
+            "explanation": "Contemporaneous records are more reliable than later recollections.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-061",
+            "prompt": "Two analysts disagree about an observation. What is the best source to resolve it?",
+            "choices": [
+              "The first impression",
+              "Contemporaneous notes and repeated observation",
+              "The more senior analyst's memory alone",
+              "The color of the report"
+            ],
+            "correctIndex": 1,
+            "explanation": "Records and repeat tests provide objective evidence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-084",
+            "prompt": "Why write notes during an analysis instead of afterward?",
+            "choices": [
+              "Notes replace testing",
+              "Notes change the evidence",
+              "Notes are easier to hide later",
+              "Memory of details fades with time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Contemporaneous notes are more reliable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-085",
+            "prompt": "An analyst corrects a note after a dispute. What should the correction show?",
+            "choices": [
+              "The original entry and the reason for the change",
+              "Nothing",
+              "A different analyst's name only",
+              "Only the new value"
+            ],
+            "correctIndex": 0,
+            "explanation": "Corrections should be transparent and traceable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-098",
+            "prompt": "What is a reasonable use of a forensic test result?",
+            "choices": [
+              "As a replacement for evidence",
+              "As meaningless data",
+              "As one piece of evidence with stated limits",
+              "As proof of guilt alone"
+            ],
+            "correctIndex": 2,
+            "explanation": "Results should be weighed with other evidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1884,118 @@
             "explanation": "Matching patterns suggest shared dyes, but do not prove the same source.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-crime-busters-034",
+            "prompt": "How should investigators report uncertainty?",
+            "choices": [
+              "Avoid any numbers",
+              "Hide all uncertainty",
+              "Report only the strongest result",
+              "State the limits and confidence of the conclusion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Honest uncertainty helps others judge the strength of a conclusion.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-035",
+            "prompt": "A test has a known error of ±2 units and a measured value of 15 units. What is the range of the true value?",
+            "choices": [
+              "2 to 15 units",
+              "13 to 17 units",
+              "0 to 15 units",
+              "15 to 17 units"
+            ],
+            "correctIndex": 1,
+            "explanation": "Adding and subtracting the error gives 15 − 2 = 13 to 15 + 2 = 17.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-036",
+            "prompt": "Two independent tests both support the same conclusion. Why is this helpful?",
+            "choices": [
+              "It makes the conclusion more reliable",
+              "It proves the conclusion with certainty",
+              "It makes the tests identical",
+              "It removes the need for error analysis"
+            ],
+            "correctIndex": 0,
+            "explanation": "Independent evidence that agrees can strengthen confidence, but it is not proof alone.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-062",
+            "prompt": "An analysis has a 3% chance of a false positive. What should the report say?",
+            "choices": [
+              "That false positives never occur",
+              "The risk of a false positive and how it was estimated",
+              "Nothing about error",
+              "That the result is certain"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stating error rates helps readers weigh the evidence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-063",
+            "prompt": "Why report both the result and the limits of the method?",
+            "choices": [
+              "It replaces the result",
+              "It helps readers judge how strong the evidence is",
+              "It avoids responsibility",
+              "It makes the report shorter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Limits provide context needed to interpret the result.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-086",
+            "prompt": "A report says \"the evidence is consistent with the suspect's shoe\". What does this mean?",
+            "choices": [
+              "The evidence has no relation",
+              "The evidence fits the shoe but does not prove it",
+              "The shoe is the only possible source",
+              "The evidence proves the shoe"
+            ],
+            "correctIndex": 1,
+            "explanation": "Consistent means compatible, not exclusive.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-087",
+            "prompt": "Why is it important to describe uncertainty in a forensic report?",
+            "choices": [
+              "It makes the findings certain",
+              "It helps readers judge how much weight to give the findings",
+              "It makes the report shorter",
+              "It removes the need for evidence"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stated uncertainty guides interpretation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-crime-busters-099",
+            "prompt": "Why should a crime report describe methods used?",
+            "choices": [
+              "To make it longer",
+              "So others can evaluate them",
+              "To hide methods",
+              "To change results"
+            ],
+            "correctIndex": 1,
+            "explanation": "Methods allow review.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

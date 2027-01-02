@@ -50,6 +50,118 @@
             "explanation": "Same genotype means same alleles for that gene. Environment or other genes can still change the phenotype.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-001",
+            "prompt": "What is a genotype?",
+            "choices": [
+              "The visible trait only",
+              "A kind of food",
+              "A type of cell",
+              "The genetic makeup, such as Bb"
+            ],
+            "correctIndex": 3,
+            "explanation": "A genotype is the allele combination an organism carries.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-002",
+            "prompt": "Which genotype describes two dominant alleles?",
+            "choices": [
+              "Bb and bb together",
+              "bb",
+              "BB",
+              "Bb"
+            ],
+            "correctIndex": 2,
+            "explanation": "BB has two copies of the dominant allele.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-003",
+            "prompt": "Two parents are Bb and Bb. How many genotypes are possible among their children?",
+            "choices": [
+              "Two",
+              "Three",
+              "One",
+              "Four"
+            ],
+            "correctIndex": 1,
+            "explanation": "Offspring can be BB, Bb or bb, which gives three genotypes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-037",
+            "prompt": "How many genotypes are possible for one gene with two alleles, B and b, in a diploid organism?",
+            "choices": [
+              "Three",
+              "Four",
+              "Two",
+              "Eight"
+            ],
+            "correctIndex": 0,
+            "explanation": "The combinations are BB, Bb and bb.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-038",
+            "prompt": "If an organism is heterozygous for a gene, what is its genotype?",
+            "choices": [
+              "Two identical recessive alleles",
+              "No alleles",
+              "Two identical dominant alleles",
+              "Two different alleles"
+            ],
+            "correctIndex": 3,
+            "explanation": "Heterozygous means the two alleles differ.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-061",
+            "prompt": "How many different gametes can an individual Aa make?",
+            "choices": [
+              "Two",
+              "One",
+              "Three",
+              "Four"
+            ],
+            "correctIndex": 0,
+            "explanation": "An Aa individual can produce A gametes or a gametes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-062",
+            "prompt": "How many genotypes are possible in a cross between Aa and aa?",
+            "choices": [
+              "Two",
+              "One",
+              "Four",
+              "Three"
+            ],
+            "correctIndex": 0,
+            "explanation": "The offspring are Aa or aa.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-085",
+            "prompt": "Which allele is expressed when only one copy is present?",
+            "choices": [
+              "An allele made of protein",
+              "An allele expressed when present in one copy",
+              "An allele that always skips",
+              "An allele that never shows"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dominant alleles are expressed in heterozygotes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "When a dominant allele is present, it determines the trait, so the recessive trait is hidden.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-004",
+            "prompt": "What is a dominant allele?",
+            "choices": [
+              "An allele that is always hidden",
+              "An allele that shows its trait when at least one copy is present",
+              "An allele that never changes",
+              "An allele found only in females"
+            ],
+            "correctIndex": 1,
+            "explanation": "A dominant allele is expressed when it is present with another allele.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-005",
+            "prompt": "Which term describes a recessive allele that is masked by a dominant allele?",
+            "choices": [
+              "Absent from the genome",
+              "Fully expressed in all cases",
+              "Hidden in the heterozygote",
+              "Linked to the sex chromosomes only"
+            ],
+            "correctIndex": 2,
+            "explanation": "A recessive allele does not show in the presence of a dominant allele.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-006",
+            "prompt": "If purple flowers (P) are dominant over white (p), what color are Pp flowers?",
+            "choices": [
+              "Half purple and half white",
+              "White",
+              "Purple",
+              "Gray"
+            ],
+            "correctIndex": 2,
+            "explanation": "The dominant allele determines the visible trait when present.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-039",
+            "prompt": "Which term describes the version of the trait you can see?",
+            "choices": [
+              "Chromosome",
+              "Allele",
+              "Phenotype",
+              "Genotype"
+            ],
+            "correctIndex": 2,
+            "explanation": "Phenotype is the observable trait.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-040",
+            "prompt": "A dominant allele is present in a heterozygote. Which phenotype appears?",
+            "choices": [
+              "Dominant",
+              "A blend of both always",
+              "Recessive",
+              "Neither"
+            ],
+            "correctIndex": 0,
+            "explanation": "A single dominant allele produces the dominant phenotype in a heterozygote.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-063",
+            "prompt": "Which phenotype appears in a heterozygote when the allele for the trait is dominant?",
+            "choices": [
+              "The recessive phenotype",
+              "Both phenotypes equally",
+              "Neither phenotype",
+              "The dominant phenotype"
+            ],
+            "correctIndex": 3,
+            "explanation": "A dominant allele produces its trait even when paired with a recessive allele.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-064",
+            "prompt": "Two brown-eyed parents have a blue-eyed child. What can be said about the parents' genotypes?",
+            "choices": [
+              "The child must be adopted",
+              "Both must carry a recessive blue allele",
+              "Neither can carry the allele",
+              "Both must be homozygous dominant"
+            ],
+            "correctIndex": 1,
+            "explanation": "The blue-eyed child needs a recessive allele from each parent.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-086",
+            "prompt": "What is a recessive allele?",
+            "choices": [
+              "An allele expressed only in two copies",
+              "An allele that is always dominant",
+              "An allele that is not DNA",
+              "An allele expressed with one copy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Recessive traits need two copies.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Each sex cell carries one allele, either B or b.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-007",
+            "prompt": "Where does each allele in a child come from?",
+            "choices": [
+              "From the environment",
+              "Both from the mother",
+              "One from each parent",
+              "Both from the father"
+            ],
+            "correctIndex": 2,
+            "explanation": "A child receives one allele from each parent for each gene.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-008",
+            "prompt": "During gamete formation, how many alleles does each gamete carry for one gene?",
+            "choices": [
+              "Two",
+              "None",
+              "Four",
+              "One"
+            ],
+            "correctIndex": 3,
+            "explanation": "Gametes carry one allele for each gene, so fertilization restores two.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-009",
+            "prompt": "Why are alleles separated in gametes?",
+            "choices": [
+              "Fertilization removes one allele",
+              "Meiosis separates homologous chromosomes",
+              "Genes only exist in one parent",
+              "Mitosis doubles the alleles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Meiosis produces gametes with one member of each homologous pair.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-041",
+            "prompt": "Which parent gives a child one allele for a gene?",
+            "choices": [
+              "Both parents, one allele each",
+              "Neither parent",
+              "Only the father",
+              "Only the mother"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each parent contributes one allele.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-042",
+            "prompt": "A parent is Aa. What alleles can this parent pass on?",
+            "choices": [
+              "AA only",
+              "A or a",
+              "Only a",
+              "Only A"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gametes from an Aa parent carry either A or a.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-065",
+            "prompt": "What is a gamete?",
+            "choices": [
+              "A DNA repair enzyme",
+              "A type of protein",
+              "A sex cell that carries one allele per gene",
+              "A body cell with two sets of alleles"
+            ],
+            "correctIndex": 2,
+            "explanation": "Gametes are sperm and egg cells.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-066",
+            "prompt": "Why do offspring inherit different combinations of alleles from the same parents?",
+            "choices": [
+              "Random assortment of alleles during meiosis and fertilization",
+              "Parents choose alleles",
+              "Alleles are made after birth",
+              "Alleles are identical in all children"
+            ],
+            "correctIndex": 0,
+            "explanation": "Random combinations produce varied offspring.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-087",
+            "prompt": "What is a phenotype ratio in a cross?",
+            "choices": [
+              "The number of parents",
+              "The mass of offspring",
+              "The proportion of cells",
+              "The proportion of observable traits"
+            ],
+            "correctIndex": 3,
+            "explanation": "Phenotype ratios describe visible outcomes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Each child gets T from the TT parent and t from the tt parent, so every child is Tt.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-010",
+            "prompt": "How many boxes are in a one-gene Punnett square?",
+            "choices": [
+              "Four",
+              "Eight",
+              "Two",
+              "Six"
+            ],
+            "correctIndex": 0,
+            "explanation": "A cross of two parents each producing two alleles gives a 2 × 2 grid with four boxes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-011",
+            "prompt": "How many boxes are in a two-gene Punnett square with each parent making four gamete types?",
+            "choices": [
+              "Eight",
+              "Sixteen",
+              "Twenty",
+              "Four"
+            ],
+            "correctIndex": 1,
+            "explanation": "A 4 × 4 grid has 16 boxes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-012",
+            "prompt": "Why does a dihybrid cross need a larger grid than a monohybrid cross?",
+            "choices": [
+              "Each parent makes more gamete types",
+              "Each parent makes more eggs",
+              "Each box holds more alleles",
+              "Genes are always linked"
+            ],
+            "correctIndex": 0,
+            "explanation": "Two genes produce four gamete combinations per parent, so the grid is 4 × 4.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-043",
+            "prompt": "How many squares are in a Punnett square for a cross between Aa and aa?",
+            "choices": [
+              "Two",
+              "Four",
+              "Sixteen",
+              "Eight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Two gametes from each parent give a 2 × 2 grid.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-044",
+            "prompt": "How many boxes are in a Punnett square for a cross between AaBb and AaBb?",
+            "choices": [
+              "Sixteen",
+              "Eight",
+              "Four",
+              "Twenty"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each parent makes four gamete types, giving a 4 × 4 grid.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-067",
+            "prompt": "How many offspring genotype combinations are shown in a standard 2 by 2 Punnett square?",
+            "choices": [
+              "One",
+              "Four",
+              "Eight",
+              "Two"
+            ],
+            "correctIndex": 1,
+            "explanation": "A 2 by 2 grid has four cells, one for each combination of gametes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-068",
+            "prompt": "In a monohybrid cross Bb × bb, how many offspring outcomes are shown in the grid?",
+            "choices": [
+              "One",
+              "Eight",
+              "Two",
+              "Four"
+            ],
+            "correctIndex": 3,
+            "explanation": "A 2 by 2 grid gives four outcomes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-088",
+            "prompt": "What is a test cross?",
+            "choices": [
+              "A cross using cells",
+              "A cross of two dominant individuals",
+              "A cross with a homozygous recessive individual",
+              "A cross with no offspring"
+            ],
+            "correctIndex": 2,
+            "explanation": "Test crosses reveal genotype.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "Probabilities are predictions, and small samples can differ from the expected ratio.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-013",
+            "prompt": "What is a 3-to-1 ratio?",
+            "choices": [
+              "Three dominant phenotypes for every recessive phenotype",
+              "Three parents for each child",
+              "Three recessive for every dominant",
+              "Three genes for each trait"
+            ],
+            "correctIndex": 0,
+            "explanation": "In a monohybrid cross of two heterozygotes, 3/4 show the dominant trait.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-014",
+            "prompt": "What genotypes are expected in a Bb × Bb cross?",
+            "choices": [
+              "3 BB, 1 bb",
+              "4 Bb only",
+              "1 BB, 2 Bb, 1 bb",
+              "2 BB, 2 bb"
+            ],
+            "correctIndex": 2,
+            "explanation": "A Bb × Bb cross gives 1 BB, 2 Bb and 1 bb.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-015",
+            "prompt": "Why is a 3-to-1 ratio expected only on average?",
+            "choices": [
+              "Ratios only apply to plants",
+              "Small families can vary from the expected ratio",
+              "The ratio never changes",
+              "Genetics is random every time"
+            ],
+            "correctIndex": 1,
+            "explanation": "Larger numbers of offspring give results closer to the expected ratio.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-045",
+            "prompt": "What is the phenotype ratio expected from a Bb × Bb cross?",
+            "choices": [
+              "2 dominant to 2 recessive",
+              "1 dominant to 3 recessive",
+              "4 dominant to 0 recessive",
+              "3 dominant to 1 recessive"
+            ],
+            "correctIndex": 3,
+            "explanation": "The classic monohybrid ratio is 3:1.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-046",
+            "prompt": "A cross produces 76 dominant and 24 recessive offspring. Does this match a 3:1 ratio?",
+            "choices": [
+              "It matches 1:1",
+              "It is close to 3:1, which is 75:25",
+              "It is impossible for a monohybrid cross",
+              "It is exactly 1:3"
+            ],
+            "correctIndex": 1,
+            "explanation": "76 and 24 are close to the expected 75 and 25.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-069",
+            "prompt": "Which ratio is expected in offspring of two heterozygous parents for one dominant trait?",
+            "choices": [
+              "1:1 dominant to recessive",
+              "3:1 dominant to recessive",
+              "4:0 dominant to recessive",
+              "1:3 dominant to recessive"
+            ],
+            "correctIndex": 1,
+            "explanation": "The classic monohybrid cross gives 3:1.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-070",
+            "prompt": "In a Bb × Bb cross, what fraction is expected to be homozygous dominant?",
+            "choices": [
+              "1/2",
+              "1/8",
+              "3/4",
+              "1/4"
+            ],
+            "correctIndex": 3,
+            "explanation": "Of 4 outcomes, one is BB, so the fraction is 1/4.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-089",
+            "prompt": "What is independent assortment?",
+            "choices": [
+              "Genes never move",
+              "Genes always stay together",
+              "Genes only mutate",
+              "Genes on different chromosomes segregate independently"
+            ],
+            "correctIndex": 3,
+            "explanation": "Unlinked genes assort independently.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Two of four boxes are Aa, so half the children are heterozygous.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-016",
+            "prompt": "What is a homozygous genotype?",
+            "choices": [
+              "Three alleles",
+              "A trait with no allele",
+              "Two different alleles, such as Bb",
+              "Two identical alleles, such as BB or bb"
+            ],
+            "correctIndex": 3,
+            "explanation": "Homozygous means both alleles are the same.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-017",
+            "prompt": "Which genotype is homozygous recessive?",
+            "choices": [
+              "bb",
+              "Bb only",
+              "BB",
+              "Bb"
+            ],
+            "correctIndex": 0,
+            "explanation": "bb has two copies of the recessive allele.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-018",
+            "prompt": "An organism with a recessive phenotype must be what genotype?",
+            "choices": [
+              "Heterozygous",
+              "Homozygous recessive",
+              "Unknown without data",
+              "Homozygous dominant"
+            ],
+            "correctIndex": 1,
+            "explanation": "A recessive phenotype appears only when both alleles are recessive.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-047",
+            "prompt": "What is a homozygous dominant genotype?",
+            "choices": [
+              "Bbb",
+              "bb",
+              "Bb",
+              "BB"
+            ],
+            "correctIndex": 3,
+            "explanation": "Homozygous dominant means both alleles are the dominant allele.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-048",
+            "prompt": "A dominant phenotype could be BB or Bb. How can you tell which one an individual has?",
+            "choices": [
+              "Counting the chromosomes",
+              "Measuring height",
+              "A test cross with a recessive bb individual",
+              "Looking at the phenotype"
+            ],
+            "correctIndex": 2,
+            "explanation": "A test cross with bb reveals whether the dominant individual carries a recessive allele.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-071",
+            "prompt": "Which genotype is homozygous dominant?",
+            "choices": [
+              "aa",
+              "Ab",
+              "AA",
+              "Aa"
+            ],
+            "correctIndex": 2,
+            "explanation": "AA has two copies of the dominant allele.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-072",
+            "prompt": "How can you determine whether a dominant individual is homozygous or heterozygous?",
+            "choices": [
+              "Use a test cross with a homozygous recessive partner",
+              "Count the parents",
+              "Measure the height",
+              "Look at the color alone"
+            ],
+            "correctIndex": 0,
+            "explanation": "A test cross reveals the genotype from the offspring ratios.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-090",
+            "prompt": "What is linkage?",
+            "choices": [
+              "Genes that do not exist",
+              "Genes on separate chromosomes",
+              "Genes in cells only",
+              "Genes close together on the same chromosome tend to be inherited together"
+            ],
+            "correctIndex": 3,
+            "explanation": "Linked genes travel together.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "One favorable face out of six equal faces is 1/6.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-019",
+            "prompt": "How do you find the chance of an outcome?",
+            "choices": [
+              "Count favorable outcomes and divide by total outcomes",
+              "Multiply the outcomes",
+              "Add all outcomes together",
+              "Always use 50%"
+            ],
+            "correctIndex": 0,
+            "explanation": "Probability equals favorable outcomes divided by total equally likely outcomes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-020",
+            "prompt": "In a Bb × Bb cross, what is the probability of a bb child?",
+            "choices": [
+              "1/8",
+              "1/2",
+              "3/4",
+              "1/4"
+            ],
+            "correctIndex": 3,
+            "explanation": "Of four equally likely outcomes, one is bb, so the probability is 1/4.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-021",
+            "prompt": "What is the probability of a dominant phenotype in a Bb × Bb cross?",
+            "choices": [
+              "1/4",
+              "1",
+              "1/2",
+              "3/4"
+            ],
+            "correctIndex": 3,
+            "explanation": "Three of four outcomes show the dominant phenotype.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-049",
+            "prompt": "What is the chance that a single coin flip gives heads?",
+            "choices": [
+              "1/2",
+              "1",
+              "1/4",
+              "3/4"
+            ],
+            "correctIndex": 0,
+            "explanation": "A coin has two equally likely outcomes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-050",
+            "prompt": "What is the chance of rolling a 2 or 3 on a fair six-sided die?",
+            "choices": [
+              "1/3",
+              "1/6",
+              "1/2",
+              "2/3"
+            ],
+            "correctIndex": 0,
+            "explanation": "Two outcomes out of six give 2/6 = 1/3.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-073",
+            "prompt": "What is the chance that a coin lands tails on a fair flip?",
+            "choices": [
+              "1/4",
+              "0",
+              "1",
+              "1/2"
+            ],
+            "correctIndex": 3,
+            "explanation": "A coin has two equally likely results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-074",
+            "prompt": "What is the chance a fair die shows an even number?",
+            "choices": [
+              "1/2",
+              "1/6",
+              "1/3",
+              "2/3"
+            ],
+            "correctIndex": 0,
+            "explanation": "Three of six outcomes are even, so the probability is 1/2.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-091",
+            "prompt": "What is a karyotype?",
+            "choices": [
+              "A list of genes",
+              "A sugar",
+              "A protein",
+              "An image of chromosomes"
+            ],
+            "correctIndex": 3,
+            "explanation": "Karyotypes show chromosome pairs.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Each flip is independent, so the next flip is still 1/2 for heads.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-022",
+            "prompt": "How do you find the chance of two independent events?",
+            "choices": [
+              "Subtract one from the other",
+              "Multiply their probabilities",
+              "Always divide by two",
+              "Add their probabilities"
+            ],
+            "correctIndex": 1,
+            "explanation": "For independent events, P(A and B) = P(A) × P(B).",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-023",
+            "prompt": "What is the chance of two children both having the bb genotype in a Bb × Bb cross?",
+            "choices": [
+              "1/4",
+              "1/2",
+              "1/8",
+              "1/16"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each child has a 1/4 chance, so 1/4 × 1/4 = 1/16.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-024",
+            "prompt": "What is the chance of two children both showing the dominant trait in a Bb × Bb cross?",
+            "choices": [
+              "9/16",
+              "3/4",
+              "1/4",
+              "3/8"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each child has a 3/4 chance, so (3/4) × (3/4) = 9/16.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-051",
+            "prompt": "What is the chance of two independent coin flips both showing heads?",
+            "choices": [
+              "1/2",
+              "1/4",
+              "1",
+              "1/8"
+            ],
+            "correctIndex": 1,
+            "explanation": "Multiply 1/2 by 1/2 to get 1/4.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-052",
+            "prompt": "What is the chance that a couple's next two children are both boys, assuming a 1/2 chance each?",
+            "choices": [
+              "1/2",
+              "1/4",
+              "1/3",
+              "1/8"
+            ],
+            "correctIndex": 1,
+            "explanation": "Independent births: 1/2 × 1/2 = 1/4.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-075",
+            "prompt": "What is the chance that two fair coins both land tails?",
+            "choices": [
+              "1/4",
+              "1",
+              "1/8",
+              "1/2"
+            ],
+            "correctIndex": 0,
+            "explanation": "Multiply 1/2 by 1/2.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-076",
+            "prompt": "What is the chance that three fair coins all land heads?",
+            "choices": [
+              "1/2",
+              "1/8",
+              "1/4",
+              "3/8"
+            ],
+            "correctIndex": 1,
+            "explanation": "Multiply 1/2 three times: 1/8.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-092",
+            "prompt": "What is polygenic inheritance?",
+            "choices": [
+              "Traits from no genes",
+              "Traits influenced by several genes",
+              "Traits from a mutation only",
+              "Traits from one gene only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many genes contribute to height or color.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "1/2 × 1/2 × 1/2 = 1/8.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-025",
+            "prompt": "Why don't past children change the next child's chance?",
+            "choices": [
+              "Parents choose genes after birth",
+              "Earlier children control later genes",
+              "Each birth is an independent event",
+              "The probabilities reset to zero"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each conception is independent, so the inheritance probability is unchanged.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-026",
+            "prompt": "A couple has four girls so far. What is the chance the fifth child is a girl?",
+            "choices": [
+              "About 1/2",
+              "1",
+              "About 1/16",
+              "Zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sex at each birth is independent, so the probability is still about 1/2.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-027",
+            "prompt": "Why do people often misunderstand probability in families?",
+            "choices": [
+              "They expect past outcomes to balance future outcomes",
+              "They forget genes exist",
+              "They think each birth is linked",
+              "They believe probability is always 1"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gambler's-fallacy thinking ignores that independent events do not balance out.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-053",
+            "prompt": "Why is the chance of a boy for the next child still about 1/2 after five boys?",
+            "choices": [
+              "The chance resets in a cycle",
+              "Each birth is independent",
+              "Boys make girls less likely",
+              "Parents can control each birth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Independent events do not balance out in future trials.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-054",
+            "prompt": "A student believes a girl is 'due' after several boys. What is the error?",
+            "choices": [
+              "Independent events do not compensate for earlier outcomes",
+              "Probabilities are always balanced each birth",
+              "The student is correct",
+              "Births are dependent"
+            ],
+            "correctIndex": 0,
+            "explanation": "This is a gambler's fallacy that ignores independence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-077",
+            "prompt": "What is the probability of a girl in a family that has had three boys?",
+            "choices": [
+              "About 1/2",
+              "About 1/8",
+              "1",
+              "Zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each birth is independent, so the probability is still about 1/2.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-078",
+            "prompt": "Why do probabilities of inherited traits not change after earlier children?",
+            "choices": [
+              "Probabilities reset each cycle",
+              "Each birth is an independent event",
+              "Parents select genes after birth",
+              "Earlier children change alleles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Independent events do not affect future outcomes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-093",
+            "prompt": "What is a pedigree?",
+            "choices": [
+              "A chart of family inheritance",
+              "A list of mutations",
+              "A microscope",
+              "A type of gene"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pedigrees trace traits across generations.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Two unaffected parents can have an affected child only if both carry a recessive allele.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-028",
+            "prompt": "What do squares and circles mean in a pedigree?",
+            "choices": [
+              "Squares are females and circles are males",
+              "Squares are males and circles are females",
+              "Both mean carriers",
+              "Squares are dead and circles are alive"
+            ],
+            "correctIndex": 1,
+            "explanation": "In standard pedigree notation, squares are males and circles are females.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-029",
+            "prompt": "What does a filled-in symbol in a pedigree usually mean?",
+            "choices": [
+              "The individual is unborn",
+              "The individual shows the trait",
+              "The individual is male",
+              "The individual has no genes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shaded symbols usually indicate individuals with the trait being studied.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-030",
+            "prompt": "What does a line connecting a square and a circle indicate?",
+            "choices": [
+              "A mating or partnership",
+              "A deceased individual",
+              "A parent-child relationship",
+              "A twin pair"
+            ],
+            "correctIndex": 0,
+            "explanation": "Horizontal lines connect partners, and vertical lines connect offspring.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-055",
+            "prompt": "What does a shaded circle in a pedigree usually mean?",
+            "choices": [
+              "A male who shows the trait",
+              "A female with no trait",
+              "A female who shows the trait",
+              "A male who does not show the trait"
+            ],
+            "correctIndex": 2,
+            "explanation": "Shaded symbols show affected individuals, and circles are females.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-056",
+            "prompt": "How are siblings shown in a pedigree?",
+            "choices": [
+              "Children are drawn below the parent line, in birth order",
+              "Siblings are never shown",
+              "Siblings are shown as one symbol",
+              "Siblings are drawn above the parents"
+            ],
+            "correctIndex": 0,
+            "explanation": "Children are linked from a parent line and usually arranged left to right.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-079",
+            "prompt": "What do filled symbols usually represent in a pedigree?",
+            "choices": [
+              "Deceased individuals only",
+              "Twins only",
+              "Individuals who are unaffected",
+              "Individuals who show the trait"
+            ],
+            "correctIndex": 3,
+            "explanation": "Filled symbols show the trait being studied.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-080",
+            "prompt": "What does a line between two symbols in a pedigree represent?",
+            "choices": [
+              "A twin pair only",
+              "A parent and child",
+              "A sibling pair",
+              "A partnership or mating"
+            ],
+            "correctIndex": 3,
+            "explanation": "Horizontal lines link partners.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-094",
+            "prompt": "What is an autosomal trait?",
+            "choices": [
+              "A trait on the X only",
+              "A trait in bacteria",
+              "A trait on the Y only",
+              "A trait on a non-sex chromosome"
+            ],
+            "correctIndex": 3,
+            "explanation": "Autosomes are non-sex chromosomes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "Missing family information can make the pattern harder to read.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-031",
+            "prompt": "How can a pedigree show a dominant trait?",
+            "choices": [
+              "The trait appears in every generation",
+              "The trait appears only in males",
+              "The trait skips generations",
+              "The trait appears only in females"
+            ],
+            "correctIndex": 0,
+            "explanation": "A dominant trait usually appears in each generation of affected people.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-032",
+            "prompt": "Why does a dominant trait often show up in every generation in a pedigree?",
+            "choices": [
+              "Pedigrees show only recessive traits",
+              "Dominant alleles are never inherited",
+              "Recessive alleles cause all traits",
+              "Affected individuals carry at least one dominant allele"
+            ],
+            "correctIndex": 3,
+            "explanation": "Every affected person has at least one dominant allele, which they pass to some children.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-033",
+            "prompt": "Two unaffected parents have an affected child. What does this suggest?",
+            "choices": [
+              "The trait is not genetic",
+              "The trait is recessive",
+              "The trait is dominant",
+              "The child was adopted"
+            ],
+            "correctIndex": 1,
+            "explanation": "Unaffected parents with an affected child suggest the trait is recessive.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-057",
+            "prompt": "What pattern suggests a recessive trait in a pedigree?",
+            "choices": [
+              "Affected children with unaffected parents",
+              "Affected parents with affected children every time",
+              "Only affected males",
+              "Only affected females"
+            ],
+            "correctIndex": 0,
+            "explanation": "Unaffected parents with an affected child suggests recessive inheritance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-058",
+            "prompt": "In a pedigree, an affected individual has two unaffected parents. What is the most likely mode?",
+            "choices": [
+              "X-linked dominant",
+              "Dominant",
+              "Recessive",
+              "Not genetic"
+            ],
+            "correctIndex": 2,
+            "explanation": "Two unaffected parents with an affected child points to a recessive allele.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-081",
+            "prompt": "Which pattern suggests a dominant trait in a pedigree?",
+            "choices": [
+              "No affected people",
+              "Unaffected parents with an affected child",
+              "An affected parent with an affected child",
+              "Affected children only"
+            ],
+            "correctIndex": 2,
+            "explanation": "A dominant trait often appears in consecutive generations.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-082",
+            "prompt": "An affected child has an unaffected parent. What does this rule out for the trait being dominant?",
+            "choices": [
+              "Not necessarily, but it shows the affected parent may be heterozygous",
+              "It rules out all inheritance",
+              "It proves the child is adopted",
+              "It proves recessiveness always"
+            ],
+            "correctIndex": 0,
+            "explanation": "The unaffected parent cannot show a dominant trait, so the affected child must have inherited it from the affected parent, so the answer is not necessarily.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-095",
+            "prompt": "Which term describes a heterozygote for a recessive allele?",
+            "choices": [
+              "An individual with one copy of a recessive allele",
+              "An individual with two dominant alleles",
+              "An individual with no alleles",
+              "An individual with a mutation in every cell"
+            ],
+            "correctIndex": 0,
+            "explanation": "Carriers are heterozygous for recessive traits.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "With one dominant allele present, the trait is not expressed, but the recessive allele can still be passed on.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-heredity-034",
+            "prompt": "What is a carrier?",
+            "choices": [
+              "An individual with a dominant phenotype always",
+              "An individual with one recessive allele who does not show the trait",
+              "An individual with two dominant alleles only",
+              "An individual who has no alleles"
+            ],
+            "correctIndex": 1,
+            "explanation": "A carrier has a recessive allele but shows the dominant phenotype.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-035",
+            "prompt": "Two carriers of a recessive trait have a child. What is the chance the child has the trait?",
+            "choices": [
+              "1",
+              "3/4",
+              "1/2",
+              "1/4"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each parent gives a recessive allele with probability 1/2, so both together have 1/4.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-036",
+            "prompt": "Why do carriers often go unnoticed in families?",
+            "choices": [
+              "They are always sick",
+              "They do not show the recessive trait",
+              "They do not reproduce",
+              "They have no alleles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Carriers look unaffected, so their genotype is not apparent without testing.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-059",
+            "prompt": "What is the chance that a child of two carriers of a recessive trait is a carrier?",
+            "choices": [
+              "1/2",
+              "1/4",
+              "3/4",
+              "1"
+            ],
+            "correctIndex": 0,
+            "explanation": "Of the four equal outcomes, two produce carriers (Aa).",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-060",
+            "prompt": "Why can a carrier pass on a trait without showing it?",
+            "choices": [
+              "They have no alleles",
+              "They have one recessive allele and one dominant allele",
+              "They have a mutation in every cell",
+              "They have two dominant alleles only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A carrier is heterozygous and does not show the recessive phenotype.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-083",
+            "prompt": "What is the chance that a child of a carrier and a non-carrier is a carrier?",
+            "choices": [
+              "3/4",
+              "1",
+              "1/4",
+              "1/2"
+            ],
+            "correctIndex": 3,
+            "explanation": "A carrier parent passes the recessive allele with probability 1/2.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-084",
+            "prompt": "Why can a recessive trait skip generations in a family?",
+            "choices": [
+              "Dominant alleles remove recessive alleles",
+              "Recessive traits never appear",
+              "Carriers can pass the allele without showing the trait",
+              "Recessive alleles are always lethal"
+            ],
+            "correctIndex": 2,
+            "explanation": "Carriers hide recessive alleles until two are inherited.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-heredity-096",
+            "prompt": "What is a Punnett square?",
+            "choices": [
+              "A chart of weather",
+              "A grid showing allele combinations",
+              "A list of species",
+              "A map of the cell"
+            ],
+            "correctIndex": 1,
+            "explanation": "Punnett squares predict offspring genotypes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

@@ -50,6 +50,132 @@
             "explanation": "The released elastic energy becomes the glider’s kinetic energy.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-001",
+            "prompt": "Where does a rubber-band-launched glider get its energy?",
+            "choices": [
+              "From a battery in the wing",
+              "From the stretched elastic band",
+              "From gravity only",
+              "From the air alone"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stretching the elastic stores elastic potential energy that transfers to the glider.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-002",
+            "prompt": "What happens to the glider's energy as it climbs after launch?",
+            "choices": [
+              "Potential energy becomes elastic energy",
+              "Kinetic energy changes into gravitational potential energy",
+              "Energy is created by the wing",
+              "Kinetic energy disappears completely"
+            ],
+            "correctIndex": 1,
+            "explanation": "As the glider rises, speed decreases and height increases, so energy shifts toward gravitational potential energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-003",
+            "prompt": "A launch gives 0.4 J of elastic energy. Ignoring losses, what is the glider's maximum kinetic energy?",
+            "choices": [
+              "0.4 J",
+              "4 J",
+              "0.8 J",
+              "0 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy is conserved in an ideal launch, so the kinetic energy equals the stored elastic energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-037",
+            "prompt": "A band stores 2.0 J at launch and 0.5 J is lost to heat. What kinetic energy does the glider get?",
+            "choices": [
+              "1.5 J",
+              "0.5 J",
+              "2.5 J",
+              "2.0 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy left for motion is 2.0 − 0.5 = 1.5 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-038",
+            "prompt": "How does the energy from a launch change with a longer stretch?",
+            "choices": [
+              "It stays the same",
+              "It increases, because stored elastic energy rises with extension",
+              "It decreases",
+              "It becomes zero"
+            ],
+            "correctIndex": 1,
+            "explanation": "More stretch stores more elastic energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-039",
+            "prompt": "What energy transformation happens when a glider reaches its highest point?",
+            "choices": [
+              "Light is stored in the wing",
+              "Potential energy turns into sound only",
+              "Kinetic energy disappears",
+              "Kinetic energy turns into gravitational potential energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Height increases as the glider slows, storing gravitational potential energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-062",
+            "prompt": "A rubber band stores 1.2 J and 0.2 J is lost. What kinetic energy is available to the glider?",
+            "choices": [
+              "0.2 J",
+              "1.4 J",
+              "1.0 J",
+              "1.2 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Energy for motion is 1.2 − 0.2 = 1.0 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-063",
+            "prompt": "Why does a stronger band often give a higher launch speed?",
+            "choices": [
+              "It stores more elastic energy to transfer",
+              "It changes gravity",
+              "It reduces drag",
+              "It removes mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Greater stored energy becomes greater kinetic energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-086",
+            "prompt": "What is elastic potential energy?",
+            "choices": [
+              "Energy of heat",
+              "Energy stored by stretching a material",
+              "Energy of sound",
+              "Energy of motion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stretched bands store elastic energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +225,118 @@
             "explanation": "Stretching too far can damage the elastic and reduce how well it works.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-004",
+            "prompt": "How does stretching a rubber band change its stored energy?",
+            "choices": [
+              "More stretch stores more energy",
+              "More stretch stores less energy",
+              "Stretch removes energy",
+              "Stretch has no effect"
+            ],
+            "correctIndex": 0,
+            "explanation": "Elastic energy increases as the band stretches farther.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-005",
+            "prompt": "If a band is stretched twice as far, how does the stored elastic energy change for an ideal spring-like band?",
+            "choices": [
+              "It increases about four times",
+              "It stays the same",
+              "It halves",
+              "It doubles"
+            ],
+            "correctIndex": 0,
+            "explanation": "Elastic energy is proportional to extension squared, so doubling the stretch gives four times the energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-006",
+            "prompt": "Why can over-stretching a band reduce a launch quality?",
+            "choices": [
+              "It can break or lose elasticity, reducing repeatable energy",
+              "It makes the glider lighter",
+              "It removes the wing",
+              "It makes the glider fly upward only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Over-stretching can damage the band, so energy output becomes unreliable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-040",
+            "prompt": "A band stretched 10 cm stores 4 J. How much energy would it store at 20 cm for the same band?",
+            "choices": [
+              "16 J",
+              "2 J",
+              "8 J",
+              "4 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "For an ideal band, energy goes as extension squared, so 4 × 4 = 16 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-041",
+            "prompt": "Why does a stretched band eventually lose elasticity?",
+            "choices": [
+              "Stretching removes its mass",
+              "Stretching makes it lighter",
+              "Stretching makes it colder",
+              "Repeated over-stretching can permanently deform the material"
+            ],
+            "correctIndex": 3,
+            "explanation": "Permanent deformation reduces the stored energy for repeat launches.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-064",
+            "prompt": "How does stored energy change if a band's extension triples for an ideal band?",
+            "choices": [
+              "It increases nine times",
+              "It triples",
+              "It stays the same",
+              "It halves"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stored energy is proportional to extension squared, and 3² = 9.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-065",
+            "prompt": "Why is it important to use the same stretch distance in each launch?",
+            "choices": [
+              "It makes the glider lighter",
+              "It keeps the stored energy consistent",
+              "It changes the wing",
+              "It removes drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "The same stretch gives the same energy input.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-087",
+            "prompt": "Does a stretched rubber band's energy depend on how far it was stretched?",
+            "choices": [
+              "Only if it is hot",
+              "No, it is always constant",
+              "Yes, it increases with stretch",
+              "Only if it is blue"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stored energy rises with extension.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +386,118 @@
             "explanation": "Lower friction and smooth motion waste less energy.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-007",
+            "prompt": "Where does stored energy go during a launch?",
+            "choices": [
+              "Into the ceiling",
+              "Into the glider's motion and some heat and sound losses",
+              "Into the ground",
+              "Into the wing material only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy is transferred to kinetic energy, with small amounts lost as heat and sound.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-008",
+            "prompt": "Why does a glider slow down after launch?",
+            "choices": [
+              "The band pulls it back",
+              "The wing stores all energy",
+              "Drag and gravity remove kinetic energy",
+              "Energy becomes stronger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Air resistance and gravity transfer energy out of the motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-009",
+            "prompt": "A glider with more mass has the same launch energy as a lighter glider. Which one reaches the higher speed?",
+            "choices": [
+              "Neither moves",
+              "They are the same",
+              "The heavier glider",
+              "The lighter glider"
+            ],
+            "correctIndex": 3,
+            "explanation": "Kinetic energy equals one half mass times speed squared, so less mass gives greater speed for the same energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-042",
+            "prompt": "Where does the remaining energy go after a glider lands?",
+            "choices": [
+              "It returns to the band",
+              "Into heat and sound from the impact and drag",
+              "It is stored in the glider forever",
+              "It disappears completely"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy is transferred to the surroundings as sound and heat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-043",
+            "prompt": "Why is a glider's landing speed lower than its launch speed?",
+            "choices": [
+              "Gravity stops the glider",
+              "Landings add energy",
+              "Energy is lost to drag and the ground",
+              "Air pushes the glider upward"
+            ],
+            "correctIndex": 2,
+            "explanation": "Drag removes energy during flight and impact dissipates the rest.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-066",
+            "prompt": "What is the main form of energy a glider has at the top of its climb?",
+            "choices": [
+              "Chemical energy",
+              "Gravitational potential energy",
+              "Elastic energy",
+              "Sound energy"
+            ],
+            "correctIndex": 1,
+            "explanation": "At the top, height is greatest, so potential energy is largest.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-067",
+            "prompt": "What energy form remains as the glider keeps gliding at constant speed and height?",
+            "choices": [
+              "No energy at all",
+              "Kinetic energy with a constant balance of losses",
+              "Only chemical energy",
+              "Only elastic energy"
+            ],
+            "correctIndex": 1,
+            "explanation": "Constant motion means kinetic energy stays about the same while losses are replaced by height or other energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-088",
+            "prompt": "What is a launch angle?",
+            "choices": [
+              "The room's height",
+              "The glider's color",
+              "The angle at which the glider leaves the launcher",
+              "The wing length"
+            ],
+            "correctIndex": 2,
+            "explanation": "Launch angle affects flight path.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +554,118 @@
             "explanation": "Meters per second is a standard speed unit.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-010",
+            "prompt": "How do you calculate average speed?",
+            "choices": [
+              "Time divided by distance",
+              "Distance divided by time",
+              "Force times time",
+              "Mass times speed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Average speed = distance ÷ time.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-011",
+            "prompt": "A glider flies 12 m in 4 s. What is its average speed?",
+            "choices": [
+              "16 m/s",
+              "48 m/s",
+              "0.33 m/s",
+              "3 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "12 m ÷ 4 s = 3 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-012",
+            "prompt": "Two flights cover 10 m in 2 s and 12 m in 3 s. What is the average speed across both flights?",
+            "choices": [
+              "10.0 m/s",
+              "5.0 m/s",
+              "4.4 m/s",
+              "4.0 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Total distance 22 m ÷ total time 5 s = 4.4 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-044",
+            "prompt": "A glider flies 18 m in 6 s. What is its average speed?",
+            "choices": [
+              "0.33 m/s",
+              "108 m/s",
+              "3 m/s",
+              "12 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "18 m ÷ 6 s = 3 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-045",
+            "prompt": "A glider covers 9 m at 3 m/s and then 6 m at 2 m/s. What is its average speed for the whole flight?",
+            "choices": [
+              "15 m/s",
+              "2.5 m/s",
+              "About 2.6 m/s",
+              "3.0 m/s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Total time = 3 s + 3 s = 6 s, total distance 15 m, so average speed = 15 ÷ 6 = 2.5 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-068",
+            "prompt": "A glider flies 30 m in 10 s. What is its average speed?",
+            "choices": [
+              "3 m/s",
+              "0.33 m/s",
+              "300 m/s",
+              "20 m/s"
+            ],
+            "correctIndex": 0,
+            "explanation": "30 m ÷ 10 s = 3 m/s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-069",
+            "prompt": "A glider flies 6 m at 2 m/s and then 10 m at 5 m/s. What is its average speed for the whole flight?",
+            "choices": [
+              "4.0 m/s",
+              "7.0 m/s",
+              "3.4 m/s",
+              "3.2 m/s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Times are 3 s and 2 s, total 5 s; total distance 16 m; 16 ÷ 5 = 3.2 m/s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-089",
+            "prompt": "What does a higher launch angle tend to do?",
+            "choices": [
+              "Stop the glider",
+              "Increase mass",
+              "Remove lift",
+              "Increase height gained"
+            ],
+            "correctIndex": 3,
+            "explanation": "Higher angles can increase height.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +715,118 @@
             "explanation": "Friction acts opposite to the direction of motion and slows the glider.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-013",
+            "prompt": "What is acceleration?",
+            "choices": [
+              "Force divided by mass only",
+              "Energy divided by distance",
+              "Distance divided by time",
+              "Change in velocity divided by time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Acceleration is the rate of change of velocity.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-014",
+            "prompt": "A glider speeds up from 0 m/s to 6 m/s in 2 s. What is its acceleration?",
+            "choices": [
+              "12 m/s²",
+              "0.33 m/s²",
+              "2 m/s²",
+              "3 m/s²"
+            ],
+            "correctIndex": 3,
+            "explanation": "Acceleration = (6 − 0) ÷ 2 = 3 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-015",
+            "prompt": "Why does a stronger band often increase acceleration?",
+            "choices": [
+              "It stops gravity",
+              "It removes drag",
+              "It gives a larger force during launch",
+              "It reduces mass"
+            ],
+            "correctIndex": 2,
+            "explanation": "A greater force on the glider gives greater acceleration for the same mass.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-046",
+            "prompt": "A glider's speed changes from 2 m/s to 8 m/s over 3 s. What is its acceleration?",
+            "choices": [
+              "2 m/s²",
+              "0.33 m/s²",
+              "6 m/s²",
+              "10 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "Acceleration = (8 − 2) ÷ 3 = 2 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-047",
+            "prompt": "Why does a glider slow down after the launch even without a new force?",
+            "choices": [
+              "Energy increases over time",
+              "The band pulls it back",
+              "Acceleration is constant",
+              "Drag and gravity act opposite to the motion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Opposing forces decelerate the glider after launch.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-070",
+            "prompt": "A glider accelerates from rest to 4 m/s in 2 s. What is its acceleration?",
+            "choices": [
+              "2 m/s²",
+              "8 m/s²",
+              "0.5 m/s²",
+              "4 m/s²"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = (4 − 0) ÷ 2 = 2 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-071",
+            "prompt": "Why would a glider accelerate less if its mass doubled under the same launch force?",
+            "choices": [
+              "Mass removes drag",
+              "Mass increases speed",
+              "Acceleration is inversely proportional to mass",
+              "Mass increases force"
+            ],
+            "correctIndex": 2,
+            "explanation": "For a fixed net force, a = F/m, so doubling mass halves acceleration.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-090",
+            "prompt": "Why is a glider's center of gravity important?",
+            "choices": [
+              "It affects stability",
+              "It sets the launch name",
+              "It removes drag",
+              "It changes color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Balance controls stability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +876,118 @@
             "explanation": "The average shows the typical result, and the range shows how consistent it is.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-016",
+            "prompt": "How do you find an average of several flight times?",
+            "choices": [
+              "Multiply all times together",
+              "Use only the longest flight",
+              "Add the times and divide by the number of flights",
+              "Use only the first flight"
+            ],
+            "correctIndex": 2,
+            "explanation": "The mean is the sum of values divided by the count.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-017",
+            "prompt": "Flight times are 2.1 s, 2.5 s and 2.3 s. What is the mean?",
+            "choices": [
+              "2.3 s",
+              "2.1 s",
+              "2.5 s",
+              "6.9 s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mean = (2.1 + 2.5 + 2.3) ÷ 3 = 2.3 s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-018",
+            "prompt": "Why should outliers be checked before averaging?",
+            "choices": [
+              "Outliers should always be kept without checking",
+              "An error might have happened during the flight",
+              "Outliers are always correct",
+              "Averages cannot include outliers"
+            ],
+            "correctIndex": 1,
+            "explanation": "Checking outliers finds measurement or launch errors before they distort the average.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-048",
+            "prompt": "Flight times are 3.0 s, 3.4 s and 3.2 s. What is the mean?",
+            "choices": [
+              "3.0 s",
+              "3.2 s",
+              "9.6 s",
+              "3.4 s"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mean = 9.6 ÷ 3 = 3.2 s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-049",
+            "prompt": "Why might the median be more useful than the mean when one flight is a clear error?",
+            "choices": [
+              "The median includes every value",
+              "The median is always larger",
+              "The median removes all data",
+              "The median is less affected by extreme values"
+            ],
+            "correctIndex": 3,
+            "explanation": "The median resists the pull of one extreme value.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-072",
+            "prompt": "Five flight times are 2.0, 2.2, 2.1, 2.3 and 2.4 s. What is the mean?",
+            "choices": [
+              "2.0 s",
+              "2.4 s",
+              "2.2 s",
+              "11.0 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sum = 11.0 s and mean = 11.0 ÷ 5 = 2.2 s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-073",
+            "prompt": "Why is the range of flight times useful along with the mean?",
+            "choices": [
+              "It shows how consistent the launches are",
+              "It replaces the mean",
+              "It measures mass",
+              "It measures wing area"
+            ],
+            "correctIndex": 0,
+            "explanation": "The range shows how much the results vary.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-091",
+            "prompt": "What is a wing's dihedral?",
+            "choices": [
+              "Wing color",
+              "Wing length",
+              "Wing mass",
+              "Upward angle of the wings"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dihedral improves stability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1044,118 @@
             "explanation": "0.8 N − 0.5 N = 0.3 N upward.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-019",
+            "prompt": "What is lift?",
+            "choices": [
+              "Upward force from air moving over the wing",
+              "Downward force from gravity",
+              "Force from the rubber band",
+              "Sideways force from wind"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lift is the upward aerodynamic force on a wing.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-020",
+            "prompt": "What usually creates lift on a glider wing?",
+            "choices": [
+              "Higher pressure above the wing only",
+              "Gravity pushing upward",
+              "No pressure difference",
+              "Higher pressure below the wing than above"
+            ],
+            "correctIndex": 3,
+            "explanation": "Air moving faster above the wing lowers pressure there and creates lift.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-021",
+            "prompt": "Why might a glider with a flatter wing fly differently from a curved-wing glider?",
+            "choices": [
+              "The flat wing uses a different band",
+              "The wing shape changes the air flow and lift",
+              "The flat wing has no mass",
+              "The curved wing is not connected"
+            ],
+            "correctIndex": 1,
+            "explanation": "Wing camber changes lift and drag characteristics.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-050",
+            "prompt": "Why does a glider with a larger wing area often generate more lift at the same speed?",
+            "choices": [
+              "It is lighter",
+              "It has more surface to push on the air",
+              "It has more drag only",
+              "It has less mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lift increases with wing area and airspeed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-051",
+            "prompt": "Why does a flat-plate wing produce lift at a small angle of attack?",
+            "choices": [
+              "Flat plates create suction from below only",
+              "The angled plate deflects air downward, producing an upward reaction",
+              "Flat plates have no air contact",
+              "Flat plates are always heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Newton's third law: air pushed downward produces upward lift.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-074",
+            "prompt": "Which force opposes a glider's upward lift?",
+            "choices": [
+              "Weight",
+              "Thrust",
+              "Tension",
+              "Compression"
+            ],
+            "correctIndex": 0,
+            "explanation": "Weight pulls the glider downward and opposes lift.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-075",
+            "prompt": "A glider has lift 0.3 N and weight 0.3 N in steady glide. What is the net vertical force?",
+            "choices": [
+              "0.6 N upward",
+              "0.3 N upward",
+              "0.3 N downward",
+              "Zero"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lift equals weight, so the vertical net force is zero.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-092",
+            "prompt": "What does a flat glide path suggest?",
+            "choices": [
+              "Low sink rate",
+              "No lift",
+              "No energy",
+              "High drag only"
+            ],
+            "correctIndex": 0,
+            "explanation": "A flat path shows slow sinking.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1205,118 @@
             "explanation": "Rougher surfaces create more drag, which slows the glider.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-022",
+            "prompt": "What is drag?",
+            "choices": [
+              "Air resistance that opposes motion",
+              "Weight of the glider",
+              "Energy stored in a band",
+              "A force that pulls a glider up"
+            ],
+            "correctIndex": 0,
+            "explanation": "Drag is a resistive force from air that opposes motion.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-023",
+            "prompt": "What reduces drag on a glider?",
+            "choices": [
+              "A heavier glider",
+              "A streamlined shape",
+              "A longer band",
+              "A larger flat surface"
+            ],
+            "correctIndex": 1,
+            "explanation": "Streamlined shapes reduce the air resistance that slows a glider.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-024",
+            "prompt": "Why does a larger wing area often increase both lift and drag?",
+            "choices": [
+              "More surface interacts with the air",
+              "Drag only affects small wings",
+              "Wing area changes gravity",
+              "Larger wings have no air contact"
+            ],
+            "correctIndex": 0,
+            "explanation": "More wing area creates more lift and more air resistance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-052",
+            "prompt": "A glider's drag force is 0.2 N at a certain speed. What effect does drag have on the glider?",
+            "choices": [
+              "It has no effect",
+              "It lifts the glider",
+              "It speeds the glider up",
+              "It opposes motion and reduces speed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Drag always opposes the direction of motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-053",
+            "prompt": "Why does a long, thin glider body often have less drag than a blunt body?",
+            "choices": [
+              "It is heavier",
+              "It has more surface area facing the air",
+              "It has no air contact",
+              "It is more streamlined and disturbs less air"
+            ],
+            "correctIndex": 3,
+            "explanation": "Streamlined shapes reduce pressure drag.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-076",
+            "prompt": "What is the direction of drag on a glider?",
+            "choices": [
+              "Straight up",
+              "Opposite to its motion",
+              "Straight down",
+              "In the direction of motion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Drag opposes the relative motion of the glider through air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-077",
+            "prompt": "Why does a glider with a rough surface have more drag?",
+            "choices": [
+              "Rough surfaces remove gravity",
+              "Rough surfaces increase skin friction drag",
+              "Rough surfaces reduce air contact",
+              "Rough surfaces add lift"
+            ],
+            "correctIndex": 1,
+            "explanation": "Surface roughness increases friction with the air.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-093",
+            "prompt": "What is a model glider's payload?",
+            "choices": [
+              "The launcher",
+              "The room",
+              "Extra mass added to the glider",
+              "The band"
+            ],
+            "correctIndex": 2,
+            "explanation": "Payloads change mass.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1366,118 @@
             "explanation": "Trade-offs exist: more area adds mass and drag, which can reduce overall performance.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-025",
+            "prompt": "How does wing area affect lift?",
+            "choices": [
+              "Greater area generally gives more lift",
+              "Greater area gives less lift",
+              "Wing area has no effect",
+              "Only mass affects lift"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lift increases with wing area, other factors being equal.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-026",
+            "prompt": "What should stay the same when comparing wing area effects?",
+            "choices": [
+              "The name of the pilot",
+              "The time of day only",
+              "The color of the wing",
+              "Mass, launch force and launch angle"
+            ],
+            "correctIndex": 3,
+            "explanation": "A fair test changes only wing area.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-027",
+            "prompt": "Doubling wing area does not double the flight time. What is the best explanation?",
+            "choices": [
+              "Drag and other effects also change",
+              "Gravity disappears",
+              "The band breaks each time",
+              "Time does not depend on anything"
+            ],
+            "correctIndex": 0,
+            "explanation": "Other changes, including drag and stability, affect flight time.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-054",
+            "prompt": "What should be recorded with each wing area test?",
+            "choices": [
+              "Only the room color",
+              "Only the launcher's brand",
+              "Only the glider's color",
+              "The wing area and the measured flight time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each trial needs its variable values and results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-055",
+            "prompt": "Two wing areas give different flight times, but the launch stretch differed. What is the problem?",
+            "choices": [
+              "The time was not measured",
+              "The glider was not launched",
+              "The wing area was not changed",
+              "The stretch and wing area were both changed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing two things means the difference cannot be attributed to wing area alone.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-078",
+            "prompt": "How might wing area be measured for a model glider?",
+            "choices": [
+              "By counting pages",
+              "By timing flight",
+              "By weighing the wing",
+              "By measuring the length and width of each wing"
+            ],
+            "correctIndex": 3,
+            "explanation": "Wing area is length times width for rectangular wings.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-079",
+            "prompt": "Two wings have areas of 100 cm² and 200 cm², but different shapes. What should be recorded beyond area?",
+            "choices": [
+              "The wing shape or aspect ratio",
+              "The launch time only",
+              "The name of the builder",
+              "The color only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shape can change lift and drag even at similar area.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-094",
+            "prompt": "What does a launch distance measurement record?",
+            "choices": [
+              "What color it is",
+              "How far the glider traveled",
+              "How heavy it is",
+              "Its name"
+            ],
+            "correctIndex": 1,
+            "explanation": "Distance is a measured output.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1534,118 @@
             "explanation": "Launch angle changes the flight path, so it must be controlled.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-028",
+            "prompt": "What should stay the same in a launch test?",
+            "choices": [
+              "Room temperature only",
+              "Glider color only",
+              "Band stretch, launch angle and launch method",
+              "The testers' shoes"
+            ],
+            "correctIndex": 2,
+            "explanation": "Keeping launch variables constant makes the comparison fair.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-029",
+            "prompt": "Why should the same launch angle be used for every test?",
+            "choices": [
+              "Angle changes the glider's mass",
+              "Angle has no effect",
+              "Angle changes the band's color",
+              "Angle changes the flight path"
+            ],
+            "correctIndex": 3,
+            "explanation": "Launch angle affects range and height.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-030",
+            "prompt": "Which change would make a launch test unfair?",
+            "choices": [
+              "Using the same room",
+              "Using different band stretches for different gliders",
+              "Using the same launcher",
+              "Using the same stopwatch"
+            ],
+            "correctIndex": 1,
+            "explanation": "Different stretches change the launch energy, which is a confounding change.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-056",
+            "prompt": "Why should the launch angle match for every trial?",
+            "choices": [
+              "Launch angle changes mass",
+              "Launch angle changes the range and height of flight",
+              "Launch angle changes the color of the glider",
+              "Launch angle has no effect"
+            ],
+            "correctIndex": 1,
+            "explanation": "A different angle changes the flight path, so comparisons would be unfair.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-057",
+            "prompt": "A tester holds the launcher differently each time. What kind of error is this?",
+            "choices": [
+              "Inconsistent procedure, which adds variation",
+              "A calculation error",
+              "A perfect test",
+              "A measurement of mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing method between trials adds uncontrolled variation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-080",
+            "prompt": "What should be held constant in a launch test besides stretch?",
+            "choices": [
+              "The stopwatch brand",
+              "The room name",
+              "The glider color",
+              "The release angle"
+            ],
+            "correctIndex": 3,
+            "explanation": "Release angle affects the trajectory and flight time.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-081",
+            "prompt": "A launch uses a different release height in one trial. What is the result?",
+            "choices": [
+              "An uncontrolled variable that can change flight time",
+              "No change in results",
+              "A change in wing area",
+              "A better trial"
+            ],
+            "correctIndex": 0,
+            "explanation": "Release height changes the starting energy and path.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-095",
+            "prompt": "Why should the launch be done from the same place?",
+            "choices": [
+              "To change wings",
+              "To keep conditions consistent",
+              "To change gravity",
+              "To remove drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "Same place controls conditions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1695,118 @@
             "explanation": "Overlapping ranges mean the 0.1 m difference may not be reliable without more trials.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-031",
+            "prompt": "Why repeat each launch?",
+            "choices": [
+              "To make the glider heavier",
+              "To remove the need for data",
+              "To see how much the results vary",
+              "To change the wing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeated trials reveal variation and improve reliability.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-032",
+            "prompt": "Why use several launches instead of one?",
+            "choices": [
+              "To make the mean more reliable",
+              "To change the mass",
+              "To make the glider faster",
+              "To avoid measuring"
+            ],
+            "correctIndex": 0,
+            "explanation": "A mean from several trials reduces the effect of random error.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-033",
+            "prompt": "Trials show 2.0 s, 2.1 s, 2.0 s and 3.8 s. What is a good next step?",
+            "choices": [
+              "Check the 3.8 s trial and repeat if needed",
+              "Change the mass",
+              "Discard all trials",
+              "Average all and ignore it"
+            ],
+            "correctIndex": 0,
+            "explanation": "An unusually large value may be an error, so check the cause.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-058",
+            "prompt": "How many repeated launches are typically used to estimate a mean?",
+            "choices": [
+              "Several, such as five or more",
+              "Only the first launch",
+              "Exactly one",
+              "Only two always"
+            ],
+            "correctIndex": 0,
+            "explanation": "More launches give a more reliable average.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-059",
+            "prompt": "Why do launch times sometimes vary even with identical setups?",
+            "choices": [
+              "Times are always exact",
+              "The glider changes mass in the air",
+              "Small uncontrolled differences and timing error add variation",
+              "Gravity changes each time"
+            ],
+            "correctIndex": 2,
+            "explanation": "Natural variation and measurement error are normal in physical tests.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-082",
+            "prompt": "Why repeat launches at each setting?",
+            "choices": [
+              "To see how much the results vary",
+              "To make the glider heavier",
+              "To change the wing",
+              "To avoid measurement"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeats show variability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-083",
+            "prompt": "After many launches, the times fall into two groups. What should be investigated?",
+            "choices": [
+              "Whether a setup difference caused two groups",
+              "Whether the gravity changed",
+              "Whether the wing disappeared",
+              "Whether the times should be averaged blindly"
+            ],
+            "correctIndex": 0,
+            "explanation": "Two clusters may reveal a hidden variable.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-096",
+            "prompt": "What is a test rig?",
+            "choices": [
+              "A team name",
+              "A set-up used for controlled tests",
+              "A scoring sheet",
+              "A glider model"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rigs hold equipment steady.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1856,118 @@
             "explanation": "The conclusion stays within what the data show.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-034",
+            "prompt": "How do you present a launch experiment?",
+            "choices": [
+              "Show only a photo",
+              "Show only the band",
+              "Show only the final glider",
+              "Show the method, data, graph and conclusion"
+            ],
+            "correctIndex": 3,
+            "explanation": "A complete report explains the method, data and result.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-035",
+            "prompt": "What should a graph of launch data include?",
+            "choices": [
+              "Labeled axes with units",
+              "Only a picture of the glider",
+              "Only a color",
+              "Only a title"
+            ],
+            "correctIndex": 0,
+            "explanation": "Labeled axes and units make the graph understandable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-036",
+            "prompt": "Why should a conclusion mention the limits of the experiment?",
+            "choices": [
+              "It makes the report shorter",
+              "It removes error",
+              "It shows what the data can and cannot support",
+              "It hides the results"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stating limits helps readers judge how far the conclusion applies.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-060",
+            "prompt": "What should a graph of flight time versus stretch distance include?",
+            "choices": [
+              "Only a color key",
+              "Only a title",
+              "Labeled axes with units and a clear trend",
+              "Only a photo"
+            ],
+            "correctIndex": 2,
+            "explanation": "Labeled axes help readers see the relationship.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-061",
+            "prompt": "A graph shows flight time rising with stretch, then leveling off. What is a reasonable conclusion?",
+            "choices": [
+              "Flight time is unrelated to stretch",
+              "Time increases with stretch up to a limit",
+              "Stretch has no effect",
+              "Time always increases without limit"
+            ],
+            "correctIndex": 1,
+            "explanation": "The leveling shows a limit that may reflect losses or band limits.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-084",
+            "prompt": "What should a launch experiment report include?",
+            "choices": [
+              "Only the best flight",
+              "Method, data table and conclusion",
+              "Only the name of the glider",
+              "Only the final photo"
+            ],
+            "correctIndex": 1,
+            "explanation": "A complete report supports review and repetition.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-085",
+            "prompt": "Why should a report state the launch conditions?",
+            "choices": [
+              "So the data can be hidden",
+              "So others can repeat or compare the experiment",
+              "So the experiment is shorter",
+              "So the glider flies farther"
+            ],
+            "correctIndex": 1,
+            "explanation": "Conditions are needed for repeatable science.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-elastic-launched-glider-097",
+            "prompt": "What does a data chart for launches show?",
+            "choices": [
+              "The glider's brand",
+              "Relationships between variables",
+              "The team's colors",
+              "The room size"
+            ],
+            "correctIndex": 1,
+            "explanation": "Charts show relationships.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }

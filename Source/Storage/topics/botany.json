@@ -50,6 +50,174 @@
             "explanation": "The equation shows six O₂ molecules released for each glucose molecule.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-001",
+            "prompt": "What does photosynthesis produce?",
+            "choices": [
+              "Carbon dioxide and water",
+              "Glucose and oxygen",
+              "Starch and iron",
+              "Nitrogen and salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Photosynthesis uses light energy to make glucose, and it releases oxygen as a byproduct.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-002",
+            "prompt": "Which gas is released during photosynthesis?",
+            "choices": [
+              "Methane",
+              "Oxygen",
+              "Nitrogen",
+              "Carbon dioxide"
+            ],
+            "correctIndex": 1,
+            "explanation": "Water is split during the light reactions, releasing oxygen.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-003",
+            "prompt": "What is the source of the oxygen released during photosynthesis?",
+            "choices": [
+              "Water",
+              "Carbon dioxide",
+              "Soil minerals",
+              "Glucose"
+            ],
+            "correctIndex": 0,
+            "explanation": "Oxygen comes from water molecules that are split during the light-dependent reactions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-004",
+            "prompt": "In a photosynthesis experiment using oxygen labeled water, where does the released oxygen come from?",
+            "choices": [
+              "The labeled water",
+              "The soil",
+              "The labeled carbon dioxide",
+              "The glucose"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tracer studies show released oxygen is labeled when labeled water is supplied, so water is the oxygen source.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-042",
+            "prompt": "What is the simple sugar that photosynthesis makes?",
+            "choices": [
+              "Starch only",
+              "Glucose",
+              "Cellulose only",
+              "Salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Photosynthesis makes glucose first, which plants can store as starch or use for energy.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-043",
+            "prompt": "Which reactants does photosynthesis require?",
+            "choices": [
+              "Starch and salt",
+              "Carbon dioxide, water and light energy",
+              "Oxygen and glucose",
+              "Soil and nitrogen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Plants combine carbon dioxide and water using light energy to make sugar.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-044",
+            "prompt": "What is the balanced word summary of photosynthesis?",
+            "choices": [
+              "Salt + light → oxygen",
+              "Nitrogen + water → glucose",
+              "Carbon dioxide + water + light → glucose + oxygen",
+              "Glucose + oxygen → carbon dioxide + water"
+            ],
+            "correctIndex": 2,
+            "explanation": "The overall reaction takes carbon dioxide and water with light and makes glucose and oxygen.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-045",
+            "prompt": "Why does a plant in a dark room stop making glucose through photosynthesis?",
+            "choices": [
+              "The light-dependent reactions need light energy",
+              "Oxygen blocks the process",
+              "Glucose needs dark conditions",
+              "Carbon dioxide turns into water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Light energy drives the reactions that make ATP and NADPH needed for sugar production.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-070",
+            "prompt": "Why do plants need sunlight to make glucose?",
+            "choices": [
+              "Sunlight supplies nitrogen",
+              "Light energy drives the reactions that make sugar",
+              "Sunlight makes the roots grow",
+              "Sunlight provides water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Photosynthesis uses light energy to power the reactions that build sugar.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-071",
+            "prompt": "Where does the carbon in glucose come from?",
+            "choices": [
+              "Carbon dioxide from the air",
+              "Nitrogen gas",
+              "Water only",
+              "Soil minerals"
+            ],
+            "correctIndex": 0,
+            "explanation": "Carbon dioxide is fixed into sugar during the Calvin cycle.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-083",
+            "prompt": "What is the main product of the light-dependent reactions that supports the Calvin cycle?",
+            "choices": [
+              "Glucose and starch",
+              "Carbon dioxide and water",
+              "Soil minerals",
+              "ATP and NADPH"
+            ],
+            "correctIndex": 3,
+            "explanation": "Light reactions make ATP and NADPH, which power carbon fixation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-084",
+            "prompt": "Which part of the chloroplast holds the light-dependent reactions?",
+            "choices": [
+              "Thylakoid membrane",
+              "Cell wall",
+              "Stroma only",
+              "Outer membrane"
+            ],
+            "correctIndex": 0,
+            "explanation": "Light-dependent reactions occur on thylakoid membranes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +267,118 @@
             "explanation": "Chlorophyll absorbs blue and red light strongly but reflects most green light.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-005",
+            "prompt": "Why are leaves green?",
+            "choices": [
+              "They absorb all colors",
+              "They contain red pigment",
+              "They contain chlorophyll, which reflects green light",
+              "They are painted by sunlight"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chlorophyll absorbs red and blue light strongly and reflects much of the green light.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-006",
+            "prompt": "Which pigment captures most light energy in photosynthesis?",
+            "choices": [
+              "Anthocyanin",
+              "Chlorophyll",
+              "Hemoglobin",
+              "Carotene"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chlorophyll a is the main light-absorbing pigment in most plants.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-007",
+            "prompt": "Why do autumn leaves turn yellow or orange?",
+            "choices": [
+              "The leaves absorb more green light",
+              "Chlorophyll breaks down and other pigments show",
+              "The leaves make more chlorophyll",
+              "The leaves become warmer"
+            ],
+            "correctIndex": 1,
+            "explanation": "As chlorophyll breaks down in autumn, yellow and orange carotenoids become visible.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-008",
+            "prompt": "A leaf reflects a lot of green light but absorbs blue and red. Which pigment group fits this pattern best?",
+            "choices": [
+              "Hemoglobin",
+              "Chlorophylls",
+              "Fungal pigments",
+              "Anthocyanins only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chlorophylls absorb blue and red wavelengths and reflect green, matching the leaf's color.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-046",
+            "prompt": "Why does a leaf that is missing chlorophyll look pale or white?",
+            "choices": [
+              "Pale leaves have more oxygen",
+              "Without chlorophyll, less light is absorbed for photosynthesis",
+              "Chlorophyll makes leaves transparent",
+              "Chlorophyll is a white pigment"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without green pigment, leaves cannot capture light well, and they lose their color.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-047",
+            "prompt": "Why might a purple leaf still perform photosynthesis?",
+            "choices": [
+              "Purple leaves do not need light",
+              "It has no chlorophyll at all",
+              "Purple pigments make sugar directly",
+              "It contains chlorophyll along with other pigments"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many purple leaves contain chlorophyll, but red or purple pigments mask the green color.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-072",
+            "prompt": "Which pigment group includes chlorophyll a and b?",
+            "choices": [
+              "Chlorophylls",
+              "Hemoglobin",
+              "Anthocyanins only",
+              "Carotenoids only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chlorophylls a and b are the main green photosynthetic pigments.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-085",
+            "prompt": "Why do leaves look green in the afternoon?",
+            "choices": [
+              "Leaves make green light",
+              "Chlorophyll absorbs only green",
+              "Chlorophyll reflects more green light than other colors",
+              "Green light makes leaves grow"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chlorophyll absorbs most red and blue light and reflects green.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +428,118 @@
             "explanation": "Without light, photosynthesis slows or stops, so less glucose is made.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-009",
+            "prompt": "Where does photosynthesis mainly take place?",
+            "choices": [
+              "Stems without chlorophyll",
+              "Roots",
+              "Flower petals only",
+              "Chloroplasts in leaf mesophyll cells"
+            ],
+            "correctIndex": 3,
+            "explanation": "Most photosynthesis happens in chloroplasts within mesophyll cells of the leaf.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-010",
+            "prompt": "What is the main tissue layer where photosynthesis happens?",
+            "choices": [
+              "Phloem",
+              "Epidermis",
+              "Xylem",
+              "Mesophyll"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mesophyll cells are packed with chloroplasts and capture light.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-011",
+            "prompt": "Why do palisade mesophyll cells contain many chloroplasts?",
+            "choices": [
+              "They are close to the upper leaf surface where light is strongest",
+              "They are part of the roots",
+              "They store water",
+              "They make the leaf waterproof"
+            ],
+            "correctIndex": 0,
+            "explanation": "Palisade cells sit near the light-facing surface and have dense chloroplasts to capture light.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-048",
+            "prompt": "Which cell structure contains chlorophyll?",
+            "choices": [
+              "Nucleus",
+              "Ribosome",
+              "Chloroplast",
+              "Vacuole"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chlorophyll is stored in chloroplasts, where light reactions occur.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-049",
+            "prompt": "Why do leaves have a thin, flat shape?",
+            "choices": [
+              "To let light reach many cells and gases diffuse quickly",
+              "To make them easy to break",
+              "To block light",
+              "To hold more water"
+            ],
+            "correctIndex": 0,
+            "explanation": "A flat leaf spreads chloroplasts for light capture and shortens gas diffusion distances.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-050",
+            "prompt": "Why do spongy mesophyll cells have large air spaces between them?",
+            "choices": [
+              "They store soil water",
+              "They block carbon dioxide",
+              "They make the leaf heavier",
+              "They allow gases to move inside the leaf"
+            ],
+            "correctIndex": 3,
+            "explanation": "Air spaces let carbon dioxide and oxygen diffuse to and from cells.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-073",
+            "prompt": "Which leaf tissue is packed with chloroplasts for photosynthesis?",
+            "choices": [
+              "Mesophyll",
+              "Epidermis",
+              "Cork",
+              "Cortex"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mesophyll cells in the middle of the leaf contain most chloroplasts.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-086",
+            "prompt": "Why is photosynthesis in leaves often limited by carbon dioxide on a hot, dry day?",
+            "choices": [
+              "Leaves stop absorbing light",
+              "Roots block carbon dioxide",
+              "Carbon dioxide rises on dry days",
+              "Stomata close to save water, so less carbon dioxide enters"
+            ],
+            "correctIndex": 3,
+            "explanation": "Closing stomata limits gas exchange and reduces carbon dioxide uptake.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +596,132 @@
             "explanation": "Open stomata supply carbon dioxide when light is available to drive photosynthesis.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-012",
+            "prompt": "What are the tiny pores on a leaf called?",
+            "choices": [
+              "Tiny openings on leaves that let gases in and out",
+              "Seed coats",
+              "Roots that take up water",
+              "Sugar-storing cells in stems"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stomata are pores with guard cells that control gas exchange and water loss.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-013",
+            "prompt": "What controls the opening of stomata?",
+            "choices": [
+              "Root hairs",
+              "Bark",
+              "Guard cells",
+              "Phloem"
+            ],
+            "correctIndex": 2,
+            "explanation": "Guard cells change shape to open or close a stoma.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-014",
+            "prompt": "Why do plants close stomata on hot, dry days?",
+            "choices": [
+              "To warm the leaf",
+              "To trap carbon dioxide",
+              "To reduce water loss",
+              "To make more oxygen"
+            ],
+            "correctIndex": 2,
+            "explanation": "Closing stomata slows transpiration, which conserves water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-015",
+            "prompt": "A plant closes its stomata in the middle of a sunny day. What is the likely trade-off?",
+            "choices": [
+              "Oxygen is trapped in the leaf",
+              "More carbon dioxide enters",
+              "Sugar moves faster in phloem",
+              "Less water is lost but less carbon dioxide enters for photosynthesis"
+            ],
+            "correctIndex": 3,
+            "explanation": "Closing stomata protects water but limits carbon dioxide uptake, lowering photosynthesis.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-051",
+            "prompt": "Why do stomata mostly open in the day?",
+            "choices": [
+              "Darkness opens stomata",
+              "Light triggers guard cells to take in water and open",
+              "Stomata never change",
+              "Stomata open only at night"
+            ],
+            "correctIndex": 1,
+            "explanation": "Light causes guard cells to take in potassium and water, making them swell and open.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-052",
+            "prompt": "What happens to guard cells when they lose water?",
+            "choices": [
+              "They become flaccid and the stoma closes",
+              "They turn into root hairs",
+              "They swell and the stoma opens",
+              "They make the leaf heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Losing turgor pressure makes guard cells shrink and close the pore.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-074",
+            "prompt": "What do guard cells surround?",
+            "choices": [
+              "A seed",
+              "A root hair",
+              "A stoma",
+              "A petal"
+            ],
+            "correctIndex": 2,
+            "explanation": "Guard cells form a pair around each stoma and control its opening.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-087",
+            "prompt": "What is a stoma plural?",
+            "choices": [
+              "Stomacs",
+              "Stomata",
+              "Stomas only",
+              "Stomae"
+            ],
+            "correctIndex": 1,
+            "explanation": "The plural of stoma is stomata.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-088",
+            "prompt": "Why do guard cells swell when they take in water?",
+            "choices": [
+              "They move sugar to roots",
+              "They become heavier",
+              "Their shape changes and opens the stoma",
+              "They release oxygen"
+            ],
+            "correctIndex": 2,
+            "explanation": "Water uptake increases turgor pressure, which bows the guard cells apart.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +771,132 @@
             "explanation": "Dry, moving air takes water vapor away from leaves faster, which increases transpiration.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-016",
+            "prompt": "What is the name for water vapor lost from leaves?",
+            "choices": [
+              "Sugar moving in phloem",
+              "Oxygen entering root cells",
+              "Water vapor loss from leaves",
+              "Water moving from soil into roots"
+            ],
+            "correctIndex": 2,
+            "explanation": "Transpiration is the loss of water vapor from leaves, mostly through stomata.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-017",
+            "prompt": "What pulls water up through a plant during transpiration?",
+            "choices": [
+              "Roots pushing upward",
+              "Wind inside the stem",
+              "Water evaporating from leaves",
+              "Gravity on leaves"
+            ],
+            "correctIndex": 2,
+            "explanation": "Evaporation creates a pull that moves water up through the xylem in a continuous column.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-018",
+            "prompt": "Why can transpiration cool a leaf?",
+            "choices": [
+              "Water absorbs sunlight and stores it",
+              "Water makes the leaf heavier",
+              "Leaves reflect heat through their veins",
+              "Evaporating water takes heat energy from the leaf"
+            ],
+            "correctIndex": 3,
+            "explanation": "Water needs energy to change from liquid to vapor, so evaporation removes heat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-053",
+            "prompt": "What is the main route for water loss from a plant?",
+            "choices": [
+              "Roots in soil",
+              "Stomata on leaves",
+              "Bark on the stem",
+              "Seeds in fruit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Most transpiration occurs through stomata on the leaves.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-054",
+            "prompt": "Why does wind increase transpiration?",
+            "choices": [
+              "It stops water from moving",
+              "It makes stomata close",
+              "It warms the soil",
+              "It removes humid air near leaves"
+            ],
+            "correctIndex": 3,
+            "explanation": "Moving air carries away water vapor, which keeps the gradient steep and speeds water loss.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-055",
+            "prompt": "Why can a plant lose more water through transpiration on a dry day than a humid day?",
+            "choices": [
+              "Dry air has no oxygen",
+              "Dry air makes stomata close",
+              "Dry air has a steeper vapor gradient out of the leaf",
+              "Humid air has more water inside the leaf"
+            ],
+            "correctIndex": 2,
+            "explanation": "A larger difference in water vapor between leaf and air increases diffusion out of the leaf.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-075",
+            "prompt": "What does transpiration move through the plant?",
+            "choices": [
+              "Oxygen only",
+              "Sugar",
+              "Starch",
+              "Water"
+            ],
+            "correctIndex": 3,
+            "explanation": "Transpiration pulls water from roots to leaves through xylem.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-089",
+            "prompt": "How does transpiration help move minerals?",
+            "choices": [
+              "It pushes minerals into the soil",
+              "It stops mineral uptake",
+              "It moves minerals through phloem only",
+              "It draws water and dissolved minerals up through xylem"
+            ],
+            "correctIndex": 3,
+            "explanation": "Water carrying dissolved minerals moves upward as water evaporates from leaves.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-090",
+            "prompt": "What effect does high humidity have on transpiration?",
+            "choices": [
+              "It stops all stomata permanently",
+              "It reduces transpiration by lowering the vapor gradient",
+              "It changes leaf color",
+              "It increases transpiration greatly"
+            ],
+            "correctIndex": 1,
+            "explanation": "When air is humid, less water vapor diffuses out of the leaf.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +946,118 @@
             "explanation": "Small or spiny leaves have less surface area for transpiration, which conserves water.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-019",
+            "prompt": "Why do many leaves have most stomata on the underside?",
+            "choices": [
+              "It makes the leaf lighter",
+              "It stores sugar",
+              "It reduces water loss from direct sun",
+              "It helps roots absorb water"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stomata on the shaded underside lose less water than those exposed to full sun.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-020",
+            "prompt": "What happens to transpiration if a leaf has many stomata on the upper surface in full sun?",
+            "choices": [
+              "It stops completely",
+              "It increases",
+              "It is unchanged",
+              "It decreases"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sun on the upper surface raises leaf temperature and increases water loss through exposed stomata.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-021",
+            "prompt": "Why is a shaded underside with stomata helpful in dry climates?",
+            "choices": [
+              "It reduces evaporation while still allowing carbon dioxide uptake",
+              "It blocks all gas exchange",
+              "It makes the plant taller",
+              "It stores water in the vein"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stomata in cooler, shaded areas lose less water while still allowing enough gas exchange.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-056",
+            "prompt": "Why is the underside of a leaf often cooler?",
+            "choices": [
+              "It holds more water",
+              "It is closer to the roots",
+              "It is shaded and gets less direct sunlight",
+              "It reflects more heat from the sun"
+            ],
+            "correctIndex": 2,
+            "explanation": "Shaded surfaces stay cooler, reducing transpiration from stomata there.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-057",
+            "prompt": "Why might a desert plant have stomata in pits or recessed grooves?",
+            "choices": [
+              "It increases wind speed",
+              "It makes the pores larger",
+              "It blocks light from the pores",
+              "It reduces air movement over the pores and lowers water loss"
+            ],
+            "correctIndex": 3,
+            "explanation": "Recessed stomata keep humid air around the pore, reducing water loss.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-076",
+            "prompt": "Which surface of a leaf usually has the fewest stomata in many plants?",
+            "choices": [
+              "Root surface",
+              "Upper surface",
+              "Lower surface",
+              "Stem surface"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many plants keep fewer stomata on the sun-exposed upper surface.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-091",
+            "prompt": "What controls how much water a leaf loses?",
+            "choices": [
+              "Seed size",
+              "Root length only",
+              "Stomatal opening",
+              "Bark thickness"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stomata are the main control point for water loss from leaves.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-092",
+            "prompt": "Why might a plant with fewer stomata lose less water but take in less carbon dioxide?",
+            "choices": [
+              "It prevents sunlight",
+              "It makes more sugar directly",
+              "Fewer openings reduce both water loss and gas exchange",
+              "It stores carbon dioxide"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stomata control both gas exchange and water loss, so fewer pores reduce both.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1114,118 @@
             "explanation": "Roots hold the plant in place and absorb water and minerals.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-022",
+            "prompt": "What do root hairs do?",
+            "choices": [
+              "Store starch in roots",
+              "Make sugar from sunlight",
+              "Carry sugar to the leaves",
+              "Absorb water and minerals from soil"
+            ],
+            "correctIndex": 3,
+            "explanation": "Root hairs greatly increase surface area for absorbing water and minerals.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-023",
+            "prompt": "Why do root hairs help a plant?",
+            "choices": [
+              "They remove carbon dioxide",
+              "They increase surface area for absorption",
+              "They make the root heavier",
+              "They store oxygen for leaves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Many thin root hairs create a large surface area in contact with soil water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-024",
+            "prompt": "Why might a plant wilt after its root hairs are damaged?",
+            "choices": [
+              "Its stomata close at night",
+              "It makes too much sugar",
+              "It cannot absorb enough water to replace water lost through transpiration",
+              "Its leaves become too heavy to hold up"
+            ],
+            "correctIndex": 2,
+            "explanation": "Losing root hair surface area reduces water uptake, so leaves can lose water faster than roots replace it.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-058",
+            "prompt": "What is the main purpose of root hairs in soil?",
+            "choices": [
+              "To increase the contact area for water absorption",
+              "To make fruit",
+              "To make the plant stand upright",
+              "To store seeds"
+            ],
+            "correctIndex": 0,
+            "explanation": "Root hairs extend into soil pores and raise the surface area for absorption.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-059",
+            "prompt": "Why do root hairs grow near the root tip?",
+            "choices": [
+              "Roots grow hairs only in the dark",
+              "Hairs come from the leaves",
+              "Roots grow hairs only in water",
+              "The root tip area is where new cells elongate and form hairs"
+            ],
+            "correctIndex": 3,
+            "explanation": "Root hairs form from epidermal cells in the zone just behind the root tip.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-077",
+            "prompt": "What do roots absorb from soil?",
+            "choices": [
+              "Water and minerals",
+              "Sugar",
+              "Carbon dioxide gas",
+              "Oxygen gas only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Roots absorb water and dissolved minerals through root hairs.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-093",
+            "prompt": "What is the main job of the root cortex?",
+            "choices": [
+              "Produce fruit",
+              "Carry sugar to leaves only",
+              "Store and move water and minerals toward the vascular tissue",
+              "Make seeds"
+            ],
+            "correctIndex": 2,
+            "explanation": "The root cortex helps move absorbed water inward to the xylem.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-094",
+            "prompt": "Why do root hairs die off and get replaced as roots grow?",
+            "choices": [
+              "Roots stop absorbing water permanently",
+              "Leaves produce root hairs",
+              "New root hairs form near the growing tip",
+              "Root hairs grow only once"
+            ],
+            "correctIndex": 2,
+            "explanation": "Root hairs are short-lived and new ones form behind the tip as roots extend.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1275,132 @@
             "explanation": "Xylem and phloem together form the plant’s vascular tissue.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-025",
+            "prompt": "Which tissue carries water up a plant?",
+            "choices": [
+              "Xylem",
+              "Epidermis",
+              "Cambium",
+              "Phloem"
+            ],
+            "correctIndex": 0,
+            "explanation": "Xylem transports water and dissolved minerals from roots to leaves.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-026",
+            "prompt": "Which tissue carries sugar through the plant?",
+            "choices": [
+              "Pith",
+              "Xylem",
+              "Cork",
+              "Phloem"
+            ],
+            "correctIndex": 3,
+            "explanation": "Phloem moves sugars from sources like leaves to sinks like roots and fruits.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-027",
+            "prompt": "Why is xylem made of dead cells?",
+            "choices": [
+              "Dead cells produce more sugar",
+              "Hollow cell walls form tubes that water can flow through",
+              "Dead cells stop transpiration",
+              "Dead cells are lighter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dead xylem cells are hollow tubes that allow water to move without obstruction.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-028",
+            "prompt": "What moves water upward through xylem in tall trees, with little energy from the plant?",
+            "choices": [
+              "Phloem pumping",
+              "Gravity from leaves",
+              "Transpiration pull",
+              "Root pressure only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Evaporation from leaves pulls a continuous water column upward through xylem, and cohesion keeps it together.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-060",
+            "prompt": "What is the name of the tissue that conducts water up the stem?",
+            "choices": [
+              "Periderm",
+              "Phloem",
+              "Cork",
+              "Xylem"
+            ],
+            "correctIndex": 3,
+            "explanation": "Xylem is the vascular tissue that carries water and minerals upward.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-061",
+            "prompt": "Why is a ring of bark removed from a tree usually fatal to it over time?",
+            "choices": [
+              "Bark makes water rise",
+              "Phloem is removed, so sugar cannot reach the roots",
+              "Xylem is removed, so roots get no sugar",
+              "The tree cannot make leaves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cutting phloem stops sugar movement to the roots and eventually starves them.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-078",
+            "prompt": "What tissue contains sieve tubes?",
+            "choices": [
+              "Pith",
+              "Phloem",
+              "Xylem",
+              "Cork"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sieve tubes carry sugars in the phloem.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-095",
+            "prompt": "What tissue surrounds the xylem and phloem inside a stem?",
+            "choices": [
+              "Epidermis only",
+              "Vascular bundle sheath or cortex",
+              "Seed coat",
+              "Cork"
+            ],
+            "correctIndex": 1,
+            "explanation": "Vascular tissues are arranged in bundles within surrounding ground tissue.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-096",
+            "prompt": "Why is the xylem in a tall tree able to move water against gravity?",
+            "choices": [
+              "Gravity pushes water up",
+              "Roots pump water to the top",
+              "Water molecules cohere and form a continuous column pulled by evaporation",
+              "Phloem pushes water up"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cohesion and transpiration pull keep the water column continuous.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1450,118 @@
             "explanation": "40 mL − 25 mL = 15 mL is kept in the plant.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-029",
+            "prompt": "Where do plants get the sugar that phloem transports?",
+            "choices": [
+              "Air, where it is formed from oxygen",
+              "Soil, where roots take it up",
+              "Leaves, where photosynthesis makes it",
+              "Water, where it is split"
+            ],
+            "correctIndex": 2,
+            "explanation": "Photosynthesis in leaves makes sugar, which phloem carries to other parts of the plant.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-030",
+            "prompt": "What is a sink in phloem transport?",
+            "choices": [
+              "A part that makes sugar",
+              "A part of the plant that uses or stores sugar, such as roots",
+              "The soil around the roots",
+              "The xylem tube"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sinks are growing or storage tissues that receive sugars from phloem.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-031",
+            "prompt": "Why would a tree's roots starve if its bark is ringed and phloem is cut?",
+            "choices": [
+              "Oxygen cannot reach the leaves",
+              "Sugar cannot reach the roots from the leaves",
+              "Water stops entering the leaves",
+              "Photosynthesis stops at night"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cutting phloem stops sugar flow to roots, which can eventually kill the root system.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-062",
+            "prompt": "Where does sugar move to in a plant from a storage root?",
+            "choices": [
+              "To growing leaves and buds",
+              "To the atmosphere",
+              "To the dead bark",
+              "To the soil"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sugar moves from sources to sinks, which may include growing leaves and buds.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-063",
+            "prompt": "In spring, sugar moves from stored starch in roots to growing shoots. What is this called?",
+            "choices": [
+              "Photolysis",
+              "Remobilization of stored sugar",
+              "Germination",
+              "Transpiration"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stored sugars move through phloem to growth sites when the plant starts new growth.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-079",
+            "prompt": "Which tissue moves sugars from leaves to roots?",
+            "choices": [
+              "Epidermis",
+              "Phloem",
+              "Cortex",
+              "Xylem"
+            ],
+            "correctIndex": 1,
+            "explanation": "Phloem transports sugars from sources to sinks throughout the plant.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-097",
+            "prompt": "What is a source in phloem transport?",
+            "choices": [
+              "A part that makes or stores sugar for export",
+              "A part that uses sugar only",
+              "The xylem",
+              "The soil"
+            ],
+            "correctIndex": 0,
+            "explanation": "Leaves are sources when they make more sugar than they use.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-098",
+            "prompt": "Why does phloem sugar move from high to low pressure in the sieve tubes?",
+            "choices": [
+              "It moves by diffusion through bark",
+              "It moves by pressure flow from source to sink",
+              "It moves by xylem pressure",
+              "It moves by gravity only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pressure flow moves sugar-rich sap from sources to sinks.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1618,132 @@
             "explanation": "Pollination is the transfer of pollen to the stigma of a flower.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-032",
+            "prompt": "What does a fruit develop from?",
+            "choices": [
+              "The roots",
+              "The stem nodes",
+              "The leaf veins",
+              "The ovary of a flower"
+            ],
+            "correctIndex": 3,
+            "explanation": "After fertilization, the ovary wall usually becomes the fruit wall.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-033",
+            "prompt": "What becomes the seed after fertilization?",
+            "choices": [
+              "The ovule",
+              "The stamen",
+              "The petal",
+              "The sepal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fertilized ovules develop into seeds.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-034",
+            "prompt": "Which part of a flower receives pollen?",
+            "choices": [
+              "Petal",
+              "Sepal",
+              "Anther",
+              "Stigma"
+            ],
+            "correctIndex": 3,
+            "explanation": "The stigma is the sticky tip of the pistil that catches pollen.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-035",
+            "prompt": "Why does an apple fruit often contain several seeds?",
+            "choices": [
+              "Each fertilized ovule can form a seed",
+              "Each petal makes one seed",
+              "The stem divides into seeds",
+              "Each stamen makes a fruit"
+            ],
+            "correctIndex": 0,
+            "explanation": "A fruit can hold many seeds because it develops from an ovary containing many ovules.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-064",
+            "prompt": "What part of the flower becomes the fruit?",
+            "choices": [
+              "Sepal",
+              "Stamen",
+              "Petal",
+              "Ovary"
+            ],
+            "correctIndex": 3,
+            "explanation": "The ovary wall develops into the fruit, while ovules become seeds.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-065",
+            "prompt": "Why does a tomato flower need pollination to form a fruit?",
+            "choices": [
+              "Pollen makes the sepals grow",
+              "Fertilization is needed to trigger the ovary to develop",
+              "Pollen makes the stem thicker",
+              "Pollen stops the fruit from ripening"
+            ],
+            "correctIndex": 1,
+            "explanation": "Fertilization triggers hormonal changes that cause the ovary to develop into fruit.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-080",
+            "prompt": "What forms from the ovules of a flower?",
+            "choices": [
+              "Fruit wall",
+              "Seeds",
+              "Pollen",
+              "Petals"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ovules become seeds after fertilization.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-099",
+            "prompt": "What part of a flower develops into a fruit after fertilization?",
+            "choices": [
+              "Filament",
+              "Ovary",
+              "Anther",
+              "Sepal"
+            ],
+            "correctIndex": 1,
+            "explanation": "The ovary wall swells to become the fruit.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-100",
+            "prompt": "What hormone-like signal triggers fruit development after pollination?",
+            "choices": [
+              "Insulin",
+              "Auxin and gibberellin",
+              "Melatonin",
+              "Adrenaline"
+            ],
+            "correctIndex": 1,
+            "explanation": "Plant hormones such as auxins and gibberellins help trigger fruit growth after fertilization.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1793,118 @@
             "explanation": "Warmth alone is not enough. Without water, the seed usually cannot germinate.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-036",
+            "prompt": "What does a seed need to germinate?",
+            "choices": [
+              "Water, oxygen and suitable temperature",
+              "Salty soil",
+              "Direct sunlight only",
+              "Darkness and ice"
+            ],
+            "correctIndex": 0,
+            "explanation": "Most seeds need water, oxygen and a suitable temperature to begin growing.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-037",
+            "prompt": "Why does a dry seed not germinate?",
+            "choices": [
+              "It lacks water needed for metabolism",
+              "It has no embryo",
+              "It has too much light",
+              "It has too much water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Water must enter the seed to activate enzymes and start growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-038",
+            "prompt": "Why do some seeds need a cold period before they germinate?",
+            "choices": [
+              "It removes the seed coat",
+              "It kills all the embryos",
+              "It makes the seed heavier",
+              "It breaks dormancy and signals it is a safe time to grow"
+            ],
+            "correctIndex": 3,
+            "explanation": "Many seeds in cold climates use cold exposure to prevent sprouting before spring.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-066",
+            "prompt": "What does a seed coat do?",
+            "choices": [
+              "Makes the seed float",
+              "Protects the embryo and controls water entry",
+              "Holds the seed in the fruit",
+              "Makes the seed produce sugar"
+            ],
+            "correctIndex": 1,
+            "explanation": "The seed coat protects the embryo and regulates water uptake.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-067",
+            "prompt": "Why do seeds need oxygen to germinate?",
+            "choices": [
+              "They need oxygen to float",
+              "They need oxygen to make sugar in the dark",
+              "They need oxygen to make the seed coat",
+              "They need oxygen to release energy for growth"
+            ],
+            "correctIndex": 3,
+            "explanation": "Respiration in the embryo releases energy that powers growth after water uptake.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-081",
+            "prompt": "What is the embryonic plant inside a seed?",
+            "choices": [
+              "Embryo",
+              "Root hair",
+              "Fruit",
+              "Pollen"
+            ],
+            "correctIndex": 0,
+            "explanation": "The embryo is the young plant that develops when the seed germinates.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-101",
+            "prompt": "What tissue in a seed stores food for the seedling?",
+            "choices": [
+              "Root hair",
+              "Seed coat only",
+              "Endosperm or cotyledons",
+              "Pollen grain"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stored food is found in the endosperm or in cotyledons of many seeds.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-102",
+            "prompt": "Why does a dormant seed stay in the soil without sprouting?",
+            "choices": [
+              "It has no embryo",
+              "It is already growing",
+              "It has too much oxygen",
+              "It lacks the right signals such as water, temperature or light"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dormancy keeps seeds from germinating until conditions favor growth.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1954,118 @@
             "explanation": "120 ÷ 40 = 3 new plants.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-botany-039",
+            "prompt": "How are seeds spread?",
+            "choices": [
+              "Only by soil",
+              "Only by sunlight",
+              "By wind, water, animals or explosive pods",
+              "Only by roots"
+            ],
+            "correctIndex": 2,
+            "explanation": "Seed dispersal uses many methods to move seeds away from the parent plant.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-040",
+            "prompt": "Why do some plants make fruits that animals eat?",
+            "choices": [
+              "Animals spread seeds in their droppings",
+              "Animals carry water to roots",
+              "Animals pollinate the roots",
+              "Animals make the seeds sprout"
+            ],
+            "correctIndex": 0,
+            "explanation": "Seeds passing through an animal can be deposited far from the parent plant.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-041",
+            "prompt": "A plant produces light, fluffy seeds with wings. Which dispersal method is the best match?",
+            "choices": [
+              "Animal gut",
+              "Floating in water only",
+              "Wind",
+              "Explosive pods"
+            ],
+            "correctIndex": 2,
+            "explanation": "Wings and fluff help seeds travel with air currents.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-068",
+            "prompt": "Why do some seeds have hooks or spines?",
+            "choices": [
+              "They keep seeds in the soil",
+              "They make seeds taste sweet",
+              "They attach to animal fur and spread",
+              "They absorb water faster"
+            ],
+            "correctIndex": 2,
+            "explanation": "Burrs hitch rides on animals and move seeds to new places.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-069",
+            "prompt": "Why do some plants have seeds that float on water?",
+            "choices": [
+              "They sink quickly in water",
+              "They can be carried by rivers and ocean currents",
+              "They need water to grow",
+              "They use water to make sugar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Floating seeds can travel long distances along waterways.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-082",
+            "prompt": "Which seeds are often spread by animals that eat them?",
+            "choices": [
+              "Berries and other fleshy fruits",
+              "Pine cones only",
+              "Stones only",
+              "Dry grass seeds only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fleshy fruits are eaten by animals, and the seeds pass through the gut.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-103",
+            "prompt": "Which seed type is often spread by ants?",
+            "choices": [
+              "Pine cones only",
+              "Seeds with fatty attachments",
+              "Seeds that float in air",
+              "Heavy stones"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ants carry seeds with fatty nutrients and leave the seeds in their nests.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-botany-104",
+            "prompt": "Why is seed dispersal important for a plant population?",
+            "choices": [
+              "It reduces competition between parent and offspring plants",
+              "It makes all seeds identical",
+              "It stops germination completely",
+              "It increases the parent plant's height"
+            ],
+            "correctIndex": 0,
+            "explanation": "Spreading seeds away from the parent reduces competition for light, water and nutrients.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

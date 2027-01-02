@@ -50,6 +50,118 @@
             "explanation": "Oxygen enters water at the surface from the air and from plants, so the surface can be richer in oxygen.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-001",
+            "prompt": "Why do fish need dissolved oxygen?",
+            "choices": [
+              "They use it to grow fins",
+              "They use it to make salt",
+              "They use it to make shells",
+              "They use it for respiration"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fish take in dissolved oxygen through their gills to support cellular respiration.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-002",
+            "prompt": "What is a typical healthy range of dissolved oxygen for many warm-water fish?",
+            "choices": [
+              "Above about 5 mg/L",
+              "Below 0.5 mg/L",
+              "Zero",
+              "Exactly 20 mg/L"
+            ],
+            "correctIndex": 0,
+            "explanation": "Many fish need at least about 5 mg/L of dissolved oxygen to thrive.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-003",
+            "prompt": "Why does warm water hold less dissolved oxygen than cold water?",
+            "choices": [
+              "Heat converts oxygen into salt",
+              "Warm water makes more oxygen sink",
+              "Warm water has no oxygen",
+              "Gases are less soluble at higher temperatures"
+            ],
+            "correctIndex": 3,
+            "explanation": "Solubility of gases decreases as temperature rises.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-037",
+            "prompt": "A trout needs dissolved oxygen above about 7 mg/L. Which water sample is likely best for trout?",
+            "choices": [
+              "Water at 1 mg/L",
+              "Water at 0.5 mg/L",
+              "Water at 3 mg/L",
+              "Water at 9 mg/L"
+            ],
+            "correctIndex": 3,
+            "explanation": "Higher dissolved oxygen better supports cold-water fish like trout.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-038",
+            "prompt": "Why do fish sometimes gasp at the surface of a pond in summer?",
+            "choices": [
+              "Warm water adds oxygen",
+              "Fish prefer surface air",
+              "Surface water is colder",
+              "Warm water holds less oxygen and fish need more"
+            ],
+            "correctIndex": 3,
+            "explanation": "Low dissolved oxygen in warm water can cause fish to seek more oxygen at the surface.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-061",
+            "prompt": "What does turbidity measure?",
+            "choices": [
+              "Water temperature",
+              "Salt content",
+              "Cloudiness caused by suspended particles",
+              "Acidity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Turbidity indicates how cloudy water is.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-062",
+            "prompt": "A water sample is very turbid. What is a likely cause?",
+            "choices": [
+              "Suspended sediment or algae",
+              "Dissolved oxygen only",
+              "Too much pH",
+              "Clear glass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Suspended particles scatter light.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-093",
+            "prompt": "What is a water sample's chain of custody?",
+            "choices": [
+              "A type of filter",
+              "A sampling tool",
+              "A record of who handled it",
+              "A pH scale"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chain of custody documents handling.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "Plants and algae make oxygen only in light. At night they still use it, so levels can fall by morning.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-004",
+            "prompt": "What uses up dissolved oxygen in water?",
+            "choices": [
+              "Sunlight alone",
+              "Salt crystals",
+              "Rocks on the bottom",
+              "Decomposition of organic matter"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bacteria that break down organic matter consume oxygen.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-005",
+            "prompt": "Why does decaying leaf litter lower dissolved oxygen?",
+            "choices": [
+              "Leaves make oxygen disappear",
+              "Leaves heat the water to steam",
+              "Leaves add salt to the water",
+              "Microbes consume oxygen while breaking down the material"
+            ],
+            "correctIndex": 3,
+            "explanation": "Decomposers use oxygen, lowering the amount left in the water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-006",
+            "prompt": "A lake has a sudden fish die-off after a heavy algae bloom. What is a likely cause?",
+            "choices": [
+              "Oxygen depletion as the algae die and decompose",
+              "Too much sunlight on the fish",
+              "Salt from the algae",
+              "Cold water from rain"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dying algae are decomposed by bacteria, which use up oxygen.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-039",
+            "prompt": "Which process removes oxygen from water besides respiration?",
+            "choices": [
+              "Evaporation only",
+              "Photosynthesis only",
+              "Filtration",
+              "Decomposition"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bacteria that decompose organic matter use dissolved oxygen.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-040",
+            "prompt": "A pond has high organic waste and low flow. What is the likely oxygen trend?",
+            "choices": [
+              "Oxygen becomes zero instantly",
+              "Oxygen stays the same",
+              "Oxygen increases steadily",
+              "Oxygen decreases"
+            ],
+            "correctIndex": 3,
+            "explanation": "Decomposition uses oxygen faster than it is replaced in stagnant water.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-063",
+            "prompt": "Which property is measured on the pH scale?",
+            "choices": [
+              "Water depth",
+              "Mass of solids",
+              "Light intensity",
+              "Acidity or basicity"
+            ],
+            "correctIndex": 3,
+            "explanation": "pH is a measure of hydrogen ion concentration.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-064",
+            "prompt": "A pH of 4 compared with a pH of 7 is how much more acidic?",
+            "choices": [
+              "1,000 times",
+              "Twice",
+              "Three times",
+              "The same"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each pH unit is a tenfold change, so 10³ = 1,000 times.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-094",
+            "prompt": "Why should samples be labeled immediately?",
+            "choices": [
+              "To prevent mix-ups",
+              "To make them heavier",
+              "To change color",
+              "To raise pH"
+            ],
+            "correctIndex": 0,
+            "explanation": "Labels prevent confusion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "6 mg/L × 50 L = 300 mg.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-007",
+            "prompt": "What is a healthy range for dissolved oxygen in many streams?",
+            "choices": [
+              "About 6 to 8 mg/L",
+              "About 0.6 to 0.8 mg/L",
+              "About 600 to 800 mg/L",
+              "About 60 to 80 mg/L"
+            ],
+            "correctIndex": 0,
+            "explanation": "Many streams support healthy aquatic life at around 6 to 8 mg/L.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-008",
+            "prompt": "Why is dissolved oxygen measured in milligrams per liter?",
+            "choices": [
+              "It gives the mass of oxygen in a liter of water",
+              "It gives the temperature of oxygen",
+              "It gives the volume of water in a milligram",
+              "It gives the pH of oxygen"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mg/L expresses the concentration of dissolved oxygen by mass per volume.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-009",
+            "prompt": "A river's dissolved oxygen falls from 8 mg/L to 3 mg/L after a warm spell. What is the most likely explanation?",
+            "choices": [
+              "Fish removed oxygen by breathing out",
+              "Warmer water holds less oxygen and decay uses more",
+              "Water became saltier only",
+              "The river was covered by rocks"
+            ],
+            "correctIndex": 1,
+            "explanation": "Higher temperature lowers solubility, and decomposition can use up the remaining oxygen.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-041",
+            "prompt": "What unit is commonly used for dissolved oxygen?",
+            "choices": [
+              "°C",
+              "mg/L",
+              "mL/min",
+              "kg/m³"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dissolved oxygen is reported as milligrams per liter.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-042",
+            "prompt": "A stream measures 2 mg/L dissolved oxygen. What does this suggest?",
+            "choices": [
+              "Oxygen is not measurable",
+              "The stream has too much oxygen",
+              "The stream is saturated",
+              "Oxygen is low enough to stress many aquatic organisms"
+            ],
+            "correctIndex": 3,
+            "explanation": "Very low dissolved oxygen can harm fish and other organisms.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-065",
+            "prompt": "Why does dissolved oxygen matter for aquatic life?",
+            "choices": [
+              "It removes pathogens",
+              "It makes water salty",
+              "Fish and other organisms need it to breathe",
+              "It stops algae"
+            ],
+            "correctIndex": 2,
+            "explanation": "Aquatic organisms use dissolved oxygen.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-066",
+            "prompt": "Dissolved oxygen drops after a large algae bloom dies. Why?",
+            "choices": [
+              "Sunlight increases",
+              "Decomposing bacteria consume oxygen",
+              "Water warms",
+              "Algae release salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Decomposition uses oxygen.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-095",
+            "prompt": "What is a reagent blank?",
+            "choices": [
+              "A filter",
+              "A pH standard",
+              "A sample with pollutants",
+              "A control using the reagents without sample"
+            ],
+            "correctIndex": 3,
+            "explanation": "Reagent blanks check reagent contamination.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Dense algae shade the water, so submerged plants cannot photosynthesize well.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-010",
+            "prompt": "What is an algae bloom?",
+            "choices": [
+              "A deep lake layer",
+              "A type of fish",
+              "A rock formation",
+              "A rapid increase in algae population"
+            ],
+            "correctIndex": 3,
+            "explanation": "Blooms are rapid algae increases that can change water chemistry.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-011",
+            "prompt": "What often causes an algae bloom?",
+            "choices": [
+              "Excess nutrients such as nitrogen and phosphorus",
+              "Too much dissolved oxygen",
+              "Cold ice cover only",
+              "Too little sunlight"
+            ],
+            "correctIndex": 0,
+            "explanation": "Nutrient-rich water encourages rapid algae growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-012",
+            "prompt": "Why can an algae bloom be harmful after it dies?",
+            "choices": [
+              "It removes all light",
+              "It adds salt",
+              "It makes the water colder",
+              "Decomposition can deplete oxygen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dead algae decompose and consume oxygen, sometimes leading to low-oxygen zones.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-043",
+            "prompt": "What is a common result of a large algae bloom?",
+            "choices": [
+              "Fluctuating oxygen levels, including nighttime lows",
+              "Clearer water always",
+              "Loss of all algae",
+              "Constant high oxygen only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Algae make oxygen by day and consume it at night, so oxygen can swing widely.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-044",
+            "prompt": "Why can a bloom cause a fish kill after cloudy days?",
+            "choices": [
+              "Fish cannot breathe in sunlight",
+              "Light increases oxygen too much",
+              "Algae make water toxic to air",
+              "Less light reduces photosynthesis, and decomposition of algae uses oxygen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Low light slows oxygen production while respiration and decay continue.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-067",
+            "prompt": "What does a water temperature reading affect?",
+            "choices": [
+              "Only the salt content",
+              "Only the color of water",
+              "Oxygen solubility and aquatic life",
+              "Only the pH"
+            ],
+            "correctIndex": 2,
+            "explanation": "Warmer water holds less dissolved oxygen.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-068",
+            "prompt": "A stream warms from 10 °C to 25 °C. What change should occur in dissolved oxygen?",
+            "choices": [
+              "It doubles",
+              "It generally increases",
+              "It generally decreases",
+              "It stays exactly the same"
+            ],
+            "correctIndex": 2,
+            "explanation": "Oxygen solubility drops as temperature rises.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-096",
+            "prompt": "What is a common unit for nitrate concentration?",
+            "choices": [
+              "Milligrams per liter",
+              "Kilograms",
+              "Liters per second",
+              "Volts"
+            ],
+            "correctIndex": 0,
+            "explanation": "Water concentrations use mg/L.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "Applying only what is needed keeps extra nutrients from washing into water.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-013",
+            "prompt": "Where do extra nutrients in water often come from?",
+            "choices": [
+              "Sunlight and wind",
+              "Fertilizer runoff and sewage",
+              "Ice alone",
+              "Rocks only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Runoff from farms and sewage can add nitrogen and phosphorus.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-014",
+            "prompt": "What is runoff?",
+            "choices": [
+              "Water that sinks deep into the ground only",
+              "Water that freezes in the sky",
+              "Water that flows over land into streams and lakes",
+              "Water that evaporates from leaves"
+            ],
+            "correctIndex": 2,
+            "explanation": "Runoff carries pollutants across land to water bodies.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-015",
+            "prompt": "Why are wetlands often helpful for reducing nutrient pollution?",
+            "choices": [
+              "Wetlands add phosphorus",
+              "Wetlands make water saltier",
+              "Wetlands stop all rain",
+              "Plants and soil can absorb or trap nutrients"
+            ],
+            "correctIndex": 3,
+            "explanation": "Wetland plants and microbes can remove nutrients from runoff.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-045",
+            "prompt": "What are the main nutrient pollutants that cause eutrophication?",
+            "choices": [
+              "Sodium and chloride only",
+              "Helium and neon",
+              "Iron only",
+              "Nitrogen and phosphorus"
+            ],
+            "correctIndex": 3,
+            "explanation": "Nitrogen and phosphorus are key nutrients that drive algal growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-046",
+            "prompt": "Why do storm drains carry pollution into streams?",
+            "choices": [
+              "They filter out nutrients",
+              "They add oxygen",
+              "They remove sediment completely",
+              "They collect runoff and discharge it without treatment"
+            ],
+            "correctIndex": 3,
+            "explanation": "Untreated runoff can carry nutrients and sediment into waterways.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-069",
+            "prompt": "What is a common indicator of bacterial contamination?",
+            "choices": [
+              "Salinity only",
+              "High pH",
+              "Turbidity only",
+              "E. coli presence"
+            ],
+            "correctIndex": 3,
+            "explanation": "E. coli indicates fecal contamination.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-070",
+            "prompt": "Why is a sample's test result reported with a sample date?",
+            "choices": [
+              "Dates remove bacteria",
+              "Dates make the sample colder",
+              "Water quality can change over time",
+              "Dates change pH"
+            ],
+            "correctIndex": 2,
+            "explanation": "Conditions vary by time.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-097",
+            "prompt": "What is a drinking water limit?",
+            "choices": [
+              "A regulatory maximum for a contaminant",
+              "A temperature rule",
+              "A flavor rule",
+              "A color standard"
+            ],
+            "correctIndex": 0,
+            "explanation": "Limits set safe levels.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "The source of nutrients and oxygen loss can vary, so testing guides the right response.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-016",
+            "prompt": "Why do nutrients matter even in small amounts?",
+            "choices": [
+              "They have no effect on organisms",
+              "They can strongly influence how much algae grows",
+              "They are always harmful in any amount",
+              "They only affect rocks"
+            ],
+            "correctIndex": 1,
+            "explanation": "Small nutrient increases can cause large algae growth.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-017",
+            "prompt": "Which nutrient is often limiting for freshwater algae?",
+            "choices": [
+              "Argon",
+              "Helium",
+              "Phosphorus",
+              "Neon"
+            ],
+            "correctIndex": 2,
+            "explanation": "Phosphorus is often the nutrient that limits freshwater algal growth.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-018",
+            "prompt": "Why might reducing phosphorus help control algae more than reducing a more abundant nutrient?",
+            "choices": [
+              "Phosphorus makes water colder",
+              "Phosphorus is often the limiting nutrient",
+              "Phosphorus is unrelated to algae",
+              "Phosphorus is the most common gas"
+            ],
+            "correctIndex": 1,
+            "explanation": "If phosphorus limits growth, reducing it can slow algae more effectively.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-047",
+            "prompt": "What is eutrophication?",
+            "choices": [
+              "Excess nutrients that cause heavy algal growth",
+              "Removal of salt from water",
+              "Heating of water by sunlight",
+              "Loss of water to evaporation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Eutrophication describes nutrient enrichment that can degrade water quality.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-048",
+            "prompt": "Why might a small nutrient input cause a big change in a pond?",
+            "choices": [
+              "Nutrients remove oxygen automatically",
+              "Nutrients are toxic in small amounts",
+              "The pond may be limited by that nutrient",
+              "Small inputs never matter"
+            ],
+            "correctIndex": 2,
+            "explanation": "If a nutrient limits growth, small additions can cause large responses.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-071",
+            "prompt": "What is a pathogen?",
+            "choices": [
+              "A type of fish",
+              "A water plant",
+              "A microorganism that causes disease",
+              "A pH value"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pathogens can cause illness.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-072",
+            "prompt": "Why is boiling water a good way to kill pathogens?",
+            "choices": [
+              "Heat denatures the proteins of many microbes",
+              "Boiling removes salt",
+              "Boiling adds oxygen",
+              "Boiling changes pH permanently"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat inactivates many pathogens.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-098",
+            "prompt": "What does sediment in water reduce?",
+            "choices": [
+              "pH",
+              "Temperature",
+              "Salt content",
+              "Light penetration"
+            ],
+            "correctIndex": 3,
+            "explanation": "Particles block light.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "Higher pH values are more basic, so 12 is the most basic here.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-019",
+            "prompt": "What does pH measure?",
+            "choices": [
+              "How fast water flows",
+              "How acidic or basic a solution is",
+              "How deep a lake is",
+              "How much salt is in water"
+            ],
+            "correctIndex": 1,
+            "explanation": "pH is a logarithmic scale of hydrogen ion activity.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-020",
+            "prompt": "Which pH is neutral at 25 °C?",
+            "choices": [
+              "1",
+              "0",
+              "7",
+              "14"
+            ],
+            "correctIndex": 2,
+            "explanation": "Pure water at 25 °C has a pH of 7.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-021",
+            "prompt": "A stream has pH 5 and another has pH 7. How does the acidity compare?",
+            "choices": [
+              "The pH 5 stream is 2 times more acidic",
+              "The pH 7 stream is about 100 times more acidic",
+              "They are equally acidic",
+              "The pH 5 stream is about 100 times more acidic"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each pH unit is a tenfold change in hydrogen ion concentration, so two units is 100 times.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-049",
+            "prompt": "What pH range is considered slightly acidic?",
+            "choices": [
+              "Above 7",
+              "Below 7",
+              "Exactly 14",
+              "Exactly 10"
+            ],
+            "correctIndex": 1,
+            "explanation": "Values below 7 are acidic.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-050",
+            "prompt": "A solution has pH 3. How many times more hydrogen ions does it have than a pH 6 solution?",
+            "choices": [
+              "3 times",
+              "2 times",
+              "1,000 times",
+              "100 times"
+            ],
+            "correctIndex": 2,
+            "explanation": "Each pH unit is tenfold, and 6 − 3 = 3, so 10³ = 1,000 times.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-073",
+            "prompt": "What does nitrate in water often come from?",
+            "choices": [
+              "Dead fish only",
+              "Volcanic gas",
+              "Rainfall only",
+              "Fertilizer runoff"
+            ],
+            "correctIndex": 3,
+            "explanation": "Agriculture is a common source of nitrate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-074",
+            "prompt": "Nitrate levels spike after heavy rain near farms. What is the likely pathway?",
+            "choices": [
+              "Runoff carries fertilizer into water",
+              "Rain creates nitrate in clouds only",
+              "Sunlight forms nitrate",
+              "Nitrate rises from rock only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Runoff transports nutrients to waterways.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-099",
+            "prompt": "What is a sign of oil contamination on water?",
+            "choices": [
+              "Clear bubbles",
+              "Salty taste",
+              "A film or sheen on the surface",
+              "Sweet smell"
+            ],
+            "correctIndex": 2,
+            "explanation": "Oil forms a surface film.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Consistent methods make it possible to compare results over time.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-022",
+            "prompt": "What is turbidity?",
+            "choices": [
+              "The temperature of water",
+              "Cloudiness caused by suspended particles",
+              "The level of dissolved oxygen",
+              "The amount of salt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Turbidity measures how much light is scattered by suspended material.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-023",
+            "prompt": "Why can high turbidity harm fish?",
+            "choices": [
+              "It removes all nutrients",
+              "It adds oxygen to the water",
+              "It can clog gills and reduce light for plants",
+              "It makes water colder"
+            ],
+            "correctIndex": 2,
+            "explanation": "Suspended particles can damage gills and limit photosynthesis.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-024",
+            "prompt": "Why does heavy rain often increase turbidity in streams?",
+            "choices": [
+              "It removes all particles",
+              "It adds salt",
+              "It makes the water sink",
+              "It washes soil and sediment into the water"
+            ],
+            "correctIndex": 3,
+            "explanation": "Runoff carries soil into streams, making them cloudy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-051",
+            "prompt": "What does a high turbidity reading mean for light in water?",
+            "choices": [
+              "Less light reaches deeper water",
+              "More light reaches deeper water",
+              "Light is unchanged",
+              "Light is reflected upward only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Suspended particles scatter and absorb light, reducing penetration.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-052",
+            "prompt": "Why do sediment-laden streams need more treatment before drinking?",
+            "choices": [
+              "Sediment is required by law",
+              "Sediment adds oxygen",
+              "Particles can shelter microbes and require removal",
+              "Sediment makes water sweeter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Turbid water makes disinfection less effective.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-075",
+            "prompt": "Which process describes nutrient enrichment causing excess plant growth?",
+            "choices": [
+              "Nutrient enrichment causing excess plant growth",
+              "Water freezing",
+              "Water becoming salty",
+              "Loss of all water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Excess nutrients trigger algae blooms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-076",
+            "prompt": "Eutrophication leads to low oxygen. What is the sequence?",
+            "choices": [
+              "Fish create oxygen",
+              "Algae die, decompose, and consume oxygen",
+              "Oxygen forms from algae deaths",
+              "Oxygen rises with decay"
+            ],
+            "correctIndex": 1,
+            "explanation": "Decomposition uses up oxygen in the water.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-100",
+            "prompt": "Why test water at the same time of day?",
+            "choices": [
+              "To make pH change",
+              "To make water colder",
+              "To compare results under similar conditions",
+              "To remove bacteria"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consistent timing improves comparisons.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Clean technique prevents outside germs from contaminating the sample.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-025",
+            "prompt": "How is bacteria in water tested?",
+            "choices": [
+              "By growing samples on culture media and counting colonies",
+              "By weighing a sample",
+              "By tasting the water",
+              "By measuring its color only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Culture tests count colony-forming units of indicator bacteria.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-026",
+            "prompt": "Why are indicator bacteria such as E. coli tested for?",
+            "choices": [
+              "They replace oxygen",
+              "They show the water is sweet",
+              "Their presence suggests fecal contamination may be present",
+              "They are always harmless"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fecal indicator bacteria show the possible presence of sewage or animal waste.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-027",
+            "prompt": "A water sample has many colony-forming units of E. coli. What should be done?",
+            "choices": [
+              "Assume the water is fine",
+              "Warn users and investigate the source",
+              "Add more bacteria",
+              "Ignore the result"
+            ],
+            "correctIndex": 1,
+            "explanation": "Elevated indicator bacteria call for investigation and public health action.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-053",
+            "prompt": "What is a common indicator organism tested in drinking water?",
+            "choices": [
+              "Jellyfish",
+              "Ferns",
+              "Sea stars",
+              "E. coli"
+            ],
+            "correctIndex": 3,
+            "explanation": "E. coli indicates fecal contamination in water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-054",
+            "prompt": "Why is a water sample tested on several days rather than once?",
+            "choices": [
+              "Bacteria never change",
+              "Samples expire in minutes",
+              "One test is always exact",
+              "Bacterial levels can change with rain and season"
+            ],
+            "correctIndex": 3,
+            "explanation": "Repeated sampling captures variation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-077",
+            "prompt": "What is the purpose of a blank sample?",
+            "choices": [
+              "To check for contamination in the procedure",
+              "To add nutrients",
+              "To raise pH",
+              "To provide a standard value"
+            ],
+            "correctIndex": 0,
+            "explanation": "Blanks reveal contamination from handling or reagents.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-078",
+            "prompt": "A blank sample shows a reading. What should be done?",
+            "choices": [
+              "Ignore the blank",
+              "Add more water",
+              "Report only the sample",
+              "Investigate contamination before trusting the results"
+            ],
+            "correctIndex": 3,
+            "explanation": "A non-zero blank signals contamination.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-101",
+            "prompt": "What does a water hardness test measure?",
+            "choices": [
+              "Nitrogen",
+              "Sulfur",
+              "Calcium and magnesium content",
+              "Oxygen"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hardness reflects calcium and magnesium.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Disinfection, such as chlorine or UV, is used to kill remaining microbes.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-028",
+            "prompt": "What does filtration remove?",
+            "choices": [
+              "Suspended particles and some microbes",
+              "Heat from water",
+              "Dissolved oxygen only",
+              "Only salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Filters trap particles and can remove some microorganisms.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-029",
+            "prompt": "Why does filtration often happen before disinfection?",
+            "choices": [
+              "Filtration adds chlorine",
+              "Disinfectants work only on sand",
+              "Filtration removes all bacteria",
+              "Particles can shield microbes from disinfectants"
+            ],
+            "correctIndex": 3,
+            "explanation": "Removing particles first helps disinfection work more effectively.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-030",
+            "prompt": "A filter becomes clogged. What is a likely effect on water treatment?",
+            "choices": [
+              "Faster flow through the filter",
+              "Lower turbidity automatically",
+              "Higher oxygen levels",
+              "Reduced flow and less particle removal"
+            ],
+            "correctIndex": 3,
+            "explanation": "A clogged filter limits flow and may pass more particles.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-055",
+            "prompt": "What does filtration usually remove from water?",
+            "choices": [
+              "Heat only",
+              "Sediment and many particles",
+              "Sunlight",
+              "Dissolved oxygen only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Physical filters trap sediment and many suspended particles.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-056",
+            "prompt": "Why must filters be cleaned or replaced regularly?",
+            "choices": [
+              "Filters become heavier",
+              "Filters add salt",
+              "Trapped material reduces flow and effectiveness",
+              "Filters make water hotter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Clogged filters perform poorly and may release trapped material.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-079",
+            "prompt": "What is a standard solution used for?",
+            "choices": [
+              "Killing algae",
+              "Dissolving sediment",
+              "Changing the pH",
+              "Calibrating measurements"
+            ],
+            "correctIndex": 3,
+            "explanation": "Standards verify instrument accuracy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-080",
+            "prompt": "A calibration standard reads 9.0 instead of 10.0. What does this suggest?",
+            "choices": [
+              "The instrument needs adjustment",
+              "The sample is pure",
+              "The sample is 9.0",
+              "The standard is wrong"
+            ],
+            "correctIndex": 0,
+            "explanation": "A calibration check reveals instrument bias.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-102",
+            "prompt": "What is a lake's thermocline?",
+            "choices": [
+              "A lake bottom",
+              "A shoreline",
+              "A rain cloud",
+              "A layer with rapid temperature change"
+            ],
+            "correctIndex": 3,
+            "explanation": "Thermoclines separate warm and cold layers.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "Sedimentation lets particles settle out by gravity. The others use chemicals or light to kill microbes.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-031",
+            "prompt": "What does chlorine do in water treatment?",
+            "choices": [
+              "Makes water sweet",
+              "Removes all salt",
+              "Adds oxygen to sand",
+              "Kills many microorganisms"
+            ],
+            "correctIndex": 3,
+            "explanation": "Chlorine is a disinfectant that kills or inactivates many bacteria and viruses.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-032",
+            "prompt": "Why must chlorine levels be monitored in treated water?",
+            "choices": [
+              "Chlorine makes water colder",
+              "Too little may fail to disinfect and too much may be harmful",
+              "Chlorine changes water into a solid",
+              "Chlorine has no effect"
+            ],
+            "correctIndex": 1,
+            "explanation": "Correct disinfectant levels protect health while limiting harmful byproducts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-033",
+            "prompt": "Why is chlorine not used as the only treatment step for cloudy water?",
+            "choices": [
+              "Chlorine only works in the dark",
+              "Chlorine makes water salty",
+              "Particles can shield microbes from chlorine",
+              "Chlorine removes all dissolved oxygen"
+            ],
+            "correctIndex": 2,
+            "explanation": "Turbid water can reduce disinfection effectiveness, so filtration is also needed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-057",
+            "prompt": "Why is chlorine residual measured after treatment?",
+            "choices": [
+              "To change the pH",
+              "To confirm disinfection is still active in the distribution system",
+              "To make water sweeter",
+              "To remove oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Residual chlorine helps maintain disinfection during distribution.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-058",
+            "prompt": "Why should treated water not be tested only at the plant?",
+            "choices": [
+              "Contamination can occur within the distribution system",
+              "Pipes add oxygen",
+              "Distribution has no effect",
+              "Plant water never changes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Water quality can change as it travels through pipes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-081",
+            "prompt": "What is salinity?",
+            "choices": [
+              "The water's temperature",
+              "The amount of dissolved salts in water",
+              "The cloudiness of water",
+              "The number of fish"
+            ],
+            "correctIndex": 1,
+            "explanation": "Salinity measures salts.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-082",
+            "prompt": "Estuary water is brackish. What does this mean for salinity?",
+            "choices": [
+              "It is between fresh and seawater",
+              "It has no salts",
+              "It is fresher than rain",
+              "It is saltier than the ocean"
+            ],
+            "correctIndex": 0,
+            "explanation": "Brackish water has intermediate salinity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-103",
+            "prompt": "What does a meter reading drift indicate?",
+            "choices": [
+              "The meter is empty",
+              "The sample is pure",
+              "The water is safe",
+              "The instrument may need recalibration"
+            ],
+            "correctIndex": 3,
+            "explanation": "Drift suggests calibration issues.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "Testing and treatment reduce the risk of disease and harmful chemicals.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-034",
+            "prompt": "Why is clean water important for ecosystems?",
+            "choices": [
+              "Only humans need clean water",
+              "Ecosystems do not use water",
+              "Clean water has no effect on life",
+              "Many organisms depend on water quality to survive"
+            ],
+            "correctIndex": 3,
+            "explanation": "Water quality affects plants, animals and the food web.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-035",
+            "prompt": "What is a sign of a healthy aquatic ecosystem?",
+            "choices": [
+              "Large algae blooms every day",
+              "One species dominating",
+              "Very high turbidity",
+              "Balanced oxygen and diverse organisms"
+            ],
+            "correctIndex": 3,
+            "explanation": "A diverse community and stable oxygen levels indicate a healthy system.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-036",
+            "prompt": "Why should monitoring be done over time rather than once?",
+            "choices": [
+              "Water quality changes with season and weather",
+              "Water never changes",
+              "One test is always enough",
+              "Monitoring removes pollution"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeated sampling shows trends and variation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-059",
+            "prompt": "Why do aquatic insects indicate water quality?",
+            "choices": [
+              "They only live in salt water",
+              "They produce clean water",
+              "They are unaffected by pollution",
+              "Many are sensitive to pollution and oxygen loss"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sensitive organisms reveal changes in water condition.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-060",
+            "prompt": "A stream shows few sensitive insect species. What does this suggest?",
+            "choices": [
+              "The stream has no water",
+              "Water quality may be degraded",
+              "Insects are unimportant",
+              "Water quality is perfect"
+            ],
+            "correctIndex": 1,
+            "explanation": "Loss of sensitive species is a sign of stress.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-083",
+            "prompt": "What is a watershed?",
+            "choices": [
+              "A water tank",
+              "An area of land draining to a common water body",
+              "A waterfall",
+              "A type of filter"
+            ],
+            "correctIndex": 1,
+            "explanation": "Watersheds collect runoff into rivers and lakes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-084",
+            "prompt": "Pollution upstream affects a lake downstream. What concept explains this?",
+            "choices": [
+              "Independent water bodies",
+              "Photosynthesis",
+              "Sedimentation only",
+              "Watershed connectivity"
+            ],
+            "correctIndex": 3,
+            "explanation": "Water moves pollutants downstream.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-104",
+            "prompt": "What is a turbidity unit often called?",
+            "choices": [
+              "MPH",
+              "kg",
+              "NTU",
+              "Hz"
+            ],
+            "correctIndex": 2,
+            "explanation": "Nephelometric turbidity units measure turbidity.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "Carbon dioxide dissolves in rain and forms a weak acid, which lowers the pH below 7.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-085",
+            "prompt": "Why should sampling locations be recorded?",
+            "choices": [
+              "So results can be compared and interpreted",
+              "So the pH changes",
+              "So the sample is heavier",
+              "So the water is cleaner"
+            ],
+            "correctIndex": 0,
+            "explanation": "Location affects results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-086",
+            "prompt": "Samples are taken from different depths in the same lake. What is the concern?",
+            "choices": [
+              "Depth removes pathogens",
+              "Depth changes salt only",
+              "Depth has no effect",
+              "Depth can change conditions"
+            ],
+            "correctIndex": 3,
+            "explanation": "Stratification can change readings.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "Animals adapted to a narrow range may struggle as warmer water lowers oxygen and changes their metabolism.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-087",
+            "prompt": "What is a filter used for in water testing?",
+            "choices": [
+              "To separate particles from water",
+              "To add dissolved oxygen",
+              "To raise temperature",
+              "To change pH"
+            ],
+            "correctIndex": 0,
+            "explanation": "Filters remove particles before analysis.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-088",
+            "prompt": "A filter becomes clogged during sampling. What effect might this have?",
+            "choices": [
+              "It increases pH automatically",
+              "It cannot affect results",
+              "It makes the water colder",
+              "The measured volume or concentration may be biased"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clogging can change the volume filtered.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "Drinking water should show zero indicator colonies, since even a small number signals a risk.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-089",
+            "prompt": "What does \"safe drinking water\" mean in testing?",
+            "choices": [
+              "Water with high pH",
+              "Water with no minerals",
+              "Water meeting established health standards",
+              "Water that is warm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Safe water meets standards for contaminants.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-090",
+            "prompt": "A test shows a value above a safety limit. What is the appropriate next step?",
+            "choices": [
+              "Ignore the result",
+              "Assume it is safe",
+              "Retest and report the result to authorities",
+              "Remove the limit"
+            ],
+            "correctIndex": 2,
+            "explanation": "Exceedances require verification and reporting.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "Boiling kills many microbes but does not remove every chemical or particle, so other treatment may still be needed.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-water-quality-091",
+            "prompt": "Why should water quality data be recorded with dates?",
+            "choices": [
+              "To change the values",
+              "To make the report longer",
+              "To hide differences",
+              "To track changes over time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dates let you see trends.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-water-quality-092",
+            "prompt": "Monthly data show rising nitrate after spring. What should be checked?",
+            "choices": [
+              "Only the sample bottles",
+              "Fertilizer application and rainfall patterns",
+              "Only the color of the water",
+              "Only the weather forecast"
+            ],
+            "correctIndex": 1,
+            "explanation": "Seasonal runoff is a likely cause.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

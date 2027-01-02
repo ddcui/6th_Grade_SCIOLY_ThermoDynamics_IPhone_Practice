@@ -50,6 +50,118 @@
             "explanation": "2.5 N − 2 N = 0.5 N upward, so the plane climbs.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-001",
+            "prompt": "What keeps a model plane in the air?",
+            "choices": [
+              "Lift from the wings balancing weight",
+              "Magnetic attraction",
+              "Gravity pushing it upward",
+              "Friction with the air"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lift from moving air over the wings counters the weight.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-002",
+            "prompt": "For steady level flight, what must lift equal?",
+            "choices": [
+              "Thrust",
+              "Weight",
+              "Mass",
+              "Drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "In steady level flight, lift balances weight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-003",
+            "prompt": "Why does a plane need more lift to fly at a heavier weight?",
+            "choices": [
+              "Heavier planes lose gravity",
+              "Lift must equal the larger weight",
+              "Heavier planes need no wings",
+              "Heavier planes have less drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "For level flight, lift equals weight, so extra weight requires more lift.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-037",
+            "prompt": "What force must equal weight for level flight?",
+            "choices": [
+              "Lift",
+              "Friction",
+              "Drag",
+              "Thrust"
+            ],
+            "correctIndex": 0,
+            "explanation": "In steady level flight, lift balances weight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-038",
+            "prompt": "A glider has weight 0.5 N. What lift is needed for steady level flight?",
+            "choices": [
+              "0.05 N",
+              "0 N",
+              "5 N",
+              "0.5 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "Steady level flight requires lift equal to weight, 0.5 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-061",
+            "prompt": "What does a wing generate to lift an aircraft?",
+            "choices": [
+              "Lift",
+              "Drag only",
+              "Thrust only",
+              "Weight"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lift is the upward aerodynamic force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-062",
+            "prompt": "Air moves faster over the top of a wing. What happens to the pressure above?",
+            "choices": [
+              "It is zero",
+              "It is higher",
+              "It is unchanged",
+              "It is lower"
+            ],
+            "correctIndex": 3,
+            "explanation": "Faster air has lower pressure, according to Bernoulli's principle.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-093",
+            "prompt": "Which term describes a wing's cross-sectional shape?",
+            "choices": [
+              "A runway",
+              "A wing's cross-sectional shape",
+              "A control panel",
+              "An engine"
+            ],
+            "correctIndex": 1,
+            "explanation": "Airfoils describe wing profiles.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "Lift is roughly proportional to area at the same speed. 0.3 ÷ 0.2 = 1.5.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-004",
+            "prompt": "How does wing shape create lift?",
+            "choices": [
+              "Wings emit light",
+              "Air flowing over the curved top moves faster and lowers pressure",
+              "Air below pushes the wing down",
+              "The wing is magnetic"
+            ],
+            "correctIndex": 1,
+            "explanation": "A curved upper surface speeds the airflow and creates lower pressure above the wing.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-005",
+            "prompt": "What is an airfoil?",
+            "choices": [
+              "A propeller blade only",
+              "A wire used to steer",
+              "A wing shape designed to produce lift",
+              "A type of fuselage"
+            ],
+            "correctIndex": 2,
+            "explanation": "An airfoil is a cross-section shaped to create lift.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-006",
+            "prompt": "What happens if the wing's angle of attack becomes too large?",
+            "choices": [
+              "The wing stops creating drag",
+              "The wing gains unlimited lift",
+              "The plane gains mass",
+              "The wing may stall and lose lift"
+            ],
+            "correctIndex": 3,
+            "explanation": "Too high an angle of attack causes airflow separation and stall.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-039",
+            "prompt": "What shape feature helps a wing produce lift?",
+            "choices": [
+              "Hollow tip",
+              "Curved upper surface",
+              "Perfectly flat top and bottom",
+              "A very thick tail"
+            ],
+            "correctIndex": 1,
+            "explanation": "A cambered profile helps create the pressure difference that lifts the wing.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-040",
+            "prompt": "What does increasing the angle of attack do at low speeds?",
+            "choices": [
+              "It removes drag",
+              "It raises lift up to the stall limit",
+              "It always reduces lift",
+              "It changes weight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Angle of attack increases lift until airflow separates.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-063",
+            "prompt": "What is drag on an aircraft?",
+            "choices": [
+              "Upward force",
+              "Weight of fuel",
+              "Engine power",
+              "Air resistance opposing motion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Drag resists motion through air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-064",
+            "prompt": "Streamlining an aircraft body reduces what?",
+            "choices": [
+              "Thrust",
+              "Lift",
+              "Weight",
+              "Drag"
+            ],
+            "correctIndex": 3,
+            "explanation": "Smooth shapes reduce pressure drag.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-094",
+            "prompt": "What is a wind tunnel used for?",
+            "choices": [
+              "Cooking",
+              "Measuring rain",
+              "Storing fuel",
+              "Testing airflow over models"
+            ],
+            "correctIndex": 3,
+            "explanation": "Wind tunnels test aerodynamics.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Drag grows rapidly with speed, which limits how fast a plane can go.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-007",
+            "prompt": "What is drag on a plane?",
+            "choices": [
+              "Thrust from the propeller",
+              "Force that lifts the plane",
+              "Weight of the fuselage",
+              "Air resistance that opposes motion"
+            ],
+            "correctIndex": 3,
+            "explanation": "Drag is the resistive force from air moving around the aircraft.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-008",
+            "prompt": "What reduces drag on a model plane?",
+            "choices": [
+              "A larger flat surface",
+              "A heavier fuselage",
+              "More wing struts",
+              "A smoother, streamlined shape"
+            ],
+            "correctIndex": 3,
+            "explanation": "Streamlined shapes reduce air resistance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-009",
+            "prompt": "Why does a long fuselage with poor shape create more drag?",
+            "choices": [
+              "It becomes lighter",
+              "It removes lift",
+              "More surface and less streamlining create more air resistance",
+              "It increases thrust"
+            ],
+            "correctIndex": 2,
+            "explanation": "Large poorly shaped bodies disturb more air.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-041",
+            "prompt": "What reduces drag on a model's wing?",
+            "choices": [
+              "Rougher surfaces",
+              "Smoother surfaces",
+              "More wires",
+              "Larger gaps"
+            ],
+            "correctIndex": 1,
+            "explanation": "Smooth surfaces reduce skin friction drag.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-042",
+            "prompt": "Why does an aircraft have higher drag at higher speeds?",
+            "choices": [
+              "Drag grows with speed, roughly as speed squared",
+              "Drag depends only on color",
+              "Drag is independent of speed",
+              "Drag decreases with speed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Aerodynamic drag increases strongly with speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-065",
+            "prompt": "What is thrust?",
+            "choices": [
+              "Sideways force",
+              "Forward force from a propeller or engine",
+              "Drag",
+              "Downward force"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thrust propels the aircraft forward.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-066",
+            "prompt": "An aircraft flies at constant speed in level flight. What is the relation between thrust and drag?",
+            "choices": [
+              "Thrust is twice drag",
+              "Drag is zero",
+              "Thrust is zero",
+              "They are equal"
+            ],
+            "correctIndex": 3,
+            "explanation": "Constant speed means balanced forces.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-095",
+            "prompt": "What is a glider's glide ratio?",
+            "choices": [
+              "Thrust per drag",
+              "Distance traveled per unit height lost",
+              "Weight per wing",
+              "Speed per mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Glide ratio measures efficiency.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "0.4 N − 0.1 N = 0.3 N forward.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-010",
+            "prompt": "How does a propeller create thrust?",
+            "choices": [
+              "By pulling air upward",
+              "By storing energy in a battery",
+              "By pushing air backward",
+              "By creating a vacuum"
+            ],
+            "correctIndex": 2,
+            "explanation": "Spinning blades push air backward, and the reaction pushes the plane forward.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-011",
+            "prompt": "What is the reaction to a propeller pushing air backward?",
+            "choices": [
+              "Thrust pushes the plane forward",
+              "Air stops moving",
+              "Gravity pushes the plane down",
+              "The plane is pulled backward"
+            ],
+            "correctIndex": 0,
+            "explanation": "Newton's third law gives equal and opposite force: forward thrust.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-012",
+            "prompt": "Why does a propeller with a larger pitch push air farther per turn?",
+            "choices": [
+              "It reduces the plane's weight",
+              "It moves a larger volume of air backward per rotation",
+              "It changes gravity",
+              "It reduces drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "Higher pitch moves the blade through more distance per turn.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-043",
+            "prompt": "What happens to thrust if a propeller spins faster?",
+            "choices": [
+              "It always decreases",
+              "It usually increases",
+              "It becomes zero",
+              "It has no change"
+            ],
+            "correctIndex": 1,
+            "explanation": "Faster rotation moves more air backward, increasing thrust.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-044",
+            "prompt": "Why do model planes often use propellers with a specific pitch?",
+            "choices": [
+              "Pitch removes mass",
+              "Pitch changes how far air is moved per turn",
+              "Pitch controls color",
+              "Pitch affects only sound"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pitch determines the effective angle of the blade.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-067",
+            "prompt": "What does weight depend on?",
+            "choices": [
+              "Wind direction",
+              "Mass and gravity",
+              "Speed only",
+              "Color only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Weight is mass times gravitational acceleration.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-068",
+            "prompt": "A glider has mass 0.5 kg. What is its weight on Earth? (g = 9.8 m/s²)",
+            "choices": [
+              "4.9 N",
+              "0.5 N",
+              "9.8 N",
+              "49 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "Weight = 0.5 × 9.8 = 4.9 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-096",
+            "prompt": "What is the role of a rudder?",
+            "choices": [
+              "Yaw control",
+              "Thrust",
+              "Roll control",
+              "Lift"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rudders turn the nose left or right.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "A net forward force causes acceleration.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-013",
+            "prompt": "What does steady flight require?",
+            "choices": [
+              "Lift equal to weight and thrust equal to drag",
+              "Lift greater than weight always",
+              "Thrust greater than weight always",
+              "No drag at all"
+            ],
+            "correctIndex": 0,
+            "explanation": "Steady flight requires balanced forces in both directions.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-014",
+            "prompt": "A plane flies at constant speed in a straight line. What is true about the net force?",
+            "choices": [
+              "The net force is the weight",
+              "The net force is upward",
+              "The net force is large and forward",
+              "The net force is zero"
+            ],
+            "correctIndex": 3,
+            "explanation": "Constant velocity requires zero net force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-015",
+            "prompt": "A plane is climbing at constant speed. What does that mean for lift and weight?",
+            "choices": [
+              "Lift is equal to thrust always",
+              "Weight is zero",
+              "Lift is greater than weight in the climb direction",
+              "Lift is zero"
+            ],
+            "correctIndex": 2,
+            "explanation": "A climb requires an upward net force, so lift must exceed weight.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-045",
+            "prompt": "What is needed for a plane to climb at constant speed?",
+            "choices": [
+              "Lift less than weight",
+              "Lift greater than weight",
+              "Zero thrust",
+              "Zero drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "A climb requires an upward net force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-046",
+            "prompt": "A plane flies level at constant speed. If thrust is increased, what happens?",
+            "choices": [
+              "It descends",
+              "It accelerates forward",
+              "Lift disappears",
+              "It stops immediately"
+            ],
+            "correctIndex": 1,
+            "explanation": "An unbalanced thrust gives a net forward force, increasing speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-069",
+            "prompt": "What is the angle of attack?",
+            "choices": [
+              "The angle of the wing tip",
+              "The angle of the plane's seat",
+              "The angle of the runway",
+              "The angle between the wing and the oncoming air"
+            ],
+            "correctIndex": 3,
+            "explanation": "It is measured between chord line and airflow.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-070",
+            "prompt": "Increasing angle of attack beyond a limit can cause what?",
+            "choices": [
+              "Lower drag",
+              "Stall",
+              "Higher fuel efficiency",
+              "Faster flight always"
+            ],
+            "correctIndex": 1,
+            "explanation": "Beyond a critical angle the airflow separates and lift drops.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-097",
+            "prompt": "What is an elevator on an aircraft?",
+            "choices": [
+              "Propeller",
+              "Fuel tank",
+              "Landing gear",
+              "Pitch control surface"
+            ],
+            "correctIndex": 3,
+            "explanation": "Elevators control nose up and down.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Weight = 0.5 kg × 10 m/s² = 5 N.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-016",
+            "prompt": "How does mass affect a plane?",
+            "choices": [
+              "More mass reduces lift",
+              "More mass requires more lift and thrust",
+              "Mass has no effect",
+              "More mass reduces drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heavier aircraft need more lift to fly and more thrust to accelerate.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-017",
+            "prompt": "Why does a lighter model plane often fly slower to stall?",
+            "choices": [
+              "It has higher drag",
+              "It gains mass in the air",
+              "It has no wings",
+              "It can sustain lift at lower speeds"
+            ],
+            "correctIndex": 3,
+            "explanation": "Less weight means less lift is needed, so it can keep flying at lower speed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-018",
+            "prompt": "Adding 5 g of weight to a model causes it to sink in glide tests. What does this show?",
+            "choices": [
+              "Extra weight increases lift",
+              "Weight reduces gravity",
+              "Extra weight increased the downward force",
+              "Extra weight removes drag"
+            ],
+            "correctIndex": 2,
+            "explanation": "Extra mass increases weight, which can make the glide steeper.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-047",
+            "prompt": "Why does adding weight make a glider dive faster?",
+            "choices": [
+              "Extra weight increases the downward force component",
+              "Extra weight creates thrust",
+              "Extra weight increases lift",
+              "Extra weight removes drag"
+            ],
+            "correctIndex": 0,
+            "explanation": "More weight increases the downward pull.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-048",
+            "prompt": "A plane is 20% heavier. If the same lift is available, what happens?",
+            "choices": [
+              "It needs more speed to stay aloft",
+              "It flies upside down",
+              "It stays at the same speed",
+              "It needs less speed"
+            ],
+            "correctIndex": 0,
+            "explanation": "More weight requires more lift, which usually means higher speed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-071",
+            "prompt": "What does a wing's camber refer to?",
+            "choices": [
+              "Its weight",
+              "Its color",
+              "Its length only",
+              "Its curvature"
+            ],
+            "correctIndex": 3,
+            "explanation": "Camber describes curvature of the airfoil.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-072",
+            "prompt": "A cambered wing usually generates more lift than a flat plate at zero angle of attack. Why?",
+            "choices": [
+              "Its shape deflects air downward",
+              "It reduces thrust",
+              "It has no drag",
+              "It has more mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Curvature produces circulation and lift.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-098",
+            "prompt": "What does a center of pressure describe?",
+            "choices": [
+              "Where the engine is",
+              "Where aerodynamic forces act",
+              "Where weight acts",
+              "Where fuel sits"
+            ],
+            "correctIndex": 1,
+            "explanation": "Center of pressure is the force point.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "Range = largest − smallest = 7.5 − 6.0 = 1.5 s.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-019",
+            "prompt": "Why repeat a flight test?",
+            "choices": [
+              "To avoid data",
+              "To check consistency and reduce the effect of chance",
+              "To change the wings",
+              "To make the plane heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Repeated flights show the variation in performance.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-020",
+            "prompt": "Flight times are 5.2 s, 6.1 s and 5.6 s. What is the mean?",
+            "choices": [
+              "About 6.1 s",
+              "About 16.9 s",
+              "About 5.2 s",
+              "About 5.6 s"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mean = 16.9 ÷ 3 ≈ 5.6 s.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-021",
+            "prompt": "Why might the first flight of a day differ from later flights?",
+            "choices": [
+              "Drag disappears after one flight",
+              "Gravity changes daily",
+              "Conditions such as wind and launch technique can change",
+              "Planes age in minutes"
+            ],
+            "correctIndex": 2,
+            "explanation": "Environmental conditions and launch consistency can affect the result.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-049",
+            "prompt": "Why repeat flights under the same conditions?",
+            "choices": [
+              "To avoid measuring",
+              "To change the design",
+              "To see whether results vary",
+              "To prove the plane is perfect"
+            ],
+            "correctIndex": 2,
+            "explanation": "Repeated flights reveal variation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-050",
+            "prompt": "Three flights last 4.0 s, 4.6 s and 4.2 s. What is the mean?",
+            "choices": [
+              "4.6 s",
+              "4.0 s",
+              "4.27 s",
+              "12.8 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mean = 12.8 ÷ 3 ≈ 4.27 s.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-073",
+            "prompt": "What is a control surface on an aircraft?",
+            "choices": [
+              "A fixed fuel tank",
+              "A type of propeller",
+              "A movable part used to steer",
+              "A seat"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ailerons and rudders steer the aircraft.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-074",
+            "prompt": "Ailerons move in opposite directions on each wing. What does this do?",
+            "choices": [
+              "Increase mass",
+              "Roll the aircraft",
+              "Stop the aircraft",
+              "Change speed only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Opposite aileron movement creates a rolling moment.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-099",
+            "prompt": "What is the purpose of a tail on a model plane?",
+            "choices": [
+              "Color",
+              "Fuel storage",
+              "Extra weight only",
+              "Stability"
+            ],
+            "correctIndex": 3,
+            "explanation": "Tails give stability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "The increase is 1.5 s. 1.5 ÷ 6.0 = 0.25, or 25%.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-022",
+            "prompt": "How do you judge a real improvement?",
+            "choices": [
+              "Use only the best single flight",
+              "Use the plane's color",
+              "Ignore the spread of the data",
+              "Compare repeated results and see if the change is larger than the variation"
+            ],
+            "correctIndex": 3,
+            "explanation": "A real improvement should stand out from normal variation.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-023",
+            "prompt": "Average times before a change were 6.0 s and after were 6.2 s, with a range of 1.5 s each. What is the best conclusion?",
+            "choices": [
+              "The change is clearly an improvement",
+              "The change removed drag",
+              "The change made the plane heavier",
+              "The change is not clearly an improvement"
+            ],
+            "correctIndex": 3,
+            "explanation": "A 0.2 s difference is smaller than the range, so it is not clearly meaningful.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-024",
+            "prompt": "Why use more repeated trials when the variation is high?",
+            "choices": [
+              "Trials never help",
+              "More trials increase the variation",
+              "High variation removes the need for trials",
+              "A larger sample gives a more reliable average"
+            ],
+            "correctIndex": 3,
+            "explanation": "More data reduces uncertainty in the mean.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-051",
+            "prompt": "What does a larger average improvement across trials suggest?",
+            "choices": [
+              "A real change, if variation is smaller than the improvement",
+              "A change in weather",
+              "A random outcome",
+              "A broken plane"
+            ],
+            "correctIndex": 0,
+            "explanation": "Improvement larger than the spread suggests a real effect.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-052",
+            "prompt": "Two designs differ by 0.1 s on average, but each has a spread of 1.0 s. What is the best conclusion?",
+            "choices": [
+              "Design B is clearly better",
+              "The difference is too small to judge with this data",
+              "Design A is clearly better",
+              "The test proves both equal"
+            ],
+            "correctIndex": 1,
+            "explanation": "The spread is much larger than the difference.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-075",
+            "prompt": "What is the center of gravity?",
+            "choices": [
+              "The engine location only",
+              "The point where the weight effectively acts",
+              "The middle of the wing",
+              "The plane's center of color"
+            ],
+            "correctIndex": 1,
+            "explanation": "The center of gravity is the balance point.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-076",
+            "prompt": "If the center of gravity is too far back, what can happen?",
+            "choices": [
+              "The aircraft gains mass",
+              "The aircraft stops flying",
+              "The aircraft may be unstable",
+              "The aircraft becomes faster always"
+            ],
+            "correctIndex": 2,
+            "explanation": "An aft center of gravity reduces stability.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-100",
+            "prompt": "What is a stall speed?",
+            "choices": [
+              "The minimum speed to maintain lift",
+              "The fastest speed",
+              "The speed of wind",
+              "The speed of sound"
+            ],
+            "correctIndex": 0,
+            "explanation": "Below stall speed lift is insufficient.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Changing one feature isolates its effect on flight.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-025",
+            "prompt": "What should you control during flight tests?",
+            "choices": [
+              "Launch method, wind and weight",
+              "Only the plane's name",
+              "The color of the scorekeeper's paper",
+              "The audience"
+            ],
+            "correctIndex": 0,
+            "explanation": "Keeping conditions consistent makes the comparison fair.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-026",
+            "prompt": "Why should the same launch technique be used in every flight?",
+            "choices": [
+              "To change the wing shape",
+              "To make the plane heavier",
+              "To remove drag",
+              "To reduce variation caused by launching"
+            ],
+            "correctIndex": 3,
+            "explanation": "Different launch speeds change the results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-027",
+            "prompt": "Two tests differ in both wing size and launch speed. What is the problem?",
+            "choices": [
+              "The test is automatically valid",
+              "Both changes cancel out",
+              "Launch speed does not matter",
+              "The effect of each change cannot be separated"
+            ],
+            "correctIndex": 3,
+            "explanation": "Changing two variables at once makes it unclear which caused the change.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-053",
+            "prompt": "Why control the launch speed in flight tests?",
+            "choices": [
+              "Launch speed has no effect",
+              "Launch speed affects flight distance",
+              "Launch speed changes the plane's name",
+              "Launch speed changes the color"
+            ],
+            "correctIndex": 1,
+            "explanation": "A different launch speed gives different flight results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-054",
+            "prompt": "Two tests change both tail size and launch height. What can be concluded?",
+            "choices": [
+              "Launch height caused everything",
+              "Neither effect can be separated",
+              "Both effects are zero",
+              "Tail size caused everything"
+            ],
+            "correctIndex": 1,
+            "explanation": "Changing two variables together prevents clear attribution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-077",
+            "prompt": "What is a test flight used for?",
+            "choices": [
+              "Removing the wings",
+              "Painting the wings",
+              "Selling the aircraft",
+              "Collecting performance data"
+            ],
+            "correctIndex": 3,
+            "explanation": "Test flights measure how a design performs.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-078",
+            "prompt": "A glider's first test shows a steep dive. What is the best next step?",
+            "choices": [
+              "Add weight to the tail only",
+              "Ignore it",
+              "Check balance and control settings",
+              "Remove the wings"
+            ],
+            "correctIndex": 2,
+            "explanation": "Stability problems need diagnosis and adjustment.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-101",
+            "prompt": "What does a heavier aircraft need to fly?",
+            "choices": [
+              "More lift",
+              "Less thrust only",
+              "No lift",
+              "Less lift"
+            ],
+            "correctIndex": 0,
+            "explanation": "Weight must be balanced by lift.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Single changes make the effect easier to see and understand.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-028",
+            "prompt": "What does the tail do?",
+            "choices": [
+              "Supplies the thrust",
+              "Provides stability and control",
+              "Stores the batteries",
+              "Produces most of the lift"
+            ],
+            "correctIndex": 1,
+            "explanation": "The horizontal and vertical tail surfaces help keep the plane stable and controlled.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-029",
+            "prompt": "What happens if a model's tail is too small?",
+            "choices": [
+              "The model may be less stable in flight",
+              "The model becomes heavier",
+              "The model gains extra lift",
+              "The model loses all drag"
+            ],
+            "correctIndex": 0,
+            "explanation": "A smaller tail provides less stabilizing force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-030",
+            "prompt": "Why do designers often balance the plane so the center of gravity is ahead of the center of lift?",
+            "choices": [
+              "It prevents any turns",
+              "It makes the plane more stable",
+              "It removes lift",
+              "It increases drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "A forward balance point usually improves stability in flight.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-055",
+            "prompt": "What does a good tail provide?",
+            "choices": [
+              "Weight reduction",
+              "Most of the lift",
+              "Most of the thrust",
+              "Stability"
+            ],
+            "correctIndex": 3,
+            "explanation": "The tail helps keep the aircraft steady and controlled.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-056",
+            "prompt": "A model tends to pitch nose-down in flight. What adjustment might help?",
+            "choices": [
+              "Remove the tail",
+              "Move the balance point or tail setting",
+              "Add more weight to the nose only",
+              "Increase launch speed only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Adjusting balance and tail surfaces can correct pitch behavior.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-079",
+            "prompt": "What is a wingspan?",
+            "choices": [
+              "The height of the tail",
+              "The distance from one wingtip to the other",
+              "The length of the fuselage",
+              "The weight of the wings"
+            ],
+            "correctIndex": 1,
+            "explanation": "Wingspan is tip to tip.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-080",
+            "prompt": "Two wings have the same area but different spans. Which typically has higher aspect ratio?",
+            "choices": [
+              "The shorter, wider wing",
+              "Both are equal",
+              "The longer, narrower wing",
+              "Neither has an aspect ratio"
+            ],
+            "correctIndex": 2,
+            "explanation": "Aspect ratio is span squared over area, so longer spans increase it.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-102",
+            "prompt": "What is a control stick's role?",
+            "choices": [
+              "To stop the wheels",
+              "To hold fuel",
+              "To manage pitch and roll",
+              "To measure speed"
+            ],
+            "correctIndex": 2,
+            "explanation": "Control inputs steer the aircraft.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "5.5 s − 5.0 s = 0.5 s.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-031",
+            "prompt": "How do you record adjustments?",
+            "choices": [
+              "Write down each change, its reason and the result",
+              "Keep only the final plane",
+              "Record only the best flight",
+              "Record only the weather"
+            ],
+            "correctIndex": 0,
+            "explanation": "A design log connects each adjustment with its outcome.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-032",
+            "prompt": "Why record wind conditions during flight tests?",
+            "choices": [
+              "Wind removes drag",
+              "Wind makes the plane heavier",
+              "Wind can affect flight distance and time",
+              "Wind has no effect"
+            ],
+            "correctIndex": 2,
+            "explanation": "Wind changes the forces on the plane and the results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-033",
+            "prompt": "After three changes, the plane flies farther. Why should the changes be tested separately?",
+            "choices": [
+              "To identify which change caused the improvement",
+              "To avoid recording results",
+              "To make the plane heavier",
+              "To reduce drag to zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Testing separately identifies which change had the effect.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-057",
+            "prompt": "Why record wind speed during a flight test?",
+            "choices": [
+              "Wind affects flight distance and time",
+              "Wind has no effect",
+              "Wind removes drag",
+              "Wind changes the plane's weight"
+            ],
+            "correctIndex": 0,
+            "explanation": "Wind can add to or reduce the airspeed and distance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-058",
+            "prompt": "Why write down the adjustments made to a plane after each flight?",
+            "choices": [
+              "So the wind is hidden",
+              "So the test is shorter",
+              "So you can link each change with its result",
+              "So the plane gets heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "A change log helps you find which adjustments worked.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-081",
+            "prompt": "What does a stall mean?",
+            "choices": [
+              "Loss of power supply",
+              "Loss of brakes",
+              "Loss of lift due to separated airflow",
+              "Loss of fuel"
+            ],
+            "correctIndex": 2,
+            "explanation": "A stall occurs when the wing exceeds its critical angle.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-082",
+            "prompt": "To recover from a stall, what is usually needed?",
+            "choices": [
+              "Turn off the wings",
+              "Reduce the angle of attack",
+              "Increase the angle of attack",
+              "Add more drag"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lowering the angle lets airflow reattach.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-103",
+            "prompt": "Why should a model be balanced before flight?",
+            "choices": [
+              "For faster landing",
+              "For stable flight",
+              "For lower cost",
+              "For brighter color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Balance controls stability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "Reporting both gives a fuller picture of the design’s performance.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-034",
+            "prompt": "When is a design good enough?",
+            "choices": [
+              "When it reliably meets the performance goal in repeated tests",
+              "When it is the lightest plane",
+              "When it is the most colorful",
+              "When it flies once"
+            ],
+            "correctIndex": 0,
+            "explanation": "A design is good enough when performance is consistent and meets the target.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-035",
+            "prompt": "Why should the goal be defined before testing?",
+            "choices": [
+              "So the results are hidden",
+              "So the plane can be heavier",
+              "So trials are unnecessary",
+              "So results can be judged against a clear standard"
+            ],
+            "correctIndex": 3,
+            "explanation": "A clear target allows objective evaluation of the design.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-036",
+            "prompt": "A design meets the goal in most trials but fails in a few. What is the best decision?",
+            "choices": [
+              "Keep improving or testing until failures are understood",
+              "Declare it perfect immediately",
+              "Change the goal without reason",
+              "Ignore the failures"
+            ],
+            "correctIndex": 0,
+            "explanation": "Inconsistent results signal that the design needs further work.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-059",
+            "prompt": "Why define a clear target before testing?",
+            "choices": [
+              "So the plane will fly farther",
+              "So you can judge whether a design meets it",
+              "So tests are unnecessary",
+              "So results can be hidden"
+            ],
+            "correctIndex": 1,
+            "explanation": "A defined goal gives an objective standard for judging results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-060",
+            "prompt": "A design meets the target in three straight flights but misses in one of the next five. What is the best conclusion?",
+            "choices": [
+              "It is perfect",
+              "It is not yet reliable across trials",
+              "The miss can be ignored",
+              "The target was wrong"
+            ],
+            "correctIndex": 1,
+            "explanation": "Occasional misses indicate inconsistency that needs investigation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-083",
+            "prompt": "What does a dihedral angle on a wing do?",
+            "choices": [
+              "Changes color",
+              "Reduces weight",
+              "Increases drag",
+              "Improves lateral stability"
+            ],
+            "correctIndex": 3,
+            "explanation": "Upward-angled wings help restore level flight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-084",
+            "prompt": "A glider rolls sideways in gusts. Which design feature helps?",
+            "choices": [
+              "Bigger fuselage",
+              "Heavier nose",
+              "Dihedral",
+              "Longer tail only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dihedral improves roll stability.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-104",
+            "prompt": "What should a test record about weather?",
+            "choices": [
+              "Only the date",
+              "Wind and temperature",
+              "Only the name",
+              "Only color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Conditions matter for flight.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "Glide ratio is lift divided by drag, so reducing drag while maintaining lift raises the ratio.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-085",
+            "prompt": "What is a propeller's function?",
+            "choices": [
+              "To store energy",
+              "To reduce drag only",
+              "To convert engine power into thrust",
+              "To create lift only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Propellers push air backward to produce thrust.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-086",
+            "prompt": "A propeller with a larger diameter typically moves more air per revolution. What effect is expected?",
+            "choices": [
+              "No change",
+              "Zero thrust",
+              "Less thrust",
+              "More thrust at a given speed"
+            ],
+            "correctIndex": 3,
+            "explanation": "More air moved yields more thrust.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "Pressure drag, or form drag, depends on the object's shape and how much air it must push out of the way.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-087",
+            "prompt": "What does a fuselage provide?",
+            "choices": [
+              "The main body that holds passengers, cargo and systems",
+              "Only thrust",
+              "Only drag",
+              "Only lift"
+            ],
+            "correctIndex": 0,
+            "explanation": "The fuselage is the central structure.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-088",
+            "prompt": "Why is a lightweight fuselage desirable?",
+            "choices": [
+              "It reduces control",
+              "It increases drag",
+              "It increases weight",
+              "It reduces the weight that the wing must lift"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lower mass needs less lift.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "The heavier glider needs more lift to stay up, so it must fly faster before it can avoid stalling.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-089",
+            "prompt": "What is a flight test data table?",
+            "choices": [
+              "A weather forecast",
+              "A record of measurements from each flight",
+              "A list of flight crews",
+              "A seating chart"
+            ],
+            "correctIndex": 1,
+            "explanation": "Data tables organize test results.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-090",
+            "prompt": "Two test flights with different conditions are compared directly. What is the problem?",
+            "choices": [
+              "Conditions never matter",
+              "Data are always identical",
+              "Conditions differ, so differences may not come from the design",
+              "Comparison is always valid"
+            ],
+            "correctIndex": 2,
+            "explanation": "Uncontrolled conditions confound results.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "The rudder on the vertical tail turns the nose left or right.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-wright-stuff-091",
+            "prompt": "What should a design report conclude?",
+            "choices": [
+              "Only the best flight",
+              "Only the color",
+              "Only the name",
+              "Whether the design met its goals and why"
+            ],
+            "correctIndex": 3,
+            "explanation": "Conclusions connect evidence to goals.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-wright-stuff-092",
+            "prompt": "A design flies far but is unstable. What should the conclusion state?",
+            "choices": [
+              "Performance and stability trade-offs",
+              "Nothing",
+              "Only the color",
+              "Only the distance"
+            ],
+            "correctIndex": 0,
+            "explanation": "Good conclusions address all performance aspects.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

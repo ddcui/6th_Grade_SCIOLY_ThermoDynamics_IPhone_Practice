@@ -50,6 +50,118 @@
             "explanation": "A shorter load arm reduces mechanical advantage, so more effort is needed.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-001",
+            "prompt": "What is a lever?",
+            "choices": [
+              "A rigid bar that turns about a pivot",
+              "A flat ramp",
+              "A spring only",
+              "A wheel with a belt"
+            ],
+            "correctIndex": 0,
+            "explanation": "A lever is a rigid bar that rotates around a fixed point called a fulcrum.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-002",
+            "prompt": "On a first-class lever, where is the pivot?",
+            "choices": [
+              "At the load only",
+              "At one end",
+              "Outside the lever",
+              "Between the effort and the load"
+            ],
+            "correctIndex": 3,
+            "explanation": "A first-class lever has the fulcrum between effort and load, like a seesaw.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-003",
+            "prompt": "A lever has effort 20 N at 2 m from the pivot. What load at 0.5 m balances it?",
+            "choices": [
+              "80 N",
+              "40 N",
+              "10 N",
+              "5 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "Balance: effort × effort distance = load × load distance. 20 × 2 = 40 = load × 0.5, so load = 80 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-037",
+            "prompt": "A lever has its load 0.4 m from the fulcrum and effort 0.8 m away on the other side. If the load is 60 N, what effort balances it?",
+            "choices": [
+              "15 N",
+              "60 N",
+              "120 N",
+              "30 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "Effort × 0.8 = 60 × 0.4, so effort = 30 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-038",
+            "prompt": "Why does moving the fulcrum closer to the load help lift a heavy object with a lever?",
+            "choices": [
+              "It removes the lever",
+              "It increases the load",
+              "It reduces the effort arm to zero",
+              "It shortens the load arm, so less effort is needed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Balance requires effort times effort arm to equal load times load arm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-061",
+            "prompt": "What is the purpose of a mission plan?",
+            "choices": [
+              "To organize steps, roles and timing",
+              "To skip testing",
+              "To decorate the room",
+              "To remove the goal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Plans organize how a team reaches its goal.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-062",
+            "prompt": "A mission has 4 tasks that must run in parallel and 2 that must wait. What should be scheduled first?",
+            "choices": [
+              "The tasks that others depend on",
+              "No task",
+              "The last task",
+              "Only the easiest task"
+            ],
+            "correctIndex": 0,
+            "explanation": "Prerequisite tasks control the critical path.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-093",
+            "prompt": "What is a mission's main goal?",
+            "choices": [
+              "The room layout",
+              "A team name",
+              "A score sheet",
+              "The objective the team must achieve"
+            ],
+            "correctIndex": 3,
+            "explanation": "Missions are defined by objectives.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "A pulley that reduces effort requires pulling more rope, so the work stays about the same.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-004",
+            "prompt": "What is a pulley?",
+            "choices": [
+              "A wheel with a groove that guides a rope",
+              "A flat surface for sliding",
+              "A lever with no pivot",
+              "A spring that stores energy"
+            ],
+            "correctIndex": 0,
+            "explanation": "A pulley changes the direction of a force and can reduce effort.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-005",
+            "prompt": "A single fixed pulley changes what about a force?",
+            "choices": [
+              "Its mass",
+              "Its color",
+              "Its direction",
+              "Its total energy"
+            ],
+            "correctIndex": 2,
+            "explanation": "A fixed pulley redirects force but does not reduce the required effort.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-006",
+            "prompt": "A movable pulley supports a 60 N load with two rope segments. About how much effort is needed ignoring friction?",
+            "choices": [
+              "30 N",
+              "60 N",
+              "15 N",
+              "120 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "A movable pulley with two supporting ropes halves the effort: 60 ÷ 2 = 30 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-039",
+            "prompt": "A fixed pulley is used to lift a 50 N load. Ignoring friction, what effort is needed?",
+            "choices": [
+              "25 N",
+              "100 N",
+              "50 N",
+              "0 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "A fixed pulley changes direction but does not reduce the force needed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-040",
+            "prompt": "Three rope segments support a movable pulley load of 90 N. About how much effort is needed?",
+            "choices": [
+              "15 N",
+              "30 N",
+              "45 N",
+              "90 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "Three supporting segments divide the load: 90 ÷ 3 = 30 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-063",
+            "prompt": "What is a constraint in a mission?",
+            "choices": [
+              "A color",
+              "A reward",
+              "A limit such as time, mass or budget",
+              "A type of team"
+            ],
+            "correctIndex": 2,
+            "explanation": "Constraints limit what the design can do.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-064",
+            "prompt": "A mission must finish in 10 minutes but a step takes 12 minutes. What is needed?",
+            "choices": [
+              "Extending the limit silently",
+              "A plan change to reduce time or split the work",
+              "Ignoring the limit",
+              "Removing the mission"
+            ],
+            "correctIndex": 1,
+            "explanation": "A violated constraint requires a revised plan.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-094",
+            "prompt": "Why track progress against a schedule?",
+            "choices": [
+              "To skip tasks",
+              "To make the schedule longer",
+              "To spot delays early",
+              "To hide problems"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tracking reveals schedule risk.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "Ignoring friction, the work is the same. The machine only changes how it is spread out.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-007",
+            "prompt": "What is an inclined plane?",
+            "choices": [
+              "A rigid bar with a pivot",
+              "A wheel on an axle",
+              "A sloped surface that reduces the force needed to raise a load",
+              "A rope over a wheel"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ramps spread the lift over a longer distance, reducing the force needed.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-008",
+            "prompt": "Why does a longer ramp require less force to lift a load to the same height?",
+            "choices": [
+              "Force is spread over a longer distance",
+              "The load becomes lighter",
+              "Friction is zero",
+              "Gravity is weaker"
+            ],
+            "correctIndex": 0,
+            "explanation": "Work equals force times distance, so a longer distance needs less force for the same work.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-009",
+            "prompt": "A 100 N load is raised 1 m with a 4 m ramp. Ignoring friction, what force is needed along the ramp?",
+            "choices": [
+              "25 N",
+              "4 N",
+              "100 N",
+              "400 N"
+            ],
+            "correctIndex": 0,
+            "explanation": "Work is the same: force × 4 m = 100 N × 1 m, so force = 25 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-041",
+            "prompt": "Why does a ramp make a heavy object easier to lift?",
+            "choices": [
+              "It increases the object's mass",
+              "It makes the object lighter",
+              "It spreads the lifting force over a greater distance",
+              "It removes gravity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Work stays the same, so a longer distance allows smaller force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-042",
+            "prompt": "A 200 N crate is pushed up a 5 m ramp to a height of 1 m with no friction. What force is needed along the ramp?",
+            "choices": [
+              "200 N",
+              "1,000 N",
+              "40 N",
+              "5 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Work = 200 N × 1 m = 200 J, so force = 200 J ÷ 5 m = 40 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-065",
+            "prompt": "Why assign roles in a team?",
+            "choices": [
+              "To divide responsibilities clearly",
+              "To hide progress",
+              "To avoid all communication",
+              "To reduce the mission's goal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Defined roles prevent duplicate or missing work.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-066",
+            "prompt": "Two team members are both responsible for the same task. What is the likely result?",
+            "choices": [
+              "A better design",
+              "No effect",
+              "Faster work",
+              "Confusion and duplicated effort"
+            ],
+            "correctIndex": 3,
+            "explanation": "Overlapping responsibility creates conflicts.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-095",
+            "prompt": "What does a dependency between tasks mean?",
+            "choices": [
+              "Tasks must be done by one person",
+              "One task needs another to finish first",
+              "Tasks share a color",
+              "Tasks are unrelated"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dependencies define order.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Real transfers lose some energy as thermal energy and sound.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-010",
+            "prompt": "How does a rolling ball transfer energy in a chain of machines?",
+            "choices": [
+              "It stops all energy",
+              "It turns into sound only",
+              "It becomes electricity always",
+              "Its kinetic energy can push another object"
+            ],
+            "correctIndex": 3,
+            "explanation": "Moving balls can transfer kinetic energy when they collide with other objects.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-011",
+            "prompt": "Why does a ball lose speed when rolling on a rough surface?",
+            "choices": [
+              "Friction converts some kinetic energy to heat",
+              "Gravity stops the ball",
+              "Light makes it heavier",
+              "Air removes the ball's mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Friction transforms part of the ball's energy into heat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-012",
+            "prompt": "Two identical balls collide head-on and one stops while the other moves off at the same speed. What is conserved?",
+            "choices": [
+              "Only color",
+              "Only mass",
+              "Momentum and kinetic energy in an ideal elastic collision",
+              "Only height"
+            ],
+            "correctIndex": 2,
+            "explanation": "In an ideal elastic collision, both momentum and kinetic energy are conserved.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-043",
+            "prompt": "What is the main energy change as a ball rolls down a ramp?",
+            "choices": [
+              "Potential energy becomes kinetic energy",
+              "Heat becomes light",
+              "Kinetic energy becomes electricity",
+              "Potential energy disappears"
+            ],
+            "correctIndex": 0,
+            "explanation": "Height decreases, so potential energy becomes kinetic energy.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-044",
+            "prompt": "A ball rolling down a ramp ends with less speed than predicted. What is a likely explanation?",
+            "choices": [
+              "Friction and rolling losses removed some energy",
+              "The ball gained mass",
+              "The ramp added energy",
+              "Gravity became weaker"
+            ],
+            "correctIndex": 0,
+            "explanation": "Real systems lose energy to friction and heat.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-067",
+            "prompt": "What is a checklist used for in a mission?",
+            "choices": [
+              "To draw the robot",
+              "To change the score",
+              "To replace the mission",
+              "To confirm each required step is done"
+            ],
+            "correctIndex": 3,
+            "explanation": "Checklists reduce missed steps.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-068",
+            "prompt": "A checklist item says \"check power\" without details. How can it be improved?",
+            "choices": [
+              "Remove it",
+              "Add a color",
+              "Make it longer without details",
+              "Specify which power source and what reading is needed"
+            ],
+            "correctIndex": 3,
+            "explanation": "Specific items are easier to verify.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-096",
+            "prompt": "What is a time budget?",
+            "choices": [
+              "A judge's score",
+              "A bank account",
+              "A ticket price",
+              "The planned time available for each part"
+            ],
+            "correctIndex": 3,
+            "explanation": "Time budgets allocate minutes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "0.8⁵ = 0.328, so about 33% of the energy remains.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-013",
+            "prompt": "What is a chain reaction in a machine?",
+            "choices": [
+              "A fire hazard only",
+              "A type of gear only",
+              "A chemical burn",
+              "One motion causes the next motion in a series"
+            ],
+            "correctIndex": 3,
+            "explanation": "Each part of the machine triggers the next in sequence.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-014",
+            "prompt": "Why must each link in a chain reaction be reliable?",
+            "choices": [
+              "If one link fails, the whole sequence may stop",
+              "Links only work in the dark",
+              "Links never fail",
+              "Links make the machine heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "A break in a sequence can stop the entire machine.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-015",
+            "prompt": "A domino chain stops after the fourth domino falls. What is the likely cause?",
+            "choices": [
+              "The spacing between dominoes was too large",
+              "The table is too high",
+              "The dominoes are too heavy",
+              "The dominoes are the same color"
+            ],
+            "correctIndex": 0,
+            "explanation": "If the spacing is too large, the energy transfer may not reach the next domino.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-045",
+            "prompt": "What happens to a chain reaction if a domino fails to fall?",
+            "choices": [
+              "The chain stops at that point",
+              "The dominoes all fall together",
+              "The chain becomes stronger",
+              "The chain speeds up"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each link depends on the previous one in a sequence.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-046",
+            "prompt": "Why should chain reaction links be spaced at the right distance?",
+            "choices": [
+              "Spacing removes the need for a trigger",
+              "Too much or too little spacing can prevent energy from transferring",
+              "Spacing has no effect",
+              "Spacing changes the weight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Correct spacing ensures reliable transfer between links.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-069",
+            "prompt": "What is a prototype?",
+            "choices": [
+              "A final product",
+              "A judge's note",
+              "An early version used for testing",
+              "A score sheet"
+            ],
+            "correctIndex": 2,
+            "explanation": "Prototypes allow testing before the final design.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-070",
+            "prompt": "A prototype fails a test. What is the best next step?",
+            "choices": [
+              "Delete all records",
+              "Skip the test",
+              "Hide the failure",
+              "Identify the cause and revise the design"
+            ],
+            "correctIndex": 3,
+            "explanation": "Testing is used to improve designs.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-097",
+            "prompt": "What is the purpose of a design review before a run?",
+            "choices": [
+              "To choose a color",
+              "To delay the mission",
+              "To catch problems before they matter",
+              "To remove checks"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reviews prevent avoidable failures.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Friction converts kinetic energy into thermal energy, which slows the ball.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-016",
+            "prompt": "What affects how far a ball rolls?",
+            "choices": [
+              "The name of the tester",
+              "Its starting speed, surface friction and incline",
+              "Its color",
+              "The time of day"
+            ],
+            "correctIndex": 1,
+            "explanation": "Starting speed and friction control how far the ball travels.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-017",
+            "prompt": "Why does a ball roll farther on a smooth surface than a rough one?",
+            "choices": [
+              "Smooth surfaces are lighter",
+              "Smooth surfaces add energy",
+              "Less friction means less energy loss",
+              "Rough surfaces add mass"
+            ],
+            "correctIndex": 2,
+            "explanation": "Less friction removes less kinetic energy, so the ball travels farther.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-018",
+            "prompt": "Two identical balls start from the same height on different ramps. One travels farther. What should you check for a fair comparison?",
+            "choices": [
+              "The ramp surfaces and starting positions were the same",
+              "The test time was different",
+              "The room was quiet",
+              "The balls were different colors"
+            ],
+            "correctIndex": 0,
+            "explanation": "A fair comparison keeps all other factors constant except the ramp.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-047",
+            "prompt": "Which factor most affects how far a ball rolls on a flat surface?",
+            "choices": [
+              "The name of the tester",
+              "The ball's color",
+              "Friction on the surface",
+              "The time of day"
+            ],
+            "correctIndex": 2,
+            "explanation": "Friction removes kinetic energy and limits distance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-048",
+            "prompt": "Two balls roll on the same surface but one rolls much farther. If both were released from the same point, what might explain it?",
+            "choices": [
+              "The surface changed temperature",
+              "Different mass or shape changes rolling behavior",
+              "The balls have the same speed always",
+              "The time changed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Differences in shape or mass can change how energy is lost.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-071",
+            "prompt": "Why record time for each task?",
+            "choices": [
+              "To decorate the timeline",
+              "To change the judges",
+              "To remove tasks",
+              "To find where the schedule is at risk"
+            ],
+            "correctIndex": 3,
+            "explanation": "Timing data show which tasks take longest.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-072",
+            "prompt": "One task consistently takes twice the planned time. What should the team do?",
+            "choices": [
+              "Assume it will improve",
+              "Remove all other tasks",
+              "Investigate the cause and adjust the plan",
+              "Hide the delay"
+            ],
+            "correctIndex": 2,
+            "explanation": "Persistent delays need analysis.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-098",
+            "prompt": "Why keep spare parts for a mission?",
+            "choices": [
+              "To make the plan longer",
+              "To add weight",
+              "To recover from a failure quickly",
+              "To avoid testing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Spares reduce downtime.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "Friction acts opposite to the motion between surfaces.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-019",
+            "prompt": "What is a balanced force?",
+            "choices": [
+              "Forces that are equal in size and opposite in direction",
+              "A force that changes mass",
+              "A force of zero only",
+              "Forces that are all the same direction"
+            ],
+            "correctIndex": 0,
+            "explanation": "Balanced forces cancel, so the object does not accelerate.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-020",
+            "prompt": "A 30 N push to the right meets a 30 N push to the left on an object. What is the net force?",
+            "choices": [
+              "90 N",
+              "60 N",
+              "30 N",
+              "0 N"
+            ],
+            "correctIndex": 3,
+            "explanation": "Equal opposite forces cancel to give zero net force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-021",
+            "prompt": "Why does a balanced object keep moving at constant velocity if it is already moving?",
+            "choices": [
+              "Balanced forces remove mass",
+              "Balanced forces add speed",
+              "With zero net force, there is no acceleration",
+              "Balanced forces make it heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Newton's first law says an object stays at constant velocity when the net force is zero.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-049",
+            "prompt": "What does a balanced force do to an object at rest?",
+            "choices": [
+              "It makes it accelerate",
+              "It keeps the object at rest",
+              "It removes gravity",
+              "It increases its mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Zero net force means no change in motion.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-050",
+            "prompt": "A 15 N force pushes a crate east and a 15 N force pushes it west at the same time. What is the crate's acceleration?",
+            "choices": [
+              "15 m/s² east",
+              "Zero",
+              "15 m/s² west",
+              "30 m/s² east"
+            ],
+            "correctIndex": 1,
+            "explanation": "Forces are balanced, so net force is zero.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-073",
+            "prompt": "What is a risk in a mission plan?",
+            "choices": [
+              "An event that could prevent success",
+              "A scoring rule",
+              "A team name",
+              "A number of points"
+            ],
+            "correctIndex": 0,
+            "explanation": "Risks are uncertain events that can affect the plan.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-074",
+            "prompt": "A risk is unlikely but would cause major failure. How should it be handled?",
+            "choices": [
+              "Treat it as a minor issue",
+              "Assume it cannot happen",
+              "Plan a backup or mitigation",
+              "Ignore it completely"
+            ],
+            "correctIndex": 2,
+            "explanation": "High-impact risks need mitigation even when unlikely.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-099",
+            "prompt": "What is a success criterion?",
+            "choices": [
+              "A wiring diagram",
+              "A measurable sign that the goal was met",
+              "A feature list",
+              "A team motto"
+            ],
+            "correctIndex": 1,
+            "explanation": "Criteria define success clearly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Extra turning effect on the load side tips the lever that way.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-022",
+            "prompt": "What is torque balance on a lever?",
+            "choices": [
+              "Effort plus load equals zero",
+              "Mass times time equals zero",
+              "Force times color equals zero",
+              "Effort times distance equals load times distance"
+            ],
+            "correctIndex": 3,
+            "explanation": "Balanced levers have equal clockwise and counterclockwise torques about the pivot.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-023",
+            "prompt": "A lever has a 10 N load 0.3 m from the pivot. What effort at 0.6 m balances it?",
+            "choices": [
+              "10 N",
+              "20 N",
+              "5 N",
+              "3 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Effort × 0.6 = 10 × 0.3, so effort = 5 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-024",
+            "prompt": "Why does moving the pivot closer to the load reduce the effort needed?",
+            "choices": [
+              "The effort arm becomes longer relative to the load arm",
+              "The effort disappears",
+              "The load becomes lighter",
+              "The lever changes color"
+            ],
+            "correctIndex": 0,
+            "explanation": "A longer effort arm gives a larger mechanical advantage.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-051",
+            "prompt": "A lever with effort arm 1.2 m and load arm 0.3 m lifts a 80 N load. What effort is needed?",
+            "choices": [
+              "4 N",
+              "20 N",
+              "96 N",
+              "80 N"
+            ],
+            "correctIndex": 1,
+            "explanation": "Effort = 80 × 0.3 ÷ 1.2 = 20 N.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-052",
+            "prompt": "Why does a longer effort arm give mechanical advantage?",
+            "choices": [
+              "It changes the lever's color",
+              "It increases torque from the same effort",
+              "It removes the pivot",
+              "It reduces the load's mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "The effort arm multiplies effort into greater turning effect.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-075",
+            "prompt": "Why use a backup plan?",
+            "choices": [
+              "To reduce all testing",
+              "To make the mission longer",
+              "To continue if the main plan fails",
+              "To hide the main plan"
+            ],
+            "correctIndex": 2,
+            "explanation": "Backups improve reliability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-076",
+            "prompt": "A backup requires a part that is not available. What should be done?",
+            "choices": [
+              "Assume the backup works",
+              "Remove the backup entirely",
+              "Wait until the mission ends",
+              "Plan a different backup or obtain the part"
+            ],
+            "correctIndex": 3,
+            "explanation": "Backups must be feasible with available resources.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-100",
+            "prompt": "Why record failures as well as successes?",
+            "choices": [
+              "They show what to improve",
+              "They should be removed",
+              "They are unimportant",
+              "They replace results"
+            ],
+            "correctIndex": 0,
+            "explanation": "Failures guide improvements.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "For the same net force, acceleration decreases as mass increases.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-025",
+            "prompt": "What happens when forces are unbalanced?",
+            "choices": [
+              "The object cannot move",
+              "The object accelerates in the direction of the net force",
+              "The object becomes heavier",
+              "The object stops moving at once"
+            ],
+            "correctIndex": 1,
+            "explanation": "A net force causes acceleration according to Newton's second law.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-026",
+            "prompt": "A 12 N net force acts on a 3 kg object. What is its acceleration?",
+            "choices": [
+              "9 m/s²",
+              "4 m/s²",
+              "36 m/s²",
+              "0.25 m/s²"
+            ],
+            "correctIndex": 1,
+            "explanation": "a = F ÷ m = 12 N ÷ 3 kg = 4 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-027",
+            "prompt": "Why does a cart speed up when pushed harder on a frictionless track?",
+            "choices": [
+              "A larger net force gives greater acceleration",
+              "Friction increases with force",
+              "Mass decreases as force rises",
+              "The cart stops at higher force"
+            ],
+            "correctIndex": 0,
+            "explanation": "Greater net force produces greater acceleration for the same mass.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-053",
+            "prompt": "A 6 N net force acts on a 2 kg cart. What is its acceleration?",
+            "choices": [
+              "8 m/s²",
+              "0.33 m/s²",
+              "12 m/s²",
+              "3 m/s²"
+            ],
+            "correctIndex": 3,
+            "explanation": "a = F ÷ m = 6 ÷ 2 = 3 m/s².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-054",
+            "prompt": "Why does a cart with larger mass accelerate less under the same net force?",
+            "choices": [
+              "Acceleration is inversely proportional to mass",
+              "Mass removes friction",
+              "Mass adds force",
+              "Mass increases acceleration"
+            ],
+            "correctIndex": 0,
+            "explanation": "Newton's second law gives a = F/m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-077",
+            "prompt": "What should a team record after each trial?",
+            "choices": [
+              "Results and any problems",
+              "Only the team photo",
+              "Only the final score",
+              "Only the best result"
+            ],
+            "correctIndex": 0,
+            "explanation": "Records show how the design performs.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-078",
+            "prompt": "Trial results are inconsistent. What should the team record to diagnose this?",
+            "choices": [
+              "Conditions and settings for each trial",
+              "Only the team name",
+              "Nothing about conditions",
+              "Only the average"
+            ],
+            "correctIndex": 0,
+            "explanation": "Conditions explain variation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-101",
+            "prompt": "What does \"scope\" mean in a mission plan?",
+            "choices": [
+              "The judges' seating",
+              "The size of the team's banner",
+              "The color of the robot",
+              "The set of tasks included"
+            ],
+            "correctIndex": 3,
+            "explanation": "Scope defines what is included.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "Knowing input, output and trigger makes each step testable.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-028",
+            "prompt": "Why plan each step before building a machine?",
+            "choices": [
+              "To avoid wasted time and identify problems early",
+              "To remove testing",
+              "To hide the plan from others",
+              "To make the machine heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Planning helps identify dependencies and likely failure points.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-029",
+            "prompt": "What is a good reason to write a step-by-step plan for a chain reaction?",
+            "choices": [
+              "It makes the machine invisible",
+              "It changes the physics",
+              "It shows the order and timing of each action",
+              "It replaces testing"
+            ],
+            "correctIndex": 2,
+            "explanation": "A clear sequence helps identify where timing or spacing can fail.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-030",
+            "prompt": "A plan lists a step that requires a part not yet built. What is the best action?",
+            "choices": [
+              "Build everything at once",
+              "Remove the step",
+              "Ignore the dependency",
+              "Reorder the steps so dependencies are met"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ordering steps by dependency prevents blocked progress.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-055",
+            "prompt": "Why should a plan list the parts needed before construction?",
+            "choices": [
+              "So all materials are available and steps are not blocked",
+              "So the plan is longer",
+              "So the plan is kept secret",
+              "So the steps can be skipped"
+            ],
+            "correctIndex": 0,
+            "explanation": "Listing parts prevents delays and missing components.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-056",
+            "prompt": "A step requires a lever that is not yet built. What should you do?",
+            "choices": [
+              "Ignore the dependency",
+              "Skip the lever",
+              "Use a different machine without changing the plan",
+              "Build the lever first and reorder the steps"
+            ],
+            "correctIndex": 3,
+            "explanation": "Reordering steps around dependencies avoids blocked progress.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-079",
+            "prompt": "What is an assumption in a mission plan?",
+            "choices": [
+              "A proven fact",
+              "A judge's decision",
+              "A statement taken to be true for planning",
+              "A score rule"
+            ],
+            "correctIndex": 2,
+            "explanation": "Assumptions should be checked as the mission progresses.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-080",
+            "prompt": "A plan assumes a ramp is 30 cm long without measuring. What should be done?",
+            "choices": [
+              "Trust the assumption",
+              "Delete the ramp",
+              "Change the score",
+              "Measure it and update the plan"
+            ],
+            "correctIndex": 3,
+            "explanation": "Verifying assumptions avoids errors.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-102",
+            "prompt": "Why review the plan at intervals?",
+            "choices": [
+              "To remove roles",
+              "To make it longer",
+              "To adjust when conditions change",
+              "To stop all work"
+            ],
+            "correctIndex": 2,
+            "explanation": "Plans need updates.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "7 ÷ 10 = 0.70, which is 70%.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-031",
+            "prompt": "How do you troubleshoot a chain?",
+            "choices": [
+              "Blame the audience",
+              "Replace everything immediately",
+              "Stop testing",
+              "Test each link one at a time to find the failure"
+            ],
+            "correctIndex": 3,
+            "explanation": "Isolating each link finds the broken part quickly.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-032",
+            "prompt": "A chain reaction stops at the same point every time. What does this suggest?",
+            "choices": [
+              "The time of day matters only",
+              "The whole machine is random",
+              "Nothing is wrong",
+              "A specific link has a consistent problem"
+            ],
+            "correctIndex": 3,
+            "explanation": "A repeated failure at one point points to one faulty link.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-033",
+            "prompt": "Why should you change only one part when fixing a machine?",
+            "choices": [
+              "So you know which change caused the improvement",
+              "So the test is shorter",
+              "So the results are hidden",
+              "So the machine is heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing one variable isolates the effect of the fix.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-057",
+            "prompt": "What is a common reason a pulley system fails to lift the load?",
+            "choices": [
+              "The rope is too short for any use",
+              "The pulley is too bright",
+              "Rope slips or friction is too high",
+              "The load is too small"
+            ],
+            "correctIndex": 2,
+            "explanation": "Slipping ropes or excess friction can reduce lifting ability.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-058",
+            "prompt": "A chain reaction works when tested in short segments but fails over the full course. What is a good first check?",
+            "choices": [
+              "Test the joints where the segments connect",
+              "Assume the chain is perfect",
+              "Change the final goal",
+              "Remove all segments"
+            ],
+            "correctIndex": 0,
+            "explanation": "Failure at connections is a common cause of full-chain failure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-081",
+            "prompt": "Why is communication important in a team?",
+            "choices": [
+              "It slows the work",
+              "It removes roles",
+              "It keeps everyone aligned on progress",
+              "It replaces testing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Shared information prevents errors.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-082",
+            "prompt": "One member changes a design without telling the team. What is the risk?",
+            "choices": [
+              "The mission is easier",
+              "Other members may build on an outdated design",
+              "No risk",
+              "The design becomes stronger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Unshared changes cause mismatches.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-103",
+            "prompt": "What is a contingency?",
+            "choices": [
+              "A plan for an unexpected problem",
+              "A team role",
+              "A final score",
+              "A scoring rule"
+            ],
+            "correctIndex": 0,
+            "explanation": "Contingencies prepare for surprises.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "(45 + 39) ÷ 2 = 42 s.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-034",
+            "prompt": "What makes a good final report?",
+            "choices": [
+              "Clear plan, evidence, results and reflection",
+              "A single sentence",
+              "A photo only",
+              "Only the name of the machine"
+            ],
+            "correctIndex": 0,
+            "explanation": "A good report documents the design, testing and what was learned.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-035",
+            "prompt": "Why should the report describe what did not work?",
+            "choices": [
+              "It makes the machine worse",
+              "It hides errors",
+              "It shows what was learned and how the design improved",
+              "It proves the design is finished"
+            ],
+            "correctIndex": 2,
+            "explanation": "Describing failures is part of the engineering process.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-036",
+            "prompt": "A final report says the machine 'works' without test data. What is missing?",
+            "choices": [
+              "A photo",
+              "Evidence that supports the claim",
+              "A list of parts",
+              "A title"
+            ],
+            "correctIndex": 1,
+            "explanation": "Claims need measured evidence, such as timing or distance data.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-059",
+            "prompt": "Why should a final report describe the design choices?",
+            "choices": [
+              "It explains why the machine works as it does",
+              "It hides the steps",
+              "It makes the report shorter",
+              "It avoids data"
+            ],
+            "correctIndex": 0,
+            "explanation": "Design choices help readers understand the reasoning.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-060",
+            "prompt": "A report claims the machine is efficient but includes no measurements. What is needed?",
+            "choices": [
+              "A longer title",
+              "Measured energy or time data to support the claim",
+              "A different name",
+              "A photo only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Efficiency claims need measurements.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-083",
+            "prompt": "What should a final mission report include?",
+            "choices": [
+              "Only the final score",
+              "Only the team colors",
+              "Only a cover page",
+              "The plan, results and lessons learned"
+            ],
+            "correctIndex": 3,
+            "explanation": "Reports should explain what happened and why.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-084",
+            "prompt": "A team's mission failed. What is the most useful part of the report?",
+            "choices": [
+              "What caused the failure and how to fix it",
+              "A blank page",
+              "Only the team name",
+              "A list of excuses"
+            ],
+            "correctIndex": 0,
+            "explanation": "Analysis of causes supports improvement.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-104",
+            "prompt": "What does a team lead usually coordinate?",
+            "choices": [
+              "Roles, timing and communication",
+              "Only the score",
+              "Only the room",
+              "Only paint"
+            ],
+            "correctIndex": 0,
+            "explanation": "Leads keep the team aligned.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "Ideal torque multiplies by the ratio of teeth: 2 × 30 ÷ 10 = 6 N·m.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-085",
+            "prompt": "What is a critical path?",
+            "choices": [
+              "The sequence of tasks that determines total time",
+              "The longest banner",
+              "The shortest rule",
+              "The route to the judge"
+            ],
+            "correctIndex": 0,
+            "explanation": "The critical path sets the minimum project duration.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-086",
+            "prompt": "Delaying a task not on the critical path does what to total time?",
+            "choices": [
+              "It always stops the mission",
+              "It may not change the total time",
+              "It removes the task",
+              "It always doubles it"
+            ],
+            "correctIndex": 1,
+            "explanation": "Non-critical tasks have slack.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "Mechanical advantage can be found by comparing distances: the input distance 4 m divided by the output distance 2 m equals 2.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-087",
+            "prompt": "What is a milestone?",
+            "choices": [
+              "A significant checkpoint in a plan",
+              "A team member",
+              "A type of tool",
+              "A score penalty"
+            ],
+            "correctIndex": 0,
+            "explanation": "Milestones mark progress points.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-088",
+            "prompt": "A milestone is missed by two days. What is the best response?",
+            "choices": [
+              "Cancel the mission",
+              "Ignore the delay",
+              "Blame one member only",
+              "Re-plan the remaining tasks to recover time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Re-planning addresses the delay.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "Small variations in setup or conditions can influence results, which is why repeated trials matter.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-089",
+            "prompt": "Why should requirements be written clearly?",
+            "choices": [
+              "So judges are confused",
+              "So tasks disappear",
+              "So the document is longer",
+              "So everyone builds toward the same goal"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clear requirements reduce disagreement.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-090",
+            "prompt": "A requirement says \"fast\" without a number. How can it be improved?",
+            "choices": [
+              "Remove the requirement",
+              "Write a color",
+              "Add more adjectives",
+              "Specify a target time"
+            ],
+            "correctIndex": 3,
+            "explanation": "Measurable requirements can be tested.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "A consistent table of every trial lets you compare versions on the same evidence.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-mission-possible-091",
+            "prompt": "What does a team do after a mission ends?",
+            "choices": [
+              "Review results and improve the plan",
+              "Ignore the data",
+              "Delete all notes",
+              "Stop learning"
+            ],
+            "correctIndex": 0,
+            "explanation": "Reviews lead to better future plans.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-mission-possible-092",
+            "prompt": "Two teams use the same plan but get different results. What should be investigated?",
+            "choices": [
+              "Which team is louder",
+              "The color of the plan",
+              "Nothing",
+              "Differences in conditions and execution"
+            ],
+            "correctIndex": 3,
+            "explanation": "Different results point to variables in setup or execution.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

@@ -50,6 +50,118 @@
             "explanation": "Scale drawings let engineers show very large or small things on paper or screen.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-001",
+            "prompt": "What does a scale of 1:2 mean on a drawing?",
+            "choices": [
+              "Each real unit equals two drawing units",
+              "Each drawing unit equals two real units",
+              "The drawing is twice as tall as the object",
+              "The object is two units wide"
+            ],
+            "correctIndex": 1,
+            "explanation": "A 1:2 scale reduces the object: 1 cm on the drawing represents 2 cm in real life.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-002",
+            "prompt": "An object is 10 cm long and drawn at a scale of 1:2. How long is its drawing?",
+            "choices": [
+              "10 cm",
+              "2.5 cm",
+              "20 cm",
+              "5 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "Drawing length = real length ÷ 2 = 5 cm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-003",
+            "prompt": "A drawing is 12 cm long at a scale of 2:1. What is the real length?",
+            "choices": [
+              "6 cm",
+              "24 cm",
+              "12 cm",
+              "14 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "A 2:1 scale enlarges the drawing: real length = drawing length ÷ 2 = 6 cm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-037",
+            "prompt": "A part is 60 mm long and drawn at 3:1. How long is the drawing?",
+            "choices": [
+              "180 mm",
+              "63 mm",
+              "20 mm",
+              "60 mm"
+            ],
+            "correctIndex": 0,
+            "explanation": "A 3:1 scale enlarges the drawing, so 60 × 3 = 180 mm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-038",
+            "prompt": "A drawing of a 2 m wall uses 1 cm on paper to represent 20 cm. What is the scale?",
+            "choices": [
+              "1:20",
+              "1:2",
+              "2:1",
+              "20:1"
+            ],
+            "correctIndex": 0,
+            "explanation": "One centimeter represents twenty centimeters, so the scale is 1:20.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-061",
+            "prompt": "A drawing uses a 1:5 scale. A line is 40 mm on the drawing. What is the real length?",
+            "choices": [
+              "8 mm",
+              "400 mm",
+              "45 mm",
+              "200 mm"
+            ],
+            "correctIndex": 3,
+            "explanation": "Real length = 40 × 5 = 200 mm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-062",
+            "prompt": "A real object is 1.2 m long and is drawn at 1:12. What is the drawing length?",
+            "choices": [
+              "10 cm",
+              "14.4 cm",
+              "12 cm",
+              "1.2 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "1.2 m = 1200 mm; 1200 ÷ 12 = 100 mm = 10 cm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-093",
+            "prompt": "What does a title block on a CAD drawing usually hold?",
+            "choices": [
+              "Part name, scale and revision",
+              "Only a sketch",
+              "Only colors",
+              "Only dimensions"
+            ],
+            "correctIndex": 0,
+            "explanation": "Title blocks hold identifying information.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +211,118 @@
             "explanation": "1 cm = 10 mm, so 3 cm = 30 mm.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-004",
+            "prompt": "How do you read a dimension on a technical drawing?",
+            "choices": [
+              "Guess from the shape",
+              "Follow the number and its units on the dimension line",
+              "Use the color of the line",
+              "Measure the paper edge"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dimensions give the measured size and should be read with their units.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-005",
+            "prompt": "What does a dimension line with an arrowhead at each end show?",
+            "choices": [
+              "A hidden edge",
+              "An angle",
+              "The length between two points",
+              "The center of a circle"
+            ],
+            "correctIndex": 2,
+            "explanation": "Arrowheads mark the ends of the measured distance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-006",
+            "prompt": "A drawing shows a 25 mm dimension on a part drawn at 2:1. What is the actual part length?",
+            "choices": [
+              "25 mm",
+              "50 mm",
+              "5 mm",
+              "12.5 mm"
+            ],
+            "correctIndex": 3,
+            "explanation": "At 2:1 the drawing is enlarged, so the real length = 25 mm ÷ 2 = 12.5 mm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-039",
+            "prompt": "A dimension shows 45.0 mm. What does the decimal place indicate?",
+            "choices": [
+              "The value is exactly 45 mm",
+              "The value is a radius",
+              "The value is in centimeters",
+              "The value is precise to a tenth of a millimeter"
+            ],
+            "correctIndex": 3,
+            "explanation": "A one-decimal dimension shows precision to 0.1 mm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-040",
+            "prompt": "Two dimensions read 25.4 mm and 25.40 mm. What is the difference in precision?",
+            "choices": [
+              "Precision depends on color",
+              "The first is more precise",
+              "The second is precise to hundredths of a millimeter",
+              "They are equally precise"
+            ],
+            "correctIndex": 2,
+            "explanation": "More decimal places indicate finer precision.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-063",
+            "prompt": "What does a tolerance describe on a dimension?",
+            "choices": [
+              "The number of parts",
+              "The allowed variation from the nominal size",
+              "The color of the part",
+              "The drawing's title"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tolerance gives the acceptable range of sizes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-064",
+            "prompt": "A hole is 12.00 mm ± 0.05 mm. What is the smallest acceptable size?",
+            "choices": [
+              "11.90 mm",
+              "12.05 mm",
+              "11.95 mm",
+              "12.50 mm"
+            ],
+            "correctIndex": 2,
+            "explanation": "12.00 − 0.05 = 11.95 mm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-094",
+            "prompt": "What unit is commonly used for dimensions on a metric engineering drawing?",
+            "choices": [
+              "Light-years",
+              "Liters",
+              "Kilograms",
+              "Millimeters"
+            ],
+            "correctIndex": 3,
+            "explanation": "Metric drawings commonly use millimeters.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +372,118 @@
             "explanation": "25 − 0.2 = 24.8 mm.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-007",
+            "prompt": "Why must dimensions be accurate?",
+            "choices": [
+              "So parts fit and function as designed",
+              "So drawings are larger",
+              "So ink lasts longer",
+              "So drawings look neat"
+            ],
+            "correctIndex": 0,
+            "explanation": "Accurate dimensions ensure correct fit and function.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-008",
+            "prompt": "What can happen if one hole is drawn 2 mm too far from its intended position?",
+            "choices": [
+              "The part may not fit with its mating piece",
+              "The drawing becomes colorful",
+              "The scale changes automatically",
+              "The hole becomes a circle"
+            ],
+            "correctIndex": 0,
+            "explanation": "Small dimension errors can cause assembly problems.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-009",
+            "prompt": "Why do tolerances matter in a design?",
+            "choices": [
+              "They remove all error",
+              "They replace drawings",
+              "They allow acceptable variation in a dimension",
+              "They make parts larger"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tolerances define acceptable variation so parts still work together.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-041",
+            "prompt": "Why must a bolt hole be dimensioned accurately?",
+            "choices": [
+              "So the bolt fits and the parts align",
+              "So the hole is colored",
+              "So the drawing is larger",
+              "So the hole is heavier"
+            ],
+            "correctIndex": 0,
+            "explanation": "Accurate holes allow proper assembly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-042",
+            "prompt": "A 10 mm shaft is designed to fit a hole that is 9.8 mm. What is the likely problem?",
+            "choices": [
+              "The hole is too large",
+              "The shaft will not fit without adjustment",
+              "The shaft will be too loose",
+              "The shaft has no diameter"
+            ],
+            "correctIndex": 1,
+            "explanation": "A shaft larger than the hole cannot pass through it.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-065",
+            "prompt": "Why are standard hole sizes often chosen for fasteners?",
+            "choices": [
+              "They change the material",
+              "They remove the need for dimensions",
+              "They match commercially available hardware",
+              "They make drawings colorful"
+            ],
+            "correctIndex": 2,
+            "explanation": "Standard sizes fit available bolts and screws.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-066",
+            "prompt": "A 6 mm bolt must pass through a hole. Which hole diameter gives clearance?",
+            "choices": [
+              "5.8 mm",
+              "6.5 mm",
+              "5.0 mm",
+              "6.0 mm exactly with no allowance"
+            ],
+            "correctIndex": 1,
+            "explanation": "A clearance hole is slightly larger than the bolt.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-095",
+            "prompt": "What does a fillet do to a sharp corner in CAD?",
+            "choices": [
+              "Rounds it",
+              "Removes material from the center",
+              "Adds a hole",
+              "Changes the scale"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fillets round edges.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +540,118 @@
             "explanation": "Radius is measured from the center to the edge. Across the hole is twice that.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-010",
+            "prompt": "What is the relationship between radius and diameter?",
+            "choices": [
+              "Radius equals twice the diameter",
+              "They are always equal",
+              "Diameter equals twice the radius",
+              "Radius equals pi times diameter"
+            ],
+            "correctIndex": 2,
+            "explanation": "The diameter spans the circle through its center, so it is twice the radius.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-011",
+            "prompt": "A circle has a radius of 7 cm. What is its diameter?",
+            "choices": [
+              "14 cm",
+              "3.5 cm",
+              "22 cm",
+              "49 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Diameter = 2 × radius = 2 × 7 cm = 14 cm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-012",
+            "prompt": "A circular hole has a diameter of 8 mm. What is its radius?",
+            "choices": [
+              "8 mm",
+              "2 mm",
+              "16 mm",
+              "4 mm"
+            ],
+            "correctIndex": 3,
+            "explanation": "Radius = diameter ÷ 2 = 4 mm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-043",
+            "prompt": "What is the radius of a circle with diameter 18 mm?",
+            "choices": [
+              "36 mm",
+              "9 mm",
+              "18 mm",
+              "3 mm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Radius = diameter ÷ 2 = 9 mm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-044",
+            "prompt": "A disk has radius 12 cm. What is its diameter?",
+            "choices": [
+              "12 cm",
+              "144 cm",
+              "6 cm",
+              "24 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "Diameter = 2 × 12 = 24 cm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-067",
+            "prompt": "What is the diameter of a circle with radius 7.5 mm?",
+            "choices": [
+              "15 mm",
+              "3.75 mm",
+              "30 mm",
+              "7.5 mm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Diameter = 2 × 7.5 = 15 mm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-068",
+            "prompt": "A ring has outer diameter 50 mm and inner diameter 40 mm. What is the wall thickness?",
+            "choices": [
+              "5 mm",
+              "10 mm",
+              "45 mm",
+              "90 mm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Wall thickness = (50 − 40) ÷ 2 = 5 mm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-096",
+            "prompt": "What is the volume of a cube with side 3 cm?",
+            "choices": [
+              "27 cm³",
+              "12 cm³",
+              "9 cm³",
+              "81 cm³"
+            ],
+            "correctIndex": 0,
+            "explanation": "Volume = 3 × 3 × 3 = 27 cm³.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +701,118 @@
             "explanation": "Circumference = 3.14 × 20 = 62.8 cm.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-013",
+            "prompt": "How do you find the circumference of a circle?",
+            "choices": [
+              "Multiply pi by diameter",
+              "Multiply pi by radius squared",
+              "Add radius and diameter",
+              "Multiply diameter by radius"
+            ],
+            "correctIndex": 0,
+            "explanation": "Circumference = πd = 2πr.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-014",
+            "prompt": "A circle has a radius of 5 cm. What is its circumference? (Use π ≈ 3.14)",
+            "choices": [
+              "About 10 cm",
+              "About 15.7 cm",
+              "About 78.5 cm",
+              "About 31.4 cm"
+            ],
+            "correctIndex": 3,
+            "explanation": "C = 2πr = 2 × 3.14 × 5 = 31.4 cm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-015",
+            "prompt": "A wheel has circumference 60 cm. What is its diameter? (Use π ≈ 3.14)",
+            "choices": [
+              "About 188 cm",
+              "About 19.1 cm",
+              "About 30 cm",
+              "About 9.5 cm"
+            ],
+            "correctIndex": 1,
+            "explanation": "d = C ÷ π = 60 ÷ 3.14 ≈ 19.1 cm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-045",
+            "prompt": "A circular gear has diameter 40 mm. What is its circumference? (Use π ≈ 3.14)",
+            "choices": [
+              "125.6 mm",
+              "40 mm",
+              "80 mm",
+              "1,256 mm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Circumference = π × 40 = 125.6 mm.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-046",
+            "prompt": "A wheel has circumference 94.2 mm. What is its radius? (Use π ≈ 3.14)",
+            "choices": [
+              "30 mm",
+              "47.1 mm",
+              "15 mm",
+              "7.5 mm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Radius = 94.2 ÷ (2 × 3.14) = 15 mm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-069",
+            "prompt": "A circular wheel has diameter 0.3 m. What is its circumference? (Use π ≈ 3.14)",
+            "choices": [
+              "0.942 m",
+              "0.6 m",
+              "0.3 m",
+              "0.094 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "Circumference = 3.14 × 0.3 = 0.942 m.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-070",
+            "prompt": "An arc is one quarter of a circle with radius 8 mm. What is the arc length? (Use π ≈ 3.14)",
+            "choices": [
+              "25.12 mm",
+              "12.56 mm",
+              "50.24 mm",
+              "3.14 mm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Full circumference = 2 × 3.14 × 8 = 50.24 mm; one quarter is 12.56 mm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-097",
+            "prompt": "What does a chamfer create?",
+            "choices": [
+              "A hole",
+              "A spline",
+              "A beveled edge",
+              "A thread"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chamfers cut an angled edge.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +862,118 @@
             "explanation": "Area = 3.14 × 3² = 3.14 × 9 = 28.26 mm².",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-016",
+            "prompt": "How do you find the area of a circle?",
+            "choices": [
+              "Multiply pi by diameter",
+              "Multiply radius by diameter",
+              "Add diameter and radius",
+              "Multiply pi by radius squared"
+            ],
+            "correctIndex": 3,
+            "explanation": "Area = πr².",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-017",
+            "prompt": "A circle has a radius of 4 cm. What is its area? (Use π ≈ 3.14)",
+            "choices": [
+              "About 12.6 cm²",
+              "About 25.1 cm²",
+              "About 8 cm²",
+              "About 50.2 cm²"
+            ],
+            "correctIndex": 3,
+            "explanation": "Area = 3.14 × 4² = 3.14 × 16 ≈ 50.2 cm².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-018",
+            "prompt": "A round plate has area 78.5 cm². What is its radius? (Use π ≈ 3.14)",
+            "choices": [
+              "5 cm",
+              "25 cm",
+              "10 cm",
+              "2.5 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "r² = 78.5 ÷ 3.14 = 25, so r = 5 cm.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-047",
+            "prompt": "A circular plate has radius 5 mm. What is its area? (Use π ≈ 3.14)",
+            "choices": [
+              "25 mm²",
+              "78.5 mm²",
+              "15.7 mm²",
+              "31.4 mm²"
+            ],
+            "correctIndex": 1,
+            "explanation": "Area = 3.14 × 5² = 78.5 mm².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-048",
+            "prompt": "A hole has diameter 10 mm. What is its area? (Use π ≈ 3.14)",
+            "choices": [
+              "31.4 mm²",
+              "78.5 mm²",
+              "100 mm²",
+              "314 mm²"
+            ],
+            "correctIndex": 1,
+            "explanation": "Radius = 5 mm, so area = 3.14 × 25 = 78.5 mm².",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-071",
+            "prompt": "A square plate has side 4 cm. What is its area?",
+            "choices": [
+              "32 cm²",
+              "16 cm²",
+              "8 cm²",
+              "4 cm²"
+            ],
+            "correctIndex": 1,
+            "explanation": "Area = 4 × 4 = 16 cm².",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-072",
+            "prompt": "A rectangular plate is 20 mm by 35 mm with a 10 mm diameter hole. Using π ≈ 3.14, what is the hole area?",
+            "choices": [
+              "78.5 mm²",
+              "31.4 mm²",
+              "100 mm²",
+              "700 mm²"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hole radius 5 mm; area = 3.14 × 25 = 78.5 mm².",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-098",
+            "prompt": "What is extrusion in CAD?",
+            "choices": [
+              "Extending a 2D profile into 3D",
+              "Cutting a part in half",
+              "Measuring a hole",
+              "Labeling a drawing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Extrusion pushes a sketch along a direction.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1030,118 @@
             "explanation": "Different views show different features, so the top view shows the hole’s opening.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-019",
+            "prompt": "Why use several views in a technical drawing?",
+            "choices": [
+              "To make the drawing bigger",
+              "To use more ink",
+              "To hide dimensions",
+              "To show the object from different directions"
+            ],
+            "correctIndex": 3,
+            "explanation": "Front, top and side views together define the shape fully.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-020",
+            "prompt": "What is the purpose of a side view?",
+            "choices": [
+              "To show the object's depth and profile",
+              "To show only the scale",
+              "To hide the front face",
+              "To show only color"
+            ],
+            "correctIndex": 0,
+            "explanation": "A side view reveals depth and features not visible in the front view.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-021",
+            "prompt": "Why might a single front view be insufficient for a drilled block?",
+            "choices": [
+              "The block has no holes",
+              "Holes and depth cannot be fully described from one view",
+              "Drawings cannot show holes",
+              "One view is always enough"
+            ],
+            "correctIndex": 1,
+            "explanation": "Depth and hidden features may need additional views or sections.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-049",
+            "prompt": "Why do technical drawings often show a top view and a front view?",
+            "choices": [
+              "To make drawings larger",
+              "To describe width, height and depth together",
+              "To hide hidden details",
+              "To show color only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Multiple views define a part's three-dimensional shape.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-050",
+            "prompt": "A front view shows a square outline, but a hole is visible only in the top view. What should the drawing show?",
+            "choices": [
+              "Only the front view",
+              "No views",
+              "Only the side view",
+              "Both the top view and the front view"
+            ],
+            "correctIndex": 3,
+            "explanation": "Important features may be hidden in one view, so multiple views are needed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-073",
+            "prompt": "What is an isometric view?",
+            "choices": [
+              "A cross section only",
+              "A 3D view showing three faces at once",
+              "A flat top view only",
+              "A color chart"
+            ],
+            "correctIndex": 1,
+            "explanation": "Isometric drawings display an object in three dimensions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-074",
+            "prompt": "Why is an orthographic projection preferred for precise manufacturing?",
+            "choices": [
+              "It hides edges",
+              "It gives a photographic look",
+              "It shows true dimensions of each face",
+              "It removes the need for scale"
+            ],
+            "correctIndex": 2,
+            "explanation": "Orthographic views show accurate sizes for each feature.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-099",
+            "prompt": "A 2D profile is extruded 10 mm. What is the volume of a 20 mm by 5 mm rectangle profile?",
+            "choices": [
+              "1,000 mm³",
+              "100 mm³",
+              "250 mm³",
+              "50 mm³"
+            ],
+            "correctIndex": 0,
+            "explanation": "Area = 100 mm²; volume = 100 × 10 = 1,000 mm³.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1191,118 @@
             "explanation": "Layers let you control which information is visible.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-022",
+            "prompt": "What are hidden lines used for?",
+            "choices": [
+              "To show edges or features that are behind the visible surface",
+              "To draw the outline of the page",
+              "To show color",
+              "To mark the scale"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hidden lines display edges that cannot be seen from the chosen viewpoint.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-023",
+            "prompt": "Why do designers use hidden lines instead of drawing a second view?",
+            "choices": [
+              "To hide features",
+              "To change the scale",
+              "To remove dimensions",
+              "To show internal features clearly in one view"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hidden lines reveal internal features without adding another view.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-024",
+            "prompt": "A hidden line appears inside a solid block. What does it usually mark?",
+            "choices": [
+              "A hole or internal edge",
+              "The scale bar",
+              "The outer boundary",
+              "The title block"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hidden lines usually show internal boundaries such as holes or pockets.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-051",
+            "prompt": "What do dashed lines on a technical drawing usually represent?",
+            "choices": [
+              "Hidden edges behind the surface",
+              "Section cuts",
+              "The outside edge",
+              "Dimensions"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hidden lines show edges that cannot be seen from the viewpoint.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-052",
+            "prompt": "A hole appears as a dashed circle in the front view. What does this show?",
+            "choices": [
+              "The hole is on the top surface",
+              "The hole is a section cut",
+              "The hole is behind the visible surface",
+              "The hole is a dimension line"
+            ],
+            "correctIndex": 2,
+            "explanation": "A dashed circle indicates an internal or hidden feature.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-075",
+            "prompt": "What does a center line show on a drawing?",
+            "choices": [
+              "The title of the part",
+              "The axis of a symmetric feature",
+              "A hidden edge",
+              "The outer boundary"
+            ],
+            "correctIndex": 1,
+            "explanation": "Center lines mark the centers of holes and cylinders.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-076",
+            "prompt": "Why should center lines be shown through the center of a hole?",
+            "choices": [
+              "To locate the hole precisely",
+              "To show its color",
+              "To make the hole larger",
+              "To replace dimensions"
+            ],
+            "correctIndex": 0,
+            "explanation": "Center lines help position features.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-100",
+            "prompt": "What does a constraint do in a CAD sketch?",
+            "choices": [
+              "Sets the color",
+              "Adds text",
+              "Exports a file",
+              "Controls geometry such as parallel or tangent"
+            ],
+            "correctIndex": 3,
+            "explanation": "Constraints define relationships.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1352,118 @@
             "explanation": "Internal shape affects strength, so cross-sections help engineers judge it.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-025",
+            "prompt": "What is a cross-section?",
+            "choices": [
+              "A view of the inside of an object cut by an imaginary plane",
+              "A view of the outside only",
+              "A dimension line",
+              "A list of materials"
+            ],
+            "correctIndex": 0,
+            "explanation": "A cross-section shows the internal shape at a cut.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-026",
+            "prompt": "Why do designers use section views?",
+            "choices": [
+              "To show internal details clearly",
+              "To make parts heavier",
+              "To remove tolerances",
+              "To change the scale automatically"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sections reveal inner features that hidden lines may not show clearly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-027",
+            "prompt": "A section view shows a solid ring cut through its center. What does the cut face look like?",
+            "choices": [
+              "A hollow circle or ring shape",
+              "A square only",
+              "A line only",
+              "A full solid circle only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cutting through a ring reveals its cross-section as a ring with a hollow center.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-053",
+            "prompt": "What does a section view show?",
+            "choices": [
+              "The outside color only",
+              "The internal shape of a part at a cut",
+              "The dimensions only",
+              "The scale only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A section view cuts through the part to reveal internal features.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-054",
+            "prompt": "A section through a pipe wall shows two concentric circles. What do they represent?",
+            "choices": [
+              "Two dimension lines",
+              "The outer and inner surfaces of the pipe wall",
+              "Two colors",
+              "Two separate pipes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Concentric circles show the outer and inner boundaries of a hollow part.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-077",
+            "prompt": "What is a cutting plane line?",
+            "choices": [
+              "A dimension line",
+              "A border line",
+              "A line showing where a section is taken",
+              "A hidden edge"
+            ],
+            "correctIndex": 2,
+            "explanation": "The cutting plane line indicates where the part is sliced.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-078",
+            "prompt": "A section view shows solid material in one area and empty space in another. What does this indicate?",
+            "choices": [
+              "The drawing is wrong",
+              "The view is a dimension",
+              "The part is made of air",
+              "The part is hollow in the empty area"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cut areas reveal solid material and hollow regions.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-101",
+            "prompt": "What is a feature tree?",
+            "choices": [
+              "A list of colors",
+              "A tree in a drawing",
+              "A family tree",
+              "A list of modeling steps in order"
+            ],
+            "correctIndex": 3,
+            "explanation": "Feature trees record the build order.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1520,118 @@
             "explanation": "1 cm = 10 mm, so 5 cm = 50 mm.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-028",
+            "prompt": "What should a design review check?",
+            "choices": [
+              "Only the file name",
+              "Only the date",
+              "Only the color",
+              "Dimensions, function, materials and clarity"
+            ],
+            "correctIndex": 3,
+            "explanation": "A design review checks whether the design meets goals and is buildable.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-029",
+            "prompt": "Why should a design review involve someone not on the design team?",
+            "choices": [
+              "Outside reviewers remove dimensions",
+              "Outside reviewers write the drawing",
+              "The team no longer needs review",
+              "A fresh reviewer may spot unclear or missing information"
+            ],
+            "correctIndex": 3,
+            "explanation": "An outside view can catch assumptions that the team does not notice.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-030",
+            "prompt": "A review finds a part cannot be assembled because two holes do not align. What is the best action?",
+            "choices": [
+              "Change the title block",
+              "Ignore the problem",
+              "Remove the holes",
+              "Correct the dimensions and recheck the assembly"
+            ],
+            "correctIndex": 3,
+            "explanation": "Assembly checks find fit problems, which must be fixed in the drawing.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-055",
+            "prompt": "What should a design review check about dimensions?",
+            "choices": [
+              "That they are complete and match the intended function",
+              "Only the author's name",
+              "Only the paper size",
+              "Only the font"
+            ],
+            "correctIndex": 0,
+            "explanation": "Complete dimensions allow the part to be made correctly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-056",
+            "prompt": "A review finds that two parts are dimensioned from different reference edges. What is the risk?",
+            "choices": [
+              "The parts may not align when assembled",
+              "The parts become lighter",
+              "No risk",
+              "The drawing becomes colored"
+            ],
+            "correctIndex": 0,
+            "explanation": "Inconsistent references can cause assembly errors.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-079",
+            "prompt": "What is the purpose of a bill of materials?",
+            "choices": [
+              "To list parts and quantities needed",
+              "To show colors",
+              "To rate the design",
+              "To draw arrows"
+            ],
+            "correctIndex": 0,
+            "explanation": "A BOM lists components for production.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-080",
+            "prompt": "A bill of materials lists 4 bolts but the assembly drawing shows 6. What should be done?",
+            "choices": [
+              "Ignore the bolts",
+              "Remove the drawing",
+              "Change the bolt color",
+              "Correct the list so the quantities match"
+            ],
+            "correctIndex": 3,
+            "explanation": "Consistent quantities prevent build errors.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-102",
+            "prompt": "What should a CAD file name include for version control?",
+            "choices": [
+              "Only the designer's nickname",
+              "Only the date of lunch",
+              "Nothing",
+              "Part name and revision"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clear names help track versions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1681,118 @@
             "explanation": "(10 − 8) ÷ 8 = 0.25, which is 25%.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-031",
+            "prompt": "How do you record a design change?",
+            "choices": [
+              "Erase the old version",
+              "Note the change, the reason and the date in a revision log",
+              "Change only the color",
+              "Change the drawing without a note"
+            ],
+            "correctIndex": 1,
+            "explanation": "A revision log keeps track of changes and their reasons.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-032",
+            "prompt": "Why should older versions of a drawing be kept?",
+            "choices": [
+              "To avoid review",
+              "To fill storage space",
+              "To compare changes and recover earlier designs",
+              "To remove dimensions"
+            ],
+            "correctIndex": 2,
+            "explanation": "Earlier versions help explain why the design changed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-033",
+            "prompt": "Two people edit the same drawing and produce conflicting dimensions. What is the best practice?",
+            "choices": [
+              "Keep whichever is larger",
+              "Ignore the conflict",
+              "Delete both versions",
+              "Use version control and confirm the correct dimension"
+            ],
+            "correctIndex": 3,
+            "explanation": "Clear version control prevents conflicting edits from causing errors.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-057",
+            "prompt": "How should a design change be documented?",
+            "choices": [
+              "Remove all notes",
+              "Record the change, the reason and the date",
+              "Erase the old drawing",
+              "Change only the color"
+            ],
+            "correctIndex": 1,
+            "explanation": "A revision record explains what changed and why.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-058",
+            "prompt": "An old drawing revision is deleted after a change. What is the drawback?",
+            "choices": [
+              "Nothing is lost",
+              "The new design is invalid",
+              "Earlier designs and reasons for changes are lost",
+              "The change is automatically wrong"
+            ],
+            "correctIndex": 2,
+            "explanation": "Keeping older revisions preserves the design history.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-081",
+            "prompt": "What does a drawing revision letter show?",
+            "choices": [
+              "The number of pages",
+              "The drawing's color",
+              "The designer's age",
+              "The version of the drawing"
+            ],
+            "correctIndex": 3,
+            "explanation": "Revision letters track changes to a drawing.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-082",
+            "prompt": "A part is changed but the revision letter is not updated. What risk does this create?",
+            "choices": [
+              "The part is automatically corrected",
+              "The part becomes heavier",
+              "Builders may use an outdated drawing",
+              "The part loses its dimensions"
+            ],
+            "correctIndex": 2,
+            "explanation": "Without an updated revision, old versions can be built by mistake.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-103",
+            "prompt": "Why export a model in a neutral format?",
+            "choices": [
+              "To change its color",
+              "To remove dimensions",
+              "To make the file larger",
+              "So other software can open it"
+            ],
+            "correctIndex": 3,
+            "explanation": "Neutral formats improve compatibility.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1842,118 @@
             "explanation": "8 × 5 = 40 cm.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-034",
+            "prompt": "How do you present a final drawing?",
+            "choices": [
+              "With clear views, dimensions, notes and a title block",
+              "With only the designer's name",
+              "With only color shading",
+              "With no dimensions"
+            ],
+            "correctIndex": 0,
+            "explanation": "A final drawing must communicate the design fully.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-035",
+            "prompt": "What belongs in a title block?",
+            "choices": [
+              "Name, date, scale and revision information",
+              "Only a random number",
+              "Only a photograph",
+              "Only the material color"
+            ],
+            "correctIndex": 0,
+            "explanation": "The title block identifies the drawing and its key data.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-036",
+            "prompt": "Why include a note about material on a drawing?",
+            "choices": [
+              "It hides dimensions",
+              "It tells builders what to use",
+              "It changes the scale",
+              "It removes the need for tolerance"
+            ],
+            "correctIndex": 1,
+            "explanation": "Material notes let builders choose the correct material.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-059",
+            "prompt": "What should a final drawing include about material?",
+            "choices": [
+              "The designer's favorite color",
+              "The name of the judge",
+              "The material specification for builders",
+              "The number of pages only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Material notes tell builders what to use.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-060",
+            "prompt": "A final drawing has no title block. What is missing?",
+            "choices": [
+              "Hidden lines",
+              "Color",
+              "Section views",
+              "Identifying information such as name, scale and date"
+            ],
+            "correctIndex": 3,
+            "explanation": "The title block identifies the drawing and its key data.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-083",
+            "prompt": "Why should a design be checked for interference between parts?",
+            "choices": [
+              "To hide dimensions",
+              "To make parts heavier",
+              "To make sure parts do not collide when assembled",
+              "To change materials"
+            ],
+            "correctIndex": 2,
+            "explanation": "Interference checks prevent assembly problems.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-084",
+            "prompt": "Two parts overlap by 2 mm in an assembly model. What is the best action?",
+            "choices": [
+              "Make both parts larger",
+              "Adjust the design to remove the overlap",
+              "Ignore the overlap",
+              "Delete the assembly"
+            ],
+            "correctIndex": 1,
+            "explanation": "Overlaps mean parts cannot fit together as designed.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-104",
+            "prompt": "What does a mass property calculation report?",
+            "choices": [
+              "Only the name",
+              "Only the file size",
+              "Only the color",
+              "Mass, volume and center of mass"
+            ],
+            "correctIndex": 3,
+            "explanation": "Mass properties describe the solid.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -666,6 +2010,34 @@
             "explanation": "The largest allowed size is 25.10 mm, and 25.15 mm is outside that range.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-085",
+            "prompt": "What does the title block of a drawing include?",
+            "choices": [
+              "Part name, scale and drafter information",
+              "Only the color",
+              "Only the hidden lines",
+              "Only the dimensions"
+            ],
+            "correctIndex": 0,
+            "explanation": "The title block records essential identification information.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-086",
+            "prompt": "A drawing has no tolerance information on critical holes. Why is this a problem?",
+            "choices": [
+              "Tolerance is only for paper",
+              "The holes may not be made to the required accuracy",
+              "The holes will be larger automatically",
+              "Tolerance is decorative"
+            ],
+            "correctIndex": 1,
+            "explanation": "Without tolerances, manufacturers cannot know acceptable variation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -715,6 +2087,34 @@
             "explanation": "Worst-case variation adds together: 3 × 0.1 = 0.3 mm.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-087",
+            "prompt": "What should an exploded view show?",
+            "choices": [
+              "Only the cost",
+              "Only the final assembled product",
+              "Parts separated along their assembly path",
+              "Only the color of the parts"
+            ],
+            "correctIndex": 2,
+            "explanation": "Exploded views help show how parts fit together.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-088",
+            "prompt": "An exploded view shows parts far apart with no alignment lines. What is the issue?",
+            "choices": [
+              "The scale is wrong",
+              "The view is too accurate",
+              "Users may not understand how parts connect",
+              "The parts are missing"
+            ],
+            "correctIndex": 2,
+            "explanation": "Alignment guides help show assembly order.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -771,6 +2171,34 @@
             "explanation": "Stress is 50 ÷ 0.5 = 100 N/cm².",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-089",
+            "prompt": "What is a dimension line used for?",
+            "choices": [
+              "To show hidden edges",
+              "To show a cut",
+              "To show the extent of a feature with arrows",
+              "To show the title"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dimension lines connect arrows to the measured feature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-090",
+            "prompt": "Why should dimensions not be repeated unnecessarily on a drawing?",
+            "choices": [
+              "Repeated dimensions can conflict or cause confusion",
+              "Repeated dimensions remove tolerances",
+              "Repeated dimensions shrink the part",
+              "Repeated dimensions change scale"
+            ],
+            "correctIndex": 0,
+            "explanation": "Each feature should be dimensioned once for clarity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -820,6 +2248,34 @@
             "explanation": "A safety factor of 1 means the stress equals the strength, so any extra load or flaw could cause failure.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-engineering-cad-091",
+            "prompt": "What is a datum in engineering drawings?",
+            "choices": [
+              "A type of paint",
+              "A reference surface or feature for measurements",
+              "A hidden line",
+              "A drawing border"
+            ],
+            "correctIndex": 1,
+            "explanation": "Datums give a consistent starting point for dimensions.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-engineering-cad-092",
+            "prompt": "Two holes are measured from different edges on one drawing. What risk results?",
+            "choices": [
+              "Errors can accumulate when tolerances stack",
+              "The holes merge",
+              "The scale changes",
+              "The part becomes colored"
+            ],
+            "correctIndex": 0,
+            "explanation": "Different reference points can make stacked tolerances larger than expected.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

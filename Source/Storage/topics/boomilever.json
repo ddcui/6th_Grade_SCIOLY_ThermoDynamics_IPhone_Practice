@@ -50,6 +50,160 @@
             "explanation": "Torque is measured in newton-meters, N·m.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-001",
+            "prompt": "What is torque?",
+            "choices": [
+              "The weight of an object",
+              "The speed of a spinning wheel",
+              "A push that acts on a flat surface",
+              "A turning effect from a force applied at a distance from a pivot"
+            ],
+            "correctIndex": 3,
+            "explanation": "Torque equals force times the distance from the pivot, so the same load far away creates more turning effect.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-002",
+            "prompt": "If the force stays the same, what happens to torque when the lever arm is doubled?",
+            "choices": [
+              "It stays the same",
+              "It doubles",
+              "It becomes zero",
+              "It halves"
+            ],
+            "correctIndex": 1,
+            "explanation": "Torque = force × lever arm, so doubling the arm doubles the torque.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-003",
+            "prompt": "A 2.0 N load hangs 0.30 m from a wall joint. What is the torque about the joint?",
+            "choices": [
+              "0.15 N·m",
+              "2.3 N·m",
+              "0.60 N·m",
+              "6.7 N·m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Torque = force × distance = 2.0 N × 0.30 m = 0.60 N·m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-037",
+            "prompt": "What unit is torque usually measured in?",
+            "choices": [
+              "Newtons per kilogram",
+              "Newton-meters",
+              "Kilograms only",
+              "Meters per second"
+            ],
+            "correctIndex": 1,
+            "explanation": "Torque is force multiplied by distance, so its unit is newton-meter (N·m).",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-038",
+            "prompt": "A 5 N force acts at a 0.2 m lever arm. What is the torque?",
+            "choices": [
+              "25 N·m",
+              "1.0 N·m",
+              "0.5 N·m",
+              "0.04 N·m"
+            ],
+            "correctIndex": 1,
+            "explanation": "Torque = 5 N × 0.2 m = 1.0 N·m.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-039",
+            "prompt": "Why is it easier to open a door by pushing far from the hinge?",
+            "choices": [
+              "Far pushes have less friction",
+              "A longer lever arm creates more torque",
+              "Hinges make the door lighter",
+              "Doors open by gravity only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A force applied farther from the pivot produces greater torque for the same push.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-040",
+            "prompt": "Two forces act on a beam. One is 4 N at 0.5 m and the other is 2 N at 1.0 m, both on the same side of the pivot. What is the total torque?",
+            "choices": [
+              "8 N·m",
+              "2 N·m",
+              "4 N·m",
+              "6 N·m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Torques add: 4 × 0.5 = 2 N·m and 2 × 1.0 = 2 N·m, so the total is 4 N·m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-064",
+            "prompt": "What is the lever arm in a torque problem?",
+            "choices": [
+              "The total length of the beam",
+              "The mass of the load",
+              "The time to break",
+              "Perpendicular distance from pivot to the line of force"
+            ],
+            "correctIndex": 3,
+            "explanation": "Lever arm is the perpendicular distance from the pivot to the force line.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-065",
+            "prompt": "A force of 12 N acts 0.05 m from a pivot. What is the torque?",
+            "choices": [
+              "0.24 N·m",
+              "2.4 N·m",
+              "240 N·m",
+              "0.6 N·m"
+            ],
+            "correctIndex": 3,
+            "explanation": "Torque = 12 N × 0.05 m = 0.6 N·m.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-080",
+            "prompt": "A 3 N load hangs 0.4 m from a pivot. Another 3 N load hangs 0.2 m from the same pivot. How do their torques compare?",
+            "choices": [
+              "They are equal",
+              "The first is twice the second",
+              "The first is zero",
+              "The second is twice the first"
+            ],
+            "correctIndex": 1,
+            "explanation": "Torque is proportional to distance, so 0.4 m gives twice the torque of 0.2 m.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-081",
+            "prompt": "Why do longer levers in a boomilever give more leverage to the load?",
+            "choices": [
+              "They reduce the weight of the load",
+              "They make the wall stiffer",
+              "They remove friction",
+              "They multiply torque for the same applied force"
+            ],
+            "correctIndex": 3,
+            "explanation": "Longer lever arms increase torque from the same load, so the joint must resist more.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -99,6 +253,146 @@
             "explanation": "The largest torque acts at the support, where the beam must resist the most bending.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-004",
+            "prompt": "Which structure is fixed at one end and free at the other?",
+            "choices": [
+              "A bridge with cables above",
+              "A beam supported at both ends",
+              "A column with a pinned top",
+              "A beam supported at one end only"
+            ],
+            "correctIndex": 3,
+            "explanation": "A cantilever is fixed at one end and extends into space without support at the other.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-005",
+            "prompt": "Why do cantilever beams bend more when loaded at the free end?",
+            "choices": [
+              "Gravity stops at the wall",
+              "The wall pushes the beam down",
+              "The load creates the largest torque at the wall",
+              "Air pushes on the beam"
+            ],
+            "correctIndex": 2,
+            "explanation": "The farther the load, the greater the torque at the fixed support, which makes the beam bend.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-006",
+            "prompt": "Two beams have the same material. One is twice as deep as the other. Roughly how much stiffer is the deeper beam in bending?",
+            "choices": [
+              "The same",
+              "About 8 times",
+              "About 2 times",
+              "About 4 times"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bending stiffness of a rectangular beam scales with depth cubed, so 2³ = 8.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-041",
+            "prompt": "What is a cantilever usually made to support?",
+            "choices": [
+              "Loads under two supports",
+              "Falling water",
+              "Loads extended from a fixed support",
+              "Compressed weights only"
+            ],
+            "correctIndex": 2,
+            "explanation": "A cantilever is supported at one end and carries a load that projects outward.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-042",
+            "prompt": "Why do cantilevers often use a deep cross section near the wall?",
+            "choices": [
+              "Bending stress is largest at the fixed support",
+              "Bending stress is smallest at the wall",
+              "Glue needs space",
+              "The wall needs mass"
+            ],
+            "correctIndex": 0,
+            "explanation": "The largest bending moment occurs at the fixed end, so deeper material there resists bending best.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-043",
+            "prompt": "How does a cantilever's maximum bending moment change if the load is moved to twice the distance from the wall?",
+            "choices": [
+              "It doubles",
+              "It stays the same",
+              "It halves",
+              "It quadruples"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bending moment is load times distance, so moving the load twice as far doubles it.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-066",
+            "prompt": "What does a cantilever resist at its fixed support?",
+            "choices": [
+              "Twisting only",
+              "Nothing",
+              "Floating",
+              "Bending"
+            ],
+            "correctIndex": 3,
+            "explanation": "At the support the beam resists the bending moment caused by the load.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-067",
+            "prompt": "Why would a cantilever be weakest at its free end?",
+            "choices": [
+              "The free end has the most torque",
+              "The free end has the most glue",
+              "The free end is closest to the wall",
+              "The free end has no support, so it carries no bending moment"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bending moment is zero at the free end, so it does not control failure there.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-082",
+            "prompt": "What is the fixed end of a cantilever?",
+            "choices": [
+              "The free end",
+              "The load point only",
+              "The middle of the beam",
+              "The end attached to a support"
+            ],
+            "correctIndex": 3,
+            "explanation": "A cantilever is fixed at one end, which carries the moment.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-083",
+            "prompt": "Why can a cantilever hold more load if its top and bottom layers are made stronger?",
+            "choices": [
+              "Stronger outer layers remove gravity",
+              "Bending stress is highest at the outer fibers, so stronger outer layers resist it",
+              "Outer layers reduce torque",
+              "Inner layers carry all bending"
+            ],
+            "correctIndex": 1,
+            "explanation": "Outer fibers carry the largest bending stress, so strengthening them raises capacity.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -148,6 +442,104 @@
             "explanation": "A smaller distance gives smaller torque at the support.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-007",
+            "prompt": "Why is the load harder to hold far from the wall?",
+            "choices": [
+              "It creates more torque at the wall",
+              "Air pressure changes",
+              "The wall is weaker far away",
+              "Gravity is stronger far from the wall"
+            ],
+            "correctIndex": 0,
+            "explanation": "A load farther from the wall gives a larger lever arm and larger torque.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-008",
+            "prompt": "A boomilever carries the same mass at 10 cm and then 20 cm from the wall. How does the torque at the wall compare?",
+            "choices": [
+              "It doubles at 20 cm",
+              "It is the same",
+              "It is zero at 20 cm",
+              "It halves at 20 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Torque is force times lever arm, so doubling the distance doubles the torque.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-009",
+            "prompt": "Why can moving the load a little closer to the wall increase the maximum load a design holds?",
+            "choices": [
+              "It changes the mass of the load",
+              "It reduces the torque the structure must resist",
+              "It increases the gravity on the load",
+              "It makes the wall heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "A shorter lever arm creates less torque, which reduces the stress in the members.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-044",
+            "prompt": "Why does a load placed farther out increase the chance of failure?",
+            "choices": [
+              "It moves the wall",
+              "It reduces the load's weight",
+              "It adds friction",
+              "It increases the torque at the wall"
+            ],
+            "correctIndex": 3,
+            "explanation": "A longer lever arm makes the torque and stress at the joint larger.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-045",
+            "prompt": "If the load is moved from 15 cm to 30 cm from the wall, and the wall member can only resist 10 N·m, what happens?",
+            "choices": [
+              "The member becomes stronger",
+              "The maximum load doubles",
+              "The maximum load is unchanged",
+              "The maximum load roughly halves"
+            ],
+            "correctIndex": 3,
+            "explanation": "At double the distance, the allowed load is halved to keep the torque at 10 N·m.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-068",
+            "prompt": "Which change reduces the torque on a cantilever without changing the load?",
+            "choices": [
+              "Moving the load closer to the wall",
+              "Adding mass to the tip",
+              "Moving the load farther out",
+              "Removing all bracing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Shorter lever arms reduce torque for the same load.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-084",
+            "prompt": "If a designer wants to reduce bending at the wall, what should they do?",
+            "choices": [
+              "Remove the wall",
+              "Shorten the distance to the load",
+              "Make the beam thinner",
+              "Add load at the tip"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reducing the distance reduces the moment at the wall.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -204,6 +596,132 @@
             "explanation": "A diagonal cuts a rectangle into two triangles.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-010",
+            "prompt": "Why are triangles strong in trusses?",
+            "choices": [
+              "They hold their shape because the members carry loads in tension or compression",
+              "They are made of thicker wood",
+              "They avoid all forces",
+              "They can bend without breaking"
+            ],
+            "correctIndex": 0,
+            "explanation": "A triangle cannot change shape without changing the length of its sides, so it resists deformation.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-011",
+            "prompt": "Why does a square frame sway more than a triangle frame of similar material?",
+            "choices": [
+              "A triangle is lighter than air",
+              "A square has more mass",
+              "A square is always stronger",
+              "A square can change shape without changing side lengths"
+            ],
+            "correctIndex": 3,
+            "explanation": "Corners of a square can shift, but the sides of a triangle cannot change length without deformation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-012",
+            "prompt": "Which truss member type carries load by being pulled?",
+            "choices": [
+              "Tension member",
+              "Zero-force member",
+              "Buckling member",
+              "Compression member"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tension members stretch under load and are pulled apart along their length.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-046",
+            "prompt": "Why does a triangle in a truss not sway the way a square does?",
+            "choices": [
+              "It is heavier",
+              "It is symmetrical",
+              "It is made of thicker wood",
+              "Its sides lock its angles so it cannot change shape without stretching a side"
+            ],
+            "correctIndex": 3,
+            "explanation": "A triangle is rigid because its three joints fix its shape.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-047",
+            "prompt": "In a square frame with a diagonal brace, why does the brace make the frame much stiffer?",
+            "choices": [
+              "The diagonal removes the corners",
+              "The diagonal holds the load directly",
+              "The diagonal forms two triangles that resist shape change",
+              "The diagonal adds mass only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Adding a diagonal divides the square into two triangles, which are rigid.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-069",
+            "prompt": "What shape is the basic unit of a stable truss?",
+            "choices": [
+              "Triangle",
+              "Trapezoid only",
+              "Pentagon only",
+              "Circle"
+            ],
+            "correctIndex": 0,
+            "explanation": "A triangle is the simplest shape that cannot change without changing its side lengths.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-070",
+            "prompt": "Why do trusses use many triangles?",
+            "choices": [
+              "They stop all bending",
+              "They look nicer",
+              "They weigh more",
+              "They distribute loads through members"
+            ],
+            "correctIndex": 3,
+            "explanation": "Loads are carried through members, and triangles keep the structure rigid.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-085",
+            "prompt": "What does a truss transfer loads through?",
+            "choices": [
+              "Members in tension and compression",
+              "Only air",
+              "Only glue joints",
+              "Only the wall"
+            ],
+            "correctIndex": 0,
+            "explanation": "A truss moves loads along members that are mainly axial.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-086",
+            "prompt": "Why is a joint in a truss important for the truss?",
+            "choices": [
+              "It stores heat",
+              "It transfers forces between members",
+              "It removes forces",
+              "It makes the truss lighter only"
+            ],
+            "correctIndex": 1,
+            "explanation": "A joint must carry and transfer forces from one member to the next.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -253,6 +771,118 @@
             "explanation": "Materials that resist stretching carry tension well.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-013",
+            "prompt": "What is tension?",
+            "choices": [
+              "A pulling force that stretches a member",
+              "A pushing force that shortens a member",
+              "A twist around a pivot",
+              "A force that keeps a part still"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tension is a pulling force that stretches a structural member.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-014",
+            "prompt": "Which member usually carries tension in a simple truss bridge?",
+            "choices": [
+              "The bottom chord",
+              "A diagonal brace only",
+              "A vertical post always",
+              "The top chord always"
+            ],
+            "correctIndex": 0,
+            "explanation": "In a bridge truss, bottom chords are stretched when the bridge bends under load.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-015",
+            "prompt": "Why can a thin tension member be more efficient than a thick one in some designs?",
+            "choices": [
+              "Tension strength depends on material and cross-section, and less material reduces mass",
+              "Tension makes members bigger",
+              "Thick members absorb more light",
+              "Thin members never break"
+            ],
+            "correctIndex": 0,
+            "explanation": "Using only the material needed in tension reduces mass, which improves the strength-to-mass ratio.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-048",
+            "prompt": "Where does tension most often occur in a simple bending beam?",
+            "choices": [
+              "At the center line only",
+              "On the bottom face",
+              "On the top face",
+              "Nowhere"
+            ],
+            "correctIndex": 1,
+            "explanation": "When a beam bends downward, the bottom fibers stretch and are in tension.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-049",
+            "prompt": "Why do tension members of a boomilever often use fewer, stronger pieces?",
+            "choices": [
+              "Tension depends on material strength, so efficient members avoid wasted mass",
+              "Tension is independent of material",
+              "Tension pushes the member apart sideways",
+              "Tension makes wood shrink"
+            ],
+            "correctIndex": 0,
+            "explanation": "Material placed along the tension path does the most work, so efficient designs focus on that path.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-071",
+            "prompt": "If a member is stretched by a load, what is its stress type?",
+            "choices": [
+              "Compression",
+              "Tension",
+              "Shear only",
+              "Torsion only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stretching along the length is tension.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-087",
+            "prompt": "When a tension member is pulled, which property matters most for its capacity?",
+            "choices": [
+              "Its glue only",
+              "Its material strength and cross-sectional area",
+              "Its length only",
+              "Its color"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tensile capacity depends on material strength and the area carrying the load.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-088",
+            "prompt": "A tension member has 2 mm² area and a tensile strength of 10 N/mm². What is its capacity?",
+            "choices": [
+              "5 N",
+              "200 N",
+              "20 N",
+              "0.2 N"
+            ],
+            "correctIndex": 2,
+            "explanation": "Capacity = area × strength = 2 mm² × 10 N/mm² = 20 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -302,6 +932,132 @@
             "explanation": "Long, thin members can buckle under compression, so they need thickness or bracing.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-016",
+            "prompt": "What is compression?",
+            "choices": [
+              "A force that has no direction",
+              "A twisting force",
+              "A pushing force that shortens a member",
+              "A pulling force that stretches a member"
+            ],
+            "correctIndex": 2,
+            "explanation": "Compression is a squeezing force that shortens a structural member.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-017",
+            "prompt": "Which failure is most likely for a long, slender compression member?",
+            "choices": [
+              "Melting",
+              "Evaporation",
+              "Rusting",
+              "Buckling"
+            ],
+            "correctIndex": 3,
+            "explanation": "Slender members can suddenly bend sideways when compressed, which is called buckling.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-018",
+            "prompt": "Why do designers add cross bracing to compression members?",
+            "choices": [
+              "It adds more tension",
+              "It reduces the unsupported length and helps prevent buckling",
+              "It makes the member heavier",
+              "It makes the truss flexible"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bracing shortens the span a compression member must carry without lateral support.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-050",
+            "prompt": "Which type of load might cause a short, thick compression member to fail?",
+            "choices": [
+              "Crushing from excess compressive stress",
+              "Tearing by tension",
+              "Buckling of a long thin member",
+              "Melting from heat"
+            ],
+            "correctIndex": 0,
+            "explanation": "Short members usually fail by crushing when compressive stress exceeds the material strength.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-051",
+            "prompt": "Why do designers use gusset plates in truss joints?",
+            "choices": [
+              "They spread forces and stabilize joints",
+              "They increase tension in every member",
+              "They are decorative",
+              "They hold the load only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gussets distribute forces from several members and reduce joint rotation.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-072",
+            "prompt": "What is the opposite of tension?",
+            "choices": [
+              "Shear",
+              "Torque",
+              "Gravity",
+              "Compression"
+            ],
+            "correctIndex": 3,
+            "explanation": "Tension pulls and compression pushes a member.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-073",
+            "prompt": "Why do slender compression members sometimes fail before the material is fully crushed?",
+            "choices": [
+              "They lose all mass",
+              "They buckle sideways",
+              "They melt",
+              "They turn into tension members"
+            ],
+            "correctIndex": 1,
+            "explanation": "Slender members can bend suddenly under compressive load, which is buckling.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-089",
+            "prompt": "Why are very long thin compression members risky?",
+            "choices": [
+              "They cannot hold any load",
+              "They break in tension",
+              "They buckle at lower loads than short members",
+              "They are too strong"
+            ],
+            "correctIndex": 2,
+            "explanation": "Slenderness increases the risk of sudden lateral buckling.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-090",
+            "prompt": "What happens to buckling load if the unsupported length of a compression member is halved?",
+            "choices": [
+              "It increases about four times",
+              "It becomes zero",
+              "It stays the same",
+              "It halves"
+            ],
+            "correctIndex": 0,
+            "explanation": "Euler buckling load scales with one over length squared, so halving the length multiplies the load by four.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -358,6 +1114,118 @@
             "explanation": "A high ratio shows the structure carries a lot of load compared with its mass.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-019",
+            "prompt": "What is a strength-to-mass ratio?",
+            "choices": [
+              "Strength times mass",
+              "Width divided by height",
+              "Mass divided by length",
+              "Breaking load divided by structure mass"
+            ],
+            "correctIndex": 3,
+            "explanation": "A higher strength-to-mass ratio means a design holds more load for each gram of material.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-020",
+            "prompt": "A design holds 60 N and has a mass of 12 g. What is the strength-to-mass ratio in N/g?",
+            "choices": [
+              "0.2 N/g",
+              "5 N/g",
+              "72 N/g",
+              "48 N/g"
+            ],
+            "correctIndex": 1,
+            "explanation": "60 N ÷ 12 g = 5 N/g.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-021",
+            "prompt": "Design A holds 50 N at 10 g. Design B holds 80 N at 20 g. Which design has the better strength-to-mass ratio?",
+            "choices": [
+              "Neither, because ratios are not useful",
+              "Design A, with 5 N/g compared with 4 N/g",
+              "Design B, because it holds more load",
+              "They are equal"
+            ],
+            "correctIndex": 1,
+            "explanation": "Design A is 5 N/g and Design B is 4 N/g, so Design A is better even though it holds less load.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-052",
+            "prompt": "A design has a strength of 90 N and a mass of 15 g. What is its strength-to-mass ratio?",
+            "choices": [
+              "75 N/g",
+              "0.17 N/g",
+              "6 N/g",
+              "1,350 N/g"
+            ],
+            "correctIndex": 2,
+            "explanation": "90 N ÷ 15 g = 6 N/g.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-053",
+            "prompt": "Why is strength-to-mass ratio more useful than strength alone in a boomilever contest?",
+            "choices": [
+              "It rewards designs that carry load efficiently",
+              "It ignores load entirely",
+              "It measures glue strength only",
+              "It rewards the heaviest design"
+            ],
+            "correctIndex": 0,
+            "explanation": "The ratio compares efficiency, so a light design can beat a heavier one.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-074",
+            "prompt": "A structure holds 100 N and weighs 20 g. What is the strength-to-mass ratio?",
+            "choices": [
+              "2,000 N/g",
+              "5 N/g",
+              "0.2 N/g",
+              "80 N/g"
+            ],
+            "correctIndex": 1,
+            "explanation": "100 N ÷ 20 g = 5 N/g.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-091",
+            "prompt": "A design holds 45 N and has a mass of 9 g. What is its strength-to-mass ratio?",
+            "choices": [
+              "405 N/g",
+              "54 N/g",
+              "0.2 N/g",
+              "5 N/g"
+            ],
+            "correctIndex": 3,
+            "explanation": "45 N ÷ 9 g = 5 N/g.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-092",
+            "prompt": "Design X holds 30 N at 6 g and design Y holds 40 N at 12 g. Which has better efficiency?",
+            "choices": [
+              "Design X at 5 N/g versus 3.3 N/g for Y",
+              "They are equal",
+              "Design Y at 40 N/g",
+              "Design Y because it holds more"
+            ],
+            "correctIndex": 0,
+            "explanation": "X is 30/6 = 5 N/g and Y is 40/12 ≈ 3.3 N/g, so X is more efficient.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -407,6 +1275,118 @@
             "explanation": "Removing members that carry little force saves mass without weakening the design.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-022",
+            "prompt": "Why does adding mass sometimes hurt a boomilever?",
+            "choices": [
+              "It makes the wall stronger",
+              "It lowers the load limit automatically",
+              "It adds weight that increases torque and stress",
+              "It removes useful strength"
+            ],
+            "correctIndex": 2,
+            "explanation": "Extra mass adds load that the structure must carry, which can increase stress and cause failure.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-023",
+            "prompt": "A design gains 3 g of glue that adds no strength. What happens to the strength-to-mass ratio?",
+            "choices": [
+              "It decreases",
+              "It stays the same",
+              "It increases",
+              "It becomes infinite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Adding mass without increasing strength lowers the ratio.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-024",
+            "prompt": "Why might a heavier boom still hold more load?",
+            "choices": [
+              "Heavier materials are always bendy",
+              "Extra mass always reduces strength",
+              "Extra material in the right places can raise stiffness and strength more than it adds weight",
+              "Heavier booms are closer to the wall"
+            ],
+            "correctIndex": 2,
+            "explanation": "Material added where stresses are high can improve strength more than its mass costs.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-054",
+            "prompt": "What happens to a design if a heavy glue joint is added to a weak area?",
+            "choices": [
+              "It makes the design lighter",
+              "It may add mass without adding much strength",
+              "It always makes the design stronger",
+              "It removes the load"
+            ],
+            "correctIndex": 1,
+            "explanation": "Extra mass helps only where stress is high enough for the added material to carry force.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-055",
+            "prompt": "Why can adding stiffeners to a thin member raise its strength more than its mass?",
+            "choices": [
+              "Stiffeners reduce torque",
+              "Stiffeners are always heavier",
+              "Stiffeners eliminate tension",
+              "Stiffeners change the shape and increase resistance to bending"
+            ],
+            "correctIndex": 3,
+            "explanation": "Adding depth or bracing increases stiffness more than it increases mass.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-075",
+            "prompt": "What does extra mass in a weak member do to the ratio?",
+            "choices": [
+              "Lowers it if strength does not increase",
+              "Has no effect ever",
+              "Raises it always",
+              "Makes it undefined"
+            ],
+            "correctIndex": 0,
+            "explanation": "If added mass does not add load capacity, the ratio falls.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-093",
+            "prompt": "Why can thinner members be more efficient than heavier members in some cases?",
+            "choices": [
+              "They are stronger by weight alone",
+              "They do not need joints",
+              "They avoid all tension",
+              "They carry the required load with less mass"
+            ],
+            "correctIndex": 3,
+            "explanation": "Efficient designs use material only where forces require it.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-094",
+            "prompt": "What is the best way to test whether a mass addition helped?",
+            "choices": [
+              "Add the mass and guess",
+              "Test only the heaviest design",
+              "Ignore the result",
+              "Compare designs with and without the added mass under the same test"
+            ],
+            "correctIndex": 3,
+            "explanation": "A controlled comparison isolates the effect of the added mass.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -456,6 +1436,118 @@
             "explanation": "Repeated trials show the variation and give a more reliable average.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-025",
+            "prompt": "How do you test a boomilever fairly?",
+            "choices": [
+              "Test only once with a new design",
+              "Use a different wall each time",
+              "Use the same loading method and measure the same way each time",
+              "Change the load each trial"
+            ],
+            "correctIndex": 2,
+            "explanation": "A fair test changes only the design and keeps testing conditions the same.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-026",
+            "prompt": "Why should a test record the maximum load before failure?",
+            "choices": [
+              "It shows the height of the lab room",
+              "It shows the final mass only",
+              "It shows the strength of the boomilever",
+              "It shows the color of the glue"
+            ],
+            "correctIndex": 2,
+            "explanation": "The maximum load before failure is the measured performance of the design.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-027",
+            "prompt": "Three trials give 41 N, 38 N and 47 N. What is a good statement of the result?",
+            "choices": [
+              "The result is exactly 47 N",
+              "The result is 126 N",
+              "The average is about 42 N, with a range of 9 N",
+              "Trials cannot be averaged"
+            ],
+            "correctIndex": 2,
+            "explanation": "The mean is (41 + 38 + 47) ÷ 3 = 42 N, and the range is 47 − 38 = 9 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-056",
+            "prompt": "Why should the same person apply the load in every trial?",
+            "choices": [
+              "It reduces variation caused by the loading method",
+              "It changes the wall",
+              "It makes the design heavier",
+              "It makes the trial shorter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Keeping the loading consistent makes the results comparable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-057",
+            "prompt": "A student tests a design 3 times and gets 25 N, 60 N and 31 N. Which action improves the experiment most?",
+            "choices": [
+              "Repeat the trials and report the mean and spread",
+              "Discard all trials",
+              "Switch materials every time",
+              "Use the highest value only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Repeated trials reveal variability, and the mean with its range gives a better picture.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-076",
+            "prompt": "What do repeated trials help measure?",
+            "choices": [
+              "The judge's score",
+              "The color of the wood",
+              "The tip location only",
+              "Variation in the results"
+            ],
+            "correctIndex": 3,
+            "explanation": "Repeats show how much results vary, which makes the result more reliable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-095",
+            "prompt": "Why should all boomilevers be tested at the same loading rate?",
+            "choices": [
+              "It makes the glue dry",
+              "It changes the wall shape",
+              "Loading rate can change the result",
+              "It makes the wood lighter"
+            ],
+            "correctIndex": 2,
+            "explanation": "Loading speed can influence the measured failure load, so it should be fixed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-096",
+            "prompt": "After five trials, the results are 40 N, 42 N, 44 N, 39 N and 43 N. What is the best statement?",
+            "choices": [
+              "The mean is 41.6 N with a range of 5 N",
+              "The result is 208 N",
+              "The result is 40 N only",
+              "The range is zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mean = 208 ÷ 5 = 41.6 N and range = 44 − 39 = 5 N.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -512,6 +1604,118 @@
             "explanation": "Reporting the average and range shows typical performance and variation.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-028",
+            "prompt": "What should a design report include?",
+            "choices": [
+              "Only the final mass",
+              "Only the name of the builder",
+              "Only a picture of the winner",
+              "The design, test method, results and conclusions"
+            ],
+            "correctIndex": 3,
+            "explanation": "A good report explains what was built, how it was tested, the data and what it means.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-029",
+            "prompt": "Why should a report show the mass of the boomilever?",
+            "choices": [
+              "Mass is not used in scoring",
+              "The judge wants a heavier design",
+              "Heavier designs are always better",
+              "Strength-to-mass ratio needs both load and mass"
+            ],
+            "correctIndex": 3,
+            "explanation": "Strength-to-mass ratio compares the load held with the structure's mass, so both values must be reported.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-030",
+            "prompt": "Why include failure photos in a design report?",
+            "choices": [
+              "They show the builder's favorite color",
+              "They show where and how the structure failed",
+              "They prove the design was light",
+              "They replace the data table"
+            ],
+            "correctIndex": 1,
+            "explanation": "Failure locations guide improvements and explain the result.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-058",
+            "prompt": "What should a report say about the design's method of construction?",
+            "choices": [
+              "Nothing about construction",
+              "Only the judge's name",
+              "The color of the box",
+              "How members were built and joined"
+            ],
+            "correctIndex": 3,
+            "explanation": "The construction method explains what was tested and helps others repeat it.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-059",
+            "prompt": "Why should a report describe each failure mode?",
+            "choices": [
+              "It lowers the maximum load",
+              "It shows which member or joint limited the design",
+              "It shows the design was perfect",
+              "It hides uncertainty"
+            ],
+            "correctIndex": 1,
+            "explanation": "Describing failure modes helps explain the result and directs the next design change.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-077",
+            "prompt": "Which information should a boomilever report include first?",
+            "choices": [
+              "The design and how it was built",
+              "The time of day",
+              "A photo of the lab only",
+              "The name of the wall only"
+            ],
+            "correctIndex": 0,
+            "explanation": "A report begins with the design so readers understand what was tested.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-097",
+            "prompt": "Why should a report include a drawing of the design?",
+            "choices": [
+              "It replaces all data",
+              "It shows the judge's signature",
+              "It shows member placement and joint positions",
+              "It proves the wall is strong"
+            ],
+            "correctIndex": 2,
+            "explanation": "A drawing shows how the members connect, which helps readers understand the result.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-098",
+            "prompt": "What does a good results table include?",
+            "choices": [
+              "A list of favorite materials",
+              "Only the mean value",
+              "Trial number, load, mass and failure location",
+              "Only the winner's name"
+            ],
+            "correctIndex": 2,
+            "explanation": "A good table gives enough detail to compare designs and repeat the test.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -561,6 +1765,118 @@
             "explanation": "For a structure to stay still, the forces at each joint must balance.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-031",
+            "prompt": "How do you find the most stressed member?",
+            "choices": [
+              "Look for the member carrying the largest force near the wall",
+              "Look for the lightest member",
+              "Look for the member with the most glue",
+              "Look for the longest diagonal only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Members near the wall carry large forces from the load's torque, so they are often the most stressed.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-032",
+            "prompt": "In a simple truss, which members usually carry the largest forces?",
+            "choices": [
+              "Members with no load path",
+              "Members farthest from the load",
+              "Decorative members",
+              "Members closest to the load's support"
+            ],
+            "correctIndex": 3,
+            "explanation": "Forces are largest where loads transfer into supports, so those members are typically most stressed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-033",
+            "prompt": "Why can a zero-force member still be useful in a truss?",
+            "choices": [
+              "It is always removed",
+              "It holds shape or stabilizes the truss against buckling",
+              "It carries the full load",
+              "It adds torque at the wall"
+            ],
+            "correctIndex": 1,
+            "explanation": "Some members carry no load in a given case but keep the truss stable or prevent buckling.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-060",
+            "prompt": "Which member is often most stressed near the wall of a boomilever?",
+            "choices": [
+              "The glue dot",
+              "The lightest scrap",
+              "The free tip",
+              "The member closest to the wall"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bending moment is greatest at the fixed support, so nearby members are most stressed.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-061",
+            "prompt": "Why do designers add a second top member near the wall?",
+            "choices": [
+              "It carries tension only",
+              "It lowers the torque",
+              "It carries compression from the bending moment",
+              "It holds no load"
+            ],
+            "correctIndex": 2,
+            "explanation": "The top of a cantilever is in compression near the wall, so a reinforced member helps resist it.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-078",
+            "prompt": "Where is the bending moment greatest in a cantilever with a tip load?",
+            "choices": [
+              "At the midpoint of the free length",
+              "At the fixed support",
+              "At the free tip",
+              "Nowhere"
+            ],
+            "correctIndex": 1,
+            "explanation": "The bending moment grows with distance from the tip and is largest at the fixed support.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-099",
+            "prompt": "Which member is most likely to be stressed in a cantilever top chord?",
+            "choices": [
+              "A member with no load path",
+              "The member at the tip",
+              "A decorative member",
+              "The member nearest the wall"
+            ],
+            "correctIndex": 3,
+            "explanation": "The top chord near the wall carries the largest compression from the moment.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-100",
+            "prompt": "Why do designers check both bending and shear near the wall?",
+            "choices": [
+              "Bending only happens at the tip",
+              "Shear is not a force",
+              "Both can cause failure at the fixed support",
+              "Shear occurs only in water"
+            ],
+            "correctIndex": 2,
+            "explanation": "Large loads near the support create both bending moment and shear force, so both must be checked.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -610,6 +1926,118 @@
             "explanation": "The increase is 75 g. 75 ÷ 300 = 0.25, which is 25%.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-boomilever-034",
+            "prompt": "How should a design improve after testing?",
+            "choices": [
+              "Stop testing after the first failure",
+              "Copy another team's design exactly",
+              "Change one part based on evidence and test again",
+              "Build a completely random new design"
+            ],
+            "correctIndex": 2,
+            "explanation": "Iterating with one change at a time shows what improves performance.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-035",
+            "prompt": "A test shows the joint at the wall breaks first. Which change is most logical?",
+            "choices": [
+              "Remove the bracing",
+              "Make the load heavier",
+              "Add more mass to the free end",
+              "Strengthen the joint or shorten the lever arm"
+            ],
+            "correctIndex": 3,
+            "explanation": "Reducing torque or strengthening the joint addresses the failure point directly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-036",
+            "prompt": "After changing two things at once, the boomilever gets stronger. Why is this a poor way to learn?",
+            "choices": [
+              "You cannot tell which change caused the improvement",
+              "It makes the mass unknown",
+              "It always breaks the design",
+              "It proves both changes were useless"
+            ],
+            "correctIndex": 0,
+            "explanation": "A fair comparison changes one variable at a time so the cause of improvement is clear.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-062",
+            "prompt": "Which improvement targets a joint that pulls apart?",
+            "choices": [
+              "Stronger glue or a larger joint area",
+              "More weight at the tip",
+              "Making the load heavier",
+              "Removing all bracing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Joint failure in tension is reduced by better bonding and more contact area.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-063",
+            "prompt": "A design improved from 30 N to 45 N after one change. What should the next test do?",
+            "choices": [
+              "Repeat the change and test again to confirm the effect",
+              "Change five parts at once",
+              "Assume the change always works",
+              "Stop testing"
+            ],
+            "correctIndex": 0,
+            "explanation": "A repeated test checks that the improvement is real and not due to chance.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-079",
+            "prompt": "What is a good reason to improve a design after a test?",
+            "choices": [
+              "It failed at a specific joint",
+              "It changed color",
+              "It looked nice",
+              "The teacher asked for it without data"
+            ],
+            "correctIndex": 0,
+            "explanation": "Failure locations give clear evidence for which part to improve.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-101",
+            "prompt": "Why should a design change be recorded before testing again?",
+            "choices": [
+              "To hide the result",
+              "To avoid testing",
+              "To know which change caused any improvement",
+              "To make the box heavier"
+            ],
+            "correctIndex": 2,
+            "explanation": "Recording each change lets the team connect cause and effect.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-boomilever-102",
+            "prompt": "A design fails at a glue joint after a strong section is added. What is a logical next step?",
+            "choices": [
+              "Add more mass only at the tip",
+              "Improve the glue joint or reduce the load at that joint",
+              "Remove the joint entirely",
+              "Ignore the failure"
+            ],
+            "correctIndex": 1,
+            "explanation": "Failure location points to the weak link, so the next iteration should address that link.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }

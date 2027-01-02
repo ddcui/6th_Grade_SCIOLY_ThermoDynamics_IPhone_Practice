@@ -176,6 +176,118 @@
             "explanation": "Trace elements can change the color of the same mineral.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-001",
+            "prompt": "What makes a substance a mineral?",
+            "choices": [
+              "It is always shiny",
+              "It is a liquid at room temperature",
+              "It is made by living things",
+              "It is naturally occurring, inorganic, solid and has a crystal structure"
+            ],
+            "correctIndex": 3,
+            "explanation": "A mineral is a naturally formed, inorganic solid with an ordered crystal structure and a definite chemical composition.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-002",
+            "prompt": "Which of these is a mineral?",
+            "choices": [
+              "Wood",
+              "Plastic",
+              "Coal",
+              "Quartz"
+            ],
+            "correctIndex": 3,
+            "explanation": "Quartz is a naturally occurring crystalline mineral; coal is organic and wood is organic.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-003",
+            "prompt": "Why is coal not considered a mineral?",
+            "choices": [
+              "It is organic and formed from plant material",
+              "It is a liquid",
+              "It is too hard",
+              "It has no color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Coal forms from organic plant remains and lacks a fixed crystal structure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-037",
+            "prompt": "Which of these is not a mineral because it is not naturally formed?",
+            "choices": [
+              "Synthetic diamond made in a lab",
+              "Quartz crystal from a cave",
+              "Calcite from a limestone cave",
+              "Halite from salt flats"
+            ],
+            "correctIndex": 0,
+            "explanation": "Minerals must form naturally; lab-made crystals are not minerals under the usual definition.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-038",
+            "prompt": "Why is obsidian not considered a mineral?",
+            "choices": [
+              "It lacks an ordered crystal structure",
+              "It is a liquid at room temperature",
+              "It is organic",
+              "It is a fossil"
+            ],
+            "correctIndex": 0,
+            "explanation": "Obsidian is volcanic glass with no ordered crystal lattice.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-061",
+            "prompt": "What is a mineral?",
+            "choices": [
+              "A living organism",
+              "A man-made glass",
+              "A naturally occurring solid with a defined chemical composition",
+              "A liquid mixture"
+            ],
+            "correctIndex": 2,
+            "explanation": "Minerals are natural, solid, and have a fairly fixed composition.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-062",
+            "prompt": "Why is quartz considered a mineral but coal is not?",
+            "choices": [
+              "Coal is always a crystal",
+              "Quartz has a defined composition and crystal structure, while coal is organic",
+              "Quartz is a liquid",
+              "Coal is a metal"
+            ],
+            "correctIndex": 1,
+            "explanation": "Coal is organic material, not a mineral.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-093",
+            "prompt": "What is a crystal?",
+            "choices": [
+              "A gas cloud",
+              "A solid with atoms in a repeating pattern",
+              "A liquid with no structure",
+              "A type of fossil"
+            ],
+            "correctIndex": 1,
+            "explanation": "Crystals have ordered atomic arrangements.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -337,6 +449,118 @@
             "explanation": "Mica splits easily into thin, flexible sheets.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-004",
+            "prompt": "What is hardness in minerals?",
+            "choices": [
+              "Color of the powder",
+              "Ability to conduct electricity",
+              "Weight per volume",
+              "Resistance to scratching"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hardness measures how well a mineral resists scratching.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-005",
+            "prompt": "On the Mohs scale, which mineral is the hardest?",
+            "choices": [
+              "Talc",
+              "Gypsum",
+              "Calcite",
+              "Diamond"
+            ],
+            "correctIndex": 3,
+            "explanation": "Diamond is rated 10, the highest value on the Mohs scale.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-006",
+            "prompt": "A mineral scratches glass but is scratched by a steel nail. Roughly where is it on the Mohs scale?",
+            "choices": [
+              "About 2",
+              "About 10",
+              "Between about 5.5 and 6.5",
+              "About 9"
+            ],
+            "correctIndex": 2,
+            "explanation": "Glass is about 5.5, and a steel nail is about 5.5 to 6.5, so a mineral that scratches glass is harder than that.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-039",
+            "prompt": "A mineral scratches fluorite (hardness 4) but is scratched by a steel file (about 6.5). Roughly what hardness is it?",
+            "choices": [
+              "About 9",
+              "Between about 4 and 6.5",
+              "About 10",
+              "About 2"
+            ],
+            "correctIndex": 1,
+            "explanation": "It scratches fluorite but is scratched by a harder steel file.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-040",
+            "prompt": "Why does a hardness test use a reference set of minerals?",
+            "choices": [
+              "It changes the mineral's weight",
+              "It makes the sample stronger",
+              "It measures density",
+              "It provides a fixed scale to compare unknown samples"
+            ],
+            "correctIndex": 3,
+            "explanation": "Comparing with known minerals places an unknown on the Mohs scale.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-063",
+            "prompt": "What does hardness measure on the Mohs scale?",
+            "choices": [
+              "Melting point",
+              "Color",
+              "Density",
+              "Resistance to scratching"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Mohs scale ranks scratch resistance.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-064",
+            "prompt": "Mineral A scratches mineral B but not mineral C. What can be concluded?",
+            "choices": [
+              "B is harder than C",
+              "A is harder than B and softer than C",
+              "A is softer than both",
+              "C is the softest"
+            ],
+            "correctIndex": 1,
+            "explanation": "Scratch tests rank relative hardness.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-094",
+            "prompt": "Which mineral is the softest on the Mohs scale?",
+            "choices": [
+              "Diamond",
+              "Talc",
+              "Topaz",
+              "Quartz"
+            ],
+            "correctIndex": 1,
+            "explanation": "Talc is rated 1, the lowest on the scale.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -498,6 +722,118 @@
             "explanation": "Halite breaks into cubes along three perpendicular directions.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-007",
+            "prompt": "What is streak?",
+            "choices": [
+              "The color of a polished surface",
+              "The mass of a sample",
+              "The color of a mineral's powder",
+              "The shape of crystals"
+            ],
+            "correctIndex": 2,
+            "explanation": "Streak is seen by rubbing a mineral on unglazed porcelain.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-008",
+            "prompt": "Why can streak be more reliable than color for identification?",
+            "choices": [
+              "Streak changes with every sample",
+              "Streak shows the mineral's mass",
+              "Streak is the same for many samples of the same mineral",
+              "Streak is never useful"
+            ],
+            "correctIndex": 2,
+            "explanation": "Powder color is often more consistent than the color of a whole crystal.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-009",
+            "prompt": "A mineral looks gold but leaves a black streak. What should you suspect?",
+            "choices": [
+              "It is a liquid",
+              "It may be a different mineral, such as pyrite, rather than gold",
+              "It is definitely gold",
+              "It cannot be identified"
+            ],
+            "correctIndex": 1,
+            "explanation": "Streak can reveal that an apparent metal is a different mineral.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-041",
+            "prompt": "What color is the streak of hematite?",
+            "choices": [
+              "Reddish brown",
+              "Green",
+              "Black",
+              "White"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hematite leaves a distinctive reddish-brown powder.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-042",
+            "prompt": "Why is streak more consistent than color for many minerals?",
+            "choices": [
+              "Color changes with temperature",
+              "Streak shows the crystal size",
+              "Streak depends on mass",
+              "Powder removes surface coatings and shows a standard color"
+            ],
+            "correctIndex": 3,
+            "explanation": "The powder reveals the mineral's true color more reliably.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-065",
+            "prompt": "Which property is the color of a mineral's powder?",
+            "choices": [
+              "Its mass",
+              "The color of a mineral's powder",
+              "Its smell",
+              "Its shape"
+            ],
+            "correctIndex": 1,
+            "explanation": "Streak is the color left when rubbed on unglazed porcelain.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-066",
+            "prompt": "Two minerals have the same color but different streaks. What does this suggest?",
+            "choices": [
+              "They are the same mineral",
+              "They are probably different minerals",
+              "Streak is always white",
+              "Color has no meaning"
+            ],
+            "correctIndex": 1,
+            "explanation": "Streak is a more consistent property than surface color.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-095",
+            "prompt": "What is a mineral's luster?",
+            "choices": [
+              "How its surface reflects light",
+              "Its weight in water",
+              "Its mass",
+              "Its odor"
+            ],
+            "correctIndex": 0,
+            "explanation": "Luster describes shine.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -680,6 +1016,118 @@
             "explanation": "Halite cleaves into cube shapes.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-010",
+            "prompt": "What is cleavage?",
+            "choices": [
+              "The tendency to break along flat planes",
+              "The mass of a crystal",
+              "The color of powder",
+              "A fluid that flows out of a mineral"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cleavage describes smooth, flat breaks along specific crystal planes.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-011",
+            "prompt": "Which property is shown by mica splitting into thin sheets?",
+            "choices": [
+              "Density",
+              "Luster",
+              "Cleavage",
+              "Streak"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mica has perfect cleavage in one direction, which produces thin flat sheets.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-012",
+            "prompt": "Why does halite break into cubes?",
+            "choices": [
+              "Its crystal structure breaks along planes at right angles",
+              "It is soft only",
+              "It is a liquid",
+              "It is made of organic matter"
+            ],
+            "correctIndex": 0,
+            "explanation": "Halite has cubic cleavage because its structure breaks along three perpendicular planes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-043",
+            "prompt": "What does perfect cleavage produce?",
+            "choices": [
+              "Smooth, flat surfaces",
+              "Glassy surfaces only",
+              "Rough fracture only",
+              "Powder only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cleavage breaks along flat planes in a regular pattern.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-044",
+            "prompt": "Why does calcite break into rhombohedral pieces?",
+            "choices": [
+              "It is made of ice",
+              "It is a metal",
+              "It has no structure",
+              "Its crystal structure splits along planes at fixed angles"
+            ],
+            "correctIndex": 3,
+            "explanation": "Calcite's internal bonds define consistent cleavage planes.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-067",
+            "prompt": "Which property describes breaking along flat planes?",
+            "choices": [
+              "The tendency to break along flat planes",
+              "A crystal color",
+              "A mineral's weight",
+              "A bright shine"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cleavage describes planar breakage.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-068",
+            "prompt": "A mineral breaks into flat, shiny sheets. What is this property?",
+            "choices": [
+              "Cleavage",
+              "Streak",
+              "Luster",
+              "Fracture"
+            ],
+            "correctIndex": 0,
+            "explanation": "Flat breaks along crystal planes are cleavage.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-096",
+            "prompt": "What is granite mostly made of?",
+            "choices": [
+              "Quartz and feldspar",
+              "Coal",
+              "Calcite only",
+              "Ice"
+            ],
+            "correctIndex": 0,
+            "explanation": "Granite is rich in quartz and feldspar.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -841,6 +1289,118 @@
             "explanation": "Mica cleaves into thin, flexible sheets.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-013",
+            "prompt": "What is luster?",
+            "choices": [
+              "Its hardness",
+              "Its density",
+              "How a mineral surface reflects light",
+              "Its powder color"
+            ],
+            "correctIndex": 2,
+            "explanation": "Luster describes the quality of light reflected from a surface.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-014",
+            "prompt": "Which luster describes a metal-like shine?",
+            "choices": [
+              "Greasy",
+              "Pearly",
+              "Metallic",
+              "Vitreous"
+            ],
+            "correctIndex": 2,
+            "explanation": "Metallic luster resembles polished metal.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-015",
+            "prompt": "A mineral has a glassy shine. What luster is this?",
+            "choices": [
+              "Metallic",
+              "Vitreous",
+              "Adamantine only",
+              "Dull"
+            ],
+            "correctIndex": 1,
+            "explanation": "Vitreous luster resembles the shine of glass.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-045",
+            "prompt": "What luster describes the shine of a gemstone like diamond?",
+            "choices": [
+              "Metallic",
+              "Greasy",
+              "Dull",
+              "Adamantine"
+            ],
+            "correctIndex": 3,
+            "explanation": "Adamantine luster is bright and brilliant, like diamond.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-046",
+            "prompt": "A mineral shows a silky sheen. What luster would describe it?",
+            "choices": [
+              "Silky",
+              "Vitreous",
+              "Metallic",
+              "Earthy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Fibrous minerals can show a silky luster.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-069",
+            "prompt": "What is the rock cycle?",
+            "choices": [
+              "Processes that transform rocks from one type to another",
+              "A mineral test",
+              "A seasonal cycle",
+              "A measurement tool"
+            ],
+            "correctIndex": 0,
+            "explanation": "The rock cycle links igneous, sedimentary and metamorphic rocks.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-070",
+            "prompt": "Which process turns sedimentary rock into metamorphic rock?",
+            "choices": [
+              "Erosion only",
+              "Heat and pressure",
+              "Melting ice",
+              "Cooling lava"
+            ],
+            "correctIndex": 1,
+            "explanation": "Metamorphism changes rock under heat and pressure.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-097",
+            "prompt": "What is limestone mainly composed of?",
+            "choices": [
+              "Calcite",
+              "Halite",
+              "Gypsum",
+              "Quartz"
+            ],
+            "correctIndex": 0,
+            "explanation": "Limestone is mainly calcium carbonate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1002,6 +1562,118 @@
             "explanation": "Vitreous luster means glassy.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-016",
+            "prompt": "What is density?",
+            "choices": [
+              "Hardness per crystal",
+              "Color per unit area",
+              "Volume per unit mass",
+              "Mass per unit volume"
+            ],
+            "correctIndex": 3,
+            "explanation": "Density equals mass divided by volume.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-017",
+            "prompt": "A mineral sample has mass 54 g and volume 20 cm³. What is its density?",
+            "choices": [
+              "0.37 g/cm³",
+              "74 g/cm³",
+              "2.7 g/cm³",
+              "1,080 g/cm³"
+            ],
+            "correctIndex": 2,
+            "explanation": "54 g ÷ 20 cm³ = 2.7 g/cm³.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-018",
+            "prompt": "Why can density help identify a mineral?",
+            "choices": [
+              "Each mineral has a characteristic density range",
+              "Density cannot be measured",
+              "Density depends only on color",
+              "All minerals have the same density"
+            ],
+            "correctIndex": 0,
+            "explanation": "Density is a property that helps narrow down possible minerals.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-047",
+            "prompt": "A 30 g mineral has a volume of 10 cm³. What is its density?",
+            "choices": [
+              "300 g/cm³",
+              "3.0 g/cm³",
+              "20 g/cm³",
+              "0.33 g/cm³"
+            ],
+            "correctIndex": 1,
+            "explanation": "Density = 30 g ÷ 10 cm³ = 3.0 g/cm³.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-048",
+            "prompt": "Why is density useful when two minerals look similar?",
+            "choices": [
+              "Their densities may differ even when color is alike",
+              "Density cannot be measured",
+              "Density depends on color only",
+              "Density is always the same"
+            ],
+            "correctIndex": 0,
+            "explanation": "Density gives an independent measurement that helps separate similar minerals.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-071",
+            "prompt": "What texture does a rock with large visible crystals have?",
+            "choices": [
+              "Glassy",
+              "Vesicular",
+              "Coarse-grained",
+              "Fine-grained"
+            ],
+            "correctIndex": 2,
+            "explanation": "Large crystals indicate slow cooling.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-072",
+            "prompt": "Why is basalt usually fine-grained?",
+            "choices": [
+              "It cooled quickly at or near the surface",
+              "It was formed from sand",
+              "It contains no minerals",
+              "It cooled slowly underground"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rapid cooling prevents large crystal growth.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-098",
+            "prompt": "Which rock is formed by heat and pressure acting on marble?",
+            "choices": [
+              "Pumice",
+              "Shale",
+              "Marble is already metamorphic",
+              "Sandstone"
+            ],
+            "correctIndex": 2,
+            "explanation": "Marble itself is metamorphic, from limestone.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1184,6 +1856,118 @@
             "explanation": "Hematite is an iron oxide that colors rocks red.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-019",
+            "prompt": "Which mineral is common in sand?",
+            "choices": [
+              "Halite",
+              "Talc",
+              "Gypsum",
+              "Quartz"
+            ],
+            "correctIndex": 3,
+            "explanation": "Quartz is very resistant to weathering, so it is common in beach and river sand.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-020",
+            "prompt": "Why is quartz common in sand?",
+            "choices": [
+              "It is hard and resists weathering",
+              "It is organic",
+              "It forms only in caves",
+              "It dissolves easily"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quartz resists breakdown, so it persists as sand grains.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-021",
+            "prompt": "A sand sample contains mostly quartz grains. What does this suggest about the source rock?",
+            "choices": [
+              "The sand came from a salt lake only",
+              "The rock was weathered and quartz persisted",
+              "The sand is organic",
+              "The sand has no source rock"
+            ],
+            "correctIndex": 1,
+            "explanation": "Weathering breaks rock, leaving hard quartz grains behind.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-049",
+            "prompt": "Which mineral makes up most of beach sand grains?",
+            "choices": [
+              "Quartz",
+              "Calcite",
+              "Gypsum",
+              "Feldspar only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quartz is hard and resists weathering, so it dominates many sands.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-050",
+            "prompt": "Why might feldspar be less common than quartz in old beach sand?",
+            "choices": [
+              "Feldspar weathers more easily than quartz",
+              "Feldspar is a metal",
+              "Feldspar is organic",
+              "Feldspar dissolves into air"
+            ],
+            "correctIndex": 0,
+            "explanation": "Feldspar breaks down more readily in weathering.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-073",
+            "prompt": "What is weathering?",
+            "choices": [
+              "Breaking down rock at or near the surface",
+              "Building mountains",
+              "Depositing sediment in lakes",
+              "Melting rock underground"
+            ],
+            "correctIndex": 0,
+            "explanation": "Weathering breaks rocks into smaller pieces.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-074",
+            "prompt": "Water freezes in rock cracks and expands. What type of weathering is this?",
+            "choices": [
+              "Mechanical weathering",
+              "Biological weathering only",
+              "Metamorphism",
+              "Chemical weathering"
+            ],
+            "correctIndex": 0,
+            "explanation": "Freeze-thaw breaks rock physically.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-099",
+            "prompt": "What is a vein in a rock?",
+            "choices": [
+              "A river channel",
+              "A fossil shell",
+              "A type of crystal",
+              "A mineral-filled crack"
+            ],
+            "correctIndex": 3,
+            "explanation": "Veins are filled fractures.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1345,6 +2129,118 @@
             "explanation": "Large crystals in granite point to slow cooling.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-022",
+            "prompt": "Which minerals make up limestone?",
+            "choices": [
+              "Halite",
+              "Quartz",
+              "Calcite",
+              "Feldspar"
+            ],
+            "correctIndex": 2,
+            "explanation": "Limestone is mostly calcite, formed from calcium carbonate.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-023",
+            "prompt": "Why does limestone fizz with dilute acid?",
+            "choices": [
+              "It contains quartz",
+              "It contains salt",
+              "It is a liquid",
+              "It contains calcite, which reacts with acid to release carbon dioxide"
+            ],
+            "correctIndex": 3,
+            "explanation": "Calcite reacts with acid and releases carbon dioxide gas.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-024",
+            "prompt": "A rock fizzes with acid and has a hardness of about 3. Which mineral is most likely?",
+            "choices": [
+              "Feldspar",
+              "Calcite",
+              "Quartz",
+              "Diamond"
+            ],
+            "correctIndex": 1,
+            "explanation": "Calcite has hardness 3 and reacts with acid.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-051",
+            "prompt": "Why does limestone often contain fossils?",
+            "choices": [
+              "It forms from shells and skeletons of marine organisms",
+              "It forms from magma",
+              "It forms from ice",
+              "It forms from metal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Limestone commonly forms from accumulated marine skeletal material.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-052",
+            "prompt": "How can you tell limestone from a similar-looking rock at home?",
+            "choices": [
+              "Apply dilute acid and look for fizzing",
+              "Heat it until it melts",
+              "Weigh it only",
+              "Taste it"
+            ],
+            "correctIndex": 0,
+            "explanation": "Calcite in limestone reacts with acid to release gas.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-075",
+            "prompt": "What is erosion?",
+            "choices": [
+              "Cooling of magma",
+              "Formation of crystals",
+              "Burial of sediment",
+              "Transport of weathered material"
+            ],
+            "correctIndex": 3,
+            "explanation": "Erosion moves material from one place to another.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-076",
+            "prompt": "A river slows down in a flat plain. What usually happens?",
+            "choices": [
+              "It deposits sediment",
+              "It erodes more rock",
+              "It melts rock",
+              "It forms magma"
+            ],
+            "correctIndex": 0,
+            "explanation": "Slower water drops its load.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-100",
+            "prompt": "What does the hardness test compare?",
+            "choices": [
+              "Electrical conductivity",
+              "Mass",
+              "Scratch resistance",
+              "Boiling point"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hardness tests resist scratching.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1506,6 +2402,118 @@
             "explanation": "Mineral assemblages record temperature and pressure conditions.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-025",
+            "prompt": "Which minerals are common in granite?",
+            "choices": [
+              "Calcite and halite",
+              "Talc and gypsum",
+              "Pyrite and mica only",
+              "Quartz and feldspar"
+            ],
+            "correctIndex": 3,
+            "explanation": "Granite is rich in quartz and feldspar, with mica and other minerals.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-026",
+            "prompt": "Why does granite have large visible crystals?",
+            "choices": [
+              "It formed from salt water",
+              "It cooled very quickly on the surface",
+              "It is a metamorphic rock",
+              "It cooled slowly underground"
+            ],
+            "correctIndex": 3,
+            "explanation": "Slow cooling allows large crystals to grow.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-027",
+            "prompt": "Why would granite usually be classified as an intrusive igneous rock?",
+            "choices": [
+              "It forms from sediment",
+              "It forms from water",
+              "It contains only organic material",
+              "Its coarse crystals suggest slow cooling underground"
+            ],
+            "correctIndex": 3,
+            "explanation": "Coarse grains indicate slow crystallization below the surface.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-053",
+            "prompt": "What mineral gives granite its pink color?",
+            "choices": [
+              "Feldspar",
+              "Halite",
+              "Quartz only",
+              "Calcite"
+            ],
+            "correctIndex": 0,
+            "explanation": "Pink and white feldspar grains give granite much of its color.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-054",
+            "prompt": "Why does granite usually contain more quartz than basalt?",
+            "choices": [
+              "Granite is rich in silica and cooled from silica-rich magma",
+              "Granite is organic",
+              "Basalt is made of quartz only",
+              "Granite formed from sea salt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Granitic magmas are rich in silica, which forms quartz.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-077",
+            "prompt": "What is sediment?",
+            "choices": [
+              "A crystal shape",
+              "A liquid rock",
+              "Loose material such as sand, silt or clay",
+              "A type of fossil"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sediments are particles deposited by water, wind or ice.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-078",
+            "prompt": "Layers of sediment are buried and cemented. What rock forms?",
+            "choices": [
+              "Metamorphic rock only",
+              "Igneous rock",
+              "Mineral crystal",
+              "Sedimentary rock"
+            ],
+            "correctIndex": 3,
+            "explanation": "Compaction and cementation turn sediment into sedimentary rock.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-101",
+            "prompt": "What is a rock's porosity?",
+            "choices": [
+              "Its hardness",
+              "Its color",
+              "The amount of open space in it",
+              "Its age"
+            ],
+            "correctIndex": 2,
+            "explanation": "Porosity is pore volume.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1688,6 +2696,118 @@
             "explanation": "Table salt is sodium chloride, the mineral halite.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-028",
+            "prompt": "Why is a mineral's hardness useful?",
+            "choices": [
+              "It changes the mineral's color",
+              "It makes the mineral heavier",
+              "It removes the need for tests",
+              "It helps identify the mineral and understand its uses"
+            ],
+            "correctIndex": 3,
+            "explanation": "Hardness is a practical identification property.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-029",
+            "prompt": "Why are diamonds used for cutting tools?",
+            "choices": [
+              "They are very soft",
+              "They are liquid",
+              "They are organic",
+              "They are very hard"
+            ],
+            "correctIndex": 3,
+            "explanation": "Diamond's hardness allows it to cut and grind other materials.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-030",
+            "prompt": "A mineral is hard enough to scratch quartz. What does this suggest?",
+            "choices": [
+              "It is softer than talc",
+              "It is a liquid",
+              "It is organic",
+              "It is harder than quartz"
+            ],
+            "correctIndex": 3,
+            "explanation": "A mineral that scratches quartz must be at least as hard as quartz and likely harder.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-055",
+            "prompt": "Why are gypsum and talc soft minerals?",
+            "choices": [
+              "They have weak bonds between layers or atoms",
+              "They are made of diamond",
+              "They are made of sand",
+              "They are made of metal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Weak bonding gives low hardness.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-056",
+            "prompt": "A mineral is used as a filler in paint because it is soft. Which property explains its use?",
+            "choices": [
+              "Its taste",
+              "Its mass alone",
+              "Hardness and softness affect how the mineral behaves in products",
+              "Its color alone"
+            ],
+            "correctIndex": 2,
+            "explanation": "Soft minerals are useful in products that need gentle abrasion or filler behavior.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-079",
+            "prompt": "What do fossils in sedimentary rock indicate?",
+            "choices": [
+              "Volcanic heat",
+              "Future weather",
+              "Current magnetism",
+              "Past life"
+            ],
+            "correctIndex": 3,
+            "explanation": "Fossils are preserved remains or traces of past organisms.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-080",
+            "prompt": "Fossils of marine organisms are found high on a mountain. What does this suggest?",
+            "choices": [
+              "Fossils move upward",
+              "The mountain was built by animals",
+              "The fossils are modern",
+              "The area was once under the sea"
+            ],
+            "correctIndex": 3,
+            "explanation": "Marine fossils indicate past submergence.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-102",
+            "prompt": "Why is quartz common in the crust?",
+            "choices": [
+              "It is hard and resists weathering",
+              "It is organic",
+              "It melts easily",
+              "It floats on water"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quartz is durable.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1849,6 +2969,118 @@
             "explanation": "Calcium carbonate is used in some supplements.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-031",
+            "prompt": "Why is mining managed carefully?",
+            "choices": [
+              "To avoid any rock use",
+              "To protect land, water and workers",
+              "To make rocks disappear",
+              "To increase erosion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Responsible mining reduces environmental damage and protects people.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-032",
+            "prompt": "What environmental problem can mining create?",
+            "choices": [
+              "Water contamination",
+              "No problems",
+              "Higher soil pH always",
+              "More clean air"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mining can release metals and chemicals into water if not managed well.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-033",
+            "prompt": "Why do mining operations restore land after use?",
+            "choices": [
+              "To increase waste",
+              "To reduce erosion and restore habitats",
+              "To avoid regulations",
+              "To remove topsoil permanently"
+            ],
+            "correctIndex": 1,
+            "explanation": "Restoration helps recover ecosystems and reduce long-term damage.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-057",
+            "prompt": "What environmental issue can arise from rock quarries?",
+            "choices": [
+              "Dust and erosion",
+              "Higher sea levels",
+              "More rainfall",
+              "Ozone repair"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quarrying can disturb soil and create airborne dust and runoff.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-058",
+            "prompt": "Why do mines plan for water management?",
+            "choices": [
+              "To prevent contaminated runoff from leaving the site",
+              "To make rocks wetter",
+              "To speed up mining",
+              "To increase water pressure"
+            ],
+            "correctIndex": 0,
+            "explanation": "Water controls reduce pollution and protect nearby streams.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-081",
+            "prompt": "What is the law of superposition?",
+            "choices": [
+              "In undisturbed layers, the oldest layer is at the bottom",
+              "Younger layers are always below",
+              "Layers never form",
+              "Layers form in random order"
+            ],
+            "correctIndex": 0,
+            "explanation": "Undisturbed layers get younger upward.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-082",
+            "prompt": "A fault cuts through layers. What can be said about the fault?",
+            "choices": [
+              "It has no age relation",
+              "It is younger than the layers it cuts",
+              "It is older than all layers",
+              "It formed before the layers"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cross-cutting features are younger than what they cut.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-103",
+            "prompt": "What is a geologist's field notebook for?",
+            "choices": [
+              "Making jewelry",
+              "Cooking rock",
+              "Storing minerals",
+              "Recording observations"
+            ],
+            "correctIndex": 3,
+            "explanation": "Field notes record data.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2010,6 +3242,118 @@
             "explanation": "Identification charts match test results with known minerals.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-034",
+            "prompt": "How can you identify a mineral at home?",
+            "choices": [
+              "Taste it",
+              "Burn it",
+              "Test hardness, streak, luster and cleavage",
+              "Smell it only"
+            ],
+            "correctIndex": 2,
+            "explanation": "Several simple tests such as hardness, streak, luster and cleavage can narrow the identification.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-035",
+            "prompt": "Why should you never taste an unknown mineral?",
+            "choices": [
+              "Tasting changes the mineral",
+              "Some minerals are toxic",
+              "Minerals cannot be tasted",
+              "Minerals are always sweet"
+            ],
+            "correctIndex": 1,
+            "explanation": "Some minerals contain toxic elements and should not be tasted.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-036",
+            "prompt": "A mineral shows metallic luster, a black streak and cubic cleavage. What is a sensible next step?",
+            "choices": [
+              "Assume it is gold",
+              "Give up immediately",
+              "Crush it to test it",
+              "Compare the results with a reference chart or key"
+            ],
+            "correctIndex": 3,
+            "explanation": "Combining several properties and comparing them with a key improves identification.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-059",
+            "prompt": "Why is a streak test useful when identifying a mineral at home?",
+            "choices": [
+              "It measures weight",
+              "It shows a consistent powder color",
+              "It shows magnetism",
+              "It shows temperature"
+            ],
+            "correctIndex": 1,
+            "explanation": "Streak is a simple, repeatable test using a porcelain plate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-060",
+            "prompt": "A mineral scratches a fingernail but is scratched by a penny. What is a reasonable hardness estimate?",
+            "choices": [
+              "About 10",
+              "About 7",
+              "About 9",
+              "Between about 2.5 and 3.5"
+            ],
+            "correctIndex": 3,
+            "explanation": "A fingernail is about 2.5 and a penny is about 3.5, so the mineral falls between them.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-083",
+            "prompt": "What is a geode?",
+            "choices": [
+              "A mineral streak",
+              "A type of fossil",
+              "A metamorphic gneiss",
+              "A hollow rock lined with crystals"
+            ],
+            "correctIndex": 3,
+            "explanation": "Geodes form when crystals grow inside cavities.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-084",
+            "prompt": "A geode forms in a gas bubble in lava. What rock type is the host?",
+            "choices": [
+              "Metamorphic",
+              "Igneous",
+              "Sedimentary",
+              "Unknown"
+            ],
+            "correctIndex": 1,
+            "explanation": "Lava forms igneous rock.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-104",
+            "prompt": "What does a rock's grain size indicate?",
+            "choices": [
+              "Its color",
+              "Its weight",
+              "How fast it cooled or formed",
+              "Its owner"
+            ],
+            "correctIndex": 2,
+            "explanation": "Grain size reflects cooling or formation.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2066,6 +3410,34 @@
             "explanation": "Fine grains indicate quick cooling, which happens when lava reaches the surface.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-085",
+            "prompt": "Which property describes how light reflects from a mineral surface?",
+            "choices": [
+              "The mineral's density",
+              "The mineral's hardness",
+              "How light reflects from a mineral surface",
+              "The mineral's streak"
+            ],
+            "correctIndex": 2,
+            "explanation": "Luster describes the surface shine.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-086",
+            "prompt": "A mineral looks metallic and shiny. What is a likely conclusion?",
+            "choices": [
+              "It is soft",
+              "It has no streak",
+              "It is definitely gold",
+              "It may contain metal or have metallic luster"
+            ],
+            "correctIndex": 3,
+            "explanation": "Metallic luster suggests metals but requires other tests.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2115,6 +3487,34 @@
             "explanation": "Sediments settle one layer at a time, creating the stacked layering seen in sedimentary rock.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-087",
+            "prompt": "What property does density measure?",
+            "choices": [
+              "Mass per unit volume",
+              "Cleavage angle",
+              "Hardness",
+              "Streak color"
+            ],
+            "correctIndex": 0,
+            "explanation": "Density is mass divided by volume.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-088",
+            "prompt": "A 50 g mineral has volume 10 cm³. What is its density?",
+            "choices": [
+              "500 g/cm³",
+              "60 g/cm³",
+              "5 g/cm³",
+              "0.2 g/cm³"
+            ],
+            "correctIndex": 2,
+            "explanation": "Density = 50 ÷ 10 = 5 g/cm³.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2164,6 +3564,34 @@
             "explanation": "Changed rock without melting is metamorphic, which is the definition of this type.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-089",
+            "prompt": "What is a rock?",
+            "choices": [
+              "A type of soil",
+              "A solid made of one or more minerals or materials",
+              "A single crystal only",
+              "A liquid metal"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rocks are aggregates of minerals or other materials.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-090",
+            "prompt": "Why can a rock have a variety of minerals?",
+            "choices": [
+              "Rocks contain only one mineral",
+              "Minerals cannot mix",
+              "It may form from different cooling and mixing conditions",
+              "Rocks are made of air"
+            ],
+            "correctIndex": 2,
+            "explanation": "Many rocks form from mixed mineral assemblages.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2220,6 +3648,34 @@
             "explanation": "If a fingernail can scratch it, the mineral is softer than about 2.5.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-091",
+            "prompt": "What is an igneous rock?",
+            "choices": [
+              "Rock formed from sediment",
+              "Rock formed from heat and pressure only",
+              "Rock made of ice",
+              "Rock formed from cooled magma or lava"
+            ],
+            "correctIndex": 3,
+            "explanation": "Igneous rocks come from melted material that cools.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-rocks-and-minerals-092",
+            "prompt": "Pumice has many holes and floats on water. How did it form?",
+            "choices": [
+              "Ice melted around crystals",
+              "Organic matter decayed",
+              "Pressure compacted sand",
+              "Gas escaped from lava as it cooled rapidly"
+            ],
+            "correctIndex": 3,
+            "explanation": "Gas bubbles trapped in quickly cooling lava create pumice.",
+            "difficulty": 3,
+            "source": "Cloud AI"
           }
         ]
       },

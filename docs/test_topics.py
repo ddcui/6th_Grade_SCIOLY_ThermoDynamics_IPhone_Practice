@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 FOLDER = ROOT / "Source" / "Storage" / "topics"
 EXPECTED_FILES = 31
 MIN_UNITS, MIN_PROBLEMS = 4, 30
+MIN_AI, MAX_AI = 95, 105
 
 
 def check(condition, message, errors):
@@ -26,6 +27,7 @@ def validate(path):
     concept_ids, card_ids, problem_ids = set(), set(), set()
     answers = Counter()
     problems = 0
+    ai_bank = 0
     for unit in units:
         check(unit.get("id") and unit["id"] not in concept_ids, f"duplicate unit id {unit.get('id')}", errors)
         concept_ids.add(unit.get("id"))
@@ -51,9 +53,14 @@ def validate(path):
                 check(problem.get("explanation"), f"{pid} needs an explanation", errors)
                 check(problem.get("prompt"), f"{pid} needs a prompt", errors)
                 check(problem.get("difficulty") in (1, 2, 3), f"{pid} difficulty must be 1, 2 or 3", errors)
-                check(problem.get("source") == "HeatLab", f"{pid} source must be HeatLab", errors)
+                if str(pid).startswith("ai-bank-"):
+                    check(problem.get("source") == "Cloud AI", f"{pid} source must be Cloud AI", errors)
+                    ai_bank += 1
+                else:
+                    check(problem.get("source") == "HeatLab", f"{pid} source must be HeatLab", errors)
     check(len(units) >= MIN_UNITS, f"needs at least {MIN_UNITS} units, found {len(units)}", errors)
     check(problems >= MIN_PROBLEMS, f"needs at least {MIN_PROBLEMS} problems, found {problems}", errors)
+    check(MIN_AI <= ai_bank <= MAX_AI, f"needs {MIN_AI}-{MAX_AI} AI-generated questions, found {ai_bank}", errors)
     # Avoid a catalog whose correct answers always sit in one position.
     if problems >= 12:
         check(len(answers) == 4, f"correct answers use only positions {sorted(answers)}", errors)

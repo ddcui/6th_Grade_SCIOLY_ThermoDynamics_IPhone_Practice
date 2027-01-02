@@ -1,6 +1,6 @@
 # HeatLab
 
-Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 481 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 280 keyed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice drawn at random from the whole event bank, and due flashcards. The app saves the lesson and five questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
+Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 481 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 280 keyed questions from the local test workbook, plus 104 AI-generated questions in the AI-generated questions bank. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice drawn at random from the whole event bank, and due flashcards. The app saves the lesson and five questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
 
 Learn and the curriculum map show an explanation, a worked example and a short summary for each bundled unit. Personalized lessons use the unit summary when the saved text lacks a summary heading.
 
@@ -31,7 +31,7 @@ Profiles are stored only on this device. The name is not sent to the AI tutor or
 From Today or Practice, choose a question bank under **Random test**.
 
 - **Real SciOly questions** draws from past tests, including questions adapted for multiple choice. Expand an answer after submitting to see its source. Thermodynamics has 413 questions, Remote Sensing has 22 and Anatomy and Physiology has 11. Other events show an availability message. The 32 original questions inspired by past tests stay outside both random banks.
-- **AI-generated questions** draws from saved Cloud AI questions for the event. Connect the Cloud AI tutor in Progress to generate three more at a time. Each batch uses the event curriculum and topic performance through the daily gateway. New questions stay available until the test page closes. Daily assignments and scores are independent.
+- **AI-generated questions** draws from about 100 AI-generated questions bundled with each event (95 to 104 each; Thermodynamics has 104), plus any Cloud AI questions you save. Bundled questions work offline. Connect the Cloud AI tutor in Progress to generate three more at a time. Each batch uses the event curriculum and topic performance through the daily gateway. New questions stay available until the test page closes. Daily assignments and scores are independent.
 
 Choose a length from one to the number of questions in that bank, then tap **Start test**. Each test draws questions without replacement. Use Previous and Next to change answers. On the last question, **Go to unanswered** finds skipped questions. Submit once all questions have answers, then expand any result to review the solution.
 
@@ -464,3 +464,13 @@ Other events still show **No past tests available for this event yet**. The work
 **Verified.** `swift run StorageChecks` passes, including the updated counts of 413 competition and 481 total questions. `docs/test_schema.py` passes. `git diff --check` reports no whitespace errors. The app was not run on a simulator or device in this change.
 
 **Open.** `Source/Storage/topics/heredity.json` had uncommitted edits made outside this change, so it is not included in this commit.
+
+### 2027-01-01 — AI-generated questions for each event
+
+Every event catalog now bundles about 100 AI-generated multiple-choice questions, 3,226 in total across 32 events (95 to 104 per event). They are stored in each catalog as `ai-bank-<event>-NNN` with source `Cloud AI`, so the **AI-generated questions** random-test bank draws from them without a connection. Daily practice, extra practice and weekly tests still use only the event's other questions, so the daily flow is unchanged.
+
+Resetting progress keeps these bundled questions. Earlier saved Cloud AI questions (`ai-` IDs without the `ai-bank-` prefix) are still removed on reset, as before. `docs/test_topics.py` now accepts the `Cloud AI` source for `ai-bank-` questions and requires 95 to 105 of them per event. `Tests/StorageChecks.swift` and `Tests/TopicChecks.swift` were updated for the new Thermodynamics counts (585 problems in the catalog, 104 AI questions).
+
+**Verified.** `swift run StorageChecks` passes. `docs/test_schema.py` passes. `git diff --check` reports no whitespace errors. Existing catalog questions, units and cards are unchanged; the diff only adds AI-generated questions and the array closings they require.
+
+**Open.** `docs/test_topics.py` still fails for `anatomy-and-physiology.json` and `remote-sensing.json`. Those files already failed at the previous commit because of keyed past-test questions that have three choices or a source label other than `HeatLab`. They are not part of this change and need a separate fix. The app was not run on a simulator or device in this change.

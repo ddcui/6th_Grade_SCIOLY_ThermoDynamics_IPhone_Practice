@@ -36,6 +36,62 @@
             "explanation": "Temperature describes average kinetic energy; individual particles can have different speeds and directions.",
             "difficulty": 1,
             "source": "boyceville2018"
+          },
+          {
+            "id": "ai-bank-thermodynamics-001",
+            "prompt": "What does a thermometer measure?",
+            "choices": [
+              "Temperature",
+              "Heat energy stored in an object",
+              "Mass",
+              "Volume"
+            ],
+            "correctIndex": 0,
+            "explanation": "A thermometer measures how hot or cold something is, which is temperature.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-002",
+            "prompt": "Why does a thermometer reading stop changing once it matches an object?",
+            "choices": [
+              "The object has stopped having energy",
+              "It has reached thermal equilibrium with the object",
+              "Heat stops flowing forever",
+              "The thermometer is broken"
+            ],
+            "correctIndex": 1,
+            "explanation": "Once the thermometer and object share a temperature, no net heat flows between them.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-003",
+            "prompt": "A thermometer reads 25 °C in a cup of water. What does that tell you about the water's average particle motion?",
+            "choices": [
+              "It shows the mass of the water",
+              "It reflects the average kinetic energy of the particles",
+              "It shows the total number of water molecules",
+              "It shows how much heat is stored"
+            ],
+            "correctIndex": 1,
+            "explanation": "Temperature tracks the average kinetic energy of particles, not the total amount of energy.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-079",
+            "prompt": "A thermometer is placed in ice water and reads 0 °C. What does this tell you?",
+            "choices": [
+              "The water and thermometer are at the same temperature",
+              "The thermometer is broken",
+              "The water has no thermal energy",
+              "The water is at absolute zero"
+            ],
+            "correctIndex": 0,
+            "explanation": "Equilibrium is reached when the thermometer and water have the same temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -71,6 +127,62 @@
             "explanation": "Heat flows spontaneously from hotter to cooler bodies because of a temperature difference.",
             "difficulty": 1,
             "source": "Belleville 2019 B"
+          },
+          {
+            "id": "ai-bank-thermodynamics-004",
+            "prompt": "What is heat?",
+            "choices": [
+              "Energy transferred because of a temperature difference",
+              "A kind of light",
+              "A type of temperature",
+              "The amount of water in a container"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat is energy that moves from a hotter object to a cooler one.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-005",
+            "prompt": "In which direction does heat flow naturally?",
+            "choices": [
+              "From hotter to cooler objects",
+              "It does not flow at all",
+              "From cooler to hotter objects",
+              "Only from solids to gases"
+            ],
+            "correctIndex": 0,
+            "explanation": "Heat always flows spontaneously from higher temperature to lower temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-006",
+            "prompt": "Why is heat not the same as temperature?",
+            "choices": [
+              "Heat is energy transferred, while temperature describes how hot something is",
+              "Heat is measured with a ruler",
+              "Temperature is energy transferred",
+              "Heat and temperature are the same quantity"
+            ],
+            "correctIndex": 0,
+            "explanation": "Temperature is a measure of the average particle motion; heat is energy that moves because of a difference.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-080",
+            "prompt": "Why does heat flow from a hot cup of coffee into the room air?",
+            "choices": [
+              "Heat flows upward only",
+              "The coffee is at a higher temperature than the air",
+              "Coffee contains no energy",
+              "The air is hotter than the coffee"
+            ],
+            "correctIndex": 1,
+            "explanation": "Heat flows from higher to lower temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -91,6 +203,62 @@
             "explanation": "One liter is 1,000 mL, so it contains four times as much water at the same temperature.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-thermodynamics-007",
+            "prompt": "Does the amount of water matter when comparing heat?",
+            "choices": [
+              "Yes, more water holds more thermal energy at the same temperature",
+              "No, the amount never matters",
+              "Only the container matters",
+              "Only the color matters"
+            ],
+            "correctIndex": 0,
+            "explanation": "Total thermal energy depends on the mass of the water as well as its temperature.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-008",
+            "prompt": "A cup and a bucket of water are both at 40 °C. Which holds more thermal energy?",
+            "choices": [
+              "The bucket",
+              "Neither holds energy",
+              "They hold equal energy",
+              "The cup"
+            ],
+            "correctIndex": 0,
+            "explanation": "The bucket contains more water, so it has more total thermal energy at the same temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-009",
+            "prompt": "A 200 g block of water and a 100 g block of water are each heated by 10 °C. Which absorbs more heat?",
+            "choices": [
+              "They absorb the same heat",
+              "The 100 g block",
+              "The 200 g block",
+              "Neither absorbs heat"
+            ],
+            "correctIndex": 2,
+            "explanation": "More mass requires more heat for the same temperature change.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-081",
+            "prompt": "Two 500 g samples of water start at 20 °C. One is heated by 10 °C and the other by 20 °C. Which absorbs more energy?",
+            "choices": [
+              "The one heated by 10 °C",
+              "Neither absorbs energy",
+              "The one heated by 20 °C",
+              "They absorb equal energy"
+            ],
+            "correctIndex": 2,
+            "explanation": "Larger temperature change means more energy for the same mass.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -111,6 +279,62 @@
             "explanation": "Without a temperature difference there is no net heat flow.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-thermodynamics-010",
+            "prompt": "What is thermal equilibrium?",
+            "choices": [
+              "A state in which one object is colder",
+              "A state in which heat flows fastest",
+              "A state in which two objects have the same temperature and no net heat flows",
+              "A state in which energy disappears"
+            ],
+            "correctIndex": 2,
+            "explanation": "At thermal equilibrium, there is no net heat transfer between objects.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-011",
+            "prompt": "A hot metal spoon is placed in cool water. What happens when they reach equilibrium?",
+            "choices": [
+              "Both disappear",
+              "The spoon becomes colder than the water",
+              "They reach the same temperature",
+              "The water becomes hotter than the spoon"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heat moves until both reach one common temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-012",
+            "prompt": "Why does the net transfer stop at equilibrium?",
+            "choices": [
+              "The objects become identical",
+              "The energy is destroyed",
+              "There is no longer a temperature difference to drive heat flow",
+              "The container blocks heat"
+            ],
+            "correctIndex": 2,
+            "explanation": "Heat flow depends on the temperature difference, which disappears at equilibrium.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-082",
+            "prompt": "Two objects are placed in contact and their temperatures stop changing. What does this indicate?",
+            "choices": [
+              "One object is empty",
+              "Heat has stopped forever",
+              "They are both at absolute zero",
+              "They are in thermal equilibrium"
+            ],
+            "correctIndex": 3,
+            "explanation": "Constant temperatures in contact indicate equilibrium.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -131,6 +355,62 @@
             "explanation": "Higher temperature means more average kinetic energy.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-thermodynamics-013",
+            "prompt": "What happens to particle motion when water warms?",
+            "choices": [
+              "Particles move faster on average",
+              "Particles become heavier",
+              "Particles stop moving",
+              "Particles become larger"
+            ],
+            "correctIndex": 0,
+            "explanation": "Warmer water has particles with greater average kinetic energy.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-014",
+            "prompt": "Why does warming water make it expand slightly?",
+            "choices": [
+              "Particles stop vibrating",
+              "Particles move farther apart as they move faster",
+              "Particles gain mass",
+              "Particles shrink"
+            ],
+            "correctIndex": 1,
+            "explanation": "Faster particle motion increases the average spacing.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-015",
+            "prompt": "Two samples are at the same temperature but one is twice as large. What is the same for both samples?",
+            "choices": [
+              "The number of particles",
+              "The total thermal energy",
+              "The mass",
+              "The average particle kinetic energy"
+            ],
+            "correctIndex": 3,
+            "explanation": "Temperature is a measure of average particle kinetic energy, which is the same at equal temperatures.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-083",
+            "prompt": "When water warms, what happens to the spacing between its molecules?",
+            "choices": [
+              "It disappears",
+              "It stays the same",
+              "It decreases greatly",
+              "It increases slightly"
+            ],
+            "correctIndex": 3,
+            "explanation": "Greater kinetic energy causes molecules to move farther apart on average.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -151,6 +431,62 @@
             "explanation": "Subtract the starting value from the final value. 21 − 8 = 13 °C.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-thermodynamics-016",
+            "prompt": "What is a temperature change?",
+            "choices": [
+              "The total heat in an object",
+              "The mass of the object",
+              "The difference between a final and an initial temperature",
+              "The number of particles"
+            ],
+            "correctIndex": 2,
+            "explanation": "ΔT equals the final temperature minus the initial temperature.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-017",
+            "prompt": "Water warms from 20 °C to 45 °C. What is the temperature change?",
+            "choices": [
+              "45 °C",
+              "20 °C",
+              "65 °C",
+              "25 °C"
+            ],
+            "correctIndex": 3,
+            "explanation": "ΔT = 45 °C − 20 °C = 25 °C.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-018",
+            "prompt": "A substance cools from 60 °C to 15 °C. What is ΔT?",
+            "choices": [
+              "45 °C",
+              "−75 °C",
+              "−45 °C",
+              "75 °C"
+            ],
+            "correctIndex": 2,
+            "explanation": "ΔT = 15 − 60 = −45 °C, a negative change that means cooling.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-084",
+            "prompt": "A liquid cools from 90 °C to 40 °C. What is the temperature change?",
+            "choices": [
+              "50 °C",
+              "−50 °C",
+              "130 °C",
+              "−130 °C"
+            ],
+            "correctIndex": 1,
+            "explanation": "ΔT = 40 − 90 = −50 °C.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -513,6 +849,62 @@
             "explanation": "The workbook key marks “Choice III only.” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-019",
+            "prompt": "How do you convert Celsius to Fahrenheit?",
+            "choices": [
+              "Multiply by 5/9 and subtract 32",
+              "Subtract 273",
+              "Multiply by 9/5 and add 32",
+              "Add 273"
+            ],
+            "correctIndex": 2,
+            "explanation": "F = (9/5)C + 32.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-020",
+            "prompt": "What is 100 °C in Fahrenheit?",
+            "choices": [
+              "212 °F",
+              "100 °F",
+              "373 °F",
+              "32 °F"
+            ],
+            "correctIndex": 0,
+            "explanation": "F = (9/5)(100) + 32 = 212 °F.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-021",
+            "prompt": "What is 20 °C in Fahrenheit?",
+            "choices": [
+              "36 °F",
+              "86 °F",
+              "52 °F",
+              "68 °F"
+            ],
+            "correctIndex": 3,
+            "explanation": "F = (9/5)(20) + 32 = 36 + 32 = 68 °F.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-085",
+            "prompt": "How do you convert 30 °C to Fahrenheit?",
+            "choices": [
+              "−1 °F",
+              "30 °F",
+              "54 °F",
+              "86 °F"
+            ],
+            "correctIndex": 3,
+            "explanation": "F = 30 × 9/5 + 32 = 54 + 32 = 86 °F.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -729,6 +1121,62 @@
             "explanation": "The workbook key marks “3” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-022",
+            "prompt": "How do you convert Celsius to Kelvin?",
+            "choices": [
+              "Subtract 273.15",
+              "Divide by 273.15",
+              "Multiply by 9/5",
+              "Add 273.15"
+            ],
+            "correctIndex": 3,
+            "explanation": "K = °C + 273.15, so 0 °C is about 273 K.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-023",
+            "prompt": "What is 25 °C in Kelvin?",
+            "choices": [
+              "298 K",
+              "252 K",
+              "25 K",
+              "-248 K"
+            ],
+            "correctIndex": 0,
+            "explanation": "K = 25 + 273 = 298 K.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-024",
+            "prompt": "What is absolute zero in Kelvin?",
+            "choices": [
+              "-273 K",
+              "273 K",
+              "100 K",
+              "0 K"
+            ],
+            "correctIndex": 3,
+            "explanation": "Absolute zero is the lowest possible temperature, defined as 0 K.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-086",
+            "prompt": "A gas is at 300 K. What is its temperature in Celsius?",
+            "choices": [
+              "573 °C",
+              "−27 °C",
+              "27 °C",
+              "300 °C"
+            ],
+            "correctIndex": 2,
+            "explanation": "C = 300 − 273 = 27 °C.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1004,6 +1452,62 @@
             "explanation": "The workbook key marks “140 g” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-025",
+            "prompt": "Compare a 1 °C change in Celsius with a change in Fahrenheit.",
+            "choices": [
+              "A 1 °C change equals 1 °F",
+              "A 1 °C change equals 9 °F",
+              "A 1 °C change equals a 1.8 °F change",
+              "They are unrelated"
+            ],
+            "correctIndex": 2,
+            "explanation": "A Celsius degree is 9/5 the size of a Fahrenheit degree.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-026",
+            "prompt": "A temperature rises by 18 °F. What is the rise in Celsius?",
+            "choices": [
+              "1.8 °C",
+              "32 °C",
+              "18 °C",
+              "10 °C"
+            ],
+            "correctIndex": 3,
+            "explanation": "Dividing by 1.8 gives 18 ÷ 1.8 = 10 °C.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-027",
+            "prompt": "Why are Kelvin temperature changes the same size as Celsius changes?",
+            "choices": [
+              "Kelvin changes are always zero",
+              "Kelvin changes are 9/5 bigger",
+              "Kelvin uses a different scale size",
+              "A Kelvin degree has the same size as a Celsius degree"
+            ],
+            "correctIndex": 3,
+            "explanation": "Kelvin and Celsius share the same unit size, differing only in the zero point.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-087",
+            "prompt": "If a temperature rises by 5 °C, what is the rise in kelvin?",
+            "choices": [
+              "5 K",
+              "273 K",
+              "9 K",
+              "1.8 K"
+            ],
+            "correctIndex": 0,
+            "explanation": "A kelvin is the same size as a Celsius degree.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1259,6 +1763,62 @@
             "explanation": "The workbook key marks “Conduction” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "ai-bank-thermodynamics-028",
+            "prompt": "What is conduction?",
+            "choices": [
+              "Heat transfer by sound",
+              "Heat transfer by electromagnetic waves",
+              "Heat transfer by moving fluid",
+              "Heat transfer through direct contact between particles"
+            ],
+            "correctIndex": 3,
+            "explanation": "Conduction moves heat through a material by particle collisions.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-029",
+            "prompt": "Which material conducts heat fastest?",
+            "choices": [
+              "Wood",
+              "Air",
+              "Metal",
+              "Foam"
+            ],
+            "correctIndex": 2,
+            "explanation": "Metals conduct heat well because their free electrons move energy quickly.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-030",
+            "prompt": "Why does a metal spoon feel colder than a wooden spoon at the same room temperature?",
+            "choices": [
+              "Wood creates cold",
+              "Metal stores less heat",
+              "Metal conducts heat away from the hand faster",
+              "Metal is colder than the room"
+            ],
+            "correctIndex": 2,
+            "explanation": "The metal draws heat from the warm hand faster, so it feels cooler.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-088",
+            "prompt": "Which material is a good conductor of heat?",
+            "choices": [
+              "Foam",
+              "Wool",
+              "Air",
+              "Copper"
+            ],
+            "correctIndex": 3,
+            "explanation": "Metals like copper conduct heat well.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1362,6 +1922,62 @@
             "explanation": "The workbook key marks “6.245 kW” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "ai-bank-thermodynamics-031",
+            "prompt": "What is convection?",
+            "choices": [
+              "Heat transfer by light alone",
+              "Heat transfer by direct contact only",
+              "Heat transfer through a vacuum",
+              "Heat transfer by the movement of a fluid"
+            ],
+            "correctIndex": 3,
+            "explanation": "Convection moves heat as warm fluid rises and cooler fluid sinks.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-032",
+            "prompt": "Why does warm air rise in a room?",
+            "choices": [
+              "It is heavier than cooler air",
+              "It has no particles",
+              "It is less dense than cooler air",
+              "It is pushed by the walls"
+            ],
+            "correctIndex": 2,
+            "explanation": "Warm air expands and becomes less dense, so buoyancy pushes it up.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-033",
+            "prompt": "Why do heaters often sit near the floor?",
+            "choices": [
+              "Warm air rises and circulates through the room",
+              "Cold air rises and circulates",
+              "Heat flows only downward",
+              "Floors conduct heat upward"
+            ],
+            "correctIndex": 0,
+            "explanation": "Placing heaters low allows convection currents to heat the room more evenly.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-089",
+            "prompt": "Why does a pot of water heat from the bottom by convection?",
+            "choices": [
+              "Cold water rises first",
+              "Water conducts heat downward only",
+              "Warm water rises and cooler water sinks",
+              "Heat moves upward through a vacuum"
+            ],
+            "correctIndex": 2,
+            "explanation": "Convection circulates warm and cool water.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -1551,6 +2167,62 @@
             "explanation": "The workbook key marks “Clausius” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-034",
+            "prompt": "What is thermal radiation?",
+            "choices": [
+              "Energy transferred by moving water",
+              "Energy stored in a battery",
+              "Energy transferred by electromagnetic waves",
+              "Energy transferred by direct contact"
+            ],
+            "correctIndex": 2,
+            "explanation": "Radiation can carry energy across empty space.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-035",
+            "prompt": "Why can you feel the Sun's heat even though air is a poor conductor?",
+            "choices": [
+              "Air carries heat directly from the Sun by conduction only",
+              "Radiation travels through space and air to warm the skin",
+              "The Sun transfers heat by sound",
+              "Your skin is a magnet"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thermal radiation carries energy as infrared and visible light.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-036",
+            "prompt": "A dark shirt absorbs more sunlight than a white shirt. What does this show?",
+            "choices": [
+              "Shirts emit no radiation",
+              "Color has no effect on energy",
+              "White surfaces absorb more radiation",
+              "Dark surfaces absorb more radiation"
+            ],
+            "correctIndex": 3,
+            "explanation": "Darker surfaces absorb more visible light and warm more.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-090",
+            "prompt": "Why does a dark car get hotter than a white car in direct sunlight?",
+            "choices": [
+              "White cars absorb more",
+              "Color has no effect",
+              "Dark surfaces absorb more radiation",
+              "Dark cars emit no radiation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Darker colors absorb more visible light.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -1898,6 +2570,62 @@
             "explanation": "The workbook key marks “1/12 Q.” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-037",
+            "prompt": "What is the equation for sensible heat?",
+            "choices": [
+              "Q = m/ΔT",
+              "Q = mL",
+              "Q = mcΔT",
+              "Q = ΔT/m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sensible heat changes temperature and uses Q = mcΔT.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-038",
+            "prompt": "How much heat is needed to warm 2.0 kg of water by 10 °C, with c = 4186 J/(kg·°C)?",
+            "choices": [
+              "4,186 J",
+              "20,930 J",
+              "83,720 J",
+              "8,372 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "Q = mcΔT = 2.0 × 4186 × 10 = 83,720 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-039",
+            "prompt": "A 0.50 kg sample of a material with c = 500 J/(kg·°C) warms by 8 °C. How much heat is absorbed?",
+            "choices": [
+              "500 J",
+              "2,000 J",
+              "4,000 J",
+              "125 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Q = 0.50 × 500 × 8 = 2,000 J.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-091",
+            "prompt": "Using Q = mcΔT, how much heat warms 1.0 kg of water by 5 °C? (c = 4186 J/(kg·°C))",
+            "choices": [
+              "836,000 J",
+              "837 J",
+              "4,186 J",
+              "20,930 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "Q = 1.0 × 4186 × 5 = 20,930 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2090,6 +2818,62 @@
             "explanation": "The workbook key marks “BTU/°R” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-040",
+            "prompt": "What does a high specific heat mean?",
+            "choices": [
+              "The substance needs much energy to change temperature",
+              "The substance has high density",
+              "The substance is always hot",
+              "The substance changes temperature quickly"
+            ],
+            "correctIndex": 0,
+            "explanation": "Specific heat is the energy per kilogram per degree needed to warm a material.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-041",
+            "prompt": "Why does water take a long time to warm in the sun?",
+            "choices": [
+              "It has no mass",
+              "It has a low specific heat",
+              "It has a high specific heat",
+              "It reflects all energy"
+            ],
+            "correctIndex": 2,
+            "explanation": "Water's high specific heat means it absorbs much energy for a small temperature rise.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-042",
+            "prompt": "Why do coastal areas have milder temperatures than inland areas?",
+            "choices": [
+              "Water has no heat",
+              "Water's high specific heat moderates temperature changes",
+              "Sand absorbs all energy",
+              "Land stores more heat"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ocean water absorbs and releases heat slowly, which moderates the climate.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-092",
+            "prompt": "Why are large bodies of water slow to heat and cool?",
+            "choices": [
+              "They do not absorb energy",
+              "They have a low specific heat",
+              "They have a high specific heat",
+              "They are made of sand"
+            ],
+            "correctIndex": 2,
+            "explanation": "High specific heat means water absorbs or releases large amounts of energy for small temperature changes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2238,6 +3022,62 @@
             "explanation": "The workbook key marks “In 1843 developed an experiment to determine the mechanical equivalent of heat.” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-043",
+            "prompt": "What happens to heat in an insulated mixture?",
+            "choices": [
+              "Temperature no longer changes",
+              "Energy disappears",
+              "Energy is created",
+              "Energy is conserved, so the heat lost by one part equals the heat gained by the other"
+            ],
+            "correctIndex": 3,
+            "explanation": "In an insulated system with no energy leaving, the heat lost equals the heat gained.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-044",
+            "prompt": "Hot water at 80 °C is mixed with cool water at 20 °C of equal mass. What is the final temperature if the system is insulated?",
+            "choices": [
+              "30 °C",
+              "80 °C",
+              "100 °C",
+              "50 °C"
+            ],
+            "correctIndex": 3,
+            "explanation": "With equal masses and the same specific heat, the final temperature is the average, 50 °C.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-045",
+            "prompt": "Why do calorimeters use insulation?",
+            "choices": [
+              "To block light",
+              "To prevent heat from escaping or entering the system",
+              "To make heat disappear",
+              "To increase the mass"
+            ],
+            "correctIndex": 1,
+            "explanation": "Insulation keeps the energy balance accurate.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-093",
+            "prompt": "A 100 g block at 80 °C is placed in 100 g of water at 20 °C in an insulated container. What is the final temperature roughly, assuming equal specific heats?",
+            "choices": [
+              "100 °C",
+              "80 °C",
+              "50 °C",
+              "20 °C"
+            ],
+            "correctIndex": 2,
+            "explanation": "With equal mass and specific heat, the final temperature is the average, 50 °C.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -2688,6 +3528,62 @@
             "explanation": "The workbook key marks “Conduction.” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-046",
+            "prompt": "What happens to temperature during melting at fixed pressure?",
+            "choices": [
+              "It becomes zero",
+              "It stays constant while the phase changes",
+              "It rises steadily",
+              "It falls steadily"
+            ],
+            "correctIndex": 1,
+            "explanation": "Energy is used to break bonds during melting, so the temperature stays constant.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-047",
+            "prompt": "Why does ice stay at 0 °C while it melts?",
+            "choices": [
+              "Ice cannot absorb heat",
+              "Heat is removed from ice",
+              "Ice melts only at high temperatures",
+              "Heat energy goes into breaking bonds rather than raising temperature"
+            ],
+            "correctIndex": 3,
+            "explanation": "During a phase change, added energy changes the state rather than the temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-048",
+            "prompt": "A heating curve is flat at one temperature for a long stretch. What process does this show?",
+            "choices": [
+              "A phase change",
+              "A loss of mass",
+              "A sudden temperature increase",
+              "A fixed volume only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Flat sections on heating curves indicate phase changes at constant temperature.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-094",
+            "prompt": "Ice at 0 °C is heated. What happens to its temperature while it melts?",
+            "choices": [
+              "It rises steadily",
+              "It reaches 100 °C immediately",
+              "It falls to −10 °C",
+              "It stays at 0 °C"
+            ],
+            "correctIndex": 3,
+            "explanation": "During melting the added energy changes phase at constant temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -2930,6 +3826,62 @@
             "explanation": "The workbook key marks “Carot” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-049",
+            "prompt": "How is latent heat calculated?",
+            "choices": [
+              "Q = mL",
+              "Q = Lc",
+              "Q = m/L",
+              "Q = mcΔT"
+            ],
+            "correctIndex": 0,
+            "explanation": "Latent heat equals mass times the latent heat constant for the phase change.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-050",
+            "prompt": "How much heat is needed to melt 0.5 kg of ice? (L_f = 334,000 J/kg)",
+            "choices": [
+              "33,400 J",
+              "167,000 J",
+              "668,000 J",
+              "334,000 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Q = 0.5 × 334,000 = 167,000 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-051",
+            "prompt": "Why does steam at 100 °C cause worse burns than boiling water at 100 °C?",
+            "choices": [
+              "Steam is colder",
+              "Steam has less mass",
+              "Steam has no energy",
+              "Steam releases latent heat as it condenses"
+            ],
+            "correctIndex": 3,
+            "explanation": "Condensation releases a large amount of latent heat onto the skin.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-095",
+            "prompt": "How much heat is needed to melt 0.2 kg of ice? (L_f = 334,000 J/kg)",
+            "choices": [
+              "334,000 J",
+              "3,340 J",
+              "1,670,000 J",
+              "66,800 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "Q = mL = 0.2 × 334,000 = 66,800 J.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -3077,6 +4029,62 @@
             "explanation": "The workbook key marks “3.5” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-052",
+            "prompt": "Which change releases energy?",
+            "choices": [
+              "Evaporation",
+              "Condensation",
+              "Melting",
+              "Sublimation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Condensation releases energy as vapor becomes liquid.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-053",
+            "prompt": "Which process absorbs energy from surroundings?",
+            "choices": [
+              "Deposition",
+              "Evaporation",
+              "Condensation",
+              "Freezing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Evaporation takes energy from the surroundings, which is why sweat cools the skin.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-054",
+            "prompt": "Why does freezing release energy?",
+            "choices": [
+              "Molecules gain energy as they freeze",
+              "Molecules gain mass",
+              "Molecules lose energy as they form a more ordered solid",
+              "Molecules disappear"
+            ],
+            "correctIndex": 2,
+            "explanation": "Freezing removes energy from the liquid and releases it to the surroundings.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-096",
+            "prompt": "Which phase change absorbs energy?",
+            "choices": [
+              "Freezing",
+              "Condensation",
+              "Melting",
+              "Deposition"
+            ],
+            "correctIndex": 2,
+            "explanation": "Melting absorbs energy as solid becomes liquid.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -3131,6 +4139,62 @@
             "explanation": "Thermal resistance per area = 0.012/19 + 0.05/0.7. Rate = 450 / resistance ≈ 6,245 W.",
             "difficulty": 3,
             "source": "cobra2019"
+          },
+          {
+            "id": "ai-bank-thermodynamics-055",
+            "prompt": "How do you make a fair test in a thermal experiment?",
+            "choices": [
+              "Change only one variable and keep others the same",
+              "Use different containers each time",
+              "Skip the control",
+              "Change several variables at once"
+            ],
+            "correctIndex": 0,
+            "explanation": "A fair test isolates the effect of the one variable being studied.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-056",
+            "prompt": "Why should the same amount of water be used in each trial of a heating test?",
+            "choices": [
+              "It does not matter",
+              "Mass changes the color",
+              "Mass changes the heating rate",
+              "Mass changes the energy source"
+            ],
+            "correctIndex": 2,
+            "explanation": "More water takes longer to heat, so mass must stay the same.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-057",
+            "prompt": "A heating experiment uses a lid in one trial but not in another. What is the problem?",
+            "choices": [
+              "The lid is a control",
+              "The lid does not affect heat",
+              "The trial is automatically correct",
+              "The lid is a second variable"
+            ],
+            "correctIndex": 3,
+            "explanation": "A lid changes heat loss, so it must be held constant.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-097",
+            "prompt": "Which variable must be controlled in a fair heating test?",
+            "choices": [
+              "The room decoration",
+              "The color of the thermometer",
+              "The starting mass of water",
+              "The name of the tester"
+            ],
+            "correctIndex": 2,
+            "explanation": "Changing the mass of water would change the heating rate.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -3191,6 +4255,62 @@
             "explanation": "Power = mgh/t = 1200 × 9.8 × 50/2.5 = 235,200 W = 235.2 kW.",
             "difficulty": 3,
             "source": "Cobra 2019 B"
+          },
+          {
+            "id": "ai-bank-thermodynamics-058",
+            "prompt": "How do you calculate average heating rate?",
+            "choices": [
+              "Heat times time",
+              "Time divided by temperature change",
+              "Change in temperature divided by time",
+              "Mass times temperature"
+            ],
+            "correctIndex": 2,
+            "explanation": "Average rate = ΔT ÷ Δt.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-059",
+            "prompt": "Water warms 12 °C in 4 minutes. What is the average heating rate?",
+            "choices": [
+              "0.33 °C per minute",
+              "16 °C per minute",
+              "3 °C per minute",
+              "48 °C per minute"
+            ],
+            "correctIndex": 2,
+            "explanation": "12 °C ÷ 4 min = 3 °C per minute.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-060",
+            "prompt": "Why does heating slow down as water approaches a boiling point?",
+            "choices": [
+              "Water loses mass",
+              "Energy goes into phase change rather than temperature rise",
+              "Water stops absorbing heat",
+              "Water becomes heavier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Once boiling begins, energy goes into vaporization at a constant temperature.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-098",
+            "prompt": "Water warms from 15 °C to 35 °C in 5 minutes. What is the average heating rate?",
+            "choices": [
+              "0.25 °C per minute",
+              "20 °C per minute",
+              "4 °C per minute",
+              "7 °C per minute"
+            ],
+            "correctIndex": 2,
+            "explanation": "Rate = 20 °C ÷ 5 min = 4 °C per minute.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       },
@@ -3224,6 +4344,62 @@
             "explanation": "A dark absorber typically absorbs more incident radiant energy.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "ai-bank-thermodynamics-061",
+            "prompt": "Why use insulation in a heat collector?",
+            "choices": [
+              "To remove heat from the collector",
+              "To reduce heat loss and keep collected energy",
+              "To increase heat loss",
+              "To block sunlight completely"
+            ],
+            "correctIndex": 1,
+            "explanation": "Insulation keeps heat in the collector.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-062",
+            "prompt": "What is the main heat loss that insulation reduces in a collector?",
+            "choices": [
+              "Magnetic force",
+              "Sound",
+              "Conduction and convection",
+              "Gravity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Insulation limits heat losses by conduction and convection to the surroundings.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-063",
+            "prompt": "Two collectors receive the same sunlight. One is insulated and one is not. What should happen?",
+            "choices": [
+              "Both reach the same temperature",
+              "The uninsulated collector stores more heat",
+              "The insulated collector reaches a higher temperature",
+              "The insulated collector gets no sunlight"
+            ],
+            "correctIndex": 2,
+            "explanation": "Insulation reduces heat loss so more energy stays in the collector.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-099",
+            "prompt": "Why should a heat collector have a transparent cover?",
+            "choices": [
+              "To let sunlight in while reducing heat loss",
+              "To make the collector colder",
+              "To increase heat loss",
+              "To block all sunlight"
+            ],
+            "correctIndex": 0,
+            "explanation": "Transparent covers allow sunlight through while trapping heat.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -3367,6 +4543,62 @@
             "explanation": "The workbook key marks “They use energy to pump the ions against their concentration gradients.” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-064",
+            "prompt": "Which statement describes two objects that have reached equilibrium?",
+            "choices": [
+              "A state with energy increasing forever",
+              "A state with no heat at all",
+              "Objects at different temperatures exchanging heat fast",
+              "Same temperature across objects with no net heat flow"
+            ],
+            "correctIndex": 3,
+            "explanation": "Equilibrium means there is no temperature difference to drive net heat flow.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-065",
+            "prompt": "After mixing two samples, the final temperature no longer changes. What has happened?",
+            "choices": [
+              "The samples reached thermal equilibrium",
+              "The samples became a gas",
+              "The samples lost all energy",
+              "The samples separated"
+            ],
+            "correctIndex": 0,
+            "explanation": "A stable final temperature indicates equilibrium.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-066",
+            "prompt": "Why does equilibrium temperature depend on the masses and specific heats of the samples?",
+            "choices": [
+              "Each sample's energy change depends on its mass and specific heat",
+              "Equilibrium depends only on color",
+              "Equilibrium depends only on time",
+              "Equilibrium ignores energy"
+            ],
+            "correctIndex": 0,
+            "explanation": "The energy balance involves mcΔT for each sample, so both matter.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-100",
+            "prompt": "Two containers of water reach the same final temperature after mixing. What does this show?",
+            "choices": [
+              "No heat was exchanged",
+              "Both are at absolute zero",
+              "The system reached thermal equilibrium",
+              "One container was empty"
+            ],
+            "correctIndex": 2,
+            "explanation": "Equal final temperatures show equilibrium has been reached.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -4079,6 +5311,62 @@
             "explanation": "The workbook key marks “3300 J” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-067",
+            "prompt": "What is the ideal gas law?",
+            "choices": [
+              "E = mc²",
+              "F = ma",
+              "Q = mcΔT",
+              "PV = nRT"
+            ],
+            "correctIndex": 3,
+            "explanation": "The ideal gas law relates pressure, volume, amount of gas and temperature.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-068",
+            "prompt": "If the temperature of a sealed gas doubles at constant volume, what happens to its pressure?",
+            "choices": [
+              "It doubles",
+              "It becomes zero",
+              "It stays the same",
+              "It halves"
+            ],
+            "correctIndex": 0,
+            "explanation": "At constant volume, P is proportional to T, so doubling T doubles P.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-069",
+            "prompt": "Why must temperature be in kelvin in the ideal gas law?",
+            "choices": [
+              "Kelvin makes gases heavier",
+              "Celsius does not have numbers",
+              "Kelvin is the only unit that exists",
+              "Kelvin is an absolute scale where zero means no thermal motion"
+            ],
+            "correctIndex": 3,
+            "explanation": "The gas law uses absolute temperature, so kelvin is required.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-101",
+            "prompt": "Which gas law describes pressure, volume and temperature together?",
+            "choices": [
+              "The ideal gas law",
+              "Kepler's third law",
+              "Ohm's law",
+              "Newton's second law"
+            ],
+            "correctIndex": 0,
+            "explanation": "PV = nRT links pressure, volume, amount and temperature.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -5556,6 +6844,62 @@
             "explanation": "The workbook key marks “zero” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-070",
+            "prompt": "What does adiabatic mean?",
+            "choices": [
+              "Temperature is constant",
+              "Volume is constant",
+              "Heat is exchanged rapidly",
+              "No heat is exchanged with the surroundings"
+            ],
+            "correctIndex": 3,
+            "explanation": "An adiabatic process occurs without heat transfer to the surroundings.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-071",
+            "prompt": "Why does a gas warm when it is compressed quickly in an insulated cylinder?",
+            "choices": [
+              "The gas loses volume only",
+              "The gas gains mass",
+              "Work done on the gas increases its internal energy",
+              "Heat is added from outside"
+            ],
+            "correctIndex": 2,
+            "explanation": "Compression does work on the gas, raising its temperature when no heat escapes.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-072",
+            "prompt": "Why does a bicycle pump get warm when air is compressed?",
+            "choices": [
+              "The pump loses mass",
+              "The pump absorbs sunlight",
+              "The work done compressing the air raises its temperature",
+              "The air becomes liquid"
+            ],
+            "correctIndex": 2,
+            "explanation": "Compression adds energy to the air, which warms the pump.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-102",
+            "prompt": "Why does a tire warm up as it is pumped up quickly?",
+            "choices": [
+              "The tire absorbs sunlight",
+              "The air becomes liquid",
+              "The air becomes heavier",
+              "Work done compressing the air raises its temperature"
+            ],
+            "correctIndex": 3,
+            "explanation": "Compression increases the internal energy of the air.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -6102,6 +7446,62 @@
             "explanation": "The workbook key marks “17%” as correct. Check the source test for the full solution.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-073",
+            "prompt": "What is the Carnot efficiency formula?",
+            "choices": [
+              "Th − Tc",
+              "Th/Tc",
+              "1 − Tc/Th",
+              "Tc/Th"
+            ],
+            "correctIndex": 2,
+            "explanation": "Carnot efficiency depends on the cold and hot reservoir temperatures in kelvin.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-074",
+            "prompt": "An engine runs between 500 K and 300 K. What is its maximum efficiency?",
+            "choices": [
+              "60%",
+              "20%",
+              "40%",
+              "80%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Efficiency = 1 − 300/500 = 0.40 = 40%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-075",
+            "prompt": "Why must Carnot efficiency use kelvin rather than Celsius?",
+            "choices": [
+              "Celsius is always larger",
+              "Celsius cannot be used for engines",
+              "Celsius values can be zero or negative, which breaks the ratio",
+              "Kelvin is easier to write"
+            ],
+            "correctIndex": 2,
+            "explanation": "The ratio formula needs absolute temperatures measured from absolute zero.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-103",
+            "prompt": "An engine has hot reservoir 600 K and cold reservoir 400 K. What is its Carnot efficiency?",
+            "choices": [
+              "About 50%",
+              "About 100%",
+              "About 67%",
+              "About 33%"
+            ],
+            "correctIndex": 3,
+            "explanation": "Efficiency = 1 − 400 ÷ 600 ≈ 0.33, or about 33%.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
@@ -7015,6 +8415,62 @@
             "explanation": "James Watt added a separate condenser to the steam engine. The watt unit of power is named after him.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "ai-bank-thermodynamics-076",
+            "prompt": "What is the SI unit for energy?",
+            "choices": [
+              "Watt",
+              "Joule",
+              "Newton",
+              "Kelvin"
+            ],
+            "correctIndex": 1,
+            "explanation": "The joule is the SI unit of energy, equal to 1 N·m.",
+            "difficulty": 1,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-077",
+            "prompt": "How many joules are in 1 kilojoule?",
+            "choices": [
+              "100 J",
+              "1,000 J",
+              "1,000,000 J",
+              "10 J"
+            ],
+            "correctIndex": 1,
+            "explanation": "Kilo means one thousand.",
+            "difficulty": 2,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-078",
+            "prompt": "A 100 W heater runs for 60 s. How much energy does it deliver?",
+            "choices": [
+              "6,000 J",
+              "1,600 J",
+              "100 J",
+              "600 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "Energy = power × time = 100 W × 60 s = 6,000 J.",
+            "difficulty": 3,
+            "source": "Cloud AI"
+          },
+          {
+            "id": "ai-bank-thermodynamics-104",
+            "prompt": "How many joules are in 2 kilojoules?",
+            "choices": [
+              "2,000 J",
+              "200 J",
+              "20 J",
+              "2,000,000 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "One kilojoule equals 1,000 joules.",
+            "difficulty": 2,
+            "source": "Cloud AI"
           }
         ]
       }
