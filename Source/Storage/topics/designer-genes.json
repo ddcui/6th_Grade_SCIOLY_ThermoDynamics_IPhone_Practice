@@ -162,6 +162,66 @@
             "explanation": "Chromosomes hold DNA and genes.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-c0fd694e",
+            "prompt": "Which DNA repair mechanism relies on homologous chromosomes to accurately repair double-strand breaks, minimizing loss of genetic information?",
+            "choices": [
+              "Non-homologous end joining",
+              "Base excision repair",
+              "Homology-directed repair",
+              "Mismatch repair",
+              "Nucleotide excision repair"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Homology-directed repair. Source: the Designer Genes 2026, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-e08ebc8b",
+            "prompt": "What is the function of DNA gyrase in prokaryotic replication?",
+            "choices": [
+              "Removal of RNA primers",
+              "Supercoiling relaxation ahead of the replication fork",
+              "Catalyzing Okazaki fragment ligation",
+              "Proofreading newly synthesized DNA",
+              "Initiating DNA synthesis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Supercoiling relaxation ahead of the replication fork. Source: the Designer Genes 2026, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-9055baf6",
+            "prompt": "In eukaryotic mRNA processing, the poly(A) tail is added:",
+            "choices": [
+              "Before transcription initiation",
+              "Co-transcriptionally at the 5' end",
+              "After cleavage at a specific 3' site",
+              "By RNA polymerase II directly",
+              "Only in the cytoplasm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. After cleavage at a specific 3' site. Source: the Designer Genes 2026, question 39.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-426174a7",
+            "prompt": "Androgens are a group of sex hormones which are produced more abundantly in males than females. Complete androgen insensitivity syndrome (CAIS) is a condition where androgen receptors in males are defective and cannot bind ligands properly. Which of the following correctly matches an individual’s genotype with their phenotype, assuming they are affected by CAIS?",
+            "choices": [
+              "Genotype: XX; Phenotype: Male",
+              "Genotype: XX; Phenotype: Intersex",
+              "Genotype: XX; Phenotype: Female",
+              "Genotype: XY; Phenotype: Female",
+              "Genotype: XY; Phenotype: Male"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Genotype: XY; Phenotype: Female. Source: the Evergreen Valley High School, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -323,6 +383,66 @@
             "explanation": "Three bases code for one amino acid.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-a568f7c4",
+            "prompt": "In Sanger sequencing, why do 2',3'-dideoxynucleotides terminate DNA strand extension?",
+            "choices": [
+              "They lack a phosphate group",
+              "They lack a 3' hydroxyl group necessary for polymerization",
+              "They contain a methyl group at the 5' position",
+              "They form irreversible cross-links",
+              "They incorporate uracil instead of thymine"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. They lack a 3' hydroxyl group necessary for polymerization. Source: the Designer Genes 2026, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-d17cb955",
+            "prompt": "Which statement best describes the difference between variable expressivity and incomplete penetrance?",
+            "choices": [
+              "Expressivity refers to severity, penetrance to occurrence of phenotype",
+              "Penetrance only applies to dominant alleles",
+              "Expressivity is about gene frequency in populations",
+              "Incomplete penetrance requires environmental triggers",
+              "There is no difference—these terms are synonymous"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Expressivity refers to severity, penetrance to occurrence of phenotype. Source: the Designer Genes 2026, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-93b52e01",
+            "prompt": "Which situation best describes linkage disequilibrium?",
+            "choices": [
+              "Two alleles at different loci inherited independently",
+              "Non-random association of alleles at different loci",
+              "Equal allele frequencies across populations",
+              "Deviation from Mendelian segregation in a family",
+              "Increased mutation rate at a locus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Non-random association of alleles at different loci. Source: the Designer Genes 2026, question 41.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-d457d729",
+            "prompt": "A type of flower has 2 genes required for a teal color. If either gene A or B is homozygous recessive, the flower will be white. What is the expected phenotypic ratio of dihybrid cross between the teal flowers (teal:white)?",
+            "choices": [
+              "3:1",
+              "11:5",
+              "9:7",
+              "13:3",
+              "10:6"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 9:7. Source: the Evergreen Valley High School, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -484,6 +604,66 @@
             "explanation": "Genes encode functional products.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-7195bad9",
+            "prompt": "Which features distinguish mitochondrial DNA inheritance patterns from nuclear DNA inheritance?",
+            "choices": [
+              "Biparental inheritance, high mutation rate",
+              "Maternal inheritance, circular genome structure",
+              "Paternal inheritance, linear genome structure",
+              "Recombination events, histone association 3",
+              "Segregation by independent assortment"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Maternal inheritance, circular genome structure. Source: the Designer Genes 2026, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-e0ba4eaf",
+            "prompt": "Epigenetic silencing may be reversed by:",
+            "choices": [
+              "DNA methyltransferase activation",
+              "Histone deacetylase inhibition",
+              "RNAi introduction",
+              "DNA ligase overexpression",
+              "Phage infection 8"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Histone deacetylase inhibition. Source: the Designer Genes 2026, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-325a2d7e",
+            "prompt": "A patient’s tumor cells show a frameshift mutation in a mismatch repair gene. Genome-wide consequence?",
+            "choices": [
+              "Reduced mutation rate",
+              "Microsatellite instability",
+              "Increased homologous recombination",
+              "Loss of telomerase activity",
+              "Increased DNA methylation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Microsatellite instability. Source: the Designer Genes 2026, question 43.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-6a93df35",
+            "prompt": "According to the pedigree tree, what is the most likely mode of inheritance?",
+            "choices": [
+              "Autosomal dominant",
+              "Autosomal recessive",
+              "X-linked dominant",
+              "X-linked recessive",
+              "Y-linked (holandric)"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Autosomal recessive. Source: the Evergreen Valley High School, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -652,6 +832,66 @@
             "explanation": "Genotype refers to alleles.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-2b019604",
+            "prompt": "Which molecular mechanism underlies CRISPR-Cas9 genome editing?",
+            "choices": [
+              "Site-specific recombinase",
+              "Guide RNA-directed double-strand cleavage",
+              "Restriction enzyme digestion at palindromic sites",
+              "DNA ligase-facilitated recombination",
+              "Transposon insertion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Guide RNA-directed double-strand cleavage. Source: the Designer Genes 2026, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-bbe93c8c",
+            "prompt": "A mutation creates a strong Kozak consensus around a downstream AUG in a eukaryotic mRNA. Most likely effect?",
+            "choices": [
+              "Increased transcription",
+              "Use of downstream start codon",
+              "Increased mRNA export",
+              "Ribosome frameshifting",
+              "Nonsense-mediated decay"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Use of downstream start codon. Source: the Designer Genes 2026, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-e3535942",
+            "prompt": "In a trp operon, which condition leads to highest transcription?",
+            "choices": [
+              "High tryptophan, functional repressor",
+              "Low tryptophan, repressor unable to bind operator",
+              "Low tryptophan, nonfunctional repressor",
+              "High tryptophan, attenuator deleted",
+              "High tryptophan, repressor deleted 13"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Low tryptophan, nonfunctional repressor. Source: the Designer Genes 2026, question 44.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-dfaa1093",
+            "prompt": "In Sanger sequencing, what specifically allows DNA elongation to terminate?",
+            "choices": [
+              "Use of dideoxynucleotides which lack a 3’ hydroxyl group",
+              "Use of restriction enzymes to degrade DNA strands into sequenceable units",
+              "Addition of special primers that attract enzymes which inhibit elongation",
+              "Use of heat to denature enzymes to prevent DNA elongation",
+              "Use of ribonucleotides to create unstable sections of DNA"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Use of dideoxynucleotides which lack a 3’ hydroxyl group. Source: the Evergreen Valley High School, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -813,6 +1053,66 @@
             "explanation": "Phenotypes are visible traits.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-1273a792",
+            "prompt": "In a polycistronic mRNA of E. coli, what is the role of multiple ribosome binding sites?",
+            "choices": [
+              "Ensure mRNA stability",
+              "Enable simultaneous translation of several proteins",
+              "Prevent mRNA degradation",
+              "Facilitate nuclear export",
+              "Induce alternative splicing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Enable simultaneous translation of several proteins. Source: the Designer Genes 2026, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-0df37e63",
+            "prompt": "In the lac operon, which change would make transcription constitutive even in the absence of lactose?",
+            "choices": [
+              "Mutation in lacZ",
+              "Deletion of CAP binding site",
+              "Mutation in operator preventing repressor binding",
+              "Mutation in promoter reducing RNA polymerase binding",
+              "Deletion of crp"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Mutation in operator preventing repressor binding. Source: the Designer Genes 2026, question 27.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-ccec306f",
+            "prompt": "A protein is targeted to the nucleus by:",
+            "choices": [
+              "N-terminal signal peptide recognized by SRP",
+              "C-terminal KDEL sequence",
+              "Internal nuclear localization signal rich in Lys/Arg",
+              "Prenylation at C-terminus",
+              "GPI anchor addition"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Internal nuclear localization signal rich in Lys/Arg. Source: the Designer Genes 2026, question 45.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-b0f677ff",
+            "prompt": "Which of the following is true about chloroplast DNA (cpDNA)?",
+            "choices": [
+              "cpDNA is typically linear like eukaryotic chromosomes.",
+              "cpDNA is organized into nucleosomes.",
+              "cpDNA is maternally inherited.",
+              "cpDNA contains mostly inactivated genes as a result of evolution.",
+              "cpDNA is transcribed by nuclear RNA polymerase."
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. cpDNA is maternally inherited.. Source: the Evergreen Valley High School, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -974,6 +1274,66 @@
             "explanation": "Sex-linked genes are on X or Y.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-ddfe666f",
+            "prompt": "Which enzyme is used to join Okazaki fragments during DNA replication in eukaryotic cells?",
+            "choices": [
+              "DNA polymerase α",
+              "DNA polymerase δ",
+              "DNA primase",
+              "DNA ligase",
+              "Helicase 4"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. DNA ligase. Source: the Designer Genes 2026, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-32900b27",
+            "prompt": "A synonymous mutation decreases protein levels significantly. Most plausible mechanism?",
+            "choices": [
+              "Alters amino acid sequence",
+              "Changes DNA methylation",
+              "Alters mRNA secondary structure affecting translation",
+              "Eliminates an intron",
+              "Creates a new start codon 9"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Alters mRNA secondary structure affecting translation. Source: the Designer Genes 2026, question 28.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-b099d75d",
+            "prompt": "Which is a direct consequence of telomerase deficiency in somatic cells?",
+            "choices": [
+              "Immediate cell death",
+              "Progressive shortening of chromosome ends with divisions",
+              "Increased homologous recombination",
+              "Increased mutation rate per division",
+              "Complete loss of centromeres"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Progressive shortening of chromosome ends with divisions. Source: the Designer Genes 2026, question 46.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-cf880514",
+            "prompt": "Geraniums are a unique plant species which follow a biparental mode of inheritance for chloroplasts. Your local botanist has decided to cross wild type green-leafed geraniums with mutant white-leafed geraniums. The resulting offspring include phenotypes of green-leafed plants, white-leafed plants, and variegated plants. What is the most likely explanation for the variegated geraniums?",
+            "choices": [
+              "The geranium gametes mutated to produce the variegated offspring.",
+              "The cpDNA recombined with the nuclear DNA of the plant cells.",
+              "The parent generation were infected by a virus that contaminated the offspring.",
+              "The variegated geraniums are a result of heteroplasmy due to the mode of inheritance.",
+              "The chloroplast alleles from each parent are codominant with one another."
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. The variegated geraniums are a result of heteroplasmy due to the mode of inheritance.. Source: the Evergreen Valley High School, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1142,6 +1502,51 @@
             "explanation": "Deletions remove bases.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-ba9d8532",
+            "prompt": "Trinucleotide repeat expansions are the genetic basis for several disorders. Which is NOT typically associated with such a repeat?",
+            "choices": [
+              "Huntington’s disease",
+              "Fragile X syndrome",
+              "Sickle cell anemia",
+              "Myotonic dystrophy",
+              "Friedreich’s ataxia"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Sickle cell anemia. Source: the Designer Genes 2026, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-bd8ee131",
+            "prompt": "A dominant negative mutation is most likely in a protein that:",
+            "choices": [
+              "Is purely catalytic and monomeric",
+              "Functions as a multimeric complex",
+              "Is exclusively mitochondrial",
+              "Is encoded by mitochondrial DNA",
+              "Is noncoding RNA"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Functions as a multimeric complex. Source: the Designer Genes 2026, question 29.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-c6f842e1",
+            "prompt": "An operon shows catabolite repression. In presence of glucose and lactose:",
+            "choices": [
+              "High CAP–cAMP, high transcription",
+              "Low CAP–cAMP, high transcription",
+              "Low CAP–cAMP, low transcription",
+              "High CAP–cAMP, zero transcription",
+              "No effect of glucose on transcription"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Low CAP–cAMP, low transcription. Source: the Designer Genes 2026, question 47.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1303,6 +1708,51 @@
             "explanation": "Insertions add bases.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-de28e532",
+            "prompt": "What is bisulfite sequencing used to detect in genetic analysis?",
+            "choices": [
+              "Single nucleotide polymorphisms",
+              "DNA methylation patterns",
+              "RNA splicing variants",
+              "Protein-DNA interactions",
+              "Chromosomal translocations"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. DNA methylation patterns. Source: the Designer Genes 2026, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-66bbe8aa",
+            "prompt": "Which modification generally correlates with active chromatin?",
+            "choices": [
+              "DNA hypermethylation at CpG islands",
+              "Histone H3 lysine 9 methylation",
+              "Histone acetylation",
+              "Histone deacetylation",
+              "Heterochromatin formation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Histone acetylation. Source: the Designer Genes 2026, question 30.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-b9a11b51",
+            "prompt": "A knockout of Dicer in a eukaryotic cell is expected to mainly disrupt:",
+            "choices": [
+              "tRNA charging",
+              "miRNA and siRNA processing",
+              "rRNA transcription",
+              "Ribosome assembly",
+              "DNA replication initiation 14"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. miRNA and siRNA processing. Source: the Designer Genes 2026, question 48.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1464,6 +1914,51 @@
             "explanation": "Frameshifts alter downstream codons.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-2cc56524",
+            "prompt": "Which process is responsible for the removal of introns from eukaryotic pre-mRNA?",
+            "choices": [
+              "mRNA capping",
+              "Polyadenylation",
+              "RNA splicing",
+              "Exonuclease digestion",
+              "Transcription termination"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. RNA splicing. Source: the Designer Genes 2026, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-902dd3e5",
+            "prompt": "A strain has a temperature-sensitive mutation in DNA ligase. At non-permissive temperature, you expect:",
+            "choices": [
+              "Failure of leading strand synthesis only",
+              "Accumulation of Okazaki fragments",
+              "Inability to unwind DNA",
+              "Excessive supercoiling",
+              "Loss of replication fidelity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Accumulation of Okazaki fragments. Source: the Designer Genes 2026, question 31.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-448c7e6a",
+            "prompt": "A SNP in a splice donor site most likely leads to:",
+            "choices": [
+              "Enhanced transcription initiation",
+              "Exon skipping or intron retention",
+              "Increased poly(A) tail length",
+              "Increased mRNA export",
+              "Higher translation fidelity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Exon skipping or intron retention. Source: the Designer Genes 2026, question 49.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1632,6 +2127,51 @@
             "explanation": "A genome is all the DNA.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-e2e728ca",
+            "prompt": "Which technique enables rapid amplification of a targeted DNA sequence from a minute sample?",
+            "choices": [
+              "Restriction Fragment Length Polymorphism (RFLP)",
+              "Polymerase Chain Reaction (PCR)",
+              "DNA sequencing",
+              "Southern blotting",
+              "Northern blotting"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Polymerase Chain Reaction (PCR). Source: the Designer Genes 2026, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-c8a3cfd7",
+            "prompt": "Which situation would most clearly violate Hardy–Weinberg equilibrium?",
+            "choices": [
+              "Small population with random mating",
+              "No mutation, no migration, but strong directional selection",
+              "Large population with random mating",
+              "Large population with no selection",
+              "No mutation, no selection, no migration 10"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. No mutation, no migration, but strong directional selection. Source: the Designer Genes 2026, question 32.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-763ef06a",
+            "prompt": "Duchenne muscular dystrophy (DMD) is a genetic disease characterized by progressive muscle weakness and muscle degeneration and follows a X-linked recessive pattern of inheritance. A mother with DMD has a boy with an unaffected father. What is the probability the child is affected by DMD?",
+            "choices": [
+              "0",
+              "1⁄4",
+              "1⁄2",
+              "3⁄4",
+              "1"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 0. Source: the Evergreen Valley High School, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1793,6 +2333,51 @@
             "explanation": "Gene pools contain population alleles.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-003a7171",
+            "prompt": "What distinguishes RNA-seq from microarray-based gene expression analysis?",
+            "choices": [
+              "RNA-seq cannot detect unknown transcripts",
+              "Microarrays require prior knowledge of target sequences",
+              "Microarrays sequence entire genomes",
+              "RNA-seq generates fluorescence signals only",
+              "RNA-seq is only suitable for prokaryotes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Microarrays require prior knowledge of target sequences. Source: the Designer Genes 2026, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-3765e38a",
+            "prompt": "A recessive lethal allele has frequency q=0.1 in a large population under H–W. What proportion of surviving adults will be carriers?",
+            "choices": [
+              "0.01",
+              "0.18",
+              "0.20",
+              "0.22",
+              "0.25"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 0.22. Source: the Designer Genes 2026, question 33.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-b626d11c",
+            "prompt": "A bacterial strain has undergone several mutations and is now incapable of performing replication. The genetic material of this bacteria shows correct base pairings for DNA, but some parts are fragmented. Which enzyme is likely no longer functioning in the cell?",
+            "choices": [
+              "DNA Polymerase I",
+              "DNA Polymerase II",
+              "DNA Polymerase III",
+              "DNA gyrase",
+              "DNA ligase"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. DNA ligase. Source: the Evergreen Valley High School, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1954,6 +2539,51 @@
             "explanation": "Sample size improves power.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-designer-genes-a610c8b2",
+            "prompt": "DNA sequencing by PacBio technology is characterized by:",
+            "choices": [
+              "Short read lengths, frequent GC-bias",
+              "Real-time long reads, comparatively high error rates per read",
+              "Ligase-dependent chain termination",
+              "Fluorescence resonance energy transfer detection",
+              "Restriction fragment length analysis 6"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Real-time long reads, comparatively high error rates per read. Source: the Designer Genes 2026, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-64bf5138",
+            "prompt": "Which technique can directly identify protein–DNA binding sites genome-wide in vivo?",
+            "choices": [
+              "ChIP-seq",
+              "RNA-seq",
+              "Southern blot",
+              "qPCR",
+              "Sanger sequencing"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. ChIP-seq. Source: the Designer Genes 2026, question 34.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-a105c0f9",
+            "prompt": "Blue petals (B) are dominant to yellow eyes (b). A blue-petalled plant is crossed with a yellow-petalled plant and produces only blue petalled plants. What is the phenotypic ratio of the F2 generation?",
+            "choices": [
+              "0% blue-petalled plants; 100% yellow petalled plants",
+              "25% blue-petalled plants; 75% yellow petalled plants",
+              "50% blue-petalled plants; 50% yellow petalled plants",
+              "75% blue-petalled plants; 25% yellow petalled plants",
+              "100% blue-petalled plants; 0% yellow petalled plants"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 75% blue-petalled plants; 25% yellow petalled plants. Source: the Evergreen Valley High School, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2010,6 +2640,51 @@
             "explanation": "Each template base pairs with an RNA base: T pairs with A, A pairs with U, and C pairs with G. TAC therefore gives AUG.",
             "difficulty": 3,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-faa14598",
+            "prompt": "Which type of inheritance would an affected male never transmit to his offspring?",
+            "choices": [
+              "Autosomal dominant",
+              "Autosomal recessive",
+              "Mitochondrial",
+              "Y-linked",
+              "X-linked dominant"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Y-linked. Source: the Designer Genes 2026, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-58b49880",
+            "prompt": "A CRISPR-Cas9 edit yields frequent small insertions/deletions without donor template. Which pathway is responsible?",
+            "choices": [
+              "Base excision repair",
+              "Homologous recombination",
+              "Non-homologous end joining",
+              "Mismatch repair",
+              "Nucleotide excision repair"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Non-homologous end joining. Source: the Designer Genes 2026, question 35.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-86805905",
+            "prompt": "What type of mutation is likely to be the most harmful to a eukaryotic cell?",
+            "choices": [
+              "Nonsense mutation 3 amino acids before the stop codon",
+              "Missense mutation which changes the codon to code for leucine instead of isoleucine",
+              "Deletion of 9 nucleotides in an intron",
+              "Silent mutation at the start codon",
+              "Frameshift mutation after 5 codons"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. Frameshift mutation after 5 codons. Source: the Evergreen Valley High School, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2057,6 +2732,51 @@
             ],
             "correctIndex": 1,
             "explanation": "Almost all organisms use the same codon table, so the same sequence usually gives the same amino acids.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-6076494c",
+            "prompt": "Which process is most directly impaired in Lesch-Nyhan syndrome?",
+            "choices": [
+              "DNA polymerase fidelity",
+              "Hypoxanthine-guanine phosphoribosyltransferase activity",
+              "RNA splicing",
+              "Histone acetylation",
+              "Transposon excision"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Hypoxanthine-guanine phosphoribosyltransferase activity. Source: the Designer Genes 2026, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-abd533d7",
+            "prompt": "In bacterial transcription termination, rho-dependent termination requires:",
+            "choices": [
+              "Hairpin followed by poly-U tract",
+              "Rho binding to rut site on RNA",
+              "Rho binding to DNA",
+              "Poly(A) tail on mRNA",
+              "Ribosome stalling at stop codon 11"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Rho binding to rut site on RNA. Source: the Designer Genes 2026, question 36.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-588c2de0",
+            "prompt": "Which of the following is an accurate description of degeneracy in the context of genetics?",
+            "choices": [
+              "Mutations can cause the gradual collapse of a species due to inactivation of important genes.",
+              "Unedited mRNA can cause proteins to misfold due to additional amino acids.",
+              "Cellular conditions allow for the same codon to code for more than one amino acid.",
+              "Ribosomes are incapable of translating certain sequences of codons, preventing the synthesis of certain proteins.",
+              "Multiple codons can specify a specific amino acid through wobble base pairing."
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. Multiple codons can specify a specific amino acid through wobble base pairing.. Source: the Evergreen Valley High School, question 7.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -2115,6 +2835,51 @@
             "explanation": "A silent mutation changes the DNA but not the amino acid, often because the genetic code has redundancy.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-6e1999c3",
+            "prompt": "Hybridization is fundamental for which biotechnology technique?",
+            "choices": [
+              "PCR",
+              "Southern blotting",
+              "Restriction mapping",
+              "Gel electrophoresis",
+              "DNA sequencing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Southern blotting. Source: the Designer Genes 2026, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-a25f9660",
+            "prompt": "Which enzyme activity is unique to retroviral reverse transcriptase compared with standard DNA polymerases?",
+            "choices": [
+              "3'→5' exonuclease",
+              "5'→3' exonuclease",
+              "RNA-dependent DNA polymerase",
+              "DNA-dependent RNA polymerase",
+              "DNA ligase activity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. RNA-dependent DNA polymerase. Source: the Designer Genes 2026, question 37.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-ef110031",
+            "prompt": "Why is rRNA used for phylogenetic analysis compared to other RNA molecules?",
+            "choices": [
+              "Because of its conserved stem-loop structures and sequence variability, rRNA can be used to achieve higher resolution in phylogenetic trees.",
+              "rRNA in species evolve under relaxed constraint, and an organism’s molecular clock can be used to track evolutionary history.",
+              "rRNA is scarce in prokaryotic cells, allowing for scientists to ignore the Bacteria and Archaea domains.",
+              "Translational selection does not affect rRNA transcripts because it is a non-coding region, creating a conserved region for comparison.",
+              "rRNA genes are located in chromosomes whose synteny (localization in the chromosome) is conserved across species."
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Because of its conserved stem-loop structures and sequence variability, rRNA can be used to achieve higher resolution in phylogenetic trees.. Source: the Evergreen Valley High School, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2163,6 +2928,51 @@
             "correctIndex": 2,
             "explanation": "UGA is a stop codon, so the change creates a nonsense mutation and shortens the protein.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-7e244634",
+            "prompt": "Which of the following agents typically causes transitions rather than transversions in DNA?",
+            "choices": [
+              "Ionizing radiation",
+              "Base analogs",
+              "Alkylating agents",
+              "UV light",
+              "Transposons"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Base analogs. Source: the Designer Genes 2026, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-aa550fef",
+            "prompt": "A missense mutation substitutes a charged residue for a hydrophobic residue in a protein core. Most likely outcome?",
+            "choices": [
+              "No effect",
+              "Destabilization and misfolding",
+              "Increased catalytic rate",
+              "Increased mRNA stability",
+              "Enhanced dimerization"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Destabilization and misfolding. Source: the Designer Genes 2026, question 38.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-designer-genes-3f887aca",
+            "prompt": "What is the role of the SRY gene in human sex determination?",
+            "choices": [
+              "It is involved in the development of Mullerian ducts.",
+              "It represses the development of testis when 2 X chromosomes are present.",
+              "It promotes the synthesis of estrogen for male embryos.",
+              "It repairs the sex chromosomes during replication to ensure a healthy phenotype.",
+              "It is involved in initiating the development of testis by creating a certain transcription factor."
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. It is involved in initiating the development of testis by creating a certain transcription factor.. Source: the Evergreen Valley High School, question 10.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

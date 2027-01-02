@@ -162,6 +162,104 @@
             "explanation": "Chain of custody documents handling.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-fa2ea611",
+            "prompt": "In a freshwater lake, oxygen depletion causes a decline in decomposer activity. Which outcome best describes the impact on the food web?",
+            "choices": [
+              "Reduced energy transfer to lower trophic levels due to slower nutrient cycling",
+              "Reduced energy transfer to lower trophic levels due to faster nutrient cycling",
+              "Reduced energy transfer to higher trophic levels due to slower nutrient cycling",
+              "Reduced energy transfer to higher trophic levels due to faster nutrient cycling"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Reduced energy transfer to higher trophic levels due to slower nutrient cycling. Source: the Water Quality 2026, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-a542bd9e",
+            "prompt": "How do adult female deer flies link plant and animal food webs in their ecosystem?",
+            "choices": [
+              "They feed on nectar for energy, but also take blood meals to produce eggs",
+              "They lay eggs on aquatic plants that animals later consume.",
+              "They decompose animal waste that fertilizes nearby plants.",
+              "They transport plant seeds on their legs while feeding on animal blood."
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. They feed on nectar for energy, but also take blood meals to produce eggs. Source: the Water Quality 2026, question 42.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-1784c837",
+            "prompt": "What is the primary source of energy for most freshwater ecosystems?",
+            "choices": [
+              "Decomposers",
+              "Heat from Earth’s core",
+              "Sunlight",
+              "Chemical nutrients"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Sunlight. Source: the B Water Quality, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-ae87793a",
+            "prompt": "Which land use is MOST likely to increase sedimentation in streams?",
+            "choices": [
+              "Forest preservation",
+              "Wetland restoration",
+              "Construction and deforestation",
+              "Wildlife protection"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Construction and deforestation. Source: the B Water Quality, question 28.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-3c6ee433",
+            "prompt": "Primary producers in freshwater ecosystems are mainly:",
+            "choices": [
+              "Fish",
+              "Zooplankton",
+              "Algae and aquatic plants",
+              "Decomposers"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Algae and aquatic plants. Source: the C Water Quality, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-9c06cd85",
+            "prompt": "The first step in most water treatment plants is:",
+            "choices": [
+              "Chlorination",
+              "Filtration",
+              "Coagulation and sedimentation",
+              "Fluoridation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Coagulation and sedimentation. Source: the C Water Quality, question 47.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-6ce4e01b",
+            "prompt": "Which unit is commonly used for DO?",
+            "choices": [
+              "ppt",
+              "ppm or mg/L",
+              "°C",
+              "NTU"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. ppm or mg/L. Source: the C Water Quality, question 97.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -323,6 +421,104 @@
             "explanation": "Labels prevent confusion.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-7008b6f1",
+            "prompt": "A lake receives nutrient pollution, causing an algal bloom that doubles primary production. However, hypoxia kills many zooplankton, reducing energy transfer to small fish. If primary production rises to 20000 kJ but only 500 kJ reaches small fish, what is the approximate ecological efficiency from phytoplankton to small fish?",
+            "choices": [
+              "2.5%",
+              "5%",
+              "10%",
+              "25%"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 2.5%. Source: the Water Quality 2026, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-3e7237c7",
+            "prompt": "How can the presence of certain Organism D species indicate water quality in freshwater ecosystems?",
+            "choices": [
+              "Some leeches only thrive in clean, well-oxygenated water, while others tolerate polluted conditions, making them bioindicators.",
+              "Leeches filter out toxins from water, directly improving water quality.",
+              "All leech species require polluted water to survive, so their presence always signals contamination.",
+              "Leeches reproduce faster in clean water, but their presence alone doesn’t indicate water quality. 10"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Some leeches only thrive in clean, well-oxygenated water, while others tolerate polluted conditions, making them bioindicators.. Source: the Water Quality 2026, question 50.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-96fb1971",
+            "prompt": "Runoff is most likely to increase when land is:",
+            "choices": [
+              "Covered with native vegetation",
+              "Frozen",
+              "Flat and grassy",
+              "Paved with impervious surfaces"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Paved with impervious surfaces. Source: the B Water Quality, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-50ad576c",
+            "prompt": "Excess sediment in freshwater systems can:",
+            "choices": [
+              "Increase light penetration",
+              "Smother aquatic habitats",
+              "Raise dissolved oxygen",
+              "Reduce erosion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Smother aquatic habitats. Source: the B Water Quality, question 29.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-d4269722",
+            "prompt": "Energy transfer between trophic levels is typically:",
+            "choices": [
+              "100% efficient",
+              "50% efficient",
+              "About 10% efficient",
+              "Completely lost"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. About 10% efficient. Source: the C Water Quality, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-dca5e9ca",
+            "prompt": "Primary wastewater treatment focuses on:",
+            "choices": [
+              "Biological processes",
+              "Chemical disinfection",
+              "Physical removal of solids",
+              "Nutrient removal"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Physical removal of solids. Source: the C Water Quality, question 52.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-d1c605de",
+            "prompt": "Citizen science programs are valuable because they:",
+            "choices": [
+              "Replace professionals",
+              "Increase data collection",
+              "Reduce accuracy",
+              "Eliminate costs"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Increase data collection. Source: the C Water Quality, question 99.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -484,6 +680,90 @@
             "explanation": "Reagent blanks check reagent contamination.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-bdd0d1bf",
+            "prompt": "A watershed drains into a lake surrounded by agriculture and a small industrial zone. After a rainstorm, sediment and nutrients enter the lake, causing algal blooms. Over the summer, oxygen depletion kills many benthic invertebrates. Which chain of events best describes the indirect effects on the lake’s food web?",
+            "choices": [
+              "Industrial runoff → algal bloom → enhanced oxygen → increased decomposer activity",
+              "Sediment input → primary production decline → thermocline strengthens → larger predatory fish thrive",
+              "Nutrient runoff → benthic invertebrate decline → algal bloom → increased energy for small fish",
+              "Nutrient runoff → algal bloom → benthic invertebrate decline → reduced energy for small fish"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Nutrient runoff → algal bloom → benthic invertebrate decline → reduced energy for small fish. Source: the Water Quality 2026, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-71132b4f",
+            "prompt": "What does Organism D secrete during its feeding process?",
+            "choices": [
+              "Anticoagulants",
+              "Digestive enzymes",
+              "Neurotoxins",
+              "Mucopolysaccharides"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Anticoagulants. Source: the Water Quality 2026, question 51.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-de8d68f9",
+            "prompt": "Which nutrient is most commonly responsible for freshwater eutrophication?",
+            "choices": [
+              "Calcium",
+              "Sodium",
+              "Phosphorus",
+              "Iron"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Phosphorus. Source: the B Water Quality, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-7bc38e0d",
+            "prompt": "Which human activity MOST improves freshwater quality?",
+            "choices": [
+              "Dumping waste",
+              "Overfishing",
+              "Riparian buffer restoration",
+              "Channelization"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Riparian buffer restoration. Source: the B Water Quality, question 32.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-91f8a201",
+            "prompt": "Exponential population growth occurs when:",
+            "choices": [
+              "Resources are limited",
+              "Birth and death rates are equal",
+              "Resources are abundant",
+              "Predators increase"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Resources are abundant. Source: the C Water Quality, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-1a1a0267",
+            "prompt": "Sedimentation pollution mainly comes from:",
+            "choices": [
+              "Sewage",
+              "Soil erosion",
+              "Acid rain",
+              "Industrial discharge"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Soil erosion. Source: the C Water Quality, question 57.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -652,6 +932,90 @@
             "explanation": "Water concentrations use mg/L.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-8b9f8626",
+            "prompt": "During a dry summer, a watershed feeding into a freshwater lake experiences significantly reduced rainfall. Which of the following is the most likely consequence for the lake’s ecosystem?",
+            "choices": [
+              "Increased nutrient inputs from runoff, leading to algal blooms",
+              "Reduced water levels, higher concentration of pollutants, and stress on aquatic organism",
+              "Enhanced groundwater recharge and stabilization of water temperature",
+              "Faster turnover of the entire lake due to increased inflow"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Reduced water levels, higher concentration of pollutants, and stress on aquatic organism. Source: the Water Quality 2026, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-c8540f6f",
+            "prompt": "What does fecal coliform measure?",
+            "choices": [
+              "Rod-shaped bacilli like E. Coli found in all matter",
+              "Rod-shaped bacilli like E. Coli found in animal and human fecal matter",
+              "Rod-shaped bacilli like E. Coli",
+              "E. Coli 12"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Rod-shaped bacilli like E. Coli found in animal and human fecal matter. Source: the Water Quality 2026, question 63.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-bfb5e1da",
+            "prompt": "Which gas is essential for aquatic organisms that perform respiration?",
+            "choices": [
+              "Carbon dioxide",
+              "Nitrogen",
+              "Oxygen",
+              "Methane"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Oxygen. Source: the B Water Quality, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-cb16c0c4",
+            "prompt": "Which organism is considered a top predator in many freshwater ecosystems?",
+            "choices": [
+              "Algae",
+              "Aquatic insects",
+              "Large fish",
+              "Zooplankton"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Large fish. Source: the B Water Quality, question 33.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-d2a6020f",
+            "prompt": "Logistic growth differs from exponential growth because it:",
+            "choices": [
+              "Has no limiting factors",
+              "Levels off at carrying capacity Freshwater Ecology & Aquatic Science – Multiple Choice Assessment",
+              "Occurs only in aquatic systems",
+              "Has a constant growth rate"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Levels off at carrying capacity Freshwater Ecology & Aquatic Science – Multiple Choice Assessment. Source: the C Water Quality, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-621fb0bb",
+            "prompt": "Best management practices (BMPs) are designed to:",
+            "choices": [
+              "Increase pollution",
+              "Reduce runoff and erosion Freshwater Ecology & Aquatic Science – Multiple Choice Assessment",
+              "Increase fertilizer use",
+              "Eliminate watersheds"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Reduce runoff and erosion Freshwater Ecology & Aquatic Science – Multiple Choice Assessment. Source: the C Water Quality, question 59.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -813,6 +1177,90 @@
             "explanation": "Limits set safe levels.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-3816a7f3",
+            "prompt": "A community of fishers in a coastal region has noticed changes in fish migration patterns over decades. They use observations of water temperature and species behavior to predict the best fishing times. Scientists studying the same region want to integrate this knowledge into conservation plans. Which of the following best shows the use of TEK in this?",
+            "choices": [
+              "Using local observations and practices accumulated over generations to inform fishing strategies",
+              "Relying solely on satellite data to monitor fish populations",
+              "Applying modern laboratory experiments to recreate historical fish migration patterns",
+              "Implementing global fishery regulations without consulting the local community 3"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Using local observations and practices accumulated over generations to inform fishing strategies. Source: the Water Quality 2026, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-58516bce",
+            "prompt": "Suppose John accidentally leaves this sample on a heat plate overnight. What can we expect John to see on the plate the day after?",
+            "choices": [
+              "More colonies",
+              "Less colonies",
+              "Same amount of colonies",
+              "No colonies found"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. More colonies. Source: the Water Quality 2026, question 65.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-08550915",
+            "prompt": "Low dissolved oxygen levels in water are most likely to cause:",
+            "choices": [
+              "Increased biodiversity",
+              "Fish kills",
+              "Higher pH",
+              "Increased water clarity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Fish kills. Source: the B Water Quality, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-d7d091db",
+            "prompt": "Harmful algal blooms are often linked to:",
+            "choices": [
+              "Low nutrient levels",
+              "High water flow",
+              "Excess nutrients",
+              "Cold temperatures"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Excess nutrients. Source: the B Water Quality, question 36.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-8808bdaf",
+            "prompt": "Runoff most directly affects freshwater systems by:",
+            "choices": [
+              "Increasing salinity",
+              "Transporting nutrients and pollutants",
+              "Reducing sunlight",
+              "Decreasing water volume"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Transporting nutrients and pollutants. Source: the C Water Quality, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-7073c036",
+            "prompt": "Sustainable water management focuses on:",
+            "choices": [
+              "Short-term use",
+              "Long-term availability and quality",
+              "Maximizing extraction",
+              "Ignoring ecosystems"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Long-term availability and quality. Source: the C Water Quality, question 63.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -974,6 +1422,90 @@
             "explanation": "Particles block light.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-a5a4cb0f",
+            "prompt": "A population has a carrying capacity of 1000, a current size of 600, and a maximum growth rate of 0.1 per year. What is the approximate population change per year?",
+            "choices": [
+              "24",
+              "36",
+              "40",
+              "60"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 36. Source: the Water Quality 2026, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-9892cbba",
+            "prompt": "What is the [OH-] concentration?",
+            "choices": [
+              "1 x 10-6 M",
+              "1 x 10-7 M",
+              "1 x 10-8 M",
+              "1 x 10-9 M"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 1 x 10-8 M. Source: the Water Quality 2026, question 67.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-005f6b71",
+            "prompt": "The pH of most freshwater ecosystems typically ranges from:",
+            "choices": [
+              "1–3",
+              "4–6",
+              "6–8",
+              "9–11"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 6–8. Source: the B Water Quality, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-17e83d93",
+            "prompt": "Which practice helps protect watersheds?",
+            "choices": [
+              "Removing vegetation",
+              "Increasing impervious surfaces",
+              "Reducing fertilizer use",
+              "Straightening streams"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Reducing fertilizer use. Source: the B Water Quality, question 37.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-1011adb1",
+            "prompt": "Eutrophication is caused primarily by excess:",
+            "choices": [
+              "Oxygen",
+              "Nitrogen and phosphorus",
+              "Carbon dioxide",
+              "Salinity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Nitrogen and phosphorus. Source: the C Water Quality, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-928311a6",
+            "prompt": "Macroinvertebrates are organisms that are:",
+            "choices": [
+              "Microscopic",
+              "Vertebrates",
+              "Visible to the naked eye and lack backbones",
+              "Plants"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Visible to the naked eye and lack backbones. Source: the C Water Quality, question 66.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1142,6 +1674,90 @@
             "explanation": "Oil forms a surface film.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-743a853c",
+            "prompt": "Coconut palms are found on remote islands far from the mainland. Which type of movement allowed their seeds to reach these islands?",
+            "choices": [
+              "Active movement",
+              "Explosive dispersal",
+              "Animal dispersal",
+              "Passive movement"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Passive movement. Source: the Water Quality 2026, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-d6ab1f5b",
+            "prompt": "What is expected of this sample’s organic phosphate levels?",
+            "choices": [
+              "High",
+              "Average",
+              "Low",
+              "No phosphate recorded 14"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. High. Source: the Water Quality 2026, question 73.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-f44816ac",
+            "prompt": "Which chemical property of water helps moderate temperature changes in lakes?",
+            "choices": [
+              "Density",
+              "Polarity",
+              "High specific heat",
+              "Solubility"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. High specific heat. Source: the B Water Quality, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-d94f2b44",
+            "prompt": "Which freshwater organism is most sensitive to pollution?",
+            "choices": [
+              "Trout",
+              "Leeches",
+              "Carp",
+              "Mosquito larvae"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Trout. Source: the B Water Quality, question 38.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-a266ba84",
+            "prompt": "Which organism is a secondary consumer?",
+            "choices": [
+              "Algae",
+              "Zooplankton",
+              "Small fish eating zooplankton",
+              "Aquatic plants"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Small fish eating zooplankton. Source: the C Water Quality, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-b992c1e6",
+            "prompt": "Which is a pollution-sensitive macroinvertebrate?",
+            "choices": [
+              "Leech",
+              "Midge larva",
+              "Mayfly nymph",
+              "Aquatic worm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Mayfly nymph. Source: the C Water Quality, question 67.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1303,6 +1919,90 @@
             "explanation": "Consistent timing improves comparisons.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-4555f70b",
+            "prompt": "Construction near a wetland reduces its size and increases sediment runoff. Which ecological effect is most likely?",
+            "choices": [
+              "Improved water filtration and increased biodiversity",
+              "Increased nutrient and pollutant load downstream",
+              "Enhanced groundwater recharge and lake turnover",
+              "Reduced algal blooms in nearby lakes 4"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Increased nutrient and pollutant load downstream. Source: the Water Quality 2026, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-6124e45b",
+            "prompt": "What does BOD stand for?",
+            "choices": [
+              "Biological oxygen demand",
+              "Biological oxygen deprivation",
+              "Biochemical oxygen demand",
+              "Biochemical oxygen deprivation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Biochemical oxygen demand. Source: the Water Quality 2026, question 76.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-7c0e6860",
+            "prompt": "Which step is usually the FIRST in potable water treatment?",
+            "choices": [
+              "Chlorination",
+              "Filtration",
+              "Coagulation",
+              "Sedimentation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Coagulation. Source: the B Water Quality, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-22c62db9",
+            "prompt": "Biological monitoring of freshwater often uses living organisms because they:",
+            "choices": [
+              "Are easier to count",
+              "Show long-term water quality conditions",
+              "Replace chemical tests",
+              "Live only in clean water"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Show long-term water quality conditions. Source: the B Water Quality, question 39.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-ff0768ae",
+            "prompt": "Biodiversity generally increases ecosystem:",
+            "choices": [
+              "Instability",
+              "Vulnerability",
+              "Productivity and resilience",
+              "Pollution levels"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Productivity and resilience. Source: the C Water Quality, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-2ac64450",
+            "prompt": "Macroinvertebrates are useful indicators because they:",
+            "choices": [
+              "Move frequently",
+              "Have short life spans",
+              "Reflect long-term water conditions",
+              "Are easy to remove"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Reflect long-term water conditions. Source: the C Water Quality, question 69.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1464,6 +2164,90 @@
             "explanation": "Hardness reflects calcium and magnesium.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-b682860d",
+            "prompt": "Plants in a swamp slow water flow and bind soil with roots. If humans remove most plants for development, what is the most likely consequence?",
+            "choices": [
+              "Increased desertification of the swamp",
+              "Reduced greenhouse gas emissions",
+              "Accelerated soil erosion and sedimentation downstream",
+              "More acidic rainwater"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Accelerated soil erosion and sedimentation downstream. Source: the Water Quality 2026, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-dd72b57e",
+            "prompt": "This water is very saline. If this water were to undergo potable water treatment, what could be a very harmful consequence to humans?",
+            "choices": [
+              "Typhoid fever",
+              "Dysentery",
+              "Radioactivity and cancer",
+              "Parasitic worms"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Radioactivity and cancer. Source: the Water Quality 2026, question 80.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-650d0534",
+            "prompt": "The primary purpose of chlorination in water treatment is to:",
+            "choices": [
+              "Remove sediments",
+              "Improve taste",
+              "Kill pathogens",
+              "Reduce turbidity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Kill pathogens. Source: the B Water Quality, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-7e957489",
+            "prompt": "Macroinvertebrates are best described as:",
+            "choices": [
+              "Microscopic fish",
+              "Small vertebrates",
+              "Aquatic animals without backbones visible to the naked eye",
+              "Floating plants"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Aquatic animals without backbones visible to the naked eye. Source: the B Water Quality, question 41.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-b3db03ca",
+            "prompt": "Immigration increases population size by:",
+            "choices": [
+              "Births",
+              "Deaths",
+              "Individuals entering a population",
+              "Individuals leaving a population"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Individuals entering a population. Source: the C Water Quality, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-e33987f0",
+            "prompt": "Life cycles of aquatic insects typically include:",
+            "choices": [
+              "Egg, nymph, adult",
+              "Egg, larva, pupa, adult",
+              "Egg, tadpole, adult",
+              "Larva only"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Egg, larva, pupa, adult. Source: the C Water Quality, question 75.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1632,6 +2416,90 @@
             "explanation": "Thermoclines separate warm and cold layers.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-2cd4b9ec",
+            "prompt": "Nitrification converts ammonia into _____, which is subsequently transformed into ____.",
+            "choices": [
+              "Nitrite → Nitrate",
+              "Nitrate → Nitrite",
+              "Ammonium → Nitrite",
+              "Nitrite → Ammonium"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Nitrite → Nitrate. Source: the Water Quality 2026, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-ffccc9cd",
+            "prompt": "What is the general purpose of primary wastewater treatment?",
+            "choices": [
+              "Remove solids",
+              "Remove organic matter",
+              "Remove salts",
+              "Remove bacteria"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Remove solids. Source: the Water Quality 2026, question 87.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-56c626a5",
+            "prompt": "A freshwater food chain always begins with:",
+            "choices": [
+              "Carnivores",
+              "Decomposers",
+              "Producers",
+              "Omnivores"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Producers. Source: the B Water Quality, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-4721e383",
+            "prompt": "Why are macroinvertebrates useful indicators of water quality?",
+            "choices": [
+              "They are easy to remove",
+              "They live only in lakes",
+              "They differ in tolerance to pollution",
+              "They reproduce quickly"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. They differ in tolerance to pollution. Source: the B Water Quality, question 42.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-0f48952d",
+            "prompt": "Succession in freshwater ecosystems often begins with:",
+            "choices": [
+              "Fish",
+              "Large plants",
+              "Algae and microorganisms",
+              "Mammals"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Algae and microorganisms. Source: the C Water Quality, question 25.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-e665f5e1",
+            "prompt": "Invasive species are harmful because they:",
+            "choices": [
+              "Increase biodiversity",
+              "Have no predators",
+              "Outcompete native species",
+              "Improve water quality Freshwater Ecology & Aquatic Science – Multiple Choice Assessment"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Outcompete native species. Source: the C Water Quality, question 76.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1793,6 +2661,90 @@
             "explanation": "Drift suggests calibration issues.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-d7bd8496",
+            "prompt": "Which type of pollution is primarily affecting Site A?",
+            "choices": [
+              "Thermal pollution",
+              "Toxic pollution",
+              "Inorganic pollution",
+              "Organic pollution"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Organic pollution. Source: the Water Quality 2026, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-67186fbd",
+            "prompt": "What is the purpose of chlorination in the last step of wastewater treatment?",
+            "choices": [
+              "Disinfects harmful bacteria",
+              "Creates floc with sediment",
+              "Acts as a nutrient",
+              "Aids sludge formation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Disinfects harmful bacteria. Source: the Water Quality 2026, question 88.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-6ca3b4a3",
+            "prompt": "Which organism is a primary consumer in a freshwater ecosystem?",
+            "choices": [
+              "Algae",
+              "Zooplankton",
+              "Fish",
+              "Bacteria"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Zooplankton. Source: the B Water Quality, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-72acef15",
+            "prompt": "Which macroinvertebrate indicates VERY clean, well-oxygenated water?",
+            "choices": [
+              "Leech",
+              "Midge larva",
+              "Mayfly nymph",
+              "Aquatic worm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Mayfly nymph. Source: the B Water Quality, question 43.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-a2476d29",
+            "prompt": "Most freshwater organisms prefer pH values between:",
+            "choices": [
+              "2–4",
+              "5–9",
+              "10–12",
+              "12–14"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 5–9. Source: the C Water Quality, question 28.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-c279a94b",
+            "prompt": "Asian carp are problematic because they:",
+            "choices": [
+              "Are predators of fish",
+              "Outcompete native species for food",
+              "Increase oxygen levels",
+              "Improve habitats"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Outcompete native species for food. Source: the C Water Quality, question 78.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1954,6 +2906,90 @@
             "explanation": "Nephelometric turbidity units measure turbidity.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-20f78d7f",
+            "prompt": "Rank the three sites in order of primary concern for eutrophication-related oxygen depletion, from most to least.",
+            "choices": [
+              "A > B > C",
+              "B > A > C",
+              "C > B > A",
+              "A > C > B"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. A > B > C. Source: the Water Quality 2026, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-a87a7edd",
+            "prompt": "Suppose that the mixing blades in the aeration tanks are broken. What will most likely happen?",
+            "choices": [
+              "No water generated; bacteria cannot dissolve organic matter.",
+              "No dissolved oxygen generated; bacteria cannot dissolve organic matter.",
+              "No bacteria generated; bacteria cannot dissolve organic matter.",
+              "No effect; bacteria will dissolve organic matter regardless."
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. No dissolved oxygen generated; bacteria cannot dissolve organic matter.. Source: the Water Quality 2026, question 89.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-cc4ce64a",
+            "prompt": "A food web differs from a food chain because it:",
+            "choices": [
+              "Shows only predators",
+              "Is found only in lakes",
+              "Shows multiple feeding relationships",
+              "Includes only producers"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Shows multiple feeding relationships. Source: the B Water Quality, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-28cc689a",
+            "prompt": "Which macroinvertebrate is moderately tolerant of pollution?",
+            "choices": [
+              "Caddisfly larva",
+              "Dragonfly nymph",
+              "Stonefly nymph",
+              "Mayfly nymph"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Dragonfly nymph. Source: the B Water Quality, question 45.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-d9f4300b",
+            "prompt": "Freshwater is defined as having salinity less than:",
+            "choices": [
+              "35 ppt",
+              "10 ppt",
+              "5 ppt",
+              "0.5 ppt"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 0.5 ppt. Source: the C Water Quality, question 32.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-2485e27c",
+            "prompt": "Macroinvertebrate diversity generally indicates:",
+            "choices": [
+              "Poor water quality",
+              "Stable water chemistry",
+              "High pollution",
+              "Low oxygen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Stable water chemistry. Source: the C Water Quality, question 79.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2038,6 +3074,90 @@
             "explanation": "Stratification can change readings.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-2d3cac66",
+            "prompt": "Which strategy would address the main problem at all three sites simultaneously?",
+            "choices": [
+              "Increase herbivore populations to regulate primary production across all sites",
+              "Add surface aerators to standardize dissolved oxygen levels",
+              "Implement watershed-wide source control to reduce external inputs that degrade water quality",
+              "Introduce warm water fish species that can tolerate a range of environmental conditions 6"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Implement watershed-wide source control to reduce external inputs that degrade water quality. Source: the Water Quality 2026, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-ee84a50a",
+            "prompt": "John suggests using anaerobic digestion instead of the aeration tanks. What is the last step of anaerobic digestion?",
+            "choices": [
+              "Hydrolysis",
+              "Methanogenesis",
+              "Acetogenesis",
+              "Acidogenesis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Methanogenesis. Source: the Water Quality 2026, question 90.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-8ee085e6",
+            "prompt": "Competition in freshwater communities occurs when organisms:",
+            "choices": [
+              "Eat different foods",
+              "Share unlimited resources",
+              "Require the same limited resources",
+              "Live in different habitats"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Require the same limited resources. Source: the B Water Quality, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-125f971e",
+            "prompt": "Caddisfly larvae are unique because they often:",
+            "choices": [
+              "Live on the water surface",
+              "Build protective cases",
+              "Breathe air",
+              "Live only in lakes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Build protective cases. Source: the B Water Quality, question 47.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-f37bfb00",
+            "prompt": "Biochemical Oxygen Demand (BOD) measures:",
+            "choices": [
+              "Oxygen produced by algae",
+              "Oxygen required to decompose organic matter",
+              "Total dissolved solids",
+              "Water temperature"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Oxygen required to decompose organic matter. Source: the C Water Quality, question 35.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-12e94da1",
+            "prompt": "Which group is MOST sensitive to pollution?",
+            "choices": [
+              "Aquatic worms",
+              "Leeches",
+              "Stoneflies",
+              "Midges"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Stoneflies. Source: the C Water Quality, question 82.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2115,6 +3235,90 @@
             "explanation": "Clogging can change the volume filtered.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-ba6de6e2",
+            "prompt": "A 1st-order headwater stream flows through a forested area with rocky substrate. Which characteristics would you expect?",
+            "choices": [
+              "Murky, slow moving water dominated by carp and catfish",
+              "Large plankton populations and low flow",
+              "Wide channel with silty substrate and low dissolved oxygen",
+              "Cold, oxygen rich water with abundant aquatic insects"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Cold, oxygen rich water with abundant aquatic insects. Source: the Water Quality 2026, question 27.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-8d2ef4ff",
+            "prompt": "Which of the following best defines a freshwater aquatic environment?",
+            "choices": [
+              "Water with high salt concentration",
+              "Water with less than 1% dissolved salts",
+              "Water found only underground",
+              "Water that is frozen year-round"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Water with less than 1% dissolved salts. Source: the B Water Quality, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-ec1eee96",
+            "prompt": "Which factor most directly limits population size in freshwater ecosystems?",
+            "choices": [
+              "Population density",
+              "Carrying capacity",
+              "Birth rate",
+              "Immigration"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Carrying capacity. Source: the B Water Quality, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-2307ab50",
+            "prompt": "A stream with many leeches and aquatic worms most likely has:",
+            "choices": [
+              "Excellent water quality",
+              "High dissolved oxygen",
+              "Organic pollution",
+              "Low nutrient levels"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Organic pollution. Source: the B Water Quality, question 48.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-6bb838f4",
+            "prompt": "Which factor most directly affects fish respiration?",
+            "choices": [
+              "pH",
+              "Dissolved oxygen",
+              "Nitrates",
+              "Salinity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Dissolved oxygen. Source: the C Water Quality, question 39.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-5669c14d",
+            "prompt": "A decline in sensitive species usually indicates:",
+            "choices": [
+              "Improved water quality",
+              "Increased pollution Freshwater Ecology & Aquatic Science – Multiple Choice Assessment",
+              "Stable conditions",
+              "Higher biodiversity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Increased pollution Freshwater Ecology & Aquatic Science – Multiple Choice Assessment. Source: the C Water Quality, question 85.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2199,6 +3403,90 @@
             "explanation": "Exceedances require verification and reporting.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-22d32805",
+            "prompt": "Which change typically occurs as a river flows from headwaters to the mouth?",
+            "choices": [
+              "Channel narrows, water becomes colder and faster, turbidity decreases",
+              "Channel widens, water becomes colder, oxygen content rises sharply",
+              "Channel widens, water becomes warmer and slower, nutrient content increases",
+              "No changes in water chemistry or biological community occur"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Channel widens, water becomes warmer and slower, nutrient content increases. Source: the Water Quality 2026, question 28.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-bee853ed",
+            "prompt": "Lakes and ponds are classified as which type of freshwater system?",
+            "choices": [
+              "Lotic",
+              "Marine",
+              "Lentic",
+              "Estuarine"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Lentic. Source: the B Water Quality, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-16f00133",
+            "prompt": "An invasive species is best described as one that:",
+            "choices": [
+              "Is native and endangered",
+              "Has no predators",
+              "Is introduced and spreads rapidly",
+              "Lives only in polluted water"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Is introduced and spreads rapidly. Source: the B Water Quality, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-8b4f0cbb",
+            "prompt": "Which macroinvertebrate is a predator and moderately tolerant of pollution?",
+            "choices": [
+              "Dragonfly nymph",
+              "Mayfly nymph",
+              "Stonefly nymph",
+              "Water penny"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Dragonfly nymph. Source: the B Water Quality, question 49.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-457c54f8",
+            "prompt": "Which chemical parameter is measured in parts per million (ppm)?",
+            "choices": [
+              "Temperature",
+              "Dissolved oxygen",
+              "pH",
+              "Flow rate"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Dissolved oxygen. Source: the C Water Quality, question 43.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-e49ef389",
+            "prompt": "Repeated sampling over time allows scientists to:",
+            "choices": [
+              "Eliminate error",
+              "Identify trends",
+              "Remove pollution",
+              "Increase nutrients"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Identify trends. Source: the C Water Quality, question 89.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2276,6 +3564,90 @@
             "explanation": "Seasonal runoff is a likely cause.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-water-quality-e32919f9",
+            "prompt": "A dam is built on a river, preventing fish migration upstream. Which ecological concept does this show?",
+            "choices": [
+              "Habitat fragmentation",
+              "Nutrient cycling",
+              "Eutrophication",
+              "Thermal stratification"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Habitat fragmentation. Source: the Water Quality 2026, question 29.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-45a504f1",
+            "prompt": "Rivers and streams are examples of which freshwater system?",
+            "choices": [
+              "Lentic",
+              "Lotic",
+              "Benthic",
+              "Pelagic"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Lotic. Source: the B Water Quality, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-8e7dc96d",
+            "prompt": "Invasive species often cause problems because they:",
+            "choices": [
+              "Increase biodiversity",
+              "Have low reproduction rates",
+              "Outcompete native species",
+              "Improve water quality"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Outcompete native species. Source: the B Water Quality, question 25.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-13df3b54",
+            "prompt": "A diverse macroinvertebrate community usually indicates:",
+            "choices": [
+              "Recent flooding",
+              "Stable, healthy water conditions",
+              "High sediment levels",
+              "Severe pollution"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Stable, healthy water conditions. Source: the B Water Quality, question 50.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-3b0b390e",
+            "prompt": "Chemical testing is important because it:",
+            "choices": [
+              "Identifies species",
+              "Predicts weather",
+              "Indicates water quality",
+              "Measures population size"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Indicates water quality. Source: the C Water Quality, question 45.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-water-quality-3aae7ed5",
+            "prompt": "Macroinvertebrate surveys are considered:",
+            "choices": [
+              "Chemical monitoring",
+              "Physical monitoring",
+              "Biological monitoring",
+              "Thermal monitoring"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Biological monitoring. Source: the C Water Quality, question 92.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }

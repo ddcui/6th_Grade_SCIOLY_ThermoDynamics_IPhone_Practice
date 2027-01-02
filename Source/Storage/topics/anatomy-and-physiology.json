@@ -191,6 +191,92 @@
             "explanation": "The endothelium is a thin lining that touches the blood in all vessels.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-a81baabb",
+            "prompt": "How many cranial nerves are there?",
+            "choices": [
+              "10",
+              "12",
+              "14",
+              "8"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 8. Source: the Bergen County, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-8659159c",
+            "prompt": "In Cushing’s disease, what is the most common underlying pathophysiology?",
+            "choices": [
+              "Adrenal tumor",
+              "Ectopic ACTH secretion",
+              "Pituitary adenoma overproducing ACTH",
+              "Iatrogenic steroid use"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Ectopic ACTH secretion. Source: the Bergen County, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-7517cabc",
+            "prompt": "Which hormone primarily regulates serum potassium levels?",
+            "choices": [
+              "Insulin",
+              "Aldosterone",
+              "PTH",
+              "ADH"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. PTH. Source: the Bergen County, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-6638cf37",
+            "prompt": "Which hormone is secreted in a pulsatile manner to prevent receptor desensitization and maintain normal reproductive function?",
+            "choices": [
+              "LH",
+              "FSH",
+              "GnRH",
+              "Estrogen"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. FSH. Source: the Bergen County, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-69f25306",
+            "prompt": "Which glial cell is most responsible for maintaining the blood–brain barrier?",
+            "choices": [
+              "Astrocytes",
+              "Oligodendrocytes",
+              "Schwann cells",
+              "Satellite cells",
+              "Microglia"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Astrocytes. Source: the Anatomy and Physiology C, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-61e47213",
+            "prompt": "Unnatural increases in somatomedin after the end of puberty could result in which of the following endocrine disorders?",
+            "choices": [
+              "Congenital Adrenal Hyperplasia",
+              "Pituitary Dwarfism",
+              "Acromegaly",
+              "Gigantism",
+              "Primary Hyperaldosteronism"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Acromegaly. Source: the Anatomy and Physiology C, question 70.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -367,6 +453,92 @@
             "explanation": "The heart delivers oxygenated blood that muscles use for cellular respiration.",
             "difficulty": 1,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-3048f3ab",
+            "prompt": "Which hormone has both endocrine and neurohormonal functions and is involved in circadian rhythm regulation?",
+            "choices": [
+              "ACTH",
+              "Melatonin",
+              "Cortisol",
+              "Oxytocin"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Oxytocin. Source: the Bergen County, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-08e9b27a",
+            "prompt": "The tympanic reflex protects the inner ear from loud sounds by:",
+            "choices": [
+              "Closing the oval window",
+              "Contracting the tensor tympani and stapedius",
+              "Blocking the auditory nerve",
+              "Vibrating the cochlear fluid"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Contracting the tensor tympani and stapedius. Source: the Bergen County, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-026c689b",
+            "prompt": "What is the role of an enkephalin?",
+            "choices": [
+              "To block the action of acetylcholine at neuromuscular junctions",
+              "To act as a natural painkiller by inhibiting pain signals",
+              "To stimulate dopamine release in the midbrain",
+              "To increase the speed of synaptic transmission"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. To stimulate dopamine release in the midbrain. Source: the Bergen County, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-73618623",
+            "prompt": "Which ion is primarily responsible for depolarizing hair cells in the cochlea when stereocilia are deflected toward the tallest cilium?",
+            "choices": [
+              "Sodium (Na+)",
+              "Potassium (K+)",
+              "Calcium (Ca2+)",
+              "Chloride (Cl−)"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Potassium (K+). Source: the Bergen County, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-d0b88985",
+            "prompt": "Which ion directly triggers synaptic vesicle fusion at the presynaptic terminal, resulting in neurotransmitter release?",
+            "choices": [
+              "Na+",
+              "K+",
+              "Cl−",
+              "Mg2+",
+              "Ca2+ 4"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. Ca2+ 4. Source: the Anatomy and Physiology C, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-52be3cb3",
+            "prompt": "What is the direct function of the hormone released by the kidneys when low blood oxygen levels are detected?",
+            "choices": [
+              "Increasing alveolar production",
+              "Decreasing urine production",
+              "Increasing hydrogen ion secretion",
+              "Increasing red blood cell synthesis",
+              "Promoting osteoblast function"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Increasing red blood cell synthesis. Source: the Anatomy and Physiology C, question 72.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -571,6 +743,77 @@
             "explanation": "Deep leg veins return blood from the lower body toward the heart.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-fc7966aa",
+            "prompt": "Which retinal cells perform lateral inhibition to enhance contrast detection?",
+            "choices": [
+              "Ganglion cells",
+              "Rods",
+              "Bipolar cells",
+              "Horizontal cells"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Horizontal cells. Source: the Bergen County, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-eed6604d",
+            "prompt": "What does the abbreviation “PNS” refer to?",
+            "choices": [
+              "Peripheral neural system",
+              "Peripheral nervous system",
+              "Primary neural segment",
+              "Post-neural signaling"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Peripheral nervous system. Source: the Bergen County, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-1d0859e1",
+            "prompt": "Which brain region is critical for processing visual input from both eyes?",
+            "choices": [
+              "Temporal lobe",
+              "Optic chiasm",
+              "Occipital lobe",
+              "Cerebellum"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Occipital lobe. Source: the Bergen County, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-11db109c",
+            "prompt": "Which enzyme catalyzes the rate-limiting step of steroid hormone synthesis from cholesterol?",
+            "choices": [
+              "Aromatase",
+              "21-hydroxylase",
+              "Cholesterol desmolase",
+              "17β-hydroxysteroid dehydrogenase"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Cholesterol desmolase. Source: the Bergen County, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-2d24ca67",
+            "prompt": "Which of the following is not a deep cerebellar nuclei?",
+            "choices": [
+              "Fastigial",
+              "Dentate",
+              "Globose",
+              "Emboliform",
+              "Vestibular"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. Vestibular. Source: the Anatomy and Physiology C, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -768,6 +1011,77 @@
             "explanation": "Bronchioles branch from bronchi and deliver air to alveolar sacs.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-29cee50f",
+            "prompt": "Cochlear implants bypass damaged parts of the inner ear. What part of the brain receives this auditory information?",
+            "choices": [
+              "Cerebellum",
+              "Hippocampus",
+              "Auditory cortex in the temporal lobe",
+              "Medulla oblongata"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Auditory cortex in the temporal lobe. Source: the Bergen County, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-c6fe9b45",
+            "prompt": "Which of the following best distinguishes peptide from steroid hormones?",
+            "choices": [
+              "Peptides enter the nucleus directly",
+              "Steroids act on G-protein coupled receptors",
+              "Peptides are hydrophilic and act extracellularly",
+              "Steroids activate tyrosine kinase pathways"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Steroids act on G-protein coupled receptors. Source: the Bergen County, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-9a227954",
+            "prompt": "Which condition would present with high ACTH but low cortisol?",
+            "choices": [
+              "Cushing’s disease",
+              "Addison’s disease",
+              "Ectopic ACTH syndrome",
+              "Cortisol-secreting adrenal adenoma"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Ectopic ACTH syndrome. Source: the Bergen County, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-38c1e028",
+            "prompt": "In the syndrome of inappropriate antidiuretic hormone secretion (SIADH), what is the most likely combination of serum sodium and urine osmolality?",
+            "choices": [
+              "Low serum sodium, low urine osmolality",
+              "High serum sodium, high urine osmolality",
+              "Low serum sodium, high urine osmolality",
+              "High serum sodium, low urine osmolality"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Low serum sodium, high urine osmolality. Source: the Bergen County, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-67a699b5",
+            "prompt": "Which structure forms the roof of the fourth ventricle?",
+            "choices": [
+              "Corpus callosum",
+              "Thalamus",
+              "Caudate nucleus",
+              "Cerebellum",
+              "(This answer choice was drafted at 3 am, proceed with empathy)"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Cerebellum. Source: the Anatomy and Physiology C, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -930,6 +1244,77 @@
             "explanation": "During normal quiet exhalation the diaphragm relaxes and moves upward, decreasing chest volume.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-4a0f8bc5",
+            "prompt": "Which structure adapts the eye for near vision by changing lens shape?",
+            "choices": [
+              "Retina",
+              "Iris",
+              "Ciliary body",
+              "Optic chiasm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Ciliary body. Source: the Bergen County, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-25ce987f",
+            "prompt": "A patient with low serum calcium and high PTH likely has:",
+            "choices": [
+              "Primary hypoparathyroidism",
+              "Secondary hyperparathyroidism",
+              "Addison’s disease",
+              "Hyperthyroidism"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Primary hypoparathyroidism. Source: the Bergen County, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-15dcaac0",
+            "prompt": "How does prolactin inhibit the reproductive axis?",
+            "choices": [
+              "Suppresses GnRH release",
+              "Enhances FSH secretion",
+              "Activates LH surge",
+              "Promotes estrogen synthesis"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Activates LH surge. Source: the Bergen County, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-772e2bdd",
+            "prompt": "Which structure in the vestibular apparatus detects angular acceleration in the horizontal plane?",
+            "choices": [
+              "Utricle",
+              "Saccule",
+              "Ampulla of the lateral semicircular canal",
+              "Cupula of the superior semicircular canal"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Ampulla of the lateral semicircular canal. Source: the Bergen County, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-e8f933d1",
+            "prompt": "Parasympathetic ganglia are usually located:",
+            "choices": [
+              "Near or within their target organs",
+              "In the sympathetic chain ganglia",
+              "Alongside the vertebral column",
+              "Within dorsal root ganglia",
+              "In cranial sensory ganglia"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Near or within their target organs. Source: the Anatomy and Physiology C, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1106,6 +1491,78 @@
             "explanation": "The brain stem responds to changes in carbon dioxide and other signals during exercise.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-7400e8fe",
+            "prompt": "High-frequency sounds are detected where in the cochlea?",
+            "choices": [
+              "Near the apex",
+              "Near the base",
+              "Midway in the spiral",
+              "In the scala vestibuli"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Near the base. Source: the Bergen County, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-15f3d723",
+            "prompt": "What does a presence and larger diameter of myelin sheath indicate?",
+            "choices": [
+              "Decreased nerve signal strength",
+              "Increased resistance to electrical signals",
+              "Increased impulse speed",
+              "Decreased synaptic transmission"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Decreased nerve signal strength. Source: the Bergen County, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-aa660551",
+            "prompt": "Is the spinal cord a part of the central nervous system or peripheral nervous system?",
+            "choices": [
+              "Central nervous system",
+              "Peripheral nervous system",
+              "Autonomic nervous system",
+              "Somatic nervous system"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Autonomic nervous system. Source: the Bergen County, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-cb2e1949",
+            "prompt": "Which neurotransmitter do motor neurons release at the neuromuscular junctions?",
+            "choices": [
+              "Dopamine",
+              "GABA",
+              "Acetylcholine",
+              "Glutamate",
+              "Norepinephrine"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Acetylcholine. Source: the Anatomy and Physiology C, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-faccd9d5",
+            "prompt": "You have once again made choices with consequences. Your medial lemniscus in the medulla is now damaged. Which sensation is impaired, aside from your judgment?",
+            "choices": [
+              "Pain and temperature sensation",
+              "Voluntary motor output to the limbs",
+              "Discriminitive fine touch and proprioception",
+              "Visual reflexes",
+              "Crude touch"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Discriminitive fine touch and proprioception. Source: the Anatomy and Physiology C, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1303,6 +1760,78 @@
             "explanation": "ATP stores energy in its phosphate bonds and is used by cells.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-686029d3",
+            "prompt": "What role does white matter serve in the brain?",
+            "choices": [
+              "Controls emotions",
+              "Transmits signals between different brain regions",
+              "Regulates hormone levels",
+              "Processes sensory input"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Transmits signals between different brain regions. Source: the Bergen County, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-e0dc416e",
+            "prompt": "In saltatory conduction, action potentials propagate along what part(s) of myelinated axons?",
+            "choices": [
+              "Along the entire axon",
+              "Nodes of Ranvier",
+              "Only through the myelin sheath",
+              "Dendrites only"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Dendrites only. Source: the Bergen County, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-1255e055",
+            "prompt": "What disorder results from abnormal curvature of the cornea and causes visual distortion?",
+            "choices": [
+              "Hyperopia",
+              "Myopia",
+              "Astigmatism",
+              "Cataract"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Astigmatism. Source: the Bergen County, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-43a2dc6a",
+            "prompt": "Your proctor responds with fluent, confident speech that conveys no actual meaning. Which cortical region is likely impaired, assuming this isn’t their default state?",
+            "choices": [
+              "Angular gyrus",
+              "Broca’s area",
+              "Wernicke’s area",
+              "Arcuate fasciculus",
+              "(Statistically, someone will pick this option. Don’t be that person.)"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Wernicke’s area. Source: the Anatomy and Physiology C, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-98ed81cb",
+            "prompt": "Uh oh! You forget to wear lab goggles during a Crime Busters competition. A beaker breaks, resulting in a glass shard scratching part of your eye and blurring your vision. Which structure is most likely damaged?",
+            "choices": [
+              "Macula Lutea",
+              "Cornea",
+              "Choroid",
+              "Aqueous Humor",
+              "Optic Nerve"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Cornea. Source: the Anatomy and Physiology C, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1479,6 +2008,78 @@
             "explanation": "Tendons are tough bands that attach muscle to bone.",
             "difficulty": 1,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-6deb4f0d",
+            "prompt": "What would be the expected hormonal profile in secondary hypothyroidism?",
+            "choices": [
+              "High TSH, Low T3/T4",
+              "Low TSH, Low T3/T4",
+              "High TSH, High T3/T4",
+              "Normal TSH, High T3/T4"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Low TSH, Low T3/T4. Source: the Bergen County, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-6aa3f259",
+            "prompt": "Which of these hormone-receptor pairs is mismatched?",
+            "choices": [
+              "Insulin - Tyrosine kinase receptor",
+              "Cortisol - Nuclear receptor",
+              "TSH - GPCR",
+              "Epinephrine - Nuclear receptor"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Epinephrine - Nuclear receptor. Source: the Bergen County, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-7b7855c2",
+            "prompt": "Which of the following statements about the blood-brain barrier (BBB) is true?",
+            "choices": [
+              "It is formed primarily by astrocyte end-feet wrapping around capillaries, without involvement of endothelial cells.",
+              "It prevents all substances, including oxygen and glucose, from entering brain tissue.",
+              "It is maintained by tight junctions between endothelial cells of brain capillaries.",
+              "It allows free diffusion of hydrophilic molecules into the cerebrospinal fluid."
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. It prevents all substances, including oxygen and glucose, from entering brain tissue.. Source: the Bergen County, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-6544fe68",
+            "prompt": "You order a pufferfish special at a restaurant because it’s 70% off. After eating it, you can no longer feel your face, but your brain remains painfully aware of your choices. The tetrodotoxin you’ve just consumed acts by:",
+            "choices": [
+              "Preventing the opening of ligand-gated K+ channels",
+              "Binding to and blocking voltage-gated Na+ channels",
+              "Inhibiting Na+/K+ ATPase",
+              "Blocking Ca2+ influx at presynaptic terminals",
+              "Inhibiting vesicular acetylcholine release"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Binding to and blocking voltage-gated Na+ channels. Source: the Anatomy and Physiology C, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-a804b710",
+            "prompt": "An aggressive weakening of exclusively rods might result in which of the following conditions?",
+            "choices": [
+              "Hypoopia",
+              "Hyperopia",
+              "Presbyopia",
+              "Nyctalopia",
+              "Central scotoma 6"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Nyctalopia. Source: the Anatomy and Physiology C, question 33.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1654,6 +2255,77 @@
             "explanation": "The sinoatrial node in the right atrium starts each heartbeat.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-f244f37d",
+            "prompt": "A tumor in the adrenal medulla causes excessive catecholamine release. What symptoms would you expect?",
+            "choices": [
+              "Bradycardia, hypotension, fatigue",
+              "Tachycardia, hypertension, anxiety",
+              "Weight gain, heat intolerance",
+              "Hypoglycemia, sweating, coma"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Bradycardia, hypotension, fatigue. Source: the Bergen County, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-c38343d6",
+            "prompt": "Which taste sensation is mediated by ion channels rather than G-protein coupled receptors?",
+            "choices": [
+              "Umami",
+              "Sweet",
+              "Bitter",
+              "Salty"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Salty. Source: the Bergen County, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-4911ce13",
+            "prompt": "Which disorder is characterized by degeneration of the optic nerve head?",
+            "choices": [
+              "Glaucoma",
+              "Retinitis pigmentosa",
+              "Macular degeneration",
+              "Cataract"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Glaucoma. Source: the Bergen County, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-5dff10f3",
+            "prompt": "Damage to a lower motor neuron typically causes:",
+            "choices": [
+              "Spastic paralysis",
+              "Positive Babinski sign",
+              "Muscle atrophy",
+              "Hyperreflexia",
+              "(This answer choice exists solely to pad the multiple-choice count)"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Muscle atrophy. Source: the Anatomy and Physiology C, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-e56fc033",
+            "prompt": "What class of neurons are primarily specialized for the special senses pathways?",
+            "choices": [
+              "Unipolar",
+              "Pseudounipolar",
+              "Bipolar",
+              "Multipolar"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Bipolar. Source: the Anatomy and Physiology C, question 38.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1851,6 +2523,78 @@
             "explanation": "Absorbed nutrients enter capillaries in the villi and travel in blood.",
             "difficulty": 1,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-3bb21e7f",
+            "prompt": "The sympathetic nervous system is composed of some nerves from the ________ and ______ portions of the nervous system.",
+            "choices": [
+              "Cervical and lumbar",
+              "Thoracic and sacral",
+              "Thoracic and lumbar",
+              "Cranial and sacral"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Cervical and lumbar. Source: the Bergen County, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-e266e2e5",
+            "prompt": "Anosmia could result from damage to which cranial nerve?",
+            "choices": [
+              "CN I",
+              "CN V",
+              "CN VII",
+              "CN IX"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. CN I. Source: the Bergen County, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-508c4f3d",
+            "prompt": "Which hormone increases renal calcium reabsorption and decreases phosphate reabsorption?",
+            "choices": [
+              "Calcitonin",
+              "Vitamin D",
+              "PTH",
+              "TSH"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Calcitonin. Source: the Bergen County, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-ff979706",
+            "prompt": "Amyotrophic lateral sclerosis (ALS) involves progressive degeneration of:",
+            "choices": [
+              "Upper and lower motor neurons",
+              "The myelin sheath",
+              "Purkinje cells",
+              "The substantia nigra pas compacta",
+              "Hippocampal pyramidal cells"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Upper and lower motor neurons. Source: the Anatomy and Physiology C, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-d43c1cfa",
+            "prompt": "Your crush walks by, bombarding you with your favorite scent: Jo Malone Wild Bluebell! What is the correct order of the pathway in which you were able to perceive your crush’s perfume?",
+            "choices": [
+              "Nasal cavity → olfactory nerve → olfactory tract → olfactory bulb → ethmoid bone→ olfactory cortex",
+              "Cribriform plate → nasal cavity → olfactory bulb → olfactory tract → olfactory cortex",
+              "Nasal cavity → olfactory nerve → olfactory bulb → olfactory tract → cribriform plate → thalamus → olfactory cortex",
+              "Nasal cavity → olfactory bulb → cribriform plate → olfactory tract → thalamus → olfactory cortex",
+              "Nasal cavity → olfactory nerve → cribriform plate → olfactory bulb → olfactory tract → olfactory cortex"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. Nasal cavity → olfactory nerve → cribriform plate → olfactory bulb → olfactory tract → olfactory cortex. Source: the Anatomy and Physiology C, question 41.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2027,6 +2771,78 @@
             "explanation": "Salivary amylase begins starch digestion in the mouth.",
             "difficulty": 1,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-59816444",
+            "prompt": "What is the role of efferent neurons?",
+            "choices": [
+              "Carry sensory input to the brain",
+              "Send motor signals from the brain to muscles and glands",
+              "Relay signals within the brain only",
+              "Connect the spinal cord to the skull"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Relay signals within the brain only. Source: the Bergen County, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-8fc5aa02",
+            "prompt": "In an excitatory synapse, activity from one neuron increases the likelihood of an action potential occurring in an _______ neuron.",
+            "choices": [
+              "inhibitory",
+              "adjacent",
+              "efferent",
+              "presynaptic"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. inhibitory. Source: the Bergen County, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-b6f4c848",
+            "prompt": "Which neurotransmitter and receptor pairing is incorrect for normal human physiology?",
+            "choices": [
+              "Acetylcholine - Nicotinic receptors at the neuromuscular junction.",
+              "Glutamate - NMDA receptors in excitatory synapses.",
+              "GABA - GABAA receptors for inhibitory chloride influx.",
+              "Dopamine - AMPA receptors in motor control pathways."
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Acetylcholine - Nicotinic receptors at the neuromuscular junction.. Source: the Bergen County, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-8e305128",
+            "prompt": "Your test writer understands your pain. They have also pulled an all-nighter to finish this exam and are now surviving on caffeine alone. Caffeine is a stimulant because it works as a:",
+            "choices": [
+              "Adenosine receptor antagonist",
+              "Dopamine reuptake inhibitor",
+              "NMDA receptor antagonist",
+              "Phosphodiesterase inhibitor",
+              "Melatonin receptor agonist"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Adenosine receptor antagonist. Source: the Anatomy and Physiology C, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-24ff8662",
+            "prompt": "Damage to the chorda tympani could lead to which of the following disorders?",
+            "choices": [
+              "Anosmia",
+              "Dysgeusia",
+              "Hyperopia",
+              "Vertigo",
+              "Please do not pick this..."
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Dysgeusia. Source: the Anatomy and Physiology C, question 43.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2174,6 +2990,78 @@
             "explanation": "Low pH inactivates many harmful microorganisms entering the stomach.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-anatomy-and-physiology-ca91c2d1",
+            "prompt": "Which enzyme is critical in the conversion of testosterone to estrogen in adipose tissue?",
+            "choices": [
+              "Aromatase",
+              "5-alpha reductase",
+              "Tyrosine hydroxylase",
+              "MAO"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Tyrosine hydroxylase. Source: the Bergen County, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-23561aba",
+            "prompt": "In response to hypoglycemia, which hormone acts first and most rapidly?",
+            "choices": [
+              "Glucagon",
+              "Epinephrine",
+              "Cortisol",
+              "Growth hormone"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Glucagon. Source: the Bergen County, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-2423859a",
+            "prompt": "A patient with acromegaly has a tumor producing excess:",
+            "choices": [
+              "GH",
+              "GHRH",
+              "IGF-1",
+              "ACTH"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. IGF-1. Source: the Bergen County, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-dd63e6ee",
+            "prompt": "Which sensory tract carries proprioception, vibration stimuli, and discriminative fine touch information from the lower body to the brain?",
+            "choices": [
+              "Cuneate fasciculus",
+              "Gracile fasciculus",
+              "Lateral spinothalamic tract",
+              "Anterior spinothalamic tract",
+              "Corticospinal tract"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Gracile fasciculus. Source: the Anatomy and Physiology C, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-63cac341",
+            "prompt": "Damage to the islet of langerhans is most relevant to which of the following disorders:",
+            "choices": [
+              "Central Diabetes Insipidus",
+              "Cushing’s Syndrome",
+              "Presbyopia",
+              "Cerebral Palsy",
+              "Diabetes Mellitus 9"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. Diabetes Mellitus 9. Source: the Anatomy and Physiology C, question 52.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2230,6 +3118,78 @@
             "explanation": "Sensory nerves carry the signal up the spinal cord to the brain, which is part of the central nervous system.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-99ff4496",
+            "prompt": "A patient presents with hypernatremia and low ADH. What condition is most likely?",
+            "choices": [
+              "SIADH",
+              "Diabetes mellitus",
+              "Diabetes insipidus",
+              "Addison’s disease"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Diabetes mellitus. Source: the Bergen County, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-05875a04",
+            "prompt": "The hypothalamus-pituitary-adrenal axis is suppressed in:",
+            "choices": [
+              "Untreated Addison’s disease",
+              "Long-term corticosteroid therapy",
+              "Primary hyperaldosteronism",
+              "Acute stress"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Primary hyperaldosteronism. Source: the Bergen County, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-b6343cac",
+            "prompt": "Which cranial nerve transmits information about balance and hearing?",
+            "choices": [
+              "CN V",
+              "CN VII",
+              "CN VIII",
+              "CN IX"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. CN VIII. Source: the Bergen County, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-fe45b16d",
+            "prompt": "Which region of the brainstem is most responsible for pain modulation?",
+            "choices": [
+              "Pontine nuclei",
+              "Inferior olives",
+              "Red nucleus",
+              "Periaqueductal gray",
+              "Tectum 3"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Periaqueductal gray. Source: the Anatomy and Physiology C, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-1f65dc77",
+            "prompt": "Which of the following hormones is tropic and correctly paired with its endocrine target?",
+            "choices": [
+              "GNRH; gonads",
+              "LH; pituitary gland",
+              "ACTH; adrenal cortex",
+              "Cortisol; adrenal medulla",
+              "Prolactin; mammary glands"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. ACTH; adrenal cortex. Source: the Anatomy and Physiology C, question 53.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2278,6 +3238,78 @@
             "correctIndex": 0,
             "explanation": "Signals must travel along nerves to reach the brain, so a break in the nerve path stops the message.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-57cac3c1",
+            "prompt": "What differentiates the somatic and autonomic nervous system?",
+            "choices": [
+              "Somatic is involuntary; autonomic is voluntary",
+              "Somatic only controls heart rate",
+              "Somatic is voluntary; autonomic is involuntary",
+              "Autonomic only controls digestion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Somatic only controls heart rate. Source: the Bergen County, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-49258716",
+            "prompt": "Where is acetylcholine synthesized and enclosed in?",
+            "choices": [
+              "Synaptic cleft and astrocytes",
+              "Axon hillock and microtubules",
+              "Presynaptic terminal and synaptic vesicles",
+              "Dendrites and glial cells"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Presynaptic terminal and synaptic vesicles. Source: the Bergen County, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-ea489b7b",
+            "prompt": "Which adrenal cortex zone is primarily responsible for producing glucocorticoids?",
+            "choices": [
+              "Zona glomerulosa",
+              "Zona fasciculata",
+              "Zona reticularis",
+              "Medulla"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Zona fasciculata. Source: the Bergen County, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-80cdd3a6",
+            "prompt": "A neuron can be modeled as a simple RC circuit. Which option correctly matches each RC circuit component to its neuronal equivalent? (I = current, R = resistance, G = conductance, C = capacitance, emf = voltage source)",
+            "choices": [
+              "I → Na+/K+ pump; R/G → Cell membrane; C → Ion channels; emf → Ion flow",
+              "I → Ion flow; R/G → Cell membrane; C → Ion channels; emf → Na+/K+ pump",
+              "I → Na+/K+ pump; R/G → Ion channels; C → Ion flow; emf → Cell membrane",
+              "I → Ion channels; R/G → Na+/K+ pump; C → Cell membrane; emf → Ion flow",
+              "I → Ion flow; R/G → Ion channels; C → Cell membrane; emf → Na+/K+ pump"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. I → Ion flow; R/G → Ion channels; C → Cell membrane; emf → Na+/K+ pump. Source: the Anatomy and Physiology C, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-e5ce07e9",
+            "prompt": "Which of the following is not a peptide hormone?",
+            "choices": [
+              "ACTH",
+              "ANP",
+              "PTH",
+              "Epinephrine",
+              "Vasopressin"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Epinephrine. Source: the Anatomy and Physiology C, question 57.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]
@@ -2335,6 +3367,78 @@
             "explanation": "The hamstrings are the opposing group at the knee. They relax and lengthen while the quadriceps shortens to straighten the leg.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-b6b16ec4",
+            "prompt": "Which condition results from vestibular dysfunction?",
+            "choices": [
+              "Anosmia",
+              "Vertigo",
+              "Tinnitus",
+              "Presbycusis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Vertigo. Source: the Bergen County, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-43d25aeb",
+            "prompt": "All catecholamines are synthesized from ______.",
+            "choices": [
+              "Glutamate",
+              "Tyrosine",
+              "Serotonin",
+              "Tryptophan"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Serotonin. Source: the Bergen County, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-42dc37aa",
+            "prompt": "In primary hyperaldosteronism (Conn’s syndrome), which laboratory finding is most characteristic?",
+            "choices": [
+              "Hyperkalemia and metabolic acidosis",
+              "Hypokalemia and metabolic alkalosis",
+              "Hypernatremia and hyperkalemia",
+              "Hyponatremia and metabolic acidosis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Hypokalemia and metabolic alkalosis. Source: the Bergen County, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-56286ea7",
+            "prompt": "Which of the following is the standard first-line medication for Parkinson’s disease motor symptoms?",
+            "choices": [
+              "Levodopa (L-dopa)",
+              "Interferon-β",
+              "Acetylcholinesterase inhibitors",
+              "Riluzole",
+              "(This answer choice is just here for moral support)"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Levodopa (L-dopa). Source: the Anatomy and Physiology C, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-4527c706",
+            "prompt": "Hypersecretion of what hormone potentially exacerbates bone-degeneration disorders such as osteoporosis?",
+            "choices": [
+              "Antidiuretic Hormone",
+              "Calcitonin",
+              "Parathyroid Hormone",
+              "Mineralocorticoids",
+              "Estrogen"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Parathyroid Hormone. Source: the Anatomy and Physiology C, question 64.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2382,6 +3486,78 @@
             ],
             "correctIndex": 2,
             "explanation": "The shoulder is a ball-and-socket joint. The elbow and knee are hinge joints that move mainly in one direction.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-4cb1d8a8",
+            "prompt": "Damage to the macula lutea affects which function most directly?",
+            "choices": [
+              "Peripheral vision",
+              "Central sharp vision",
+              "Night vision",
+              "Depth perception"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Central sharp vision. Source: the Bergen County, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-77cf619a",
+            "prompt": "Presbycusis primarily results from degeneration of:",
+            "choices": [
+              "Tympanic membrane",
+              "Auditory ossicles",
+              "Hair cells in the cochlea",
+              "Semicircular canals"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Hair cells in the cochlea. Source: the Bergen County, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-6de3f373",
+            "prompt": "In the auditory pathway, where does the first binaural processing (integration of input from both ears) occur?",
+            "choices": [
+              "Cochlear nucleus",
+              "Superior olivary complex",
+              "Lateral lemniscus",
+              "Inferior colliculus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Superior olivary complex. Source: the Bergen County, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-6e374e5d",
+            "prompt": "Your proctor, whose decisions are growing increasingly questionable, shines a light directly into their right eye for reasons no one understands. The right pupil doesn’t constrict, but the left one does. Which cranial nerve is impaired?",
+            "choices": [
+              "II",
+              "III",
+              "V",
+              "VI",
+              "XI"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. III. Source: the Anatomy and Physiology C, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-anatomy-and-physiology-d8302c74",
+            "prompt": "Which of the following is not a part of PCOS pathophysiology?",
+            "choices": [
+              "Insulin resistance",
+              "Gut microbiome changes",
+              "Increased GNRH pulsatility",
+              "Estrogen hyposecretion",
+              "Excess androgens"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Estrogen hyposecretion. Source: the Anatomy and Physiology C, question 69.",
             "difficulty": 2,
             "source": "HeatLab"
           }

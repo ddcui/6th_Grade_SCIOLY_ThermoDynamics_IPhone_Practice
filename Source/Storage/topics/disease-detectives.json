@@ -176,6 +176,20 @@
             "explanation": "Incubation is exposure to onset.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-disease-detectives-3b128fe0",
+            "prompt": "In which type of surveillance are personnel selected to represent a certain geographic area?",
+            "choices": [
+              "Passive",
+              "Active",
+              "Syndromic",
+              "Sentinel"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Sentinel. Source: the Seven Lakes High School, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -337,6 +351,20 @@
             "explanation": "Asymptomatic carriers can transmit.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-disease-detectives-53601763",
+            "prompt": "When was the CDC founded?",
+            "choices": [
+              "June 30th, 1906",
+              "July 1st, 1946",
+              "April 7th, 1948",
+              "May 21st, 1881"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. July 1st, 1946. Source: the Seven Lakes High School, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -498,6 +526,20 @@
             "explanation": "Mosquitoes are vectors for some diseases.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-disease-detectives-29418295",
+            "prompt": "Which disease violates all 4 of Koch’s postulates?",
+            "choices": [
+              "Whipple’s disease",
+              "Typhoid fever",
+              "Chlamydia",
+              "Meningitis"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Whipple’s disease. Source: the Seven Lakes High School, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -666,6 +708,20 @@
             "explanation": "Reservoirs keep pathogens in nature.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-disease-detectives-c0d46db7",
+            "prompt": "Which one of the Bradford Hill Criteria must be present for causation?",
+            "choices": [
+              "Plausibility",
+              "Coherence",
+              "Temporality",
+              "Consistency"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Temporality. Source: the Seven Lakes High School, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -827,6 +883,21 @@
             "explanation": "Zoonoses cross species.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-disease-detectives-f14b0ee2",
+            "prompt": "Which study is the gold standard for determining causality?",
+            "choices": [
+              "Cohort",
+              "Randomized control trial",
+              "Quasi-experimental field trial",
+              "Case-control",
+              "Cross-sectional"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Randomized control trial. Source: the Seven Lakes High School, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },

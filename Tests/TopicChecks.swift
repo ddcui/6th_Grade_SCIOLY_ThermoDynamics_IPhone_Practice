@@ -27,9 +27,9 @@ enum TopicChecks {
             let db = try Database.testing(path, topic: topic)
             let study = try await db.study(.load)
             checkLessons(study.lessons)
-            let pastCount = ["remote-sensing": 22, "anatomy-and-physiology": 11][slug] ?? 0
+            let pastCount = ["anatomy-and-physiology": 93, "astronomy": 24, "chemistry-lab": 39, "circuit-lab": 28, "designer-genes": 54, "disease-detectives": 5, "dynamic-planet": 33, "meteorology": 10, "remote-sensing": 109, "rocks-and-minerals": 5, "solar-system": 5, "water-quality": 98][slug] ?? 0
             precondition(study.randomQuestions(from: .competition).count == pastCount)
-            precondition(RandomTestSource.competition.questionCount(available: pastCount) == pastCount)
+            precondition(RandomTestSource.competition.questionCount(available: pastCount) == min(36, pastCount))
             let bundledAI = study.randomQuestions(from: .ai)
             precondition((95...105).contains(bundledAI.count), "\(slug): needs 95-105 AI-generated questions")
             precondition(bundledAI.allSatisfy { $0.id.hasPrefix("ai-bank-") && $0.source == "Cloud AI" })

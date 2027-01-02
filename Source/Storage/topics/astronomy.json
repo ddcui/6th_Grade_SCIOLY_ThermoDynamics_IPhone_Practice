@@ -302,6 +302,35 @@
             "explanation": "The Sun is about 150 million km away, and light travels about 300,000 km per second, so the trip takes about 8 minutes.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-23f32cee",
+            "prompt": "Which of the following correctly lists the standard Harvard spectral classification scheme in order of increasing temperature?",
+            "choices": [
+              "OBAFGKM",
+              "MKGFABO",
+              "ABFGKMO",
+              "OMKGFBA",
+              "OMGFABK"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. MKGFABO. Source: the Henry M. Gunn High School, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-3f917b90",
+            "prompt": "What must first happen to a cloud in order for star formation to occur?",
+            "choices": [
+              "fragmentation from uneven density",
+              "cooling down into chunks",
+              "formation of a planetary nebula",
+              "collapse into a star"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. fragmentation from uneven density. Source: the Monta Vista High School, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -603,6 +632,35 @@
             "explanation": "Space telescopes view stars without atmospheric turbulence.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-e1da5573",
+            "prompt": "Which of these is closest to the average mass of (known) white dwarfs in the Milky Way?",
+            "choices": [
+              "Less than 0.4 Solar Masses",
+              "0.4 to 0.9 Solar Masses",
+              "0.9 to 2 Solar Masses",
+              "2 to 10 Solar Masses",
+              "More than 10 Solar Masses"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 0.4 to 0.9 Solar Masses. Source: the Henry M. Gunn High School, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-6ea9e06d",
+            "prompt": "What is the difference between a CTTS (Classical T Tauri Star) and a WTTS (Weak-Lined T Tauri Star?",
+            "choices": [
+              "CTTS were the ones defined by Alfred Joy, while WTTS were not.",
+              "CTTS contain a debris disk, while WTTS do not.",
+              "CTTS are older than WTTS.",
+              "CTTS have stronger absorption lines than WTTS."
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. CTTS contain a debris disk, while WTTS do not.. Source: the Monta Vista High School, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -862,6 +920,34 @@
             "explanation": "A spectrograph spreads starlight into colors and lines for analysis.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-93fa0efd",
+            "prompt": "Which of the following stellar properties is the MOST important determinant for the length of a star’s lifetime?",
+            "choices": [
+              "Mass",
+              "Temperature",
+              "Radius",
+              "Metallicity 2"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Mass. Source: the Henry M. Gunn High School, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-39b3fa72",
+            "prompt": "Which of the following objects can a relatively massive object NOT end its life as?",
+            "choices": [
+              "Black Hole",
+              "Neutron Star",
+              "Proton Star",
+              "Brown Dwarf"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Brown Dwarf. Source: the Monta Vista High School, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1156,6 +1242,35 @@
             "explanation": "The Sun's dense interior scatters energy, so it can take thousands of years for light to reach the surface.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-f93258a8",
+            "prompt": "Which of the following units is most ideal for parallax calculations?",
+            "choices": [
+              "meters",
+              "km",
+              "AU",
+              "light years",
+              "parsecs"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. parsecs. Source: the Henry M. Gunn High School, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-b97ad10f",
+            "prompt": "What separates Type I Supernovae from Type II Supernovae?",
+            "choices": [
+              "Hydrogen",
+              "Helium",
+              "Lithium",
+              "Beryllium"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Hydrogen. Source: the Monta Vista High School, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1429,6 +1544,35 @@
             "explanation": "Stars hotter than the Sun tend to appear blue-white.",
             "difficulty": 1,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-0dfcb001",
+            "prompt": "The transit method is best for detecting what kind of planets?",
+            "choices": [
+              "Super-Earths",
+              "Neptunian Planets",
+              "Hot Jupiters",
+              "Gas Giants",
+              "Rogue Planets"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Hot Jupiters. Source: the Henry M. Gunn High School, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-14fcf6bf",
+            "prompt": "What type of supernova is (a)?",
+            "choices": [
+              "Type Ia",
+              "Type Ib",
+              "Type Ic",
+              "Type II"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Type Ia. Source: the Monta Vista High School, question 30.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1688,6 +1832,35 @@
             "explanation": "Apparent brightness depends on both the true brightness and the distance.",
             "difficulty": 1,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-634c3e11",
+            "prompt": "Which of the following is an elliptical collection of tens of thousands to millions of low metallicity stars that is found in orbit around a galaxy?",
+            "choices": [
+              "Globular Cluster",
+              "Local Group",
+              "Open Cluster",
+              "Elliptical Galaxy",
+              "Satellite Galaxy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Globular Cluster. Source: the Henry M. Gunn High School, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-d74b4398",
+            "prompt": "What type of supernova is (b)?",
+            "choices": [
+              "Type Ia",
+              "Type Ib",
+              "Type Ic",
+              "Type II"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Type II. Source: the Monta Vista High School, question 31.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1982,6 +2155,35 @@
             "explanation": "The Sun lies in the thin disk that holds most of the Milky Way's stars and gas.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-40a9c401",
+            "prompt": "What medium do gravitational waves propagate through?",
+            "choices": [
+              "The Higgs Field",
+              "Electromagnetic Fields",
+              "Spacetime",
+              "Matter",
+              "The Interstellar Medium 4"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Spacetime. Source: the Henry M. Gunn High School, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-7c1e7ea7",
+            "prompt": "What type of supernova is (c)?",
+            "choices": [
+              "Type Ia",
+              "Type Ib",
+              "Type Ic",
+              "Type II"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Type Ic. Source: the Monta Vista High School, question 32.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2255,6 +2457,35 @@
             "explanation": "The bulge is a dense, roughly spherical center containing older stars.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-e0af8632",
+            "prompt": "What constant describes the rate of the universe’s expansion?",
+            "choices": [
+              "Stefan-Boltzmann Constant",
+              "Speed of Light",
+              "Planck’s Constant",
+              "Hubble Constant",
+              "Gravitational Constant"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Hubble Constant. Source: the Henry M. Gunn High School, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-d88a1fd3",
+            "prompt": "Under which wavelength does the emission for Hα fall under?",
+            "choices": [
+              "Visible",
+              "Infrared",
+              "UV",
+              "Radio"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Visible. Source: the Monta Vista High School, question 39.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2514,6 +2745,21 @@
             "explanation": "Comparing a known line's position with its observed wavelength gives the speed along the line of sight.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-8af87d1f",
+            "prompt": "Which wavelength regime would you use to trace cool clouds of neutral hydrogen?",
+            "choices": [
+              "Ultraviolet",
+              "X-ray",
+              "Radio",
+              "Infrared",
+              "Visible"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Radio. Source: the Henry M. Gunn High School, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2808,6 +3054,21 @@
             "explanation": "The Kuiper Belt holds many small icy bodies beyond Neptune.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-a3f9f111",
+            "prompt": "There is a cutoff mass at which stars will end their lives in core-collapse supernova, and this mass is closest to:",
+            "choices": [
+              "4M☉",
+              "9M☉",
+              "15M☉",
+              "30 M☉",
+              "There is no cutoff mass, silly!"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 9M☉. Source: the Henry M. Gunn High School, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3081,6 +3342,21 @@
             "explanation": "Terrestrial planets such as Earth are rocky.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-3096fa33",
+            "prompt": "Which of the following is NOT a standard method for obtaining the distance of a celestial object?",
+            "choices": [
+              "Cepheid Variables",
+              "Type 1a Supernovae",
+              "Redshift",
+              "Radial Velocity",
+              "Parallax 5"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Radial Velocity. Source: the Henry M. Gunn High School, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3340,6 +3616,21 @@
             "explanation": "Probes collect close-up data that telescopes cannot measure directly.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-astronomy-404cb789",
+            "prompt": "Which of the following are YOU not in?",
+            "choices": [
+              "Solar System",
+              "Andromeda Galaxy",
+              "The universe",
+              "Virgo Supercluster",
+              "Local group"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Andromeda Galaxy. Source: the Henry M. Gunn High School, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -3396,6 +3687,21 @@
             "explanation": "A mirror is supported from behind and can be made very large, while a big lens would be heavy and could sag.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-14a5c81f",
+            "prompt": "Which of the following is NOT a hypothetical candidate for dark matter?",
+            "choices": [
+              "MACHOs",
+              "Axions",
+              "WIMPs",
+              "Supermassive Black Holes",
+              "Sterile Neutrinos"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Supermassive Black Holes. Source: the Henry M. Gunn High School, question 27.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3444,6 +3750,21 @@
             "correctIndex": 1,
             "explanation": "Resolution depends on aperture and on how steady the image is. Larger apertures and stable air both help.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-e1bd8fda",
+            "prompt": "Which of the following is NOT a type of quark? ;)",
+            "choices": [
+              "Up",
+              "Bottom",
+              "Left",
+              "Charm",
+              "Strange 6"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Left. Source: the Henry M. Gunn High School, question 28.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]
@@ -3501,6 +3822,20 @@
             "explanation": "The lunar cycle from new Moon to new Moon is about 29.5 days.",
             "difficulty": 1,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-762d7578",
+            "prompt": "What is the characteristic feature of an H II region in terms of its spectral lines?",
+            "choices": [
+              "Continuum emission without lines",
+              "Strong absorption lines",
+              "Emission of neutral hydrogen",
+              "Emission lines from ionized hydrogen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Emission lines from ionized hydrogen. Source: the Henry M. Gunn High School, question 30.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3549,6 +3884,20 @@
             "correctIndex": 1,
             "explanation": "The tilt usually makes the Moon pass above or below the Sun as seen from Earth, so the three bodies rarely line up exactly.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-astronomy-040de1ac",
+            "prompt": "What phenomenon is typically associated with Herbig-Haro objects?",
+            "choices": [
+              "Spiral arm formation in galaxies",
+              "Supernova remnants",
+              "Outflows from young stars",
+              "Accretion into a black hole"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Outflows from young stars. Source: the Henry M. Gunn High School, question 31.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

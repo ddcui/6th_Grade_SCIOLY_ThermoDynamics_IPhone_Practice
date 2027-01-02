@@ -176,6 +176,34 @@
             "explanation": "Metals are good conductors.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-542b113f",
+            "prompt": "A cylindrical copper wire has a cross sectional diameter of 1 mm. An NYU student is measuring the resistance of the wire, but needs your help as usual. What is the resistance of 1 meter of this wire? (The resistivity of copper is 1.7 x 10-8 Ωm)",
+            "choices": [
+              "5.4 Ω",
+              "21.6 mΩ",
+              "5.4 mΩ",
+              "17.0 mΩ"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 21.6 mΩ. Source: the Circuit Lab 2026, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-03f2cf3e",
+            "prompt": "A 5 ohm resistor and two 10 ohm resistors are all placed in parallel. What is the equivalent resistance of the circuit?",
+            "choices": [
+              "2.6 ohms",
+              "2.5 ohms",
+              "4 ohms",
+              "8.3 ohms"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 2.5 ohms. Source: the Circuit Lab, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -351,6 +379,34 @@
             "explanation": "Plastics and rubber are insulators.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-85e10a83",
+            "prompt": "Electricity has finally reached Dartmouth! If Columbia engineers assembling lightbulbs at Dartmouth build a circuit consisting of a 9V battery supplying 2 mA of current, how much power is the battery supplying?",
+            "choices": [
+              "222 mW",
+              "18 mW",
+              "4.5 W",
+              "36 uW"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 18 mW. Source: the Circuit Lab 2026, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-28b7306e",
+            "prompt": "Why are there no magnetic monopoles?",
+            "choices": [
+              "Valence electron interference",
+              "Quantized electron energies",
+              "Trick question, there are magnetic monopoles",
+              "That's just the way the universe works"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. That's just the way the universe works. Source: the Circuit Lab, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -526,6 +582,34 @@
             "explanation": "Switches control current paths.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-3f47091e",
+            "prompt": "A voltage source provides a voltage V across a 100 Ω resistor described by . What is the root mean square current through the V(t) = 120 2 sin(2π * 60t) resistor?",
+            "choices": [
+              "1.7 A",
+              "0.85 A",
+              "60 A",
+              "1.2 A"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 1.2 A. Source: the Circuit Lab 2026, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-cf505167",
+            "prompt": "When a capacitor fails due to overvoltage, what is it that fails?",
+            "choices": [
+              "The plates touch due to electrostatic attraction",
+              "The dielectric undergoes dielectric breakdown",
+              "Electrons flow through the insulative package",
+              "The dielectric inside reacts with the metal plates"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. The dielectric undergoes dielectric breakdown. Source: the Circuit Lab, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -708,6 +792,34 @@
             "explanation": "Capacitors store charge in an electric field.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-f32cb1a8",
+            "prompt": "The following capacitors are placed in series: 1.0 nF, 3.0 nF, and 5.0 nF. What is their equivalent capacitance?",
+            "choices": [
+              "0.65 nF",
+              "1.5 nF",
+              "3.0 nF",
+              "9.0 nF"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 0.65 nF. Source: the Circuit Lab 2026, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-28ac1dbe",
+            "prompt": "For any two resistors, which of the following is false ?",
+            "choices": [
+              "The equivalent series resistance will always be the sum of the individual resistances",
+              "The equivalent parallel resistance will always be greater than or equal to the largest resistor",
+              "The equivalent parallel resistance will always be less than or equal to the smallest resistor",
+              "The resistors in series will form a voltage divider"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. The equivalent parallel resistance will always be greater than or equal to the largest resistor. Source: the Circuit Lab, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -883,6 +995,34 @@
             "explanation": "Diodes are one-way devices.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-9c0fd53d",
+            "prompt": "Brown University obtained their first piece of modern technology: a singular LED. The LED has a bandgap energy of 1.7 eV. What is the most likely color of this LED? (1 eV = 1.6 x 10-19 J)",
+            "choices": [
+              "Red",
+              "Green",
+              "Blue",
+              "Infrared"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Red. Source: the Circuit Lab 2026, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-bd3875d9",
+            "prompt": "A Van De Graaff Generator can produce long electrical arcs but can be touched safely. Why is this the case?",
+            "choices": [
+              "They have high current but low voltage",
+              "They have high voltage but low current",
+              "They have very low frequency",
+              "They have very high frequency"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. They have high voltage but low current. Source: the Circuit Lab, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1030,6 +1170,34 @@
             "explanation": "LEDs emit light when current flows.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-ad8d9db5",
+            "prompt": "Bob is building a house. What is the standard outlet voltage and frequency for homes in the United States?",
+            "choices": [
+              "60 V; 60 Hz",
+              "60 V; 120 Hz",
+              "120 V; 60 Hz",
+              "120 V; 120 Hz 3"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 120 V; 60 Hz. Source: the Circuit Lab 2026, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-45bda50b",
+            "prompt": "How fast do electrons move through a typical DC current-carrying wire?",
+            "choices": [
+              "Exactly the speed of light",
+              "Almost (99.9999%) the speed of light",
+              "A few millimeters per second",
+              "Electrons don’t actually move in a wire"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. A few millimeters per second. Source: the Circuit Lab, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1198,6 +1366,34 @@
             "explanation": "Resistance uses ohms.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-3027b881",
+            "prompt": "A solenoid with 500 turns has radius 1 cm and length 50 cm. Its inductance is 13.225 mH. Find the relative permeability of the core.",
+            "choices": [
+              "670",
+              "67",
+              "33500",
+              "167.5"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 67. Source: the Circuit Lab 2026, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-9113353f",
+            "prompt": "50mA of current flows into a 2F capacitor for 25 seconds before it is disconnected from the current source. About how much energy is stored in the capacitor after it has been disconnected?",
+            "choices": [
+              "2.5 J",
+              "0.6 J",
+              "1.2 J",
+              "0.4 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 0.4 J. Source: the Circuit Lab, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1359,6 +1555,34 @@
             "explanation": "Fuses break when current is too high.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-53addb39",
+            "prompt": "An MIT student steps outside and encounters sunlight (an electromagnetic wave) for the first time. If the traveling EM wave has an electric field oscillating in the -x direction and a magnetic field oscillating in the +z direction, in what direction is the wave propagating?",
+            "choices": [
+              "+y",
+              "-y",
+              "+x",
+              "+z"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. -y. Source: the Circuit Lab 2026, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-5a0781a5",
+            "prompt": "Which type of capacitor is typically polarized?",
+            "choices": [
+              "Electrolytic",
+              "Ceramic",
+              "Film",
+              "SMT"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Electrolytic. Source: the Circuit Lab, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1520,6 +1744,34 @@
             "explanation": "Internal resistance causes voltage drop.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-3aab1f7a",
+            "prompt": "Which of the following is the most commonly used model for carrier recombination in PN junctions?",
+            "choices": [
+              "Small Signal",
+              "Boltzmann",
+              "Gaussian",
+              "Shockley-Read-Hall 4"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Shockley-Read-Hall 4. Source: the Circuit Lab 2026, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-1b921037",
+            "prompt": "Which of the following is not an equation for power?",
+            "choices": [
+              "VI",
+              "V 2 / R",
+              "I 2 R",
+              "V 2 R"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. V 2 R. Source: the Circuit Lab, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1688,6 +1940,34 @@
             "explanation": "Potentiometers act as adjustable resistors.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-efff8ebe",
+            "prompt": "A 2 kΩ resistor, 12 nF capacitor, and 3 mH inductor are connected in parallel. What is the resonance frequency?",
+            "choices": [
+              "26.525 kHz",
+              "41.667 kHz",
+              "166.67 kHz",
+              "333.33 MHz"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 26.525 kHz. Source: the Circuit Lab 2026, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-ec7612ed",
+            "prompt": "Three diodes (Vf = 0.7V) and a 10 ohm resistor are placed in series and are connected to a battery with voltage Vs. Which equation best represents the current in the circuit?",
+            "choices": [
+              "( Vs − 0 . 7 ) /10",
+              "( Vs − 10 − 0 . 7 )",
+              "( Vs − ( 3 * 0 . 7 )) /10",
+              "( Vs /10 ) − ( 3 * 0 . 7 )"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. ( Vs − ( 3 * 0 . 7 )) /10. Source: the Circuit Lab, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1849,6 +2129,34 @@
             "explanation": "Nodes connect several branches.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-e459f280",
+            "prompt": "A battery has an emf of 12.0 V and an internal resistance of 0.50 Ω. It is connected in series to an external load resistor of resistance 0.60 Ω. When a steady current of 2.0 A flows through the circuit, what is the terminal voltage across the battery (including the internal resistance)?",
+            "choices": [
+              "10 V",
+              "11 V",
+              "12 V",
+              "13 V"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 11 V. Source: the Circuit Lab 2026, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-39cbcb31",
+            "prompt": "What happens if a magnet is broken in half?",
+            "choices": [
+              "One half becomes a north pole and the other half a south pole",
+              "The magnet stops working",
+              "It splits into two smaller magnets",
+              "The universe explodes 7"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. It splits into two smaller magnets. Source: the Circuit Lab, question 27.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2038,6 +2346,34 @@
             "explanation": "Multimeters measure electrical values.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-circuit-lab-7a03caeb",
+            "prompt": "A 9V battery is connected to a 10 ohm resistor and a 5 ohm resistor in series. What is the current through the 5 ohm resistor?",
+            "choices": [
+              "2.7 A",
+              "1.8 A",
+              "0.6 A",
+              "0.9 A"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 0.6 A. Source: the Circuit Lab, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-2f502227",
+            "prompt": "Which of the following would make a resistor have a higher resistance?",
+            "choices": [
+              "Using a more conductive material",
+              "Heating up the resistor",
+              "Increasing cross-sectional area",
+              "Decreasing length"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Heating up the resistor. Source: the Circuit Lab, question 29.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2094,6 +2430,20 @@
             "explanation": "An ammeter has very low resistance. In parallel it provides an easy path for current, which can give a nearly zero reading or overload the meter.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-94acee0d",
+            "prompt": "The current carrying capacity of a standard wire most depends on what?",
+            "choices": [
+              "Wire material",
+              "Gauge",
+              "Length",
+              "Insulation material"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Gauge. Source: the Circuit Lab, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2141,6 +2491,20 @@
             ],
             "correctIndex": 1,
             "explanation": "Starting on the highest range protects the meter from overload. You can then switch to a lower range for a more precise reading.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-f8f95e40",
+            "prompt": "The voltage rating of a wire depends on what?",
+            "choices": [
+              "Wire material",
+              "Gauge",
+              "Length",
+              "Insulation material"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Insulation material. Source: the Circuit Lab, question 3.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -2199,6 +2563,20 @@
             "explanation": "One kilowatt-hour is 1000 W for one hour, so 1000 W for two hours is 2 kWh.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-364ca4f0",
+            "prompt": "What is the peak to peak voltage of a standard American electrical outlet?",
+            "choices": [
+              "120V",
+              "240V",
+              "340V",
+              "170V"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 340V. Source: the Circuit Lab, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2247,6 +2625,20 @@
             "correctIndex": 1,
             "explanation": "Real batteries have internal losses, so they usually deliver less than the ideal capacity, especially at higher currents.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-circuit-lab-fb0036f1",
+            "prompt": "Approximately how efficient are typical LEDs?",
+            "choices": [
+              "30%",
+              "90%",
+              "5%",
+              "80%"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 30%. Source: the Circuit Lab, question 11.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

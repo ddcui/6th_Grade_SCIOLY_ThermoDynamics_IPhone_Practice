@@ -11,6 +11,8 @@ FOLDER = ROOT / "Source" / "Storage" / "topics"
 EXPECTED_FILES = 31
 MIN_UNITS, MIN_PROBLEMS = 4, 30
 MIN_AI, MAX_AI = 95, 105
+# Questions adapted from past competition tests keep their own source label.
+PAST_TEST_PREFIXES = ("real-", "remote-sensing-uc25-", "anatomy-and-physiology-usc26-")
 
 
 def check(condition, message, errors):
@@ -44,7 +46,9 @@ def validate(path):
                 check(pid and pid not in problem_ids, f"duplicate problem id {pid}", errors)
                 problem_ids.add(pid)
                 choices = problem.get("choices", [])
-                check(len(choices) == 4 and all(choices), f"{pid} needs four non-empty choices", errors)
+                # Past-test questions may have three to five choices; HeatLab questions have four.
+                allowed = (3, 4, 5) if str(pid).startswith(PAST_TEST_PREFIXES) else (4,)
+                check(len(choices) in allowed and all(choices), f"{pid} has an invalid number of non-empty choices", errors)
                 check(len(set(choices)) == len(choices), f"{pid} has duplicate choices", errors)
                 index = problem.get("correctIndex")
                 check(isinstance(index, int) and 0 <= index < len(choices), f"{pid} has an invalid correctIndex", errors)
@@ -56,6 +60,8 @@ def validate(path):
                 if str(pid).startswith("ai-bank-"):
                     check(problem.get("source") == "Cloud AI", f"{pid} source must be Cloud AI", errors)
                     ai_bank += 1
+                elif str(pid).startswith(PAST_TEST_PREFIXES):
+                    check(problem.get("source"), f"{pid} needs a source label", errors)
                 else:
                     check(problem.get("source") == "HeatLab", f"{pid} source must be HeatLab", errors)
     check(len(units) >= MIN_UNITS, f"needs at least {MIN_UNITS} units, found {len(units)}", errors)
@@ -63,7 +69,7 @@ def validate(path):
     check(MIN_AI <= ai_bank <= MAX_AI, f"needs {MIN_AI}-{MAX_AI} AI-generated questions, found {ai_bank}", errors)
     # Avoid a catalog whose correct answers always sit in one position.
     if problems >= 12:
-        check(len(answers) == 4, f"correct answers use only positions {sorted(answers)}", errors)
+        check(all(answers[i] for i in range(4)), f"correct answers must use positions A to D, found {sorted(answers)}", errors)
     return errors, len(units), problems
 
 

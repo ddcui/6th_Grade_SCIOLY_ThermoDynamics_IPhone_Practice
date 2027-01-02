@@ -302,6 +302,49 @@
             "explanation": "The lithosphere is rigid and broken into plates.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-9448d05c",
+            "prompt": "[1] Increased glacial melt has the following impacts on ocean circulation?",
+            "choices": [
+              "Strengthening of deepwater formation in the North Atlantic",
+              "Disruption of lunar-driven tidal cycles",
+              "Weakening of thermohaline circulation",
+              "Acceleration of major ocean gyres particularly in the polar regions",
+              "Increase in global salinity levels as ice melts into seawater"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Weakening of thermohaline circulation. Source: the Monta Vista High School, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-63f6e504",
+            "prompt": "What type of radiation primarily heats the ocean’s surface?",
+            "choices": [
+              "Longwave infrared",
+              "Ultraviolet",
+              "Shortwave solar",
+              "Gamma rays"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Shortwave solar. Source: the Union County Vocational-Technical Schools, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-f9fe40cd",
+            "prompt": "[2] Imagine a flooded Earth where enough water was added to the planet to cover the continents with water. Select which of the following choices is true when considering the sun as the only significant heating source for the planet.",
+            "choices": [
+              "Average nighttime surface temperature would be higher",
+              "Average nighttime surface temperature would be lower",
+              "Average nighttime temperature at the ocean floor would be higher",
+              "Average nighttime temperature at the ocean floor would be lower"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Average nighttime surface temperature would be higher. Source: the Dynamic Planet, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -575,6 +618,35 @@
             "explanation": "Faults are fractures in rock.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-f06de8ec",
+            "prompt": "[1] Compared to older sections of oceanic crust, mid-ocean ridges are higher in elevation, why is this?",
+            "choices": [
+              "The ridge crest sits on thick continental crust formed by accretion",
+              "Sediments deposited by turbidity currents pile up along the ridge",
+              "Newly formed oceanic crust at the ridge is hotter and less dense",
+              "Mantle convection compresses the lithosphere upward at spreading centers",
+              "Subduction near the edges forces the middle oceanic lithosphere to rise"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Newly formed oceanic crust at the ridge is hotter and less dense. Source: the Monta Vista High School, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-eb2b4980",
+            "prompt": "Which of the following describes the typical three-layer structure of ocean water?",
+            "choices": [
+              "Thermocline, halocline, pycnocline",
+              "Mixed layer, thermocline, deep layer",
+              "Epipelagic, mesopelagic, bathypelagic",
+              "Surface zone, oxygen minimum zone, deep sea"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Mixed layer, thermocline, deep layer. Source: the Union County Vocational-Technical Schools, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -848,6 +920,35 @@
             "explanation": "The epicenter is on the surface.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-4f282b78",
+            "prompt": "[1] A deep-water wave transitions to a shallow-water wave as it approaches shore. What changes occur first as this happens?",
+            "choices": [
+              "Wave speed increases being forced up by the seafloor",
+              "Wave height decreases as energy is lost to friction",
+              "Wavelength shortens while period remains nearly constant",
+              "The steepness of the wave decreases, reducing the potential for breaking",
+              "The circular motion of water becomes fully horizontal at depth"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Wavelength shortens while period remains nearly constant. Source: the Monta Vista High School, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-3a2a084a",
+            "prompt": "Which type of plate boundary is associated with deep ocean trenches?",
+            "choices": [
+              "Transform",
+              "Divergent",
+              "Convergent",
+              "Passive"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Convergent. Source: the Union County Vocational-Technical Schools, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1142,6 +1243,35 @@
             "explanation": "Sudden seafloor motion displaces water.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-0a2ff905",
+            "prompt": "[1] Which greenhouse gas has the lowest solubility in seawater (25 oC, 35 PSU, 1 atm)?",
+            "choices": [
+              "oxygen",
+              "ozone",
+              "carbon dioxide",
+              "methane",
+              "nitrous oxide F) dihydrogen monoxide"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. methane. Source: the Monta Vista High School, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-f3f7e1d9",
+            "prompt": "Nitrate concentrations are usually higher:",
+            "choices": [
+              "At the surface",
+              "In the deep ocean",
+              "Near coral reefs",
+              "Around hydrothermal vents"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. In the deep ocean. Source: the Union County Vocational-Technical Schools, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1415,6 +1545,35 @@
             "explanation": "Calderas form after collapse.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-fa2caae8",
+            "prompt": "[1] The HMS Challenger expedition began in which year?",
+            "choices": [
+              "1842",
+              "1858",
+              "1872",
+              "1890",
+              "1901 F) 1914 CSE 2025 Dynamic Planet Test - Monta Vista 3 of 14"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 1872. Source: the Monta Vista High School, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-5823ffd7",
+            "prompt": "Which of these factors do not affect wave size?",
+            "choices": [
+              "Wind Speed",
+              "Fetch",
+              "Salinity",
+              "Duration of wind"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Salinity. Source: the Union County Vocational-Technical Schools, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1688,6 +1847,35 @@
             "explanation": "Magma is molten rock underground.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-9d106d18",
+            "prompt": "[1] Semidiurnal tides are most consistently observed along the coasts of which of the following oceans?",
+            "choices": [
+              "Pacific Ocean",
+              "Atlantic Ocean",
+              "Indian Ocean",
+              "Southern Ocean",
+              "Arctic Ocean"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Atlantic Ocean. Source: the Monta Vista High School, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-3d936efa",
+            "prompt": "Which direction does the Coriolis effect deflect surface currents in the Northern Hemisphere?",
+            "choices": [
+              "Left",
+              "Downward",
+              "Right",
+              "Westward"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Right. Source: the Union County Vocational-Technical Schools, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1982,6 +2170,35 @@
             "explanation": "Lava erupts onto the surface.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-da795aed",
+            "prompt": "[1] What is the primary source of dissolved ions in the oceans?",
+            "choices": [
+              "Onions",
+              "Recycling of crustal material at subduction zones",
+              "Biological activity in the photic zone",
+              "Erosion and chemical weathering of continental rocks",
+              "Volcanic gas exchange with the atmosphere"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Erosion and chemical weathering of continental rocks. Source: the Monta Vista High School, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-24ac64c6",
+            "prompt": "What causes the formation of atolls?",
+            "choices": [
+              "Coral growing over subsiding volcanic islands",
+              "Earthquakes that raise coral reefs",
+              "Coral reefs merging with each other",
+              "Tectonic uplift exposing reef systems"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Coral growing over subsiding volcanic islands. Source: the Union County Vocational-Technical Schools, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2255,6 +2472,34 @@
             "explanation": "Fumaroles release volcanic gases.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-bb4f9b16",
+            "prompt": "[1] Which of the following is the saltiest body of water in the United States?",
+            "choices": [
+              "Great Salt Lake, Utah",
+              "Salton Sea, California",
+              "Mono Lake, California",
+              "Lake Pontchartrain, Louisiana F) Lake Okeechobee, Florida"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Great Salt Lake, Utah. Source: the Monta Vista High School, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-1c7b1736",
+            "prompt": "The Atlantic Meridional Overturning Circulation does which of the following?",
+            "choices": [
+              "Brings cold water east and warm water west",
+              "Brings cold water west and warm water east",
+              "Brings cold water north and warm water south",
+              "Brings cold water south and warm water north"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Brings cold water south and warm water north. Source: the Union County Vocational-Technical Schools, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2528,6 +2773,35 @@
             "explanation": "Liquefaction can cause ground failure.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-766367bf",
+            "prompt": "[1] An estuary can shift from partially mixed to well-mixed during certain seasons in a year for what reason?",
+            "choices": [
+              "Smaller tidal ranges during certain lunar phases",
+              "A spike in river discharge during spring snowmelt",
+              "Stronger Coriolis effect in warmer seasons",
+              "Little river input and strong tides for duration of time",
+              "Cold bottom water gets pushed up near the estuary mouth F) Growth of wetland plants absorb freshwater and reduce surface flow"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Little river input and strong tides for duration of time. Source: the Monta Vista High School, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-c7f8da30",
+            "prompt": "Which of the following best distinguishes an active continental margin from a passive continental margin?",
+            "choices": [
+              "Active margins are found in the middle of tectonic plates, while passive margins are at plate boundaries.",
+              "Active margins are characterized by broad, flat shelves, while passive margins are deep trenches.",
+              "Active margins are associated with tectonic activity like earthquakes and volcanism, while passive margins are geologically stable.",
+              "Passive margins typically associated with tectonic activity like earthquakes and volcanism, while active margins are geologically stable."
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Active margins are associated with tectonic activity like earthquakes and volcanism, while passive margins are geologically stable.. Source: the Union County Vocational-Technical Schools, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2822,6 +3096,35 @@
             "explanation": "Folds form under compression.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-9d765ca5",
+            "prompt": "[1] What would you most likely find in ocean surface waters at mid-latitudes in summer?",
+            "choices": [
+              "Cold surface water with little vertical temperature change",
+              "Warmer surface water on a sharp thermocline",
+              "Uniform temperatures from surface to 200 meters",
+              "Surface cooling caused by downwelling and strong insolation",
+              "Cold, saline water forming due to evaporation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Warmer surface water on a sharp thermocline. Source: the Monta Vista High School, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-832917c8",
+            "prompt": "Which of the following has a horizontal pattern of distribution, increasing in concentration near the coastline?",
+            "choices": [
+              "Metals",
+              "Sodium bicarbonate",
+              "Oxygen",
+              "Nutrients"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Nutrients. Source: the Union County Vocational-Technical Schools, question 25.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3095,6 +3398,35 @@
             "explanation": "Geysers erupt water and steam.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-8ecdfa97",
+            "prompt": "[1] At which temperature is seawater the densest?",
+            "choices": [
+              "100°F",
+              "10°C",
+              "–1°C",
+              "2°F",
+              "4°C F) –40°K"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. –1°C. Source: the Monta Vista High School, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-ed6b4455",
+            "prompt": "Tidal resonance is affected by which of the following factors?",
+            "choices": [
+              "Centrifugal force",
+              "Deep ocean trenches",
+              "Basin geometry",
+              "Coriolis force"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Basin geometry. Source: the Union County Vocational-Technical Schools, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3368,6 +3700,35 @@
             "explanation": "Uplift raises land.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-dynamic-planet-ca04e855",
+            "prompt": "[2] Why does the ocean store more heat than the atmosphere?",
+            "choices": [
+              "Water has a lower specific heat capacity than air and is greater in volume",
+              "Water has a higher specific heat and greater mass per unit area",
+              "Water does not have a specific heat while air does",
+              "Solar energy is reflected more efficiently by water",
+              "Ocean water is denser, so it holds heat better F) The ocean receives more geothermal heat than the atmosphere"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Water has a higher specific heat and greater mass per unit area. Source: the Monta Vista High School, question 28.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-f152a8bb",
+            "prompt": "What do tidal bores do?",
+            "choices": [
+              "Create estuaries",
+              "Decrease salinity",
+              "Form barrier reefs",
+              "Reverses the direction of a river"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Reverses the direction of a river. Source: the Union County Vocational-Technical Schools, question 28.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -3424,6 +3785,34 @@
             "explanation": "Erosion transports sediment away from where it was weathered.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-8d336992",
+            "prompt": "What type of tide occurs when the sun and moon make right angles with each other?",
+            "choices": [
+              "Neap tides",
+              "Spring tides",
+              "Diurnal tides",
+              "Mixed semidiurnal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Neap tides. Source: the Union County Vocational-Technical Schools, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-b84fdf6e",
+            "prompt": "Which ocean circulation pattern fuels the growth of phytoplankton?",
+            "choices": [
+              "Atlantic Meridional Overturning Circulation",
+              "Upwelling",
+              "El Nino",
+              "Pacific Decadal Oscillation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Upwelling. Source: the Union County Vocational-Technical Schools, question 29.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3471,6 +3860,34 @@
             ],
             "correctIndex": 1,
             "explanation": "Oxidation is a chemical weathering process that changes iron-bearing minerals and makes the rock weaker.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-d917bc1c",
+            "prompt": "Which water collection method is ideal for collecting water in discrete amounts at a programmed depth and for observing salinity and nutrient concentrations?",
+            "choices": [
+              "CTD profilers",
+              "Niskin bottles",
+              "Stand-alone pump systems (SAPS)",
+              "Surface water sampling"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Niskin bottles. Source: the Union County Vocational-Technical Schools, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-2ab358ac",
+            "prompt": "The collapse of which of the following features would most likely create a sea stack immediately?",
+            "choices": [
+              "Sea cave",
+              "Sea arch",
+              "Sea cliff",
+              "Sea stump"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Sea arch. Source: the Dynamic Planet, question 1.",
             "difficulty": 2,
             "source": "HeatLab"
           }
@@ -3529,6 +3946,34 @@
             "explanation": "Cross-cutting relationships tell you the relative age of a fault compared with the rock it cuts.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-0ec59cab",
+            "prompt": "What causes the gravitational pull for tides?",
+            "choices": [
+              "Moon",
+              "Sun",
+              "Sun and moon",
+              "Mars and the moon"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Sun and moon. Source: the Union County Vocational-Technical Schools, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-f107e8a2",
+            "prompt": "[2] Which of the following is incorrect?",
+            "choices": [
+              "The coast of California experiences only mixed semidiurnal tides",
+              "The coast of South Carolina experiences only semindiurnal tides",
+              "The coast of Texas experiences only diurnal tides",
+              "The coast of Florida is the only state’s coast that experiences multiple tide types"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. The coast of South Carolina experiences only semindiurnal tides. Source: the Dynamic Planet, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3577,6 +4022,34 @@
             "correctIndex": 1,
             "explanation": "Igneous rocks form from magma that contains parent and daughter isotopes, which makes them suitable for radiometric dating.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-956a6aa4",
+            "prompt": "Which ion is most abundant in seawater?",
+            "choices": [
+              "Magnesium",
+              "Chloride",
+              "Potassium",
+              "Sulfate"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Chloride. Source: the Union County Vocational-Technical Schools, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-dynamic-planet-ec715ea4",
+            "prompt": "Which of the following is not true about oceanic Rossby waves?",
+            "choices": [
+              "They have smaller vertical motion at the surface",
+              "Their horizontal motion is fastest at the equator",
+              "They move in a westward direction",
+              "They have been observed as early as the 1800s"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. They have smaller vertical motion at the surface. Source: the Dynamic Planet, question 2.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

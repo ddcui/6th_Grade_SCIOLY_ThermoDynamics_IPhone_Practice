@@ -30,10 +30,10 @@ Profiles are stored only on this device. The name is not sent to the AI tutor or
 
 From Today or Practice, choose a question bank under **Random test**.
 
-- **Real SciOly questions** draws from past tests, including questions adapted for multiple choice. Expand an answer after submitting to see its source. Thermodynamics has 413 questions, Remote Sensing has 22 and Anatomy and Physiology has 11. Other events show an availability message. The 32 original questions inspired by past tests stay outside both random banks.
+- **Real SciOly questions** draws from past tests, including questions adapted for multiple choice. Expand an answer after submitting to see its source. Thermodynamics has 413 questions. Remote Sensing has 109, Water Quality 98, Anatomy and Physiology 93, Designer Genes 54, Chemistry Lab 39, Circuit Lab 28, Dynamic Planet 33, Astronomy 24, Meteorology 10, Disease Detectives 5, Rocks and Minerals 5 and Solar System 5. Other events show an availability message. The 32 original questions inspired by past tests stay outside both random banks.
 - **AI-generated questions** draws from about 100 AI-generated questions bundled with each event (95 to 104 each; Thermodynamics has 104), plus any Cloud AI questions you save. Bundled questions work offline. Connect the Cloud AI tutor in Progress to generate three more at a time. Each batch uses the event curriculum and topic performance through the daily gateway. New questions stay available until the test page closes. Daily assignments and scores are independent.
 
-Real SciOly starts with 36 random questions in Thermodynamics and the full bank in events with fewer than 36. AI-generated tests start with 10 questions. Choose any length from one to the number of questions in that bank, then tap **Start test**. Each test draws questions without replacement. Use Previous and Next to change answers. On the last question, **Go to unanswered** finds skipped questions. Submit once all questions have answers, then expand any result to review the solution.
+Real SciOly starts with 36 random questions and uses the full bank in events with fewer than 36. AI-generated tests start with 10 questions. Choose any length from one to the number of questions in that bank, then tap **Start test**. Each test draws questions without replacement. Use Previous and Next to change answers. On the last question, **Go to unanswered** finds skipped questions. Submit once all questions have answers, then expand any result to review the solution.
 
 Past questions and saved AI questions work offline. Generating new questions requires a connection. Closing the test clears the session. Scores stay separate from daily progress and weekly challenges.
 
@@ -552,3 +552,17 @@ All three phases of the [Google Docs features roadmap](#2027-01-01--notes-google
 **Verified.** `swift run StorageChecks` passes. The new checks save a note with a heading, a bullet, a numbered item and strikethrough, reopen the database and compare the note. They check that a block outside the text is rejected, that a note saved without the new fields decodes with defaults, and that word counts ignore extra spaces. `docs/test_schema.py` passes. `xcodebuild` builds HeatLab for the iPhone 18 Pro simulator with no warnings from the edited files.
 
 **Not yet checked.** The simulator tool here cannot tap, so the notes screens were not viewed or used. Still to check on a device or simulator: how bullet and number markers draw in the editor, how headings look beside body text, Return on an empty list item, long titles wrapping, and the toolbar's scrolling at large text sizes. Numbered lists rely on UIKit's list markers, which may need adjusting after a visual check.
+
+### 2027-01-01 — Past-test questions for each event
+
+The Tests folder, the Division B folder and the Hylas SO folder were read for multiple-choice questions. 892 PDFs were converted to text, and 72 Word files were read. Each question was matched to one of the 32 app events by folder and file name, and each test was paired with the answer key in its folder.
+
+**What changed.** 470 questions with an official key answer now appear in 12 event catalogs under stable IDs `real-<event>-<hash>`. They are listed under **Real SciOly questions** in Random test. Daily questions and the weekly challenge draw from each catalog, so the new questions reach them too. Existing IDs, progress and scores are unchanged, and Thermodynamics is unchanged.
+
+**Workbook.** [The question bank](question_bank_with_diagram_descriptions.xlsx) gains 2,241 question rows under test IDs R001 to R141, with 474 keyed rows, and 141 rows on the Summary sheet. Keyed rows are marked "Key from test key; needs review". The other 1,767 rows are marked "Needs key".
+
+**Filtering.** An item was left out when it needs an image, figure, table or diagram, has fewer than three or more than five options, reads like instructions or a scoring line, or repeats another question in the same event. Free-response, cipher and build tasks are not multiple choice and are not included.
+
+**Verification.** Answers were read from the key text only. Keys shown as images or highlights have no text, so their questions stay in the workbook without answers. A read-through of 14 sampled keyed questions showed no wrong answers, but that is a sample, not a review, and the keys have not been checked against the source pages. `docs/test_topics.py` now accepts three- to five-option past-test questions with a source label for `real-` IDs. The two older past-test rows already needed that, and the check failed at HEAD. `swift run StorageChecks` passed on a clean export of this commit, including the per-event counts and the 36-question default.
+
+**Not covered.** Events without an app catalog, such as Entomology, Machines, Materials Science, Metric Mastery, Potions and Poisons and Ornithology, have tests in the folder but nowhere to show them. Twenty of the 32 app events, Thermodynamics among them, got no new questions from the folder. The PDFs and Word files remain untracked in `Tests/` and the Division folders.

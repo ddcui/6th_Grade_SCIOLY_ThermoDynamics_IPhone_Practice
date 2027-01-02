@@ -288,6 +288,20 @@
             "explanation": "H marks high pressure centers.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-9f12931c",
+            "prompt": "[1] (SATA) In which of the following locations exist temperature inversions?",
+            "choices": [
+              "Tropopause",
+              "Stratopause",
+              "Thermopause",
+              "Exopause"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Tropopause. Source: the Archimedean Test Folder 2026, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -561,6 +575,21 @@
             "explanation": "Humidity refers to water vapor.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-5426b972",
+            "prompt": "[1] (MCQ) Which of the following layers of the atmosphere has the highest temperature?",
+            "choices": [
+              "Troposphere",
+              "Stratosphere",
+              "Mesosphere",
+              "Thermosphere",
+              "Exosphere"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Thermosphere. Source: the Archimedean Test Folder 2026, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -834,6 +863,20 @@
             "explanation": "Cold fronts advance into warmer air.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-58f9f735",
+            "prompt": "[1] (MCQ) Which of the following boundaries define the “edge” of the atmosphere?",
+            "choices": [
+              "Exopause",
+              "Karman Line",
+              "Bergeron Line",
+              "Balmer Line"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Karman Line. Source: the Archimedean Test Folder 2026, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1128,6 +1171,20 @@
             "explanation": "Pressure is often reported in hectopascals or millibars.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-7de0ae65",
+            "prompt": "[1] (MCQ) According to Earth’s energy budget, how much energy is absorbed by land and oceans?",
+            "choices": [
+              "16%",
+              "89%",
+              "51%",
+              "23%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 51%. Source: the Archimedean Test Folder 2026, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1401,6 +1458,20 @@
             "explanation": "Northern hemisphere winds deflect to the right.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-37facc0d",
+            "prompt": "[1] (MCQ) Which of the following does NOT determine how much insolation is received at a surface?",
+            "choices": [
+              "Latitude",
+              "Length of the day",
+              "Transparency of the atmosphere",
+              "Longitude"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Longitude. Source: the Archimedean Test Folder 2026, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1674,6 +1745,20 @@
             "explanation": "Cumulonimbus clouds produce thunderstorms.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-951aa2ad",
+            "prompt": "[1] (MCQ) Wet soil changes temperature at a slower rate than dry soil. This means wet soil has a ___ average heat capacity than dry soil.",
+            "choices": [
+              "Lower",
+              "Higher",
+              "Same",
+              "Unrelated"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Higher. Source: the Archimedean Test Folder 2026, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1968,6 +2053,20 @@
             "explanation": "Readings above average often mean high pressure.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-872ffbbc",
+            "prompt": "[2] (MCQ) Which of the following is NOT indicative of a 100% relative humidity?",
+            "choices": [
+              "Evaporation no longer occurs",
+              "The dry bulb temperature is equal to the wet bulb temperature",
+              "Fog begins to form",
+              "Virga forms"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Virga forms. Source: the Archimedean Test Folder 2026, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2241,6 +2340,20 @@
             "explanation": "Inversions trap cool air near the surface.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-ae3ad3cc",
+            "prompt": "[1] (MCQ) The warming of a chinook wind as it moves downslope is an ____ process.",
+            "choices": [
+              "Isothermal",
+              "Isobaric",
+              "Adiabatic",
+              "Expansionary"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Adiabatic. Source: the Archimedean Test Folder 2026, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2514,6 +2627,20 @@
             "explanation": "Obstacles and surfaces influence measurements.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-623d363e",
+            "prompt": "[1] (MCQ) Which of the following cloud types would you expect to reflect the most solar radiation away from Earth?",
+            "choices": [
+              "Altostratus",
+              "Cirrocumulus",
+              "Cumulonimbus",
+              "Stratus"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Cumulonimbus. Source: the Archimedean Test Folder 2026, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2808,6 +2935,20 @@
             "explanation": "Jet streams guide weather systems.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-meteorology-19c5c1aa",
+            "prompt": "[1] (MCQ) Which of the following cloud types would you expect to “trap” the most solar radiation?",
+            "choices": [
+              "Altocumulus",
+              "Cirrus",
+              "Cumulonimbus",
+              "Cumulus"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Cirrus. Source: the Archimedean Test Folder 2026, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },

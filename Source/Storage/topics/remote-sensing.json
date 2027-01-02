@@ -315,6 +315,92 @@
             "explanation": "Optical sensors detect reflected sunlight.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-c8e02b7b",
+            "prompt": "(2) Which instrument aboard the Aqua satellite measures 36 spectral bands of visible and infrared radiation and obtains global coverage about every 1–2 days?",
+            "choices": [
+              "AIRS",
+              "MODIS",
+              "CERES",
+              "VIIRS",
+              "Cloud Profiling Radar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. MODIS. Source: the Remote Sensing 2026, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-6f757f35",
+            "prompt": "(2) As climate warms, heat waves over mid-latitude continents have intensified most strongly because:",
+            "choices": [
+              "Increased nocturnal radiative cooling enhances boundary-layer mixing",
+              "Reduced soil moisture limits evaporative cooling",
+              "Strengthened polar jet streams trap air masses over land",
+              "Enhanced aerosol loading increases reflection of shortwave radiation",
+              "Declining greenhouse gas forcing reduces longwave absorption"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Reduced soil moisture limits evaporative cooling. Source: the Remote Sensing 2026, question 37.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-89adb5f4",
+            "prompt": "Which of the following correctly ranks the GWP-100 of the four gasses, from least to greatest?",
+            "choices": [
+              "CO 2 , CH 4 , N 2 O, SF 6",
+              "CO 2 , N 2 O, CH 4 , SF 6",
+              "SF 6 , N 2 O, CH 4 , CO 2",
+              "SF 6 , CH 4 , N 2 O, CO 2"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. CO 2 , CH 4 , N 2 O, SF 6. Source: the Ann Arbor Pioneer High School, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-08660c69",
+            "prompt": "When a light ray travels from air into a plane of Pyrex, which of the following properties will stay constant?",
+            "choices": [
+              "Wavelength",
+              "Speed",
+              "Frequency",
+              "Intensity"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Frequency. Source: the Niskayuna High School, question 28.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-1601c388",
+            "prompt": "What is the most recent satellite in the JASON mission?",
+            "choices": [
+              "TOPEX/Poseidon",
+              "JASON-3",
+              "Sentinel-6 Michael Freilich",
+              "Sentinel-6B"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Sentinel-6B. Source: the Remote Sensing, question 25.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-bc8d6c37",
+            "prompt": "Why does Greenland have a negative radiative flux during the summer? (1)",
+            "choices": [
+              "More ice melts and flows out",
+              "Less runoff during the summer",
+              "High albedo of ice sheet reflects most incoming solar radiation",
+              "Stronger summer winds remove ice from the surface 3 2025 GGSO Invitational Remote Sensing Exam"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. High albedo of ice sheet reflects most incoming solar radiation. Source: the Remote Sensing, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -616,6 +702,93 @@
             "explanation": "Visible wavelengths are measured in nanometers.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-eeb09557",
+            "prompt": "(2) In Suomi-NPP CERES data, which wavelength groups are used to assess outgoing radiation?",
+            "choices": [
+              "Shortwave and Longwave",
+              "UV and Thermal IR",
+              "UV and Visible",
+              "Visible and Near IR",
+              "Only Thermal IR"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Shortwave and Longwave. Source: the Remote Sensing 2026, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-0ca2fa46",
+            "prompt": "(2) Which biome is projected to expand poleward the fastest under current warming trends?",
+            "choices": [
+              "Tropical rainforest",
+              "Temperate deciduous forest",
+              "Tundra",
+              "Mediterranean shrubland",
+              "Boreal forest"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. Boreal forest. Source: the Remote Sensing 2026, question 39.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-42ac7e31",
+            "prompt": "Which instrument aboard GOES-16 is used to measure air temperature?",
+            "choices": [
+              "ABI",
+              "GLM",
+              "MAG",
+              "SEISS"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. ABI. Source: the Ann Arbor Pioneer High School, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-277c0ba3",
+            "prompt": "What percentage of the total world production of carbon dioxide is directly caused by agricultural land use changes?",
+            "choices": [
+              "5%",
+              "10%",
+              "20%",
+              "30%",
+              "40%"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 10%. Source: the Niskayuna High School, question 41.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-b8925958",
+            "prompt": "What year was CALIPSO launched?",
+            "choices": [
+              "2004",
+              "2005",
+              "2006",
+              "2007"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 2006. Source: the Remote Sensing, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-48bbd667",
+            "prompt": "Which of the following satellites does not have low Earth orbit (LEO)? (1)",
+            "choices": [
+              "GOES",
+              "CloudSat",
+              "SuomiNPP",
+              "ECOSAT"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. GOES. Source: the Remote Sensing, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -917,6 +1090,78 @@
             "explanation": "NDVI compares red and near-infrared reflectance.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-0384a5dc",
+            "prompt": "(2) According to the mission data, the Gravity Recovery and Climate Experiment (GRACE) satellites measured changes in Earth’s gravity field that help separate the “mass” component of sea-level rise. Which of the following is not a direct output from GRACE for sea-level studies?",
+            "choices": [
+              "Ocean mass change",
+              "Ice-sheet mass loss",
+              "Thermal expansion of sea water",
+              "Hydrologic redistribution",
+              "Ground‐water storage change"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Thermal expansion of sea water. Source: the Remote Sensing 2026, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-5d231056",
+            "prompt": "(2) A common ecological pattern observed as mountain ecosystems warm is:",
+            "choices": [
+              "Alpine meadows expanding downslope into montane forests",
+              "Treelines migrating upward, compressing alpine biodiversity",
+              "Increased persistence of cold-adapted species at low elevations",
+              "Greater snow cover increasing habitat availability for tundra species",
+              "Downslope movement of tropical cloud forests due to warming 10 Short Response Questions:"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Treelines migrating upward, compressing alpine biodiversity. Source: the Remote Sensing 2026, question 40.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-035bbeaf",
+            "prompt": "Which of the following is not a limitation of remote sensing data compared to climate models?",
+            "choices": [
+              "Atmospheric conditions",
+              "Data processing",
+              "Sensor resolutions",
+              "Simplifying assumptions"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Simplifying assumptions. Source: the Ann Arbor Pioneer High School, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-8cf2e33b",
+            "prompt": "What is the albedo of freshly fallen snow? (1)",
+            "choices": [
+              "0.1",
+              "0.4",
+              "0.6",
+              "0.9"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 0.9. Source: the West-Windsor Plainsboro South High School, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-97e21118",
+            "prompt": "In what year did OCO fail to launch?",
+            "choices": [
+              "2006",
+              "2009",
+              "2011",
+              "2014"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 2009. Source: the Remote Sensing, question 27.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1239,6 +1484,77 @@
             "explanation": "Digital numbers store sensor values.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-bd2131c2",
+            "prompt": "(2) Which of the following statements is true regarding the interpretation of radiative-energy flux measurements from CERES on Suomi NPP?",
+            "choices": [
+              "It only measures outgoing longwave radiation",
+              "It has no sensitivity to solar irradiance or reflected sunlight",
+              "It uses three broadband channels: total, shortwave, and window bands",
+              "It measures only surface fluxes, not top‐of‐atmosphere fluxes",
+              "It only uses shortwave broadband channels"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. It uses three broadband channels: total, shortwave, and window bands. Source: the Remote Sensing 2026, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-fa3a0ea3",
+            "prompt": "The greenhouse effect is caused by the interaction between gas molecules and which type of electromagnetic radiation?",
+            "choices": [
+              "Radio",
+              "Microwave",
+              "Infrared",
+              "Ultraviolet"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Infrared. Source: the Ann Arbor Pioneer High School, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-e2c5cb19",
+            "prompt": "Approximately what percent of carbon dioxide produced by humans is absorbed by the ocean?",
+            "choices": [
+              "10%",
+              "20%",
+              "30%",
+              "40%"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 30%. Source: the Ann Arbor Pioneer High School, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-00e108a4",
+            "prompt": "When did Keeling curve record keeping begin?(1)",
+            "choices": [
+              "1956",
+              "1957",
+              "1958",
+              "1959"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 1958. Source: the West-Windsor Plainsboro South High School, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-54ffc57c",
+            "prompt": "From where was OCO-3 launched?",
+            "choices": [
+              "Vandenburg Air Force Base, CA",
+              "Cape Canaveral, FL",
+              "Mojave Air and Space Port, CA",
+              "Pacific Spaceport Complex, AK"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Cape Canaveral, FL. Source: the Remote Sensing, question 29.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1540,6 +1856,77 @@
             "explanation": "Thermal sensors detect heat radiation.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-cfbb0792",
+            "prompt": "(2) When interpreting sea-level rises from Jason, what is the steric component of sea-level rise?",
+            "choices": [
+              "Increase due to thermal expansion of sea water",
+              "Increase due to groundwater extraction",
+              "Increase due to addition of mass from melting ice",
+              "Increase due to ocean circulation changes",
+              "Increase due to tidal amplification"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Increase due to thermal expansion of sea water. Source: the Remote Sensing 2026, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-484ae73f",
+            "prompt": "Which of the following correctly arranges the albedos of the surfaces, from least to greatest?",
+            "choices": [
+              "Open ocean, deciduous forest, snow",
+              "Deciduous forest, open ocean, snow",
+              "Deciduous forest, snow, open ocean",
+              "Snow, open ocean, deciduous forest"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Open ocean, deciduous forest, snow. Source: the Ann Arbor Pioneer High School, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-822bbb64",
+            "prompt": "Which of the following best describes the difference between spectrometers and radiometers?",
+            "choices": [
+              "Spectrometers measure visible light, while radiometers measure radio waves",
+              "Spectrometers are passive sensors, while radiometers are active sensors",
+              "Spectrometers rely on specular reflection, while radiometers rely on diffuse reflection",
+              "Spectrometers can distinguish multiple wavelengths, while radiometers cannot"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Spectrometers can distinguish multiple wavelengths, while radiometers cannot. Source: the Ann Arbor Pioneer High School, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-da42aa7f",
+            "prompt": "What happened to CloudSAT in February of 2018? (1)",
+            "choices": [
+              "It was launched",
+              "It was shut down",
+              "It was moved to a higher orbit",
+              "It was moved to a lower orbit"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. It was moved to a lower orbit. Source: the West-Windsor Plainsboro South High School, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-ce7a0b94",
+            "prompt": "When is GRACE-C planned to launch?",
+            "choices": [
+              "April 2028",
+              "June 2028",
+              "December 2028",
+              "January 2029"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. December 2028. Source: the Remote Sensing, question 30.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1841,6 +2228,77 @@
             "explanation": "Atmospheric correction improves accuracy.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-34216298",
+            "prompt": "(2, TB4) The Orbiting Carbon Observatory‐2 satellite is used to assess greenhouse-gases distributions. For interpreting such data in relation to radiative forcing, which of the following would be most relevant?",
+            "choices": [
+              "The spatial resolution of the instrument",
+              "The vertical structure of the gas concentration",
+              "The number of satellites in the mission",
+              "The color produced by the clouds",
+              "The spectral band used to detect CO2 absorption"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. The spectral band used to detect CO2 absorption. Source: the Remote Sensing 2026, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-da40a54a",
+            "prompt": "What is the trend in Earth’s albedo and the largest cause of this trend?",
+            "choices": [
+              "Decreasing; melting of ice and snow",
+              "Decreasing; land use changes",
+              "Increasing; melting of ice and snow",
+              "Increasing; land use changes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Decreasing; melting of ice and snow. Source: the Ann Arbor Pioneer High School, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-5ae6b7cc",
+            "prompt": "When modeling sea ice, researchers observe that the rate of melting in the model is higher than what is observed in real life. Which of the following parameters of the model may have been overemphasized?",
+            "choices": [
+              "Albedo of ice",
+              "Evaporation",
+              "Incoming solar radiation",
+              "Positive sensible heat flux"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Incoming solar radiation. Source: the Ann Arbor Pioneer High School, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-706ebd95",
+            "prompt": "Which of the following is closest to the wavelength range of infrared? (1)",
+            "choices": [
+              "10 nm ~400 nm",
+              "400 nm ~ 700 nm",
+              "700 nm ~ 1 mm",
+              "1 mm ~ 1 m"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 700 nm ~ 1 mm. Source: the West-Windsor Plainsboro South High School, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-a4846c17",
+            "prompt": "What was Planck’s key breakthrough in modeling blackbody radiation?",
+            "choices": [
+              "He set a minimum energy for his standing waves",
+              "He developed calculus techniques to transform his equations to a solvable form",
+              "He indexed standing waves by frequency instead of wavelength",
+              "Applying contemporary results from quantum mechanics to blackbody radiation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. He set a minimum energy for his standing waves. Source: the Remote Sensing, question 31.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2163,6 +2621,77 @@
             "explanation": "A scene is one captured image area.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-8d0c0906",
+            "prompt": "(2) Meshell is looking at radiative flux data from CERES on Suomi NPP and notes an increase in outgoing shortwave (SW) flux over a desert region between two time periods. Which interpretation is most plausible?",
+            "choices": [
+              "The instrument calibration is wrong because SW cannot increase",
+              "More solar radiation is being reflected back to space",
+              "The desert albedo has decreased",
+              "More solar radiation is being absorbed by the surface",
+              "There is a cool in surface temperature 4"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. More solar radiation is being reflected back to space. Source: the Remote Sensing 2026, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-a16d95a8",
+            "prompt": "Which of the following combinations of cloud conditions will create the smallest daily temperature range?",
+            "choices": [
+              "Clear skies in the day and clear skies at night",
+              "Clear skies in the day and cloudy skies at night",
+              "Cloudy skies in the day and clear skies at night",
+              "Cloudy skies in the day and cloudy skies at night"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Cloudy skies in the day and cloudy skies at night. Source: the Ann Arbor Pioneer High School, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-79dab2e5",
+            "prompt": "Which of the following resources is most easily detected using gravitational methods?",
+            "choices": [
+              "Groundwater",
+              "Iron",
+              "Petroleum",
+              "Vegetation"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Groundwater. Source: the Ann Arbor Pioneer High School, question 25.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-21fbad93",
+            "prompt": "What is the refractive index of water? (1)",
+            "choices": [
+              "1.33",
+              "1.52",
+              "1.79",
+              "1.95"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 1.33. Source: the West-Windsor Plainsboro South High School, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-14ba85e7",
+            "prompt": "State how the Planck function and Stefan-Boltzmann law are related.",
+            "choices": [
+              "Integrating (summing) the Stefan-Boltzmann law over all wavelengths gives the Planck function",
+              "Integrating (summing) the Planck function over all wavelengths gives the Stefan-Boltzmann law",
+              "Multiplying the Planck function by a wavelength-dependent interference term produces the Stefan-Boltzmann law",
+              "Multiplying the Stefan-Boltzmann law by a wavelength-dependent interference term produces the Planck function"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Integrating (summing) the Planck function over all wavelengths gives the Stefan-Boltzmann law. Source: the Remote Sensing, question 32.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2464,6 +2993,77 @@
             "explanation": "Georeferencing ties images to maps.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-53bbd94c",
+            "prompt": "(2) In an aerosol retrieval from MODIS, Amanda observes a thick aerosol plume over a bright desert surface. What is a common interpretation challenge she will face?",
+            "choices": [
+              "Aerosols cannot exist over desert landscapes",
+              "Bright surface reflectance biases optical depth",
+              "Desert surfaces almost always absorb all aerosols",
+              "Aerosol plumes over desert tend to be metallic in nature",
+              "There is no challenge, retrievals are always accurate"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Bright surface reflectance biases optical depth. Source: the Remote Sensing 2026, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-314a37c8",
+            "prompt": "For a perfect blackbody, the radiant exitance is _______ proportional to the _______ power of its temperature.",
+            "choices": [
+              "Directly; third",
+              "Directly; fourth",
+              "Inversely; third",
+              "Inversely; fourth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Directly; fourth. Source: the Ann Arbor Pioneer High School, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-4fa4971c",
+            "prompt": "ATMS and CrIS are both aboard _______ and CrIS operates at _______ wavelengths.",
+            "choices": [
+              "CALIPSO; shorter",
+              "CALIPSO; longer",
+              "Suomi NPP; shorter",
+              "Suomi NPP; longer"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Suomi NPP; longer. Source: the Ann Arbor Pioneer High School, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-d83edecb",
+            "prompt": "What type of orbit allows the satellite to cover most of the Earth’s surface over a period of time? (1)",
+            "choices": [
+              "West-east orbits",
+              "Sun-synchronous orbits",
+              "Geostationary orbits",
+              "Near-polar orbits"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Near-polar orbits. Source: the West-Windsor Plainsboro South High School, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-390056d9",
+            "prompt": "Which of the following subregions of UV penetrates the ozone layer in greatest quantity?",
+            "choices": [
+              "UV-a",
+              "UV-b",
+              "UV-c",
+              "None pierce the ozone layer."
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. UV-a. Source: the Remote Sensing, question 33.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2764,6 +3364,77 @@
             "explanation": "Change detection finds differences over time.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-1c5526d6",
+            "prompt": "(2) What key characteristic makes CALIPSO’s polarization lidar capable of detecting thin clouds and aerosols that radar often cannot?",
+            "choices": [
+              "It uses microwave pulses that penetrate clouds",
+              "It measures solar reflectance at multiple wavelengths",
+              "It emits laser pulses sensitive to small particles",
+              "It observes only the thermal infrared spectrum",
+              "It uses passive imaging to detect scattered sunlight"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. It emits laser pulses sensitive to small particles. Source: the Remote Sensing 2026, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-0d629fde",
+            "prompt": "Which of the following frequencies would be expected of light coming from a LiDAR sensor?",
+            "choices": [
+              "3 x 10 5 Hz",
+              "3 x 10 8 Hz",
+              "3 x 10 11 Hz",
+              "3 x 10 14 Hz"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 3 x 10 14 Hz. Source: the Ann Arbor Pioneer High School, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-dc6977ee",
+            "prompt": "A blackbody emits its maximum radiative energy at a wavelength centered around 8.0 microns. What is the estimated temperature of the blackbody?",
+            "choices": [
+              "1700 K",
+              "600K",
+              "2900K",
+              "360K"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 360K. Source: the Niskayuna High School, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-f633ac8f",
+            "prompt": "What is the approximate wavelength range in the entire infrared portion of the EM spectrum? (1)",
+            "choices": [
+              "2.5 μm to 25 μm",
+              "700 nm to 1 mm",
+              "70 nm to 25 mm",
+              "2.5 nm to 75 μm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 700 nm to 1 mm. Source: the West-Windsor Plainsboro South High School, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-d63f4cb4",
+            "prompt": "Which type of scattering is an inelastic version of Rayleigh scattering?",
+            "choices": [
+              "Mie",
+              "Raman",
+              "Compton",
+              "Broullin"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Raman. Source: the Remote Sensing, question 38.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -3086,6 +3757,78 @@
             "explanation": "Fire scars mark burned areas.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-64f41dd3",
+            "prompt": "(2) Why is the ability to track a volcanic plume across 11,000 miles significant for global forecasting?",
+            "choices": [
+              "It helps locate tectonic plate boundaries",
+              "It shows that volcanic aerosols remain only at low altitudes",
+              "It confirms that all volcanic emissions settle quickly into the ocean",
+              "It shows how aerosols can cross continents and affect distant regions",
+              "It proves that volcanic eruptions have no effect on climate"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. It shows how aerosols can cross continents and affect distant regions. Source: the Remote Sensing 2026, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-ee57763a",
+            "prompt": "Which device would be best used to measure the distance to the ground on an airplane?",
+            "choices": [
+              "Accelerometer",
+              "Crookes radiometer",
+              "Hyperspectral radiometer",
+              "Radar altimeter"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Radar altimeter. Source: the Ann Arbor Pioneer High School, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-7bf0d19e",
+            "prompt": "Which of the following instruments do Terra and Aqua have in common?",
+            "choices": [
+              "ETM+",
+              "CERES",
+              "MISR",
+              "MODIS",
+              "AMSR-E"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. MODIS. Source: the Niskayuna High School, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-20923cc0",
+            "prompt": "Thomas Midgley Jr. has been described as a “one-man environmental disaster” because in addition to leaded gasoline, he invented which substance while developing refrigerants?",
+            "choices": [
+              "The first CFC",
+              "The first HFC",
+              "The first HCFC",
+              "The first VOC"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. The first CFC. Source: the Remote Sensing, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-2589eea7",
+            "prompt": "In what layer of the atmosphere are greenhouse gases most likely to be present in? (1)",
+            "choices": [
+              "Ionosphere",
+              "Mesosphere",
+              "Troposphere",
+              "Thermosphere"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Troposphere. Source: the Remote Sensing, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3373,6 +4116,78 @@
             "explanation": "False positives are incorrect assignments.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-bd9167dd",
+            "prompt": "(2) Why does the western edge of the continent, especially along the Andes, appear much darker compared to surrounding areas?",
+            "choices": [
+              "Thick forest canopy completely blocks pigment detection",
+              "Steep mountains and sparse vegetation reduce reflectance",
+              "Snow cover saturates the anthocyanin signals",
+              "High chlorophyll concentration absorbs all wavelengths",
+              "Sensor malfunction along the mountain range"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Steep mountains and sparse vegetation reduce reflectance. Source: the Remote Sensing 2026, question 29.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-aa21c790",
+            "prompt": "The surface temperature of the Sun is around 5700 K. What range of the electromagnetic spectrum does its peak wavelength lie in?",
+            "choices": [
+              "Visible",
+              "Ultraviolet",
+              "X-ray",
+              "Gamma ray"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Visible. Source: the Ann Arbor Pioneer High School, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-8de4b0d7",
+            "prompt": "Which of the following is not a greenhouse gas?",
+            "choices": [
+              "Methane",
+              "Carbon Dioxide",
+              "Water Vapor",
+              "Chlorofluorocarbons",
+              "Oxygen"
+            ],
+            "correctIndex": 4,
+            "explanation": "Official key answer: E. Oxygen. Source: the Niskayuna High School, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-5c029208",
+            "prompt": "Imagine you are a scientist in the 1970s who agrees that the world is rapidly cooling as it loses heat to space. If you want to warm the Earth as fast as possible through releasing greenhouse gases, which one should you release?",
+            "choices": [
+              "HFCs",
+              "N2O",
+              "SF6",
+              "PFCs"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. SF6. Source: the Remote Sensing, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-f063c503",
+            "prompt": "Which of the following tools is most likely to be used in order to track data about changes in albedo? (1)",
+            "choices": [
+              "GRACE",
+              "NDVI",
+              "INSAR",
+              "MODIS"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. MODIS. Source: the Remote Sensing, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3660,6 +4475,77 @@
             "explanation": "Legends translate colors to meaning.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-47e152e3",
+            "prompt": "(2) Which greenhouse gas has the largest direct radiative forcing relative to its atmospheric concentration?",
+            "choices": [
+              "CO2",
+              "CH4",
+              "N2O",
+              "CFC-12"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. CFC-12. Source: the Remote Sensing 2026, question 31.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-f2e6f6cf",
+            "prompt": "Which combination of aerosols will create the greatest warming in the troposphere?",
+            "choices": [
+              "Black carbon and ozone",
+              "Black carbon and sulfur dioxide",
+              "Dust and ozone",
+              "Dust and sulfur dioxide"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Black carbon and ozone. Source: the Ann Arbor Pioneer High School, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-03d5f910",
+            "prompt": "What phenomenon can not be attributed to Rayleigh scattering?",
+            "choices": [
+              "The sky is blue",
+              "Green Flash at sunset",
+              "Blue haze is distant mountains",
+              "The sunset is orange",
+              "Slightly blue color of Ice and Snow Shadows"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Green Flash at sunset. Source: the Niskayuna High School, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-79bd3d41",
+            "prompt": "Which ocean region, a victim of eutrophication, is a famous ‘dead zone’?",
+            "choices": [
+              "North Pacific Gyre",
+              "Mediterranean Sea",
+              "Arabian Sea",
+              "Gulf Coast"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Gulf Coast. Source: the Remote Sensing, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-4673e9bc",
+            "prompt": "Which of the following is not a passive sensor? (1)",
+            "choices": [
+              "Radiometer",
+              "Spectrometer",
+              "Lidar",
+              "Accelerometer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Lidar. Source: the Remote Sensing, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -3744,6 +4630,77 @@
             "explanation": "A consistent offset is systematic error.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-26dd22a8",
+            "prompt": "(2) During a strong El Niño event, which of the following changes typically occurs?",
+            "choices": [
+              "Strengthening of the Walker Circulation",
+              "Enhanced upwelling along the Peruvian coast",
+              "Eastward shift of warm SST anomalies",
+              "Cooler-than-average SSTs in the central Pacific"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Eastward shift of warm SST anomalies. Source: the Remote Sensing 2026, question 32.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-d4c8ceea",
+            "prompt": "Which of the following is considered a trace gas in the atmosphere?",
+            "choices": [
+              "Ar",
+              "CO 2",
+              "O 2",
+              "N 2"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. CO 2. Source: the Ann Arbor Pioneer High School, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-a1c5a66b",
+            "prompt": "What is Earth’s approximate albedo?",
+            "choices": [
+              "0.3",
+              "0.2",
+              "0.15",
+              "0.45",
+              "0.5"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 0.3. Source: the Niskayuna High School, question 13.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-ede8ff78",
+            "prompt": "What is the Ozone Depletion Potential of trichlorofluoromethane (CFC-11)?",
+            "choices": [
+              "0.1",
+              "0.3",
+              "1.0",
+              "23.1"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 1.0. Source: the Remote Sensing, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-9f1059ca",
+            "prompt": "What is the most abundant greenhouse gas in the troposphere? (1)",
+            "choices": [
+              "Carbon Dioxide",
+              "Ozone",
+              "Ammonia",
+              "Water vapor 2 2025 GGSO Invitational Remote Sensing Exam"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Water vapor 2 2025 GGSO Invitational Remote Sensing Exam. Source: the Remote Sensing, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3821,6 +4778,77 @@
             "explanation": "Seasonal changes affect reflectance.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-2cd7513d",
+            "prompt": "(2) Where does atmospheric carbon removed by biological pump processes usually end up?",
+            "choices": [
+              "Deep ocean dissolved inorganic form",
+              "Tropospheric aerosols",
+              "Soil ammonium pools",
+              "Stratospheric ozone formations"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Deep ocean dissolved inorganic form. Source: the Remote Sensing 2026, question 33.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-bc08f310",
+            "prompt": "Which of the following best describes passive sensors?",
+            "choices": [
+              "Are often less expensive",
+              "Can operate at night-time",
+              "Can penetrate dense cloud cover",
+              "Require continuous power consumption"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Are often less expensive. Source: the Ann Arbor Pioneer High School, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-650c7772",
+            "prompt": "What is the third most prevalent greenhouse gas?",
+            "choices": [
+              "Methane",
+              "Water Vapor",
+              "Carbon Dioxide",
+              "Nitrous Oxide",
+              "Ozone"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Nitrous Oxide. Source: the Niskayuna High School, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-abe4a839",
+            "prompt": "Which of the following effects of climate change is least responsible for global sea level rise?",
+            "choices": [
+              "Melting of Greenland Ice Sheet",
+              "Thermal expansion of water",
+              "Increased precipitation",
+              "Melting of sea ice"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Melting of sea ice. Source: the Remote Sensing, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-032c93e6",
+            "prompt": "Which is not a characteristic of an El Nino event? (1)",
+            "choices": [
+              "Decreased rainfall in the Pacific Northwest",
+              "Typically occurs during December - May",
+              "Increases the amount of hurricane activity in the North Atlantic Basin",
+              "Decreases upwelling on the west coast of South America"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Increases the amount of hurricane activity in the North Atlantic Basin. Source: the Remote Sensing, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -3898,6 +4926,77 @@
             "explanation": "Comparable dates reduce seasonal bias.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-4142b35a",
+            "prompt": "(2) Which of the following has the highest albedo?",
+            "choices": [
+              "Clouds",
+              "Concrete",
+              "Water",
+              "Grass"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Clouds. Source: the Remote Sensing 2026, question 34.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-c0612369",
+            "prompt": "Increased concentration of aerosols will create a _______ number of _______ water droplets.",
+            "choices": [
+              "Fewer; larger",
+              "Fewer; smaller",
+              "Greater; larger",
+              "Greater; smaller"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Greater; smaller. Source: the Ann Arbor Pioneer High School, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-e7d71661",
+            "prompt": "What is another name for the strengthening of light beams by scattering or absorption?",
+            "choices": [
+              "Amplification",
+              "Diffraction",
+              "Attenuation",
+              "Diffusion",
+              "Refraction"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Amplification. Source: the Niskayuna High School, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-4cc68b1d",
+            "prompt": "The A-train satellite constellation presently includes all of the following except:",
+            "choices": [
+              "GCOM-W1",
+              "Aura",
+              "CloudSat",
+              "Aqua"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. CloudSat. Source: the Remote Sensing, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-1dca7778",
+            "prompt": "Which is not a characteristic of a La Nina event? (1)",
+            "choices": [
+              "Increases upwelling of the west coast of South America",
+              "Strengthens the effects of monsoons in Southeast Asia",
+              "Typically has cooler than average SSTs in the central Pacific",
+              "Increases the amount of rain in the southern United States"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Increases the amount of rain in the southern United States. Source: the Remote Sensing, question 9.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -3982,6 +5081,76 @@
             "explanation": "Active sensors do not rely on the sun.",
             "difficulty": 3,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-remote-sensing-8ebc0147",
+            "prompt": "(2) At what wavelength will a planet with a surface temperature of 73 K radiate the most energy?",
+            "choices": [
+              "39.7 nm",
+              "42 μm",
+              "10 nm",
+              "98 μm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 42 μm. Source: the Remote Sensing 2026, question 35.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-1c2fc169",
+            "prompt": "Which of the following cloud types typically has the greatest warming effect?",
+            "choices": [
+              "Cirrus",
+              "Cumulonimbus",
+              "Cumulus",
+              "Stratus"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Cirrus. Source: the Ann Arbor Pioneer High School, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-946226de",
+            "prompt": "What is closest to the period of GOES-19?",
+            "choices": [
+              "1 day (24 hours)",
+              "1 sidereal day (~23 hours, 56 minutes)",
+              "99 minutes",
+              "8.7 hours"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 1 sidereal day (~23 hours, 56 minutes). Source: the Niskayuna High School, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-f730d58d",
+            "prompt": "What is the name A-train short for?",
+            "choices": [
+              "Afternoon train",
+              "Atmospheric Observing train",
+              "Altimetry train",
+              "Aqua train"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Afternoon train. Source: the Remote Sensing, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-e4d6360a",
+            "prompt": "What is not a use of Doppler radar in meteorology? (1)",
+            "choices": [
+              "Tracks the velocity using different colors to represent movement away and towards the radar",
+              "Shows the amount of rainfall an area receives",
+              "Can display events such as hurricanes, thunderstorms, and tornadoes",
+              "Can show the boundaries of an occluded front"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Can show the boundaries of an occluded front. Source: the Remote Sensing, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -4030,6 +5199,77 @@
             "correctIndex": 1,
             "explanation": "A systematic error like shadows should be investigated and corrected, not ignored.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-caf8c1ca",
+            "prompt": "(2) Why does global warming increase extreme precipitation events?",
+            "choices": [
+              "Warmer air increases lapse rate",
+              "The Clausius–Clapeyron relationship increases atmospheric moisture capacity",
+              "Aerosols suppress convective activity",
+              "Higher CO2 levels directly accelerate cloud droplet formation",
+              "Warmer oceans reduce tropospheric stability 9"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. The Clausius–Clapeyron relationship increases atmospheric moisture capacity. Source: the Remote Sensing 2026, question 36.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-df475641",
+            "prompt": "According to Planck’s radiation law, which of the following will decrease when the temperature of a blackbody increases?",
+            "choices": [
+              "Albedo",
+              "Peak wavelength of the spectrum",
+              "Spectral energy density",
+              "Total radiated energy"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Peak wavelength of the spectrum. Source: the Ann Arbor Pioneer High School, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-5d8c3dc9",
+            "prompt": "Which satellite observed the collapse of the Larsen-B Ice Shelf?",
+            "choices": [
+              "Landsat 9",
+              "Aqua",
+              "Terra",
+              "SPOT"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Terra. Source: the Niskayuna High School, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-296e4992",
+            "prompt": "What type of orbit do the A-train satellites follow?",
+            "choices": [
+              "Geosynchronous",
+              "Sun-synchronous",
+              "Transitional Orbit",
+              "High Earth Orbit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Sun-synchronous. Source: the Remote Sensing, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-remote-sensing-2851c38e",
+            "prompt": "In what case would you use an active sensor rather than a passive one? (1)",
+            "choices": [
+              "Detecting thermal radiation of crops",
+              "Observing data at night",
+              "Observing broad areas of the Earth",
+              "Measuring natural energy emitted or reflected energy from the Earth"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Observing data at night. Source: the Remote Sensing, question 13.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

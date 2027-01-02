@@ -190,6 +190,48 @@
             "explanation": "Elements contain only one kind of atom.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-a92b932c",
+            "prompt": "Which of the following increases the rate of a chemical reaction?",
+            "choices": [
+              "Decreasing temperature",
+              "Decreasing reactant concentration",
+              "Increasing surface area of a solid reactant",
+              "Using an inert solvent"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Increasing surface area of a solid reactant. Source: the Garnet Valley, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-4a1f5ed5",
+            "prompt": "What is the theoretical mass of water produced by combusting 5.0 g of methane?",
+            "choices": [
+              "5.6 g",
+              "9.0 g",
+              "11.3 g",
+              "13.5 g"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 11.3 g. Source: the Garnet Valley, question 23.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-166e5123",
+            "prompt": "What is the average rate of disappearance of N2O5 between 25 and 50 minutes? (1pt)",
+            "choices": [
+              "4.82 x 10-3 atm/min",
+              "9.64 x 10-3 atm/min",
+              "1.20 x 10-3 atm/min",
+              "10.0 x 10-3 atm/min"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 9.64 x 10-3 atm/min. Source: the Chem Lab, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -379,6 +421,48 @@
             "explanation": "Compounds have fixed ratios.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-01d47a42",
+            "prompt": "The rate law for the reaction A + B → C is rate = k[A]2[B]. What happens to the rate if [A] is halved and [B] is doubled?",
+            "choices": [
+              "Rate is unchanged",
+              "Rate is halved",
+              "Rate is quartered",
+              "Rate is doubled"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Rate is halved. Source: the Garnet Valley, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-e4eb4bec",
+            "prompt": "Which undergoes E1 elimination fastest?",
+            "choices": [
+              "1-butanol",
+              "2-butanol",
+              "tert-butanol",
+              "Methanol"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. tert-butanol. Source: the Garnet Valley, question 24.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-105271aa",
+            "prompt": "At 75 minutes into the reaction, what percentage of products will have been generated?",
+            "choices": [
+              "85.5 %",
+              "78.1%",
+              "95.4%",
+              "93.5%"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 93.5%. Source: the Chem Lab, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -540,6 +624,48 @@
             "explanation": "Mixtures keep their components.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-6ea830d7",
+            "prompt": "A reaction has units of rate = mol·L−1·s−1 and k = 0.50 L·mol−1·s−1. What is the order of the reaction?",
+            "choices": [
+              "Zero",
+              "First",
+              "Second",
+              "Third"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. Second. Source: the Garnet Valley, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-4d0d14dc",
+            "prompt": "What is the molecularity of the step: A + B → C?",
+            "choices": [
+              "Unimolecular",
+              "Bimolecular",
+              "Termolecular",
+              "Cannot be determined"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Bimolecular. Source: the Garnet Valley, question 25.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-bf8b218f",
+            "prompt": "If the concentration of X drops from 1.0 M to 0.25 M in 7 seconds, what is the approximate value of k?",
+            "choices": [
+              "0.10 s−1",
+              "0.20 s−1",
+              "0.30 s−1",
+              "0.40 s−1"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 0.20 s−1. Source: the Chem Lab, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -694,6 +820,48 @@
             "explanation": "Neutral solutions have pH 7.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-e9dd3a9f",
+            "prompt": "What is the activation energy for a reaction if its rate doubles for every 10°C increase in temperature?",
+            "choices": [
+              "~25 kJ/mol",
+              "~50 kJ/mol",
+              "~100 kJ/mol",
+              "~200 kJ/mol"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. ~50 kJ/mol. Source: the Garnet Valley, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-e84b160e",
+            "prompt": "Which best describes the transition state in a reaction?",
+            "choices": [
+              "The reactants",
+              "The products",
+              "A high-energy intermediate",
+              "The activated complex"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. The activated complex. Source: the Garnet Valley, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-96ce09a9",
+            "prompt": "Which of the following is the correct rate law for this reaction?",
+            "choices": [
+              "Rate=k[X]",
+              "Rate=k[X]2",
+              "Rate=k",
+              "Rate=k[X]−1"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Rate=k[X]. Source: the Chem Lab, question 20.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -855,6 +1023,48 @@
             "explanation": "Acids give off H⁺ ions.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-02567339",
+            "prompt": "Which compound will undergo the fastest SN1 reaction?",
+            "choices": [
+              "CH3Br",
+              "CH3CH2Br",
+              "(CH3)3CBr",
+              "CH3CH2CH2Br"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. (CH3)3CBr. Source: the Garnet Valley, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-a707eec0",
+            "prompt": "How many grams of CaCl2 are needed to prepare 250 mL of a 0.500 M solution? (Molar mass = 110.98 g/mol)",
+            "choices": [
+              "13.8 g",
+              "27.7 g",
+              "55.5 g",
+              "110.0 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 13.8 g. Source: the Garnet Valley, question 28.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-03a93df3",
+            "prompt": "What is the half-life of chemical X?",
+            "choices": [
+              "1.73 seconds",
+              "3.47 seconds",
+              "6.93 seconds",
+              "12.50 seconds Rate=k[A]4[B]2[C]1"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 3.47 seconds. Source: the Chem Lab, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1002,6 +1212,48 @@
             "explanation": "H2O has about 18 g/mol.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-767d7261",
+            "prompt": "Which of the following is not a valid elementary step in a reaction mechanism?",
+            "choices": [
+              "A → B",
+              "A + B → C",
+              "2A + B → C + D",
+              "A + B + C + D → E"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. A + B + C + D → E. Source: the Garnet Valley, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-d64d502f",
+            "prompt": "What is the theoretical number of molecules in 5.0 moles of a substance?",
+            "choices": [
+              "3.01×1023",
+              "6.02×1023",
+              "1.20×1024",
+              "3.01×1024"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. 3.01×1024. Source: the Garnet Valley, question 29.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-12559729",
+            "prompt": "The decomposition of H2O2 is first order with respect to H2O2. If the concentration of H2O2 is doubled, what happens to the rate?",
+            "choices": [
+              "It doubles",
+              "It triples",
+              "It is halved",
+              "It does not change"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. It doubles. Source: the Chem Lab, question 26.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1170,6 +1422,48 @@
             "explanation": "Precipitates are solids formed in solution.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-da182671",
+            "prompt": "Which of the following reactions will proceed fastest at room temperature?",
+            "choices": [
+              "Tertiary alkyl bromide with H2O",
+              "Primary alkyl chloride with OH−",
+              "Vinyl bromide with NH3",
+              "Aryl chloride with H2O"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Tertiary alkyl bromide with H2O. Source: the Garnet Valley, question 11.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-1e424cfa",
+            "prompt": "The Earth’s crust/mantle consists of numerous inorganic minerals with widely varying physical and chemical properties. One such mineral, perovskite (CaTiO3), is an important electronic component in solar cells and batteries. What is the formal scientific name of perovskite?",
+            "choices": [
+              "Titanium calcite",
+              "Titanium calcate",
+              "Calcium titanite",
+              "Calcium titanate"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Calcium titanate. Source: the Chem Lab, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-bbbfa5a6",
+            "prompt": "Why does the decomposition of H2O2 occur faster at higher temperatures?",
+            "choices": [
+              "Higher temperature decreases activation energy.",
+              "Higher temperature increases the number of molecules with sufficient energy to overcome activation energy.",
+              "Higher temperature changes the stoichiometry of the reaction.",
+              "Higher temperature decreases the frequency of collisions."
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Higher temperature increases the number of molecules with sufficient energy to overcome activation energy.. Source: the Chem Lab, question 27.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1331,6 +1625,34 @@
             "explanation": "Catalysts are recovered unchanged.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-fb091696",
+            "prompt": "What is the mole ratio of H2O to CO2 in the combustion of propane (C3H8)?",
+            "choices": [
+              "2:3",
+              "3:4",
+              "4:3",
+              "5:3"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 4:3. Source: the Garnet Valley, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-8bec0559",
+            "prompt": "Which of the following has the least number of molecules?",
+            "choices": [
+              "16 g of H2O",
+              "21 g of C3H6",
+              "84 g of CH4",
+              "47 g of N2O"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 21 g of C3H6. Source: the Chem Lab, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1492,6 +1814,34 @@
             "explanation": "Exothermic reactions release energy.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-a1dcebb5",
+            "prompt": "Which of the following reacts fastest with NaOH in an SN2 mechanism?",
+            "choices": [
+              "1-bromopropane",
+              "2-bromopropane",
+              "2-bromo-2-methylpropane",
+              "Allyl bromide"
+            ],
+            "correctIndex": 3,
+            "explanation": "Official key answer: D. Allyl bromide. Source: the Garnet Valley, question 14.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-8e63a0bd",
+            "prompt": "How many oxygen atoms are there in 15.0 grams of barium acetate?",
+            "choices": [
+              "1.42×1023 oxygen atoms",
+              "3.55×1023 oxygen atoms",
+              "7.10×1023 oxygen atoms",
+              "1.06×1024 oxygen atoms."
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 1.42×1023 oxygen atoms. Source: the Chem Lab, question 4.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1660,6 +2010,34 @@
             "explanation": "Total mass stays constant.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-11e60418",
+            "prompt": "A first-order reaction goes from 0.4 M to 0.1 M in 60 s. What is its half-life?",
+            "choices": [
+              "15 s",
+              "20 s",
+              "30 s",
+              "60 s"
+            ],
+            "correctIndex": 2,
+            "explanation": "Official key answer: C. 30 s. Source: the Garnet Valley, question 15.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-db9bbce9",
+            "prompt": "Water decomposes into oxygen and hydrogen gas. How many liters of oxygen gas at STP can be made from decomposing 14.5 mL of liquid water (assume the density of water is 1.00 g/ml)?",
+            "choices": [
+              "9.02 L",
+              "18.0 L",
+              "22.4 L",
+              "29.0 L"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 9.02 L. Source: the Chem Lab, question 6.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1821,6 +2199,34 @@
             "explanation": "Goggles protect eyes from splashes.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-e9c588e5",
+            "prompt": "Which of the following organic compounds is least reactive in electrophilic aromatic substitution?",
+            "choices": [
+              "Toluene",
+              "Nitrobenzene",
+              "Phenol",
+              "Aniline"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Nitrobenzene. Source: the Garnet Valley, question 16.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-c07745f5",
+            "prompt": "A student mixes 15.0 mL of 0.56 M sodium phosphate with 50.0 mL of 0.32 M barium nitrate. How many grams of precipitate will be formed?",
+            "choices": [
+              "2.5 g",
+              "3.2 g",
+              "6.0 g",
+              "7.2 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 2.5 g. Source: the Chem Lab, question 7.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1982,6 +2388,34 @@
             "explanation": "Indicators show endpoints.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-chemistry-lab-c707bb1e",
+            "prompt": "The rate-determining step of a reaction:",
+            "choices": [
+              "Always involves the reactant with the highest concentration",
+              "Has the highest activation energy",
+              "Is the fastest step",
+              "Determines the overall equilibrium constant"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. Has the highest activation energy. Source: the Garnet Valley, question 17.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-02e1aa14",
+            "prompt": "Which of the following equations is correctly balanced?",
+            "choices": [
+              "2 Al (s) + 3 H2SO4(aq) ⟶ Al2(SO4)3(s) + 3 H2(g)",
+              "Sc2O3(s) + SO3(l) → Sc2(SO4)3(s) + O2(g)",
+              "Ca3(PO4)2(aq) + 6 H3PO4(aq) → 4 Ca(H2PO4)2(aq)",
+              "TiCl4(s) + H2O(g) → TiO2(s) + 2 HCl(g)"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 2 Al (s) + 3 H2SO4(aq) ⟶ Al2(SO4)3(s) + 3 H2(g). Source: the Chem Lab, question 8.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -2038,6 +2472,34 @@
             "explanation": "Iron is attracted to a magnet, so a magnet can pull the filings out of the sand.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-77facd9b",
+            "prompt": "What is the limiting reagent in the reaction of 4.0 g H2 with 28.0 g N2 to form NH3?",
+            "choices": [
+              "H2",
+              "N2",
+              "NH3",
+              "Cannot be determined"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. H2. Source: the Garnet Valley, question 18.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-e3605965",
+            "prompt": "What volume of 0.906 M hydrochloric acid solution can be prepared from the HCl produced by the reaction of 7.3 g of NaCl with excess sulfuric acid? NaCl(s) + H2SO4(l) ⟶ HCl(g) + NaHSO4(s)",
+            "choices": [
+              "138 mL",
+              "1380 mL",
+              "69 mL",
+              "250 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 138 mL. Source: the Chem Lab, question 10.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2086,6 +2548,34 @@
             "correctIndex": 1,
             "explanation": "Chromatography separates dissolved colors that travel at different speeds in paper.",
             "difficulty": 1,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-b8f93d91",
+            "prompt": "A reaction is zero order in A and first order in B. Doubling [B] does what to the rate?",
+            "choices": [
+              "Doubles it",
+              "Halves it",
+              "No change",
+              "Quadruples it"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Doubles it. Source: the Garnet Valley, question 19.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-dc889a78",
+            "prompt": "A 0.748 g sample of diprotic acid H2A (MW 100.8 g/mol) is titrated with 28.2 mL of a NaOH solution. What is the concentration of the NaOH solution?",
+            "choices": [
+              "0.526 M",
+              "0.263 M",
+              "1.05 M",
+              "0.742 M"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. 0.526 M. Source: the Chem Lab, question 11.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]
@@ -2143,6 +2633,34 @@
             "explanation": "For addition, the answer is limited by the measurement with the fewest decimal places, which is 1.5 g, so the sum is reported to the tenth of a gram.",
             "difficulty": 2,
             "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-8aa1a4eb",
+            "prompt": "What is the percent yield if the theoretical yield is 5.2 g and the actual yield is 3.9 g?",
+            "choices": [
+              "67%",
+              "75%",
+              "80%",
+              "85%"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 75%. Source: the Garnet Valley, question 21.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-b128e430",
+            "prompt": "How many phosphate ions are in a sample of hydroxyapatite [Ca5(PO4)3OH] that contains 6.74 mg of oxygen?",
+            "choices": [
+              "2.48 x 1019 phosphate ions",
+              "5.85 x 1019 phosphate ions",
+              "1.52 x 1019 phosphate ions",
+              "3.25 x 1019 phosphate ions"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. 5.85 x 1019 phosphate ions. Source: the Chem Lab, question 12.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -2191,6 +2709,34 @@
             "correctIndex": 1,
             "explanation": "The volume has two significant figures, so the answer is rounded to two: 8.00 ÷ 2.0 = 4.0 g/mL.",
             "difficulty": 3,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-c9b7b405",
+            "prompt": "What is the rate law for a reaction with this mechanism? Step 1: A + B ⇌ C (fast equilibrium) Step 2: C → D (slow)",
+            "choices": [
+              "rate = k[A][B]",
+              "rate = k[C]",
+              "rate = k[A]",
+              "rate = k[B]"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. rate = k[A][B]. Source: the Garnet Valley, question 22.",
+            "difficulty": 2,
+            "source": "HeatLab"
+          },
+          {
+            "id": "real-chemistry-lab-da2854a9",
+            "prompt": "A reaction is first order with respect to X and second order with respect to Y. What happens to the rate when [X] is doubled, and [Y] is halved?",
+            "choices": [
+              "The rate doubles",
+              "The rate is cut in half",
+              "The rate increases by a factor of 2",
+              "The rate remains the same Suppose you’re monitoring the decomposition of N2O5 and make the following observations:"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. The rate is cut in half. Source: the Chem Lab, question 15.",
+            "difficulty": 2,
             "source": "HeatLab"
           }
         ]

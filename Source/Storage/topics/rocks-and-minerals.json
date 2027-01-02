@@ -288,6 +288,20 @@
             "explanation": "Crystals have ordered atomic arrangements.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-rocks-and-minerals-fca2512d",
+            "prompt": "Given that these are all rocks, identify the type of classification that applies to all the rocks. (1)",
+            "choices": [
+              "Igneous",
+              "Layered",
+              "Sedimentary",
+              "Metamorphic"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Igneous. Source: the Clark High School, question 1.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -561,6 +575,20 @@
             "explanation": "Talc is rated 1, the lowest on the scale.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-rocks-and-minerals-b4499a03",
+            "prompt": "Areli went hiking and found a foliated rock that is crumbly to the touch. The rock is likely (2)",
+            "choices": [
+              "sedimentary",
+              "metamorphic",
+              "igneous",
+              "volcanic"
+            ],
+            "correctIndex": 1,
+            "explanation": "Official key answer: B. metamorphic. Source: the Clark High School, question 2.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -834,6 +862,20 @@
             "explanation": "Luster describes shine.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-rocks-and-minerals-28b938e3",
+            "prompt": "What is the 1d’s (4, 1 each)",
+            "choices": [
+              "streak? ______________________",
+              "cleavage? ______________________",
+              "hardness? ______________________",
+              "specific gravity? ___________________"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. streak? ______________________. Source: the Clark High School, question 3.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       }
@@ -1128,6 +1170,21 @@
             "explanation": "Granite is rich in quartz and feldspar.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-rocks-and-minerals-925a9e7f",
+            "prompt": "The same elements used to form rock 1c are also main components in (2)",
+            "choices": [
+              "seashells",
+              "basalt",
+              "granite",
+              "pearls",
+              "opal"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. seashells. Source: the Clark High School, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },
@@ -1401,6 +1458,20 @@
             "explanation": "Limestone is mainly calcium carbonate.",
             "difficulty": 2,
             "source": "Cloud AI"
+          },
+          {
+            "id": "real-rocks-and-minerals-4643c638",
+            "prompt": "What is the specimens (4, 1 each)",
+            "choices": [
+              "Luster? _____________",
+              "Density? _____________",
+              "Diaphaneity? _____________________",
+              "Chemical formula? ______________"
+            ],
+            "correctIndex": 0,
+            "explanation": "Official key answer: A. Luster? _____________. Source: the Clark High School, question 5.",
+            "difficulty": 2,
+            "source": "HeatLab"
           }
         ]
       },

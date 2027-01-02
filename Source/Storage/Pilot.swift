@@ -66,6 +66,7 @@ public struct Problem: Sendable, Identifiable {
 
     // These stable catalog IDs trace back to a test or key. The sample-scio
     // originals only take inspiration from past tests and have no test item.
+    // Event catalogs use real-<event>-<hash> for questions keyed from the test folder.
     var randomTestSource: RandomTestSource? {
         if Self.testPrefixes.contains(where: id.hasPrefix) { return .competition }
         if source == "Cloud AI" { return .ai }
@@ -75,7 +76,7 @@ public struct Problem: Sendable, Identifiable {
     private static let testPrefixes = [
         "wb-", "sample-local-", "sample-boyceville2018-", "sample-invite-",
         "sample-cobra2019-", "sample-belleville2019-",
-        "remote-sensing-uc25-", "anatomy-and-physiology-usc26-"
+        "remote-sensing-uc25-", "anatomy-and-physiology-usc26-", "real-"
     ]
 }
 
