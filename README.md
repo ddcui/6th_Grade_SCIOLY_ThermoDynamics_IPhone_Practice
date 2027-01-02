@@ -474,3 +474,21 @@ Resetting progress keeps these bundled questions. Earlier saved Cloud AI questio
 **Verified.** `swift run StorageChecks` passes. `docs/test_schema.py` passes. `git diff --check` reports no whitespace errors. Existing catalog questions, units and cards are unchanged; the diff only adds AI-generated questions and the array closings they require.
 
 **Open.** `docs/test_topics.py` still fails for `anatomy-and-physiology.json` and `remote-sensing.json`. Those files already failed at the previous commit because of keyed past-test questions that have three choices or a source label other than `HeatLab`. They are not part of this change and need a separate fix. The app was not run on a simulator or device in this change.
+
+### 2027-01-01 — Rewards for completing a lesson: roadmap
+
+Students finish a unit by tapping **Finish lesson and review** on Learn. Today the only feedback is a checkmark in the curriculum map and a count on Progress. This roadmap adds visible rewards for that step. Rewards celebrate effort and never change scoring: first-attempt accuracy, retries, spaced repetition and daily assignments stay as they are, and resetting an event's progress clears its rewards.
+
+**Principles.** A reward is granted once per unit, on the first completion, and is never revoked. Rewards are stored with the unit's stable ID, so they survive relaunches and app updates. Rewards stay local to the profile and are not sent to the AI tutor. Every reward has text and does not rely on color or animation alone, and it respects Reduce Motion.
+
+**Phase 1 — Completion panel (no storage change).** When the current unit is complete, Learn shows a reward panel with the unit title, the number of units finished, and the next unit to study. Today shows the same message after the lesson is finished. The panel is derived from the existing `lesson_completion` table, so no migration is needed. *Acceptance:* finishing a lesson shows the panel once; relaunching still shows it while the unit is the current one; retries and flashcards do not change it.
+
+**Phase 2 — Reward ledger (schema migration 7).** Add a `reward` table keyed by `(profile, unit_id, kind)` with an `earned_at` timestamp. `finish` inserts the unit-completion reward with `INSERT OR IGNORE`, in the same transaction as `lesson_completion`. Migrate from version 6 without changing existing completions, and backfill a reward for each completed unit. *Acceptance:* upgrade from version 6 keeps every completed unit and adds one reward for each; a repeated finish adds nothing; reset removes rewards with progress.
+
+**Phase 3 — Milestone badges.** Award badges for 1, 3, 6 and 11 finished units, and for finishing lessons on three consecutive local calendar days. Show earned badges on Progress with the date earned and the next badge to reach. Badge rules live in the storage layer and are covered by `StorageChecks`. *Acceptance:* a badge appears once, at the exact threshold, and uses the device's local date for streaks.
+
+**Phase 4 — Celebration and accessibility.** Add a short, non-blocking celebration on the first completion of each unit. It must be skipped when Reduce Motion is on, must be readable by VoiceOver as a single announcement, and must work at large text sizes. *Acceptance:* the message is announced once, nothing blocks the next action, and the layout holds at accessibility text sizes.
+
+**Out of scope for now.** Points, coins, shops, leaderboards, and rewards tied to daily-goal minutes or to correct answers. These would change how learning is scored, so they need a separate decision.
+
+**Begin.** Phase 1 is the first step. It is implemented in the commit after this log.
