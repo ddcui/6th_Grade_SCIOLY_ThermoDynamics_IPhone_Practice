@@ -1387,7 +1387,7 @@ private struct RandomTestPage: View {
 
     private func setup(pool: [Problem]) -> some View {
         let available = pool.count
-        let count = min(selectedCount ?? 10, available)
+        let count = source.questionCount(selected: selectedCount, available: available)
         return VStack(alignment: .leading, spacing: 18) {
             Label(study.subject, systemImage: "shuffle").font(.title2.bold())
             Text("\(available) questions available").foregroundStyle(.secondary)

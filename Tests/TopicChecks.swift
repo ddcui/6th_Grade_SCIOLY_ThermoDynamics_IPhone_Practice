@@ -29,6 +29,7 @@ enum TopicChecks {
             checkLessons(study.lessons)
             let pastCount = ["remote-sensing": 22, "anatomy-and-physiology": 11][slug] ?? 0
             precondition(study.randomQuestions(from: .competition).count == pastCount)
+            precondition(RandomTestSource.competition.questionCount(available: pastCount) == pastCount)
             let bundledAI = study.randomQuestions(from: .ai)
             precondition((95...105).contains(bundledAI.count), "\(slug): needs 95-105 AI-generated questions")
             precondition(bundledAI.allSatisfy { $0.id.hasPrefix("ai-bank-") && $0.source == "Cloud AI" })

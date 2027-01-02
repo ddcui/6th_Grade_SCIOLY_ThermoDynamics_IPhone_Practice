@@ -81,6 +81,11 @@ public struct Problem: Sendable, Identifiable {
 
 public enum RandomTestSource: Sendable, Hashable {
     case competition, ai
+
+    public func questionCount(selected: Int? = nil, available: Int) -> Int {
+        let defaultCount = self == .competition ? 36 : 10
+        return min(selected ?? defaultCount, available)
+    }
 }
 
 public struct Study: Sendable {
