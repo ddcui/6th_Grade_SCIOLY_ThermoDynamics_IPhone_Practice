@@ -349,11 +349,11 @@ struct StorageChecks {
         let afterUpgrade = try await upgraded.study(.load, on: tomorrow)
         precondition(afterUpgrade.problems == stable.problems && afterUpgrade.total == stable.total)
         try await checkNotes(path: path)
-        try await reopened.execute("PRAGMA user_version = 8")
+        try await reopened.execute("PRAGMA user_version = 9")
         do {
             _ = try Database.testing(path)
             fatalError("Newer schema accepted")
-        } catch StorageError.incompatibleVersion(8) {}
+        } catch StorageError.incompatibleVersion(9) {}
         try await checkRotation(path: path + ".rotation")
         try await checkRewards(path: path + ".rewards")
         try await checkRotationSchedule(path: path + ".schedule")
@@ -429,34 +429,89 @@ struct StorageChecks {
         return date
     }
 
-    /// Rewards: unit, milestone and streak grants happen once, survive reopening and are cleared by reset.
+    /// Rewards and badges: unit rewards and each badge are granted once, dated from the event that earned them,
+    /// survive reopening, and are cleared by reset.
     static func checkRewards(path: String) async throws {
-        defer { try? FileManager.default.removeItem(atPath: path) }
-        let db = try Database.testing(path)
-        let start = Date()
-        func date(_ offset: Int) -> Date {
-            Calendar.current.date(byAdding: .day, value: offset, to: start)!
+        let folder = path + ".folder"
+        try? FileManager.default.removeItem(atPath: folder)
+        try FileManager.default.createDirectory(atPath: folder, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(atPath: folder) }
+        let storePath = folder + "/study.sqlite"
+        let db = try Database.testing(storePath)
+        let calendar = Calendar.current
+        let start = calendar.startOfDay(for: Date())
+        /// A moment on a given day from the start of today, at the given local hour.
+        func at(_ offset: Int, _ hour: Int, _ minute: Int = 0) -> Date {
+            let day = calendar.date(byAdding: .day, value: offset, to: start)!
+            return calendar.date(bySettingHour: hour, minute: minute, second: 0, of: day)!
         }
-        let initial = try await db.study(.load, on: start)
-        precondition(initial.rewards.isEmpty && initial.newRewards.isEmpty)
-        let first = try await db.study(.finish, on: date(0))
-        let firstUnit = "unit:\(first.lessonID)"
-        precondition(Set(first.newRewards) == [firstUnit, Reward.milestoneID(1)], "First completion: \(first.newRewards)")
-        precondition(first.rewards.count == 2 && first.rewards.contains { $0.kind == .unit && $0.unitID == first.lessonID })
-        let repeated = try await db.study(.finish, on: date(0))
-        precondition(repeated.newRewards.isEmpty && repeated.rewards.count == 2, "Repeated finish granted a reward")
-        let second = try await db.study(.finish, on: date(1))
-        precondition(second.newRewards == ["unit:\(second.lessonID)"], "Day two: \(second.newRewards)")
-        let third = try await db.study(.finish, on: date(2))
-        precondition(Set(third.newRewards) == ["unit:\(third.lessonID)", Reward.milestoneID(3), Reward.streakID],
-                     "Day three: \(third.newRewards)")
-        let reopened = try await Database.testing(path).study(.load, on: date(2))
-        precondition(reopened.rewards.count == 6 && reopened.newRewards.isEmpty, "Rewards lost on reopen")
-        let gap = try await db.study(.finish, on: date(5))
-        precondition(gap.newRewards == ["unit:\(gap.lessonID)"], "Streak must require consecutive days")
-        let cleared = try await db.study(.reset, on: date(5))
-        precondition(cleared.rewards.isEmpty && cleared.completedLessons == 0, "Reset kept rewards")
-        print("Passed unit, milestone and streak rewards.")
+        let initial = try await db.study(.load, on: at(0, 9))
+        precondition(initial.rewards.isEmpty && initial.newRewards.isEmpty && initial.badges.isEmpty)
+
+        // Day one, 7:30 AM: the first unit, the first-unit badge and Early Bird.
+        let first = try await db.study(.finish, on: at(0, 7, 30))
+        precondition(first.newRewards == ["unit:\(first.lessonID)"], "Unit reward: \(first.newRewards)")
+        precondition(Set(first.newBadges) == ["first-unit", "early-bird"], "Day one badges: \(first.newBadges)")
+        let repeated = try await db.study(.finish, on: at(0, 12))
+        precondition(repeated.newRewards.isEmpty && repeated.newBadges.isEmpty, "Repeated finish granted a reward")
+
+        // Day two and day three: lessons on consecutive days give the three-day streak and Rising Scholar.
+        let second = try await db.study(.finish, on: at(1, 12))
+        precondition(second.newRewards == ["unit:\(second.lessonID)"] && second.newBadges.isEmpty, "Day two: \(second.newBadges)")
+        let third = try await db.study(.finish, on: at(2, 12))
+        precondition(Set(third.newBadges) == ["rising-scholar", "three-in-a-row"], "Day three: \(third.newBadges)")
+
+        // Night Owl and Sharp Shooter: all five daily questions right on the first try, answered at 10 PM.
+        let nightPlan = try await db.study(.load, on: at(2, 22))
+        precondition(nightPlan.problems.count == 5)
+        var nightBadges: [String] = []
+        for id in nightPlan.problems {
+            let step = try await db.study(.answer(id, nightPlan.problemCatalog[id]!.answer, 1), on: at(2, 22))
+            nightBadges += step.newBadges
+        }
+        precondition(Set(nightBadges) == ["night-owl", "sharp-shooter"], "Evening badges: \(nightBadges)")
+
+        // Mistake Mender: a wrong first answer on day four, then the correct answer on a retry.
+        let dayFour = try await db.study(.load, on: at(3, 9))
+        let missed = dayFour.problems[0]
+        let answer = dayFour.problemCatalog[missed]!.answer
+        let wrong = (answer + 1) % dayFour.problemCatalog[missed]!.choices.count
+        _ = try await db.study(.answer(missed, wrong, 1), on: at(3, 9))
+        let retry = try await db.study(.answer(missed, answer, 2), on: at(3, 9, 5))
+        precondition(retry.newBadges == ["mistake-mender"], "Retry: \(retry.newBadges)")
+
+        // Extra Mile after finishing the lesson; Perfect Ten with a full-marks weekly test.
+        _ = try await db.study(.finish, on: at(3, 9, 10))
+        let extras = try await db.study(.load, on: at(3, 9, 10))
+        precondition(extras.extraProblems.count == 2)
+        _ = try await db.study(.answerExtra(extras.extraProblems[0], extras.problemCatalog[extras.extraProblems[0]]!.answer), on: at(3, 9, 10))
+        let extraDone = try await db.study(.answerExtra(extras.extraProblems[1], extras.problemCatalog[extras.extraProblems[1]]!.answer), on: at(3, 9, 10))
+        precondition(extraDone.newBadges == ["extra-mile"], "Extra practice: \(extraDone.newBadges)")
+        let weekly = try await db.study(.startWeekly, on: at(3, 10))
+        for id in weekly.weekly!.problems {
+            _ = try await db.study(.answerWeekly(id, weekly.problemCatalog[id]!.answer), on: at(3, 10))
+        }
+        let submitted = try await db.study(.submitWeekly, on: at(3, 10, 30))
+        precondition(submitted.newBadges == ["perfect-ten"], "Weekly: \(submitted.newBadges)")
+
+        // Everything earned so far is saved in the event database and read by BadgeBook without opening it for writes.
+        let expected: Set<String> = ["first-unit", "early-bird", "rising-scholar", "three-in-a-row", "night-owl",
+                                     "sharp-shooter", "mistake-mender", "extra-mile", "perfect-ten"]
+        let reopened = try await Database.testing(storePath).study(.load, on: at(3, 11))
+        precondition(Set(reopened.badges.map(\.id)) == expected, "Saved badges: \(reopened.badges.map(\.id))")
+        precondition(reopened.newBadges.isEmpty && reopened.rewards.count == 4, "Rewards lost on reopen")
+        precondition(Set(BadgeBook.earned(in: URL(fileURLWithPath: folder)).map(\.id)) == expected, "BadgeBook mismatch")
+        precondition(BadgeBook.earned(in: URL(fileURLWithPath: folder)).first { $0.id == "early-bird" }?.earnedAt == at(0, 7, 30),
+                     "Early Bird must keep its time")
+
+        // Every badge has a unique name and artwork name.
+        precondition(Set(Badge.all.map(\.name)).count == Badge.all.count && Set(Badge.all.map(\.id)).count == Badge.all.count)
+
+        // Reset clears rewards and badges with progress.
+        let cleared = try await db.study(.reset, on: at(3, 12))
+        precondition(cleared.rewards.isEmpty && cleared.badges.isEmpty && cleared.completedLessons == 0, "Reset kept rewards")
+        precondition(BadgeBook.earned(in: URL(fileURLWithPath: folder)).isEmpty, "Reset kept badges")
+        print("Passed unit rewards, badge rules, saved badges and reset.")
     }
 
     static func checkRotation(path: String) async throws {

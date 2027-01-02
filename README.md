@@ -566,3 +566,33 @@ The Tests folder, the Division B folder and the Hylas SO folder were read for mu
 **Verification.** Answers were read from the key text only. Keys shown as images or highlights have no text, so their questions stay in the workbook without answers. A read-through of 14 sampled keyed questions showed no wrong answers, but that is a sample, not a review, and the keys have not been checked against the source pages. `docs/test_topics.py` now accepts three- to five-option past-test questions with a source label for `real-` IDs. The two older past-test rows already needed that, and the check failed at HEAD. `swift run StorageChecks` passed on a clean export of this commit, including the per-event counts and the 36-question default.
 
 **Not covered.** Events without an app catalog, such as Entomology, Machines, Materials Science, Metric Mastery, Potions and Poisons and Ornithology, have tests in the folder but nowhere to show them. Twenty of the 32 app events, Thermodynamics among them, got no new questions from the folder. The PDFs and Word files remain untracked in `Tests/` and the Division folders.
+
+### 2027-01-03 — Badges for each profile
+
+**Badges.** There are 14 badges, each with a unique name and a short rule. They reward different habits:
+
+- **Units:** First Unit (1), Rising Scholar (3), Halfway Hero (6), Unit Master (11).
+- **Study time:** Early Bird (a lesson finished before 8:00 AM), Night Owl (a daily answer at 9:00 PM or later).
+- **Streaks:** Three in a Row (lessons on three days in a row), Full Week (seven days in a row).
+- **Accuracy:** Sharp Shooter (all five daily questions right on the first try), Mistake Mender (a missed question answered correctly on a retry), Perfect Ten (10 of 10 on a weekly test).
+- **Practice:** Weekly Regular (three weekly tests submitted), Question Collector (50 first-attempt answers), Extra Mile (both extra practice questions finished in one day).
+
+Each badge is granted once, in the event database that earned it, and is dated from that event. The rules are in `Source/Storage/Badges.swift` (catalog and reader) and `awardBadges` in `Source/Storage/Database.swift`. They are checked on every study action, in the same transaction.
+
+**Migration 8.** Adds a `badge` table. Existing milestone and streak rewards are carried over as their badges, so nothing already earned is lost. Unit rewards stay in the `reward` table. Reset clears badges with progress.
+
+**Artwork.** The 14 medallions are original drawings generated for this app, not downloaded images, so there are no licence questions. They are in `Source/App/Assets.xcassets` as `badge-<id>` image sets: a coloured medal per category with a white glyph. Locked badges are dimmed with a lock.
+
+**Profile badges.** Tapping a profile in the profile list opens its badges, grouped by category, with each earned date or "Locked". The sheet reads the profile's event databases directly, so signing in is no longer needed to view them. A **Sign in** button in the sheet signs in as before. Deleting a profile still uses its trash button. When app lock is on, the device owner must unlock before the badges load, as for progress. `BadgeBook.earned(in:)` reads the files read-only and does not migrate or change them.
+
+**Progress and Learn.** Progress shows the profile's badges and its unit rewards with dates. The Learn banner names any unit reward and any new badge, with its artwork, and is announced once.
+
+**Limits.**
+- Perfect Ten, Weekly Regular and Extra Mile have no stored times, so they are dated when first seen.
+- Unit Master and Halfway Hero can only be earned in events with that many units. Thermodynamics has 11 units; the four-unit event catalogs cannot reach 6 or 11.
+- Random tests are not stored, so they earn no badges.
+- A profile's badges are the earliest date per badge across all its events.
+
+**Verified.** `swift run StorageChecks` passes, including `checkRewards`. It covers an early-morning finish, a three-day run with Rising Scholar, a 10 PM answer set with Night Owl and Sharp Shooter, a retry with Mistake Mender, extra practice with Extra Mile, a full-marks weekly test with Perfect Ten, reopening, `BadgeBook` reading exactly the expected set, and reset. The version 5 upgrade creates the badge table. The newer-schema check now expects version 9. `xcodebuild` builds for the iOS Simulator.
+
+**Not yet checked.** The profile badges sheet, the Progress grid and the Learn banner were not viewed on a simulator screen, and not at large text sizes. The artwork was checked only as a contact sheet.

@@ -76,7 +76,8 @@ private struct AppRoot: View {
                             ProfilePicker(summaries: summaries, currentID: learner?.id, busy: busy, message: message,
                                           onSignIn: signIn,
                                           onCreate: { editing = .new },
-                                          onDelete: { deleting = $0 })
+                                          onDelete: { deleting = $0 },
+                                          profileFolder: { registry.profileFolder($0.id) })
                         }
                 }
                 .onChange(of: router.openPractice, initial: true) { _, requested in
@@ -928,13 +929,23 @@ private struct StudyHome: View {
         .accessibilityElement(children: .combine)
     }
 
-    /// Rewards roadmap, phase 4: a one-time banner for rewards earned by the last completion.
-    /// It stays until the next action, which refreshes the snapshot, and is announced once.
+    /// Rewards roadmap, phase 4: a one-time banner for the unit reward and badges earned by the last action.
+    /// It stays until the next action refreshes the snapshot, and is announced once.
+    private var newAwards: [String] { data.newRewards + data.newBadges }
+
     private var rewardBanner: some View {
-        VStack(alignment: .leading, spacing: 6) {
+        VStack(alignment: .leading, spacing: 10) {
             Label("Reward earned", systemImage: "star.circle.fill")
                 .font(.headline).foregroundStyle(accent).accessibilityAddTraits(.isHeader)
-            ForEach(data.newRewards, id: \.self) { id in Text(rewardName(id)) }
+            ForEach(newAwards, id: \.self) { id in
+                HStack(spacing: 12) {
+                    if let badge = Badge.named(id) {
+                        Image(badge.imageName).resizable().scaledToFit().frame(width: 56, height: 56)
+                            .accessibilityHidden(true)
+                    }
+                    Text(rewardName(id))
+                }
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .panel()
@@ -942,20 +953,17 @@ private struct StudyHome: View {
     }
 
     private func rewardName(_ id: String) -> String {
+        if let badge = Badge.named(id) { return "\(badge.name). \(badge.detail)" }
         if id.hasPrefix("unit:") {
             let unit = String(id.dropFirst(5))
             return "Unit complete: \(data.lessons.first { $0.id == unit }?.title ?? unit)"
-        }
-        if id == Reward.streakID { return "Three days in a row" }
-        if let units = Reward.milestoneUnits.first(where: { id == Reward.milestoneID($0) }) {
-            return "\(units) \(units == 1 ? "unit" : "units") finished"
         }
         return "Reward"
     }
 
     private var learning: some View {
         Group {
-            if !data.newRewards.isEmpty { rewardBanner.transition(.opacity) }
+            if !newAwards.isEmpty { rewardBanner.transition(.opacity) }
             if data.currentLesson?.completed == true { rewardPanel }
             if let lesson = data.currentLesson {
                 Text(lesson.title).font(.title.bold())
@@ -985,39 +993,31 @@ private struct StudyHome: View {
                 }.panel()
             }
         }
-        .animation(reduceMotion ? nil : .easeOut(duration: 0.3), value: data.newRewards)
-        .onChange(of: data.newRewards) { _, earned in
+        .animation(reduceMotion ? nil : .easeOut(duration: 0.3), value: newAwards)
+        .onChange(of: newAwards) { _, earned in
             guard !earned.isEmpty else { return }
             AccessibilityNotification.Announcement("Reward earned. " + earned.map(rewardName).joined(separator: ". ")).post()
         }
     }
 
 
-    /// Rewards roadmap, phases 2 and 3: unit rewards with dates, and milestone and streak badges.
-    private var rewardsPanel: some View {
+    /// Badges for this profile, with the unit rewards and their dates.
+    private var badgesPanel: some View {
         let units = data.rewards.filter { $0.kind == .unit }
-        return VStack(alignment: .leading, spacing: 12) {
-            Text("Rewards").font(.headline).accessibilityAddTraits(.isHeader)
-            Text("\(units.count) unit \(units.count == 1 ? "reward" : "rewards") earned").font(.title2.bold())
-            ForEach(units) { reward in
-                let unit = data.lessons.first { $0.id == reward.unitID }?.title ?? reward.unitID ?? "Unit"
-                Text("\(unit) • \(reward.earnedAt.formatted(date: .abbreviated, time: .omitted))")
-                    .font(.subheadline).foregroundStyle(.secondary)
+        return VStack(alignment: .leading, spacing: 14) {
+            Text("Badges").font(.title2.bold()).accessibilityAddTraits(.isHeader)
+            Text("\(data.badges.count) of \(Badge.all.count) badges earned").foregroundStyle(.secondary)
+            BadgeGrid(earned: data.badges)
+            if !units.isEmpty {
+                Text("Unit rewards").font(.headline).accessibilityAddTraits(.isHeader)
+                ForEach(units) { reward in
+                    let unit = data.lessons.first { $0.id == reward.unitID }?.title ?? reward.unitID ?? "Unit"
+                    Text("\(unit) • \(reward.earnedAt.formatted(date: .abbreviated, time: .omitted))")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                }
             }
-            ForEach(Reward.milestoneUnits, id: \.self) { count in
-                badge("\(count) \(count == 1 ? "unit" : "units") finished",
-                      earned: data.rewards.contains { $0.id == Reward.milestoneID(count) })
-            }
-            badge("Three days in a row", earned: data.rewards.contains { $0.id == Reward.streakID })
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .panel()
-    }
-
-    private func badge(_ title: String, earned: Bool) -> some View {
-        Label(title, systemImage: earned ? "star.circle.fill" : "lock.circle")
-            .foregroundStyle(earned ? accent : .secondary)
-            .accessibilityLabel("\(title), \(earned ? "earned" : "locked")")
     }
 
     @ViewBuilder private var flashcards: some View {
@@ -1272,7 +1272,7 @@ private struct StudyHome: View {
                 Text("\(data.completedLessons) of \(data.lessons.count) units").font(.title.bold())
                 ProgressView(value: Double(data.completedLessons), total: Double(max(1,data.lessons.count)))
             }.panel()
-            rewardsPanel
+            badgesPanel
             Text("Progress by concept").font(.title2.bold())
             ForEach(data.lessons) { lesson in
                 VStack(alignment: .leading, spacing: 8) {

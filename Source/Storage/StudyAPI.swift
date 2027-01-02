@@ -192,6 +192,9 @@ public struct LearnerRegistry {
         forgetRecent(id)
     }
 
+    /// The folder that holds one profile's event databases.
+    public func profileFolder(_ id: String) -> URL { directory(for: id) }
+
     public func databasePath(_ id: String, topic: Topic) -> String {
         directory(for: id).appendingPathComponent(topic.databaseName).path
     }

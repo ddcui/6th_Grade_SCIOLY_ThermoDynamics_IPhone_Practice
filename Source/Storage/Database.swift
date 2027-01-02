@@ -40,7 +40,7 @@ public actor Database {
                 guard let file = bundle.url(forResource: "schema", withExtension: "sql")
                 else { throw StorageError.missingSchema }
                 try Self.execute(db, String(contentsOf: file, encoding: .utf8))
-            case 1, 2, 3, 4, 5, 6, 7: break
+            case 1, 2, 3, 4, 5, 6, 7, 8: break
             case let version: throw StorageError.incompatibleVersion(version)
             }
             // Some version-two installations have daily items but lack the lesson table.
@@ -159,6 +159,27 @@ public actor Database {
                             FROM lesson_completion
                         ) WHERE rn IN (1,3,6,11);
                     PRAGMA user_version=7;
+                    COMMIT;
+                    """)
+            }
+            if try Self.integer(db, "PRAGMA user_version") < 8 {
+                // Badges replace the milestone and streak rewards, which are carried over under their new IDs.
+                try Self.execute(db, """
+                    BEGIN IMMEDIATE;
+                    CREATE TABLE IF NOT EXISTS badge (
+                        id TEXT PRIMARY KEY NOT NULL,
+                        earned_at INTEGER NOT NULL
+                    );
+                    INSERT OR IGNORE INTO badge(id,earned_at)
+                        SELECT CASE id
+                            WHEN 'milestone:units-1' THEN 'first-unit'
+                            WHEN 'milestone:units-3' THEN 'rising-scholar'
+                            WHEN 'milestone:units-6' THEN 'halfway-hero'
+                            WHEN 'milestone:units-11' THEN 'unit-master'
+                            WHEN 'streak:3' THEN 'three-in-a-row'
+                        END, earned_at
+                        FROM reward WHERE kind IN ('milestone','streak');
+                    PRAGMA user_version=8;
                     COMMIT;
                     """)
             }
@@ -295,29 +316,77 @@ extension Database {
         }
     }
 
-    /// Grants the unit reward, any newly reached milestone and a three-day streak. Each reward is granted once.
+    /// Grants the unit reward for a first completion. Each reward is granted once.
     private func award(unit: String, at now: String) throws -> [String] {
+        let id = "unit:\(unit)"
+        guard try query("SELECT 1 FROM reward WHERE id=?", [id]).isEmpty else { return [] }
+        try query("INSERT INTO reward(id,kind,unit_id,earned_at) VALUES(?,'unit',?,?)", [id, unit, now])
+        return [id]
+    }
+
+    /// The first value of a single-value query, or "" when it has no row or the value is NULL.
+    private func scalar(_ sql: String) throws -> String {
+        try query(sql).first?.first ?? ""
+    }
+
+    /// Grants each badge whose condition is met, once, dated from the event that earned it.
+    /// Weekly and extra-practice records have no times, so those badges are dated when first seen.
+    private func awardBadges(now: String) throws -> [String] {
         var granted: [String] = []
-        func grant(_ id: String, _ sql: String, _ values: [String]) throws {
-            guard try query("SELECT 1 FROM reward WHERE id=?", [id]).isEmpty else { return }
-            try query(sql, values)
+        func grant(_ id: String, at time: String) throws {
+            guard !time.isEmpty, try query("SELECT 1 FROM badge WHERE id=?", [id]).isEmpty else { return }
+            try query("INSERT INTO badge(id,earned_at) VALUES(?,?)", [id, time])
             granted.append(id)
         }
-        try grant("unit:\(unit)", "INSERT INTO reward(id,kind,unit_id,earned_at) VALUES(?,'unit',?,?)",
-                  ["unit:\(unit)", unit, now])
-        let completed = Int(try query("SELECT COUNT(*) FROM lesson_completion")[0][0]) ?? 0
-        for milestone in Reward.milestoneUnits where completed >= milestone {
-            try grant(Reward.milestoneID(milestone), "INSERT INTO reward(id,kind,unit_id,earned_at) VALUES(?,'milestone',NULL,?)",
-                      [Reward.milestoneID(milestone), now])
+        let completions = try query("SELECT completed_at FROM lesson_completion ORDER BY completed_at").map { $0[0] }
+        for (id, units) in [("first-unit", 1), ("rising-scholar", 3), ("halfway-hero", 6), ("unit-master", 11)]
+        where completions.count >= units {
+            try grant(id, at: completions[units - 1])
         }
-        let streak = try query("""
-            WITH d AS (SELECT DISTINCT date(completed_at,'unixepoch','localtime') AS day FROM lesson_completion)
-            SELECT EXISTS(SELECT 1 FROM d a JOIN d b ON julianday(b.day)=julianday(a.day)+1
-                          JOIN d c ON julianday(c.day)=julianday(a.day)+2)
-            """)[0][0]
-        if streak == "1" {
-            try grant(Reward.streakID, "INSERT INTO reward(id,kind,unit_id,earned_at) VALUES(?,'streak',NULL,?)",
-                      [Reward.streakID, now])
+        try grant("early-bird", at: scalar("""
+            SELECT MIN(completed_at) FROM lesson_completion
+            WHERE CAST(strftime('%H',completed_at,'unixepoch','localtime') AS INTEGER) < 8
+            """))
+        try grant("night-owl", at: scalar("""
+            SELECT MIN(submitted_at) FROM attempt
+            WHERE CAST(strftime('%H',submitted_at,'unixepoch','localtime') AS INTEGER) >= 21
+            """))
+        // Consecutive local days with a completed lesson; a run is dated by its third or seventh day.
+        var run: [String] = []
+        var previous: Int?
+        for row in try query("""
+            SELECT CAST(julianday(date(completed_at,'unixepoch','localtime')) AS INTEGER) AS n, MIN(completed_at)
+            FROM lesson_completion GROUP BY n ORDER BY n
+            """) {
+            let day = Int(row[0]) ?? 0
+            if let previous, day == previous + 1 { run.append(row[1]) } else { run = [row[1]] }
+            previous = day
+            if run.count >= 3 { try grant("three-in-a-row", at: run[2]) }
+            if run.count >= 7 { try grant("full-week", at: run[6]) }
+        }
+        try grant("sharp-shooter", at: scalar("""
+            SELECT MIN(done) FROM (
+                SELECT MAX(a.submitted_at) AS done FROM attempt a JOIN daily_item d USING(day,slot)
+                WHERE a.try_no=1 GROUP BY a.day HAVING COUNT(*)=5 AND SUM(a.correct)=5)
+            """))
+        try grant("mistake-mender", at: scalar("""
+            SELECT MIN(r.submitted_at) FROM attempt r JOIN attempt m ON m.day=r.day AND m.slot=r.slot
+            WHERE m.try_no=1 AND m.correct=0 AND r.try_no>1 AND r.correct=1
+            """))
+        if !(try query("""
+            SELECT 1 FROM weekly_test t JOIN weekly_item i USING(week) JOIN problem p ON p.id=i.problem_id
+            WHERE t.submitted=1 GROUP BY t.week HAVING COUNT(*)=10 AND SUM(i.response=p.correct_index)=10
+            """)).isEmpty {
+            try grant("perfect-ten", at: now)
+        }
+        if (Int(try scalar("SELECT COUNT(*) FROM weekly_test WHERE submitted=1")) ?? 0) >= 3 {
+            try grant("weekly-regular", at: now)
+        }
+        if (Int(try scalar("SELECT COUNT(*) FROM attempt WHERE try_no=1")) ?? 0) >= 50 {
+            try grant("question-collector", at: scalar("SELECT submitted_at FROM attempt WHERE try_no=1 ORDER BY submitted_at LIMIT 1 OFFSET 49"))
+        }
+        if !(try query("SELECT 1 FROM extra_practice GROUP BY day HAVING COUNT(response)=2")).isEmpty {
+            try grant("extra-mile", at: now)
         }
         return granted
     }
@@ -400,7 +469,7 @@ extension Database {
         do {
             if !catalogImported { try importCatalog() }
             if case .reset = action {
-                for table in ["study_note", "extra_practice", "weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "reward", "lesson_completion"] {
+                for table in ["study_note", "extra_practice", "weekly_item", "weekly_test", "daily_content", "attempt", "daily_item", "daily_lesson", "review", "reward", "badge", "lesson_completion"] {
                     try query("DELETE FROM " + table)
                 }
                 // Bundled AI-generated questions (ai-bank-…) are part of the catalog and stay.
@@ -489,6 +558,10 @@ extension Database {
                 Reward(id: row[0], kind: Reward.Kind(rawValue: row[1]) ?? .unit,
                        unitID: row[2].isEmpty ? nil : row[2],
                        earnedAt: Date(timeIntervalSince1970: Double(row[3]) ?? 0))
+            }
+            state.newBadges = try awardBadges(now: now)
+            state.badges = try query("SELECT id,earned_at FROM badge ORDER BY earned_at,id").map { row in
+                EarnedBadge(id: row[0], earnedAt: Date(timeIntervalSince1970: Double(row[1]) ?? 0))
             }
             if let content = try query("SELECT lesson,finished FROM daily_content WHERE day=?", [today]).first {
                 state.generatedLesson = content[0].isEmpty ? nil : content[0]

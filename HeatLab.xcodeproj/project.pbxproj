@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		C00000000000000000000011 /* Source/App/BadgeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* Source/App/BadgeViews.swift */; };
+		C00000000000000000000012 /* Source/Storage/Badges.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* Source/Storage/Badges.swift */; };
+		C00000000000000000000013 /* Source/App/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000003 /* Source/App/Assets.xcassets */; };
 		A00000000000000000000019 /* Source/App/HeatLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000008 /* Source/App/HeatLabApp.swift */; };
 		A00000000000000000000020 /* Source/Storage/Database.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000009 /* Source/Storage/Database.swift */; };
 		A00000000000000000000021 /* Source/Storage/schema.sql in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000010 /* Source/Storage/schema.sql */; };
@@ -25,6 +28,9 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		C00000000000000000000001 /* Source/App/BadgeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/App/BadgeViews.swift; sourceTree = "<group>"; };
+		C00000000000000000000002 /* Source/Storage/Badges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Storage/Badges.swift; sourceTree = "<group>"; };
+		C00000000000000000000003 /* Source/App/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Source/App/Assets.xcassets; sourceTree = "<group>"; };
 		A00000000000000000000008 /* Source/App/HeatLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/App/HeatLabApp.swift; sourceTree = "<group>"; };
 		A00000000000000000000009 /* Source/Storage/Database.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Storage/Database.swift; sourceTree = "<group>"; };
 		A00000000000000000000010 /* Source/Storage/schema.sql */ = {isa = PBXFileReference; lastKnownFileType = text; path = Source/Storage/schema.sql; sourceTree = "<group>"; };
@@ -62,6 +68,9 @@
 				A00000000000000000000032 /* Source/App/Topics.swift */,
 				A00000000000000000000072 /* Source/App/Notes.swift */,
 				A00000000000000000000075 /* Source/App/TopicStyle.swift */,
+				C00000000000000000000001 /* Source/App/BadgeViews.swift */,
+				C00000000000000000000002 /* Source/Storage/Badges.swift */,
+				C00000000000000000000003 /* Source/App/Assets.xcassets */,
 				A00000000000000000000077 /* Source/App/ProfileEditor.swift */,
 				A00000000000000000000076 /* Source/Storage/LearnerProfile.swift */,
 				A00000000000000000000028 /* Source/Storage/catalog.json */,
@@ -139,6 +148,7 @@
 				A00000000000000000000021 /* Source/Storage/schema.sql in Resources */,
 				A00000000000000000000029 /* Source/Storage/catalog.json in Resources */,
 				A00000000000000000000034 /* Source/Storage/topics in Resources */,
+				C00000000000000000000013 /* Source/App/Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -155,6 +165,8 @@
 				A00000000000000000000073 /* Source/App/Notes.swift in Sources */,
 				A00000000000000000000074 /* Source/App/TopicStyle.swift in Sources */,
 				A00000000000000000000079 /* Source/App/ProfileEditor.swift in Sources */,
+				C00000000000000000000011 /* Source/App/BadgeViews.swift in Sources */,
+				C00000000000000000000012 /* Source/Storage/Badges.swift in Sources */,
 				A00000000000000000000078 /* Source/Storage/LearnerProfile.swift in Sources */,
 				A00000000000000000000027 /* Source/Storage/Reminders.swift in Sources */,
 				A00000000000000000000025 /* Source/Storage/StudyAPI.swift in Sources */,

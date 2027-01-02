@@ -197,6 +197,9 @@ struct ProfilePicker: View {
     let onSignIn: (Learner) -> Void
     let onCreate: () -> Void
     let onDelete: (Learner) -> Void
+    /// The folder holding one profile's event databases, used to read its badges.
+    let profileFolder: (Learner) -> URL
+    @State private var inspecting: LearnerSummary?
     private let amber = Color(red: 1, green: 0.68, blue: 0.32)
 
     private func details(_ profile: LearnerProfile?) -> String {
@@ -216,7 +219,7 @@ struct ProfilePicker: View {
                 ForEach(summaries) { summary in
                     let current = summary.learner.id == currentID
                     HStack(spacing: 12) {
-                        Button { onSignIn(summary.learner) } label: {
+                        Button { inspecting = summary } label: {
                             HStack(spacing: 14) {
                                 ProfileAvatar(symbol: summary.profile?.avatar ?? LearnerProfile.defaultAvatar,
                                               tint: amber, size: 48)
@@ -247,6 +250,7 @@ struct ProfilePicker: View {
                         .buttonStyle(.plain)
                         .disabled(busy)
                         .accessibilityLabel("\(summary.learner.name), \(details(summary.profile))\(current ? ", signed in" : "")")
+                        .accessibilityHint("Shows this profile’s badges")
                         Button(role: .destructive) { onDelete(summary.learner) } label: {
                             Image(systemName: "trash")
                         }
@@ -268,5 +272,10 @@ struct ProfilePicker: View {
         }
         .background(Color(uiColor: .systemGroupedBackground))
         .navigationTitle("Profiles")
+        .sheet(item: $inspecting) { summary in
+            ProfileBadgesSheet(summary: summary, folder: profileFolder(summary.learner), busy: busy) {
+                onSignIn(summary.learner)
+            }
+        }
     }
 }
