@@ -39,9 +39,9 @@ Past questions and saved AI questions work offline. Generating new questions req
 
 ## Event notes
 
-Open an event and tap **Notes** on Today or Learn. Tap **New note**, type a title, then tap the page to write. Select words to apply bold, italic or underline. Undo and redo apply to the body during editing. Changes save automatically on the device. Tap Done to finish saving and return to the list.
+Open an event and tap **Notes** on Today or Learn. Tap **New note**, type a title, then tap the page to write. The title wraps onto up to four lines; a line break there moves to the body. Select words to apply bold, italic, underline or strikethrough. The **Text style** menu sets Normal text, Heading or Subheading for the paragraph. **Bulleted list** and **Numbered list** turn the paragraph into a list item, and pressing Return on an empty item ends the list. Undo and redo apply to the body during editing. Changes save automatically on the device. Tap Done to finish saving and return to the list. Delete a note with **Delete note** in the editor, or by swiping left or long-pressing it in the list.
 
-Search titles and text within the event. The most recently edited note appears first. Share sends a plain text copy through the iPhone share sheet. Swipe a note left and confirm to delete it. Resetting an event’s study progress also deletes its notes. Notes use the same app lock as progress and stay out of cloud study requests.
+Search titles and text within the event. The most recently edited note appears first. Each row shows the full title, the text and the word count. Swipe a note left, or long-press it, to **Duplicate** it; the copy is titled “Copy of …” and keeps its formatting. Share sends a plain text copy through the iPhone share sheet. Resetting an event’s study progress also deletes its notes. Notes use the same app lock as progress and stay out of cloud study requests. Formatting is stored with each note, and notes saved before headings, lists and strikethrough existed open without change.
 
 ## Check the interface
 
@@ -520,3 +520,35 @@ An unsubmitted weekly test is not scored when the week ends, and the page says s
 **Not yet checked.** The banner, ledger and badges were not viewed on a simulator screen, and not at accessibility text sizes. Unit and milestone rewards are not yet shown on Today beyond the existing line.
 
 **Note.** `Tests/` contains untracked PDF folders that are not part of this change, and SwiftPM prints a warning that it found unhandled files there. They are not committed here.
+
+### 2027-01-01 — Notes: Google Docs features roadmap
+
+Event notes already support bold, italic, underline, search, autosave and deletion. This roadmap adds the Google Docs features that help a student organize study notes. It leaves out features that need accounts or a different editing model, because notes stay on the device.
+
+**Principles.** Notes keep working offline and stay on the device. Formatting is stored as structure (a block kind per paragraph and style flags per run), not as markup, so search and text sharing still work on the plain text. Existing notes need no database migration: new fields are stored in each note's JSON document, and notes saved before this change load with defaults.
+
+**Phase 0 — Visible text.** Note titles and previews in the list stop at two lines, and the editor title cannot wrap, so long text is cut off. The list shows full titles and previews, and the editor title wraps. *Acceptance:* a long title and a ten-line note are fully visible in the list and editor at large text sizes.
+
+**Phase 1 — Paragraph formatting.** A **Text style** menu offers Normal text, Heading and Subheading. Bulleted and numbered lists are added, and strikethrough joins bold, italic and underline. Return on an empty list item ends the list. The toolbar scrolls sideways so every control fits on a small screen. *Acceptance:* each style survives relaunch and editing; headings and lists are preserved when text is edited around them; undo and redo cover formatting changes; numbered items continue across a list.
+
+**Phase 2 — Note management.** A note can be duplicated from the list, by swiping or with a long press. The copy is titled "Copy of …" and keeps its text and formatting. Each row shows the note's word count. *Acceptance:* a duplicate is a separate note, and editing one leaves the other unchanged; the word count updates as the note changes.
+
+**Out of scope for now.** Real-time collaboration, comments and suggestions, tables, images, links, equations, page layout and Google Drive sync. Each needs accounts, a different editing model or a separate decision about where notes are stored.
+
+### 2027-01-01 — Notes roadmap: completed
+
+All three phases of the [Google Docs features roadmap](#2027-01-01--notes-google-docs-features-roadmap) are built. Deletion was already on `main` (commit `8a5f86a`): the editor has **Delete note** with a confirmation, and the list supports swipe and long-press deletion. It was checked in the code, not on a screen.
+
+**Phase 0 — Visible text.** The list no longer limits titles or previews to two lines. The editor title is a wrapping field of up to four lines. A line break in the title moves the cursor to the body.
+
+**Phase 1 — Paragraph formatting.** The **Text style** menu offers Normal text, Heading and Subheading. **Bulleted list** and **Numbered list** toggle list items, and numbers continue across a list. **Strikethrough** joins bold, italic and underline. Pressing Return on an empty list item ends the list. The toolbar scrolls sideways so every control fits on a small screen.
+
+**Storage.** `StudyNote` gains `blocks`, one per formatted paragraph, and a `strike` flag on each style. Both are stored in the note's existing JSON document, so no database migration was needed. Notes saved earlier decode with no blocks and no strikethrough. `saveNote` rejects a block outside the text, as it already did for styles. `StudyNote.wordCount` counts words.
+
+**Phase 2 — Note management.** **Duplicate** in the swipe actions and the long-press menu saves a copy titled “Copy of …” with the same text and formatting, and shows it first in the list. Each row shows its word count.
+
+**Files.** `Source/Storage/StudyAPI.swift` (note model and validation), `Source/App/Notes.swift` (list, editor and formatting), `Tests/StorageChecks.swift` (new checks), `README.md`.
+
+**Verified.** `swift run StorageChecks` passes. The new checks save a note with a heading, a bullet, a numbered item and strikethrough, reopen the database and compare the note. They check that a block outside the text is rejected, that a note saved without the new fields decodes with defaults, and that word counts ignore extra spaces. `docs/test_schema.py` passes. `xcodebuild` builds HeatLab for the iPhone 18 Pro simulator with no warnings from the edited files.
+
+**Not yet checked.** The simulator tool here cannot tap, so the notes screens were not viewed or used. Still to check on a device or simulator: how bullet and number markers draw in the editor, how headings look beside body text, Return on an empty list item, long titles wrapping, and the toolbar's scrolling at large text sizes. Numbered lists rely on UIKit's list markers, which may need adjusting after a visual check.

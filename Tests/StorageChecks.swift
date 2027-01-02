@@ -675,6 +675,35 @@ struct StorageChecks {
         try await api.deleteNote(note.id)
         let remaining = try await reopened.notes()
         precondition(remaining == [second])
+        // Headings, lists and strikethrough survive a reopen. Word counts ignore extra spaces.
+        let formatted = StudyNote(title: "Cycle", text: "Heading\nItem one\nItem two\nStruck", styles: [
+            .init(range: NSRange(location: 26, length: 6), bold: false, italic: false, underline: false, strike: true)
+        ], blocks: [
+            .init(range: NSRange(location: 0, length: 8), kind: .heading1),
+            .init(range: NSRange(location: 8, length: 9), kind: .bullet),
+            .init(range: NSRange(location: 17, length: 9), kind: .numbered)
+        ])
+        try await api.saveNote(formatted)
+        let formattedReopened = StudyAPI.testing(preferences, store: try Database.testing(path)) { _ in true }
+        _ = try await formattedReopened.start()
+        let formattedSaved = try await formattedReopened.notes()
+        precondition(formattedSaved.contains(formatted))
+        precondition(formatted.wordCount == 6 && StudyNote(text: "  two\n words  ").wordCount == 2)
+        do {
+            try await api.saveNote(StudyNote(text: "Short", blocks: [.init(range: NSRange(location: 0, length: 9), kind: .bullet)]))
+            fatalError("Saved a block outside the text")
+        } catch StudyError.invalidRequest {}
+        // A note saved before strikethrough and blocks existed decodes with empty defaults.
+        let legacyData = try JSONEncoder().encode(note)
+        var legacy = try JSONSerialization.jsonObject(with: legacyData) as! [String: Any]
+        legacy.removeValue(forKey: "blocks")
+        legacy["styles"] = (legacy["styles"] as! [[String: Any]]).map { style -> [String: Any] in
+            var style = style
+            style.removeValue(forKey: "strike")
+            return style
+        }
+        let decoded = try JSONDecoder().decode(StudyNote.self, from: JSONSerialization.data(withJSONObject: legacy))
+        precondition(decoded == note && decoded.blocks.isEmpty)
         api.lock()
         do {
             _ = try await api.notes()
@@ -684,7 +713,7 @@ struct StorageChecks {
             try await api.saveNote(note)
             fatalError("Saved while locked")
         } catch StudyError.locked {}
-        print("Passed version 5 upgrade, note editing, search, persistence, deletion and lock checks.")
+        print("Passed version 5 upgrade, note editing, formatting, search, persistence, deletion and lock checks.")
     }
 
     @MainActor

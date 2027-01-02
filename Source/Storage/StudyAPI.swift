@@ -7,17 +7,46 @@ public enum StudyError: Error {
     case locked, cancelled, invalidRequest, conflict, staleDay, unknownLearner
 }
 
+/// A note's text and formatting. Notes are stored as JSON, so fields added later decode as defaults
+/// when an older note is read.
 public struct StudyNote: Identifiable, Codable, Equatable, Sendable {
     public struct Style: Codable, Equatable, Sendable {
         // UITextView selections use UTF-16 offsets.
         public let range: NSRange
         public let bold, italic, underline: Bool
+        public let strike: Bool
 
-        public init(range: NSRange, bold: Bool, italic: Bool, underline: Bool) {
+        public init(range: NSRange, bold: Bool, italic: Bool, underline: Bool, strike: Bool = false) {
             self.range = range
             self.bold = bold
             self.italic = italic
             self.underline = underline
+            self.strike = strike
+        }
+
+        public init(from decoder: Decoder) throws {
+            let container = try decoder.container(keyedBy: CodingKeys.self)
+            range = try container.decode(NSRange.self, forKey: .range)
+            bold = try container.decode(Bool.self, forKey: .bold)
+            italic = try container.decode(Bool.self, forKey: .italic)
+            underline = try container.decode(Bool.self, forKey: .underline)
+            strike = try container.decodeIfPresent(Bool.self, forKey: .strike) ?? false
+        }
+    }
+
+    /// The kind of a paragraph. Paragraphs without a block are normal text.
+    public struct Block: Codable, Equatable, Sendable {
+        public enum Kind: String, Codable, Sendable {
+            case heading1, heading2, bullet, numbered
+        }
+
+        // The range covers the whole paragraph, including its line break.
+        public let range: NSRange
+        public let kind: Kind
+
+        public init(range: NSRange, kind: Kind) {
+            self.range = range
+            self.kind = kind
         }
     }
 
@@ -25,17 +54,32 @@ public struct StudyNote: Identifiable, Codable, Equatable, Sendable {
     public var title: String
     public var text: String
     public var styles: [Style]
+    public var blocks: [Block]
 
-    public init(id: UUID = UUID(), title: String = "", text: String = "", styles: [Style] = []) {
+    public init(id: UUID = UUID(), title: String = "", text: String = "", styles: [Style] = [], blocks: [Block] = []) {
         self.id = id
         self.title = title
         self.text = text
         self.styles = styles
+        self.blocks = blocks
+    }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        id = try container.decode(UUID.self, forKey: .id)
+        title = try container.decode(String.self, forKey: .title)
+        text = try container.decode(String.self, forKey: .text)
+        styles = try container.decodeIfPresent([Style].self, forKey: .styles) ?? []
+        blocks = try container.decodeIfPresent([Block].self, forKey: .blocks) ?? []
     }
 
     public var displayTitle: String {
         let trimmed = title.trimmingCharacters(in: .whitespacesAndNewlines)
         return trimmed.isEmpty ? "Untitled note" : trimmed
+    }
+
+    public var wordCount: Int {
+        text.split(whereSeparator: { $0.isWhitespace }).count
     }
 
     public func matches(_ search: String) -> Bool {
@@ -272,7 +316,8 @@ public final class StudyAPI {
 
     public func saveNote(_ note: StudyNote) async throws {
         guard let store else { throw StudyError.locked }
-        guard note.styles.allSatisfy({ Range($0.range, in: note.text) != nil }) else {
+        guard note.styles.allSatisfy({ Range($0.range, in: note.text) != nil }),
+              note.blocks.allSatisfy({ Range($0.range, in: note.text) != nil }) else {
             throw StudyError.invalidRequest
         }
         try await store.saveNote(note)
