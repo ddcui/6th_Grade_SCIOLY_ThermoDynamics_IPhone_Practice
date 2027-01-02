@@ -860,6 +860,9 @@ private struct StudyHome: View {
                 tile(.practice, "\(data.responses.count) of \(data.problems.count) answered")
                 tile(.stats, "\(data.completedLessons) units completed")
             }
+            if data.currentLesson?.completed == true {
+                Label("Unit reward earned", systemImage: "star.circle.fill").foregroundStyle(accent).font(.subheadline)
+            }
             randomTests
             Button { openTest(.weekly) } label: {
                 HStack(spacing: 14) {
@@ -906,8 +909,25 @@ private struct StudyHome: View {
         }.lineSpacing(5)
     }
 
+    /// Rewards roadmap, phase 1: shown once the current unit is complete. Derived from saved completions.
+    private var rewardPanel: some View {
+        let next = data.lessons.first { !$0.completed }
+        return VStack(alignment: .leading, spacing: 10) {
+            Label("Unit complete", systemImage: "star.circle.fill")
+                .font(.headline).foregroundStyle(accent).accessibilityAddTraits(.isHeader)
+            Text("You finished \(data.currentLesson?.title ?? "this unit").")
+            Text("\(data.completedLessons) of \(data.lessons.count) units finished").foregroundStyle(.secondary)
+            if let next { Text("Next unit: \(next.title)") }
+            else { Text("All units are finished. Keep your skills sharp with flashcards and practice.") }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .panel()
+        .accessibilityElement(children: .combine)
+    }
+
     private var learning: some View {
         Group {
+            if data.currentLesson?.completed == true { rewardPanel }
             if let lesson = data.currentLesson {
                 Text(lesson.title).font(.title.bold())
                 if lesson.id == "pilot" { ThermalDiagram() }

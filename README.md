@@ -491,4 +491,4 @@ Students finish a unit by tapping **Finish lesson and review** on Learn. Today t
 
 **Out of scope for now.** Points, coins, shops, leaderboards, and rewards tied to daily-goal minutes or to correct answers. These would change how learning is scored, so they need a separate decision.
 
-**Begin.** Phase 1 is the first step. It is implemented in the commit after this log.
+**Phase 1 done.** Learn shows a **Unit complete** panel while the current unit is finished. It names the unit, gives the count of finished units and the next unit, or says all units are finished. Today shows **Unit reward earned** under the tiles. The panel reads from `lesson_completion`, so there is no migration, and it does not affect scoring. `Source/App/HeatLabApp.swift` builds for iPhone Simulator (iPhone 18 Pro) with `xcodebuild`. `swift run StorageChecks` and `docs/test_schema.py` pass. Not yet checked: the panel on a simulator screen and at accessibility text sizes. Phase 2 (reward ledger and migration 7) is next.
