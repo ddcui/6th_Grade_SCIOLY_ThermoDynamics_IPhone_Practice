@@ -418,6 +418,101 @@
             "explanation": "°F = 1.8 × (−40) + 32 = −40 °F.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T004-Q011",
+            "prompt": "Is the melting point of substance A greater than, less than, or equal to that of substance B?\n\nDiagram: Temperature (°C) is vertical and time horizontal. A starts above 0°C and rises steeply to a flat segment two grid intervals above 0°C; it stays flat about four time intervals, then rises. B starts below 0°C and rises gently to a flat segment just below 0°C lasting about two time intervals, then rises steeply. Assume equal masses and equal heating rates.",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Greater than” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T005-QII.2.1",
+            "prompt": "Convert 32°F to kelvin.",
+            "choices": [
+              "273.15 K",
+              "305.15 K",
+              "32 K"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “273.15 K” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QII.3",
+            "prompt": "Which heat unit raises one gram of water by one degree Celsius?",
+            "choices": [
+              "Small calorie",
+              "Kilocalorie",
+              "Watt"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Small calorie” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QIV.1.2",
+            "prompt": "A 100 g copper cube starts at 20°C. Add 100 J. Specific heat 385 J/(kg·°C). Final temperature?",
+            "choices": [
+              "22.60°C",
+              "20.00°C",
+              "30.00°C"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “22.60°C” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T007-Q019",
+            "prompt": "20 g of water (specific heat of water is 4.18 J / g °C) undergoes a temperature change from 25° C to 20° C. How much heat energy moved from the water to the surroundings?",
+            "choices": [
+              "418 J",
+              "209 J",
+              "83 J",
+              "4.18 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “83 J” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Camas Div C"
+          },
+          {
+            "id": "wb-T043-Q021",
+            "prompt": "If someone left the valve to a hydrogen gas tank open in a lab so that the partial pressures of H₂ and N₂ (in the air) in the lab both reached 0.50 atm, would the following reaction forming highly toxic liquid hydrazine (N₂H₄) become a concern (is the following reaction spontaneous at 25 °C given these partial pressures?) 2H₂(g) + N₂(g) → N₂H₄(l) ΔG° reaction =149 kJ/ mol",
+            "choices": [
+              "Yes concern because Qp > Kp and ΔG < 0",
+              "No concern because Qp > Kp and ΔG > 0",
+              "Yes concern because Qp < Kp and ΔG < 0",
+              "No concern because Qp < Kp and ΔG > 0"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “No concern because Qp > Kp and ΔG > 0” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T070-Q019",
+            "prompt": "Which of the following is true about the Kelvin and Celsius Scales.\n\nI. 0 on the Kelvin scale represents the freezing point of water\nII. The Kelvin scale is defined with 273.15 as the freezing point of water.\nIII. The Celsius scale is defined with 0.01 as the triple point of water.",
+            "choices": [
+              "Choice I only.",
+              "Choice II only.",
+              "Choice III only.",
+              "Choice II and III only.",
+              "None of the choices are correct."
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Choice III only.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
           }
         ]
       },
@@ -537,6 +632,103 @@
             "explanation": "A typical classroom is about 22 °C, which is about 295 K.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T004-Q012",
+            "prompt": "Is the latent heat of fusion of substance A greater than, less than, or equal to that of substance B?\n\nDiagram: Temperature (°C) is vertical and time horizontal. A starts above 0°C and rises steeply to a flat segment two grid intervals above 0°C; it stays flat about four time intervals, then rises. B starts below 0°C and rises gently to a flat segment just below 0°C lasting about two time intervals, then rises steeply. Assume equal masses and equal heating rates.",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Greater than” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T005-QII.2.2",
+            "prompt": "Convert 212°F to kelvin.",
+            "choices": [
+              "373.15 K",
+              "485.15 K",
+              "100 K"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “373.15 K” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QIII.8",
+            "prompt": "How much heat is needed to heat 1 kg ice from −10°C to water at 20°C? cice=2.2 kJ/(kg·°C), cwater=4.2 kJ/(kg·°C), L=330 kJ/kg.",
+            "choices": [
+              "436 kJ",
+              "330 kJ",
+              "414 kJ"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “436 kJ” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QIV.2",
+            "prompt": "6 kg gold at 20°C contacts 2 kg copper at 80°C. Specific heats: gold 130, copper 390 J/(kg·°C). Find equilibrium temperature.",
+            "choices": [
+              "50°C",
+              "30°C",
+              "65°C"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “50°C” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T014-Q009",
+            "prompt": "An iron starts at 50°C, energy is added until the temperature increased to 110°C for a total of ΔT of 60°C. What is the temperature change as expressed in degrees Fahrenheit?",
+            "choices": [
+              "40°F",
+              "-40°F",
+              "140°F",
+              "15.6°F",
+              "None of above"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “140°F” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T058-Q020",
+            "prompt": "A glass windowpane in a home is 0.620 cm thick and has dimensions of 1.00m x 2.00m. On a certain cold day, the interior temperature is 25℃ and the exterior temperature is 0℃. What is the rate at which energy is conducted by heat through the glass? Assume the thermal conductivity of glass is 0.8 W/m∙℃.",
+            "choices": [
+              "24.8 W",
+              "1530 W",
+              "10.3 W",
+              "6450 W",
+              "None of the above"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “6450 W” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T070-Q032",
+            "prompt": "For some mixture of phases and substances, call the degrees of freedom of the system to be the amount of state variables that can be freely chosen. A mixture of two non-reacting gases has how many degrees of freedom?",
+            "choices": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "None of the above."
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “3” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
           }
         ]
       },
@@ -714,6 +906,103 @@
             "correctIndex": 1,
             "explanation": "A temperature change of 20 C° equals 20 × 9/5 = 36 F°.",
             "difficulty": 1,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T004-Q017",
+            "prompt": "Compare the specific heat of solid A with solid B.\n\nDiagram: Temperature (°C) is vertical and time horizontal. A starts above 0°C and rises steeply to a flat segment two grid intervals above 0°C; it stays flat about four time intervals, then rises. B starts below 0°C and rises gently to a flat segment just below 0°C lasting about two time intervals, then rises steeply. Assume equal masses and equal heating rates.",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “Less than” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T005-QII.2.3",
+            "prompt": "Convert 4°C to kelvin.",
+            "choices": [
+              "277.15 K",
+              "269.15 K",
+              "4 K"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “277.15 K” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QIV.1.1",
+            "prompt": "A 100 g aluminum cube starts at 20°C. Add 100 J. Specific heat 897 J/(kg·°C). Final temperature?",
+            "choices": [
+              "21.11°C",
+              "20.00°C",
+              "30.00°C"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “21.11°C” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T007-Q017",
+            "prompt": "How much heat is needed to raise the temperature of 10.0 g of aluminum from 22°C to 55°C, if the specific heat of aluminum is 0.90 J/g °C? (Make sure answer has the right units)",
+            "choices": [
+              "297 J / g °C",
+              "297 J",
+              "0.003 J / g °C",
+              "0.003 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “0.003 J / g °C” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Camas Div C"
+          },
+          {
+            "id": "wb-T014-Q010",
+            "prompt": "Lord Kelvin is famous of:\nI. Helped develop the first two law of thermodynamics\nII. Invented the absolute temperature scale named after him\nIII. The chief consultant for the laying of the first Pacific cable",
+            "choices": [
+              "I only",
+              "II only",
+              "III only",
+              "Only II and III",
+              "Only I and II"
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “Only I and II” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T070-Q018",
+            "prompt": "Which of the following is a true statement about Temperature scales.",
+            "choices": [
+              "From a theoretical standpoint, only differences in temperatures are important; Temperature scales are equivalent to an additive constant.",
+              "Originally \"degrees\" were defined as the height of an expanding column of mercury; Now scales like the Kelvin scale are defined completely independently of any physical phenomenon.",
+              "Originally \"degrees\" were inaccurately defined by the expansion of physical materials; Modern scales are defined via electronic sensors.",
+              "The modern interpretation of temperature is related to the average kinetic energy of a material's molecules; The modern interpretation has nothing to do with heat engines.",
+              "None of the above."
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “None of the above.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T077-Q023",
+            "prompt": "A glass beaker of unknown mass contains 74.0 ml of water. The system absorbs 2000.0 cal of heat and the temperature rises 20.0°C as a result. What is the mass of the beaker? The specific heat of glass is 0.18 cal/g ∙ °C, and that of water is 1.0 cal/g ∙ C°.",
+            "choices": [
+              "140 g",
+              "540 g",
+              "270,000 g",
+              "560 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “140 g” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
@@ -955,6 +1244,21 @@
             "explanation": "A metal conducts heat away from your skin faster than wood does, so it feels colder. The difference is thermal conductivity.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T004-Q014",
+            "prompt": "A thermos bottle, or Dewar flask has a space between the walls that is evacuated. The reduce:",
+            "choices": [
+              "Conduction",
+              "The specific heat of the capacity",
+              "Radiation",
+              "Weight",
+              "None of these"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Conduction” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
           }
         ]
       },
@@ -1045,6 +1349,19 @@
             "explanation": "Heated water at the bottom becomes less dense and rises, so heat is carried to the top by convection.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T005-QIV.3",
+            "prompt": "A 1 m² furnace wall has 0.012 m steel (k=19 W/m·K), then 0.05 m insulation (k=0.7 W/m·K). Surface temperatures 800 and 350 K. Heat transfer per second?",
+            "choices": [
+              "6.245 kW",
+              "450 W",
+              "19 kW"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “6.245 kW” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
           }
         ]
       },
@@ -1220,6 +1537,20 @@
             "explanation": "In a vacuum, the only way to shed heat is radiation, since conduction and convection need matter.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q005",
+            "prompt": "Stated that heat transfer is proportional to differences in temperature/",
+            "choices": [
+              "Clausius",
+              "Carnot",
+              "Celsius",
+              "Maxwell"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Clausius” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       }
@@ -1539,6 +1870,34 @@
             "explanation": "c = Q/(mΔT) = 15.0 J / (0.2010 kg × 10.0 K) ≈ 7.46 J/kg·K.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T005-QIII.6",
+            "prompt": "Compare the specific heat of water to steel.",
+            "choices": [
+              "Higher",
+              "Lower",
+              "Equal"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Higher” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T077-Q038",
+            "prompt": "Object 1 has three times the specific heat capacity and four times the mass of Object 2. The two objects are heated from the same initial temperature, T₀, to the same final temperature T_f. During this process, if Object 1 absorbs heat Q, the amount of heat absorbed by Object 2 will be",
+            "choices": [
+              "4/3 Q.",
+              "1/12 Q.",
+              "6Q.",
+              "3/4 Q.",
+              "12 Q."
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “1/12 Q.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       },
@@ -1717,6 +2076,20 @@
             "explanation": "Specific heat tells you how much a material's temperature rises for a given heat input.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T008-Q007",
+            "prompt": "Which of the following is a valid unit of heat capacity?",
+            "choices": [
+              "erg/s",
+              "BTU/°R",
+              "dyne",
+              "J/(g*K)"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “BTU/°R” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Captain's Exchange Div C"
           }
         ]
       },
@@ -1850,6 +2223,21 @@
             "explanation": "Water: 1.0 kg × 4186 J/kg·K × 80 K = 334,880 J. Kettle: 0.5 kg × 900 J/kg·K × 80 K = 36,000 J. Total ≈ 370,880 J ÷ 500 W ≈ 742 s ≈ 12 minutes.",
             "difficulty": 3,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q021",
+            "prompt": "[Stimulus: A) First to show the quantitative relationship between work and heat.\nB) First to propose the use of an absolute scale of temperature.\nC) Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.\nD) Originated the concept of enthalpy.\nE) In 1843 developed an experiment to determine the mechanical equivalent of heat.] ____ James Joule",
+            "choices": [
+              "First to show the quantitative relationship between work and heat.",
+              "First to propose the use of an absolute scale of temperature.",
+              "Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.",
+              "Originated the concept of enthalpy.",
+              "In 1843 developed an experiment to determine the mechanical equivalent of heat."
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “In 1843 developed an experiment to determine the mechanical equivalent of heat.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
           }
         ]
       }
@@ -2214,6 +2602,92 @@
             "explanation": "Gibbs phase rule: F = C − P + 2 = 1 − 3 + 2 = 0 degrees of freedom.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T001-Q010",
+            "prompt": "In this figure, what does O denote?\n\nDiagram: Pressure increases upward and temperature increases rightward. Solid is left of the nearly vertical O–B boundary, liquid is above the rising O–A curve, vapour is below it. A third curve comes from the lower left and joins the other two at O.",
+            "choices": [
+              "Melting point",
+              "Boiling point",
+              "Triple point",
+              "Vaporization point"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Triple point” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Thermodynamics_B_2019_Belleville.pdf"
+          },
+          {
+            "id": "wb-T004-Q010",
+            "prompt": "The image shows water at the top boiling and some ice, held down by weight. Is this possible and, if so why?\n\nDiagram: A tilted test tube contains ice at its lower closed end held by a weight. A burner heats water near the higher open end, where bubbles form.",
+            "choices": [
+              "yes because water has a high heat of vaporization.",
+              "no, because water has a low specific heat",
+              "yes because water has a low thermal conductivity",
+              "no, because water has a low heat of fusion",
+              "none of these."
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “yes because water has a low thermal conductivity” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T037-Q012",
+            "prompt": "Which of the following is a possible use for a material with a low specific latent heat of vaporization?",
+            "choices": [
+              "Acting as a heat sink in a refrigerator",
+              "Cooling an object down through evaporation",
+              "Providing heat for central heating systems",
+              "Absorbing heat through through fusion"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “Cooling an object down through evaporation” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T043-Q005",
+            "prompt": "[Stimulus: Use the figure below to answer questions 4 - 9:] What is the normal boiling point of the substance?",
+            "choices": [
+              "1 atmosphere",
+              "100 °C",
+              "60 °C",
+              "0.5 atmosphere"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “100 °C” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q010",
+            "prompt": "[Stimulus: Use the figure below to answer questions 10 - 12:] Which of the following segments corresponds to the process of freezing?",
+            "choices": [
+              "B to C",
+              "C to B",
+              "E to D",
+              "D to E"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “C to B” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T070-Q029",
+            "prompt": "In her quest to heat things up, Alice goes to a pond, which has frozen over, and shines her humongous light on it. After a while, the ice melts and the pond water begins to heat up. How is heat transferred from the top layer of water to the rest of the pond?",
+            "choices": [
+              "Conduction.",
+              "Convection.",
+              "Radiation.",
+              "Both choices a and b.",
+              "None of the above."
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Conduction.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
           }
         ]
       },
@@ -2372,6 +2846,90 @@
             "explanation": "Heat to melt the ice: 3.0 kg × 334,000 J/kg = 1.002 × 10⁶ J. Time = 1.002 × 10⁶ J / 636,000 W ≈ 1.6 s.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T001-Q012",
+            "prompt": "Which of the following statements concerning the phase diagram below is/are correct? I. Moving from point A to G results in a phase transition from solid to liquid. II. Point D lies at the critical point. III. At point C, liquid and gas phases coexist in equilibrium.\n\nDiagram: Pressure is vertical and temperature horizontal. A lies to the left of the boundary through E and B. G lies to its right and above the curve from B through F to D. C is on the curve from the lower left to B. D is the endpoint of the rising curve from B through F.",
+            "choices": [
+              "I only",
+              "II only",
+              "III only",
+              "I and II",
+              "I and III"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “I and II” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Thermodynamics_B_2019_Belleville.pdf"
+          },
+          {
+            "id": "wb-T005-QIII.4",
+            "prompt": "What is the endpoint of the liquid–vapour coexistence curve?",
+            "choices": [
+              "Critical point",
+              "Triple point",
+              "Freezing point"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Critical point” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T043-Q003",
+            "prompt": "[Stimulus: Use the figure below to answer questions 4 - 9:] Which of the following letters corresponds to the triple point of the substance?",
+            "choices": [
+              "C",
+              "D",
+              "B",
+              "E"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “D” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q006",
+            "prompt": "[Stimulus: Use the figure below to answer questions 4 - 9:] What is the normal melting point of the substance?",
+            "choices": [
+              "0.5 atmosphere",
+              "1 atmosphere",
+              "60 °C",
+              "100 °C"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “60 °C” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q011",
+            "prompt": "[Stimulus: Use the figure below to answer questions 10 - 12:] Which of the following segments require a latent heat?",
+            "choices": [
+              "EF",
+              "AB",
+              "CD",
+              "BC"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “BC” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T077-Q004",
+            "prompt": "Discovered that work was proportional to heat transfer from boiler to condenser.",
+            "choices": [
+              "Fahrenheit",
+              "Gibbs",
+              "Carot",
+              "Von Mayer"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Carot” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       },
@@ -2434,6 +2992,91 @@
             "explanation": "Cooling condenses steam, lowering the pressure above the liquid. The reduced boiling temperature allows the water to boil again.",
             "difficulty": 3,
             "source": "Boyceville 2018"
+          },
+          {
+            "id": "wb-T004-Q008",
+            "prompt": "Water was boiled in a flask to drive out air, then tightly corked and inverted. Cold water was sprinkled over the spherical bottom. What happened to the water inside?\n\nDiagram: A sealed round flask containing water is inverted above a stand; cold water is applied to the outside of the flask after boiling has displaced much of the air.",
+            "choices": [
+              "froze because of evaporation",
+              "boiled because of condensation",
+              "froze because of conduction",
+              "boiled because of convection",
+              "none of these."
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “boiled because of condensation” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T005-QIII.5",
+            "prompt": "What is energy transferred during a phase change at constant temperature called?",
+            "choices": [
+              "Latent heat",
+              "Specific heat",
+              "Thermal conductivity"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Latent heat” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T043-Q004",
+            "prompt": "[Stimulus: Use the figure below to answer questions 4 - 9:] Which of the following letters corresponds to the gas phase of the substance?",
+            "choices": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “B” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q009",
+            "prompt": "[Stimulus: Use the figure below to answer questions 10 - 12:] Which of the following segments corresponds to the liquid phase?",
+            "choices": [
+              "DE",
+              "BC",
+              "AB",
+              "CD"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “CD” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T044-Q001",
+            "prompt": "[Stimulus: Use the figure below to answer questions 10 - 12:] Which of the following phases are easily compressible?",
+            "choices": [
+              "Gases",
+              "Liquids",
+              "Solids",
+              "A and B"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Gases” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div B"
+          },
+          {
+            "id": "wb-T077-Q013",
+            "prompt": "The figure shows a graph of the temperature of a pure substance as a function of time as heat is added to it at a constant rate in a closed container. If L_F is the latent heat of fusion of this substance and L_V is its latent heat of vaporization, what is the value of the ratio L_V/L_F?",
+            "choices": [
+              "4.5",
+              "7.2",
+              "5.0",
+              "1.5",
+              "3.5"
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “3.5” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       }
@@ -2695,6 +3338,35 @@
             "explanation": "Bodies in thermal equilibrium have the same temperature, so there is no net heat flow between them.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q003",
+            "prompt": "Which of the following statements about thermal contact and thermal equilibrium is NOT true?",
+            "choices": [
+              "Two objects can be in thermal equilibrium even if they are not in thermal contact with each other.",
+              "Heat may be transferred between two objects when they are in thermal contact.",
+              "For energy to be transferred between two objects they have to be in thermal contact.",
+              "Thermal contact between two objects allows energy to be transferred without the use of macroscopic work.",
+              "Two objects, one that feels cold and the other does not feel as cold, does not imply that they are not in thermal equilibrium."
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “For energy to be transferred between two objects they have to be in thermal contact.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q027",
+            "prompt": "The plasma membranes of cells in your body separate liquids containing different concentrations of various ions, including Na⁺ and K⁺. These cells contain higher concentrations of K⁺ than the surrounding medium and lower concentrations of Na⁺ than the surrounding medium. How are cells able to maintain this non-equilibrium concentration gradient?",
+            "choices": [
+              "They can’t, which is why the cells eventually die.",
+              "They need lots of potassium, which is why you should eat lots of bananas.",
+              "Na⁺ and K⁺ are essentially the same ion and can be interchanged.",
+              "They use energy to pump the ions against their concentration gradients."
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “They use energy to pump the ions against their concentration gradients.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
           }
         ]
       }
@@ -3157,6 +3829,256 @@
             "explanation": "Lighter molecules effuse faster (Graham's law). O₂ (32 g/mol) is lighter than CO₂ (44 g/mol), so it escapes faster.",
             "difficulty": 2,
             "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "wb-T004-Q005",
+            "prompt": "According to the Kinetic Theory, the molecules of a gas at a temperature",
+            "choices": [
+              "All have the same speed",
+              "All have the same direction",
+              "All have the same kinetic energy",
+              "All have the same momentum",
+              "None of these"
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “None of these” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T004-Q018",
+            "prompt": "Compare the work done by the gas from a→b with e→f.\n\nDiagram: Pressure is vertical; volume horizontal. First clockwise rectangle: a=(V₀,3P₀), b=(2V₀,3P₀), c=(2V₀,2P₀), d=(V₀,2P₀). Second clockwise rectangle: e=(3V₀,2P₀), f=(4V₀,2P₀), g=(4V₀,P₀), h=(3V₀,P₀). Arrows follow alphabetical order and return to the first point.",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Greater than” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T004-Q019",
+            "prompt": "Compare the net work done by the gas from a→b→c→d with e→f→g→h.\n\nDiagram: Pressure is vertical; volume horizontal. First clockwise rectangle: a=(V₀,3P₀), b=(2V₀,3P₀), c=(2V₀,2P₀), d=(V₀,2P₀). Second clockwise rectangle: e=(3V₀,2P₀), f=(4V₀,2P₀), g=(4V₀,P₀), h=(3V₀,P₀). Arrows follow alphabetical order and return to the first point.",
+            "choices": [
+              "Greater than",
+              "Less than",
+              "Equal to"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Equal to” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T005-QIII.7",
+            "prompt": "At STP compare the volume of 4 g of helium with 16 g of oxygen gas.",
+            "choices": [
+              "Higher",
+              "Lower",
+              "Equal"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Higher” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QV.1.2",
+            "prompt": "Name the thermodynamic process: pressure remains constant.",
+            "choices": [
+              "Isobaric",
+              "Isochoric",
+              "Isothermal"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Isobaric” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QV.3.i",
+            "prompt": "An ideal monatomic helium gas occupies 0.01 m³ at 412 K and 474 kPa. How many atoms are present?",
+            "choices": [
+              "8.33 × 10²³",
+              "1.38 × 10²³",
+              "6.02 × 10²³"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “8.33 × 10²³” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QV.3.iii",
+            "prompt": "An ideal monatomic helium gas occupies 0.01 m³ at 412 K and 474 kPa. Heated to 647 K at constant volume. New pressure?",
+            "choices": [
+              "744 kPa",
+              "302 kPa",
+              "474 kPa"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “744 kPa” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QV.3.iv",
+            "prompt": "An ideal monatomic helium gas occupies 0.01 m³ at 412 K and 474 kPa. After heating to 647 K, gas escapes at constant temperature until pressure halves. How many atoms remain?",
+            "choices": [
+              "4.16 × 10²³",
+              "8.33 × 10²³",
+              "2.08 × 10²³"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “4.16 × 10²³” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QV.3.v",
+            "prompt": "An ideal monatomic helium gas occupies 0.01 m³ at 412 K and 474 kPa. After heating to 647 K and venting until pressure halves, compress isothermally to restore the pre-vent pressure. New volume?",
+            "choices": [
+              "0.005 m³",
+              "0.020 m³",
+              "0.010 m³"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “0.005 m³” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T014-Q016",
+            "prompt": "In the below figure, the volume at Point \"a\" is 250 L and the pressure is 4 atm. The pressure at \"b\" is 1 atm. What is the work done?",
+            "choices": [
+              "80000000 J",
+              "400000 J",
+              "80000 J",
+              "0 J"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “0 J” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T058-Q022",
+            "prompt": "[Stimulus: A) First to show the quantitative relationship between work and heat.\nB) First to propose the use of an absolute scale of temperature.\nC) Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.\nD) Originated the concept of enthalpy.\nE) In 1843 developed an experiment to determine the mechanical equivalent of heat.] ____ Ludwig Boltzmann",
+            "choices": [
+              "First to show the quantitative relationship between work and heat.",
+              "First to propose the use of an absolute scale of temperature.",
+              "Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.",
+              "Originated the concept of enthalpy.",
+              "In 1843 developed an experiment to determine the mechanical equivalent of heat."
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q024",
+            "prompt": "[Stimulus: A) First to show the quantitative relationship between work and heat.\nB) First to propose the use of an absolute scale of temperature.\nC) Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.\nD) Originated the concept of enthalpy.\nE) In 1843 developed an experiment to determine the mechanical equivalent of heat.] ____ William Thompson",
+            "choices": [
+              "First to show the quantitative relationship between work and heat.",
+              "First to propose the use of an absolute scale of temperature.",
+              "Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.",
+              "Originated the concept of enthalpy.",
+              "In 1843 developed an experiment to determine the mechanical equivalent of heat."
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “First to propose the use of an absolute scale of temperature.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q025",
+            "prompt": "[Stimulus: A) First to show the quantitative relationship between work and heat.\nB) First to propose the use of an absolute scale of temperature.\nC) Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.\nD) Originated the concept of enthalpy.\nE) In 1843 developed an experiment to determine the mechanical equivalent of heat.] ____ Willard Gibbs",
+            "choices": [
+              "First to show the quantitative relationship between work and heat.",
+              "First to propose the use of an absolute scale of temperature.",
+              "Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.",
+              "Originated the concept of enthalpy.",
+              "In 1843 developed an experiment to determine the mechanical equivalent of heat."
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “Originated the concept of enthalpy.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T070-Q030",
+            "prompt": "For an ideal gas, how many variables are needed to define its thermodynamic state?",
+            "choices": [
+              "Infinite",
+              "1",
+              "2",
+              "3",
+              "None of the above."
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “3” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T077-Q006",
+            "prompt": "Described the kinetic theory of matter",
+            "choices": [
+              "Maxwell",
+              "Helmholtz",
+              "Carnot",
+              "Gibbs"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Maxwell” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q008",
+            "prompt": "Consider two equal-volume flasks of gas at the same temperature and pressure. One gas, oxygen, has a molecular mass of 32. The other gas, nitrogen, has a molecular mass of 28. What is the ratio of the number of oxygen molecules to the number of nitrogen molecules in these flasks?",
+            "choices": [
+              "32/38",
+              "1/1",
+              "28/32",
+              "32/28"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “1/1” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q019",
+            "prompt": "A cyclic process is carried out on an ideal gas such that it returns to its initial state at the end of a cycle, as shown in the pV diagram in the figure. If the process is carried out in a clockwise sense around the enclosed area, as shown on the figure, then the change of internal energy over the full cycle",
+            "choices": [
+              "is negative.",
+              "is zero.",
+              "is positive.",
+              "cannot be determined from the information given."
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “is zero.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q027",
+            "prompt": "An ideal gas undergoes the process a → b → c → a shown in the pV diagram. In this figure, P_a = P_c = 3.60 × 10⁵ Pa, V_b = V_c = 68.00 L, V_a = 35 L, and P_b = 5.60 × 10⁵ Pa. How much work is done by the system in this process?",
+            "choices": [
+              "3800 J",
+              "2800 J",
+              "3000 J",
+              "2300 J",
+              "3300 J"
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “3300 J” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       }
@@ -4245,6 +5167,395 @@
             "explanation": "A sudden expansion with no time for heat transfer is an adiabatic process.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "wb-T004-Q023",
+            "prompt": "An inventor approaches you with a device that he claims will take 100J of thermal energy input and produce 200 J of electricity. You decide not to invest your money because this device would violate",
+            "choices": [
+              "the first law of thermodynamics",
+              "the second law of thermodynamics",
+              "both first and second laws"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “both first and second laws” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: Boyceville Thermo Test 2018.pdf"
+          },
+          {
+            "id": "wb-T005-QIII.1",
+            "prompt": "Gas changes directly to solid. What is this process?",
+            "choices": [
+              "Deposition",
+              "Sublimation",
+              "Condensation"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Deposition” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QIII.2",
+            "prompt": "Solid changes directly to gas. What is this process?",
+            "choices": [
+              "Sublimation",
+              "Deposition",
+              "Melting"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Sublimation” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QIII.3",
+            "prompt": "What point allows solid, liquid and gas to coexist?",
+            "choices": [
+              "Triple point",
+              "Critical point",
+              "Boiling point"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Triple point” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QV.1.1",
+            "prompt": "Name the thermodynamic process: volume remains constant.",
+            "choices": [
+              "Isochoric",
+              "Isobaric",
+              "Isothermal"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Isochoric” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T005-QV.1.6",
+            "prompt": "Name the thermodynamic process: no heat exchange.",
+            "choices": [
+              "Adiabatic",
+              "Isothermal",
+              "Isobaric"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “Adiabatic” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T007-Q002",
+            "prompt": "Which law of thermodynamics relates randomness of matter to its absolute temperature?",
+            "choices": [
+              "The 0th law",
+              "The 1st law",
+              "The 2nd law",
+              "The 3rd law"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “The 2nd law” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Camas Div C"
+          },
+          {
+            "id": "wb-T007-Q003",
+            "prompt": "Which of the following considers the maximum of reversible work that may be performed by a thermodynamic system?",
+            "choices": [
+              "Gibbs’ Free Energy",
+              "Charles’ Law",
+              "Boyle’s Law",
+              "Ideal Gas Law"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Boyle’s Law” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Camas Div C"
+          },
+          {
+            "id": "wb-T014-Q003",
+            "prompt": "You cannot live without withdrawing energy from food because of which law of thermodynamics?",
+            "choices": [
+              "1 st",
+              "2 nd",
+              "3 rd",
+              "Really, I thought you could!"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “1 st” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q004",
+            "prompt": "Which unit of energy is equivalent to the amount of energy needed to raise the temperature of 1 kg of water by 1 degree C",
+            "choices": [
+              "Joule",
+              "Kilocalorie",
+              "Calorie",
+              "Kilojoule"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Calorie” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q012",
+            "prompt": "This person had a thermodynamic property named after him, even though he did not do any work in the invention or discovery of that property",
+            "choices": [
+              "Nicolas Leonard Sadi Carnot – Carnot Engine",
+              "William John Macquom Rankine – The Rankine Temperature Scale",
+              "Anders Celsius – The Celsius Temperature Scale",
+              "James Prescott Joule – The Joule measurement for energy"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “William John Macquom Rankine – The Rankine Temperature Scale” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T014-Q015",
+            "prompt": "The process shown below is called",
+            "choices": [
+              "Isobaric process",
+              "Isochoric process",
+              "Isothermal process",
+              "Adiabatic process"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “Isochoric process” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Christensen Div B"
+          },
+          {
+            "id": "wb-T018-Q026",
+            "prompt": "Consider the figure which shows Δ*G*° for a chemical process plotted against absolute temperature.\n\nWhich one of the following is an incorrect conclusion, based on the information in the diagram?",
+            "choices": [
+              "Δ*H*° > 0",
+              "Δ*S*° > 0",
+              "There exists a certain temperature at which Δ*H*° = *T*Δ*S*°.",
+              "The reaction is spontaneous at high temperatures.",
+              "Δ*S*° increases with temperature while Δ*H*° remains constant"
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “Δ*S*° increases with temperature while Δ*H*° remains constant” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q029",
+            "prompt": "The line segment, 1-2, on the diagram below represents what process:",
+            "choices": [
+              "Isothermal compression",
+              "Adiabatic compression",
+              "Isothermal expansion",
+              "Adiabatic expansion"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Isothermal expansion” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T037-Q003",
+            "prompt": "Josiah Willard Gibbs’ papers in the 1870’s introduced the idea of which of the following?",
+            "choices": [
+              "The combination of the 1ˢᵗ and 2ⁿᵈ laws of thermodynamics through an equation describing the change in internal energy of a closed system",
+              "An in-depth description of the 0ᵗʰ law and the concept of thermal equilibrium",
+              "The product of pressure and volume of an ideal gas is constant under a constant number of moles of gas and temperature",
+              "The compression factor, Z"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “The combination of the 1ˢᵗ and 2ⁿᵈ laws of thermodynamics through an equation describing the change in internal energy of a closed system” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T037-Q006",
+            "prompt": "For the operational definition of temperature, which of the following is NOT a condition?",
+            "choices": [
+              "Substance with property that depends on temperature",
+              "Reference points to define the temperature scale",
+              "A linear interpolation scheme between reference points",
+              "Thermal equilibrium between at least two bodies/systems"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “A linear interpolation scheme between reference points” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T037-Q013",
+            "prompt": "An instant hot-pack or hand warmer, when activated, is an example of what kind of process?",
+            "choices": [
+              "Isothermal",
+              "Isenthalpic",
+              "Adiabatic",
+              "Isobaric"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Adiabatic” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 UGA Div C"
+          },
+          {
+            "id": "wb-T043-Q007",
+            "prompt": "[Stimulus: Use the figure below to answer questions 4 - 9:] What process occurs when the substance moves from region A to region B?",
+            "choices": [
+              "Melting/ Fusion",
+              "Vaporization",
+              "Deposition",
+              "Sublimation"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “Sublimation” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q008",
+            "prompt": "[Stimulus: Use the figure below to answer questions 4 - 9:] What process occurs when the substance moves from region B to C?",
+            "choices": [
+              "Melting/ fusion",
+              "Vaporization",
+              "Condensation",
+              "Freezing"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Condensation” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q022",
+            "prompt": "Which of the following statements is false?",
+            "choices": [
+              "If ΔG° > 0 for a reaction at some temperature, that reaction is product-favored and Keq >1 at that temperature",
+              "If ΔG > 0, ΔG represents the minimum work that must be done to the system for it to produce product(s)",
+              "If ΔG° = 0, then ΔG can be either =0, >0, or <0",
+              "ΔG is based upon the difference between Keq and Q of a reaction system at some temperature T"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “If ΔG° > 0 for a reaction at some temperature, that reaction is product-favored and Keq >1 at that temperature” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T060-Q002",
+            "prompt": "The hottest possible temperature is",
+            "choices": [
+              "infinity",
+              "1,000,000 K",
+              "9,999,999,999 K",
+              "1,000 K"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “infinity” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Kenston Invitational Div B"
+          },
+          {
+            "id": "wb-T070-Q026",
+            "prompt": "Which of the following is true at low temperatures:",
+            "choices": [
+              "The heat capacity of many solids is constant and equal to 3 R.",
+              "Entropy becomes poorly defined.",
+              "The ideal gas law breaks down because gas molecules become closer together.",
+              "The ideal gas law breaks down because interactions between gas molecules becomes significant.",
+              "None of the above."
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “The ideal gas law breaks down because interactions between gas molecules becomes significant.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T070-Q027",
+            "prompt": "Which of the following statements are true:",
+            "choices": [
+              "The distribution of speeds of gas molecules always follows a Boltzman distribution.",
+              "The distribution of speeds of gas molecules always follows a Boltzman distribution when the pressure is high enough and the temperature is low enough.",
+              "The distribution of speeds of gas molecules always follows a Boltzman distribution when the pressure is low enough and the temperature is high enough.",
+              "The distribution of speeds of gas molecules can never follow a Boltzman distribution.",
+              "None of the above."
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “None of the above.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T070-Q031",
+            "prompt": "Which is true of Entropy?",
+            "choices": [
+              "During some process, the entropy of a system can never decrease.",
+              "Given the temperature and heat, the entropy change of a system during some process can be calculated.",
+              "Entropy can only be defined up to some additive constant.",
+              "Because the entropy change during a process depends on the heat, entropy is not a state function.",
+              "None of the above."
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “None of the above.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T070-Q034",
+            "prompt": "Which of the following is true for a system at constant temperature and volume:",
+            "choices": [
+              "During some process, the magnitude of the change in Gibb's Free Energy represents the minimum amount of work that can be done by the system.",
+              "During some process, the magnitude of the change in the Hemholtz Free Energy represents the maximum amount of work that can be done by the system.",
+              "The Gibb's Free Energy is minimized at equilibrium.",
+              "The Hemholtz Free Energy is maximized at equilibrium.",
+              "None of the above."
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “During some process, the magnitude of the change in the Hemholtz Free Energy represents the maximum amount of work that can be done by the system.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Princeton Div C"
+          },
+          {
+            "id": "wb-T077-Q017",
+            "prompt": "The process shown on the pV diagram in the figure is an",
+            "choices": [
+              "isothermal expansion.",
+              "isobaric expansion.",
+              "adiabatic expansion.",
+              "isometric expansion."
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “isobaric expansion.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q010",
+            "prompt": "Walther Nernst developed the third law of thermodynamics in the early 20ᵗʰ century, which relates the energy of a system at absolute zero to its entropy. How are these quantities related at absolute zero?",
+            "choices": [
+              "Both energy and entropy are maximized.",
+              "Both energy and entropy are minimized.",
+              "Energy is minimized and entropy is maximized."
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “Both energy and entropy are minimized.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "wb-T081-Q018",
+            "prompt": "The cycle (A→B→C→B→A) performs ____ work.",
+            "choices": [
+              "positive",
+              "negative",
+              "zero"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “zero” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
           }
         ]
       }
@@ -4574,6 +5885,223 @@
             "explanation": "Rudolf Diesel invented the diesel engine, which has the highest thermal efficiency of practical engines and is still widely used.",
             "difficulty": 1,
             "source": "Practice test bank: scio.ly archive 2018 University of Chicago Invitational Div C"
+          },
+          {
+            "id": "wb-T005-QV.2.i",
+            "prompt": "A heat engine operates between 750 K and 250 K. What is its ideal efficiency?",
+            "choices": [
+              "66.7%",
+              "33.3%",
+              "75%"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “66.7%” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Workbook: ThermodynamicsDivB_Cobra_Jan2019_Test.pdf"
+          },
+          {
+            "id": "wb-T007-Q021",
+            "prompt": "In a Carnot Cycle, every stage is :",
+            "choices": [
+              "Isothermal",
+              "Irreversible",
+              "Isochoric",
+              "Reversible"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Isochoric” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Camas Div C"
+          },
+          {
+            "id": "wb-T007-Q022",
+            "prompt": "In comparison to a real, non-idealised heat engine, a Carnot engine :",
+            "choices": [
+              "Produces more entropy",
+              "Produces less entropy",
+              "Requires a less-cool Cold Sink",
+              "Requires a less-hot Hot Sink"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Requires a less-cool Cold Sink” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Camas Div C"
+          },
+          {
+            "id": "wb-T018-Q001",
+            "prompt": "[Stimulus: Fill in the blanks below with the letters corresponding to the appropriate historical figure:\n\na. J. Willard Gibbs\nb. James Joule\nc. Sadi Carnot\nd. James Watt\ne. Daniel Bernoulli] The law of conservation of energy was championed by ____ as seen in his work titled, “Hydrodynamica”, published in 1738.",
+            "choices": [
+              "J. Willard Gibbs",
+              "James Joule",
+              "Sadi Carnot",
+              "James Watt",
+              "Daniel Bernoulli"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Sadi Carnot” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q002",
+            "prompt": "[Stimulus: Fill in the blanks below with the letters corresponding to the appropriate historical figure:\n\na. J. Willard Gibbs\nb. James Joule\nc. Sadi Carnot\nd. James Watt\ne. Daniel Bernoulli] ____ experimentally demonstrated the equivalency of work and heat, first announcing his results to the British Association for the Advancement of Science. The derived SI unit for energy is named for him.",
+            "choices": [
+              "J. Willard Gibbs",
+              "James Joule",
+              "Sadi Carnot",
+              "James Watt",
+              "Daniel Bernoulli"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “James Watt” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q003",
+            "prompt": "[Stimulus: Fill in the blanks below with the letters corresponding to the appropriate historical figure:\n\na. J. Willard Gibbs\nb. James Joule\nc. Sadi Carnot\nd. James Watt\ne. Daniel Bernoulli] In his book titled, “Reflections on the Motive Power of Fire”, ____ showed that the efficiency of this idealized engine is a function only of the two temperatures of the reservoirs between which it operates.",
+            "choices": [
+              "J. Willard Gibbs",
+              "James Joule",
+              "Sadi Carnot",
+              "James Watt",
+              "Daniel Bernoulli"
+            ],
+            "correctIndex": 4,
+            "explanation": "The workbook key marks “Daniel Bernoulli” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q004",
+            "prompt": "[Stimulus: Fill in the blanks below with the letters corresponding to the appropriate historical figure:\n\na. J. Willard Gibbs\nb. James Joule\nc. Sadi Carnot\nd. James Watt\ne. Daniel Bernoulli] While a professor at Yale University, ____ published papers that introduced the idea of expressing the internal energy *U* of a system in terms of the entropy S, in addition to the usual state-variables of volume V, pressure P, and temperature T.",
+            "choices": [
+              "J. Willard Gibbs",
+              "James Joule",
+              "Sadi Carnot",
+              "James Watt",
+              "Daniel Bernoulli"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “J. Willard Gibbs” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T018-Q005",
+            "prompt": "[Stimulus: Fill in the blanks below with the letters corresponding to the appropriate historical figure:\n\na. J. Willard Gibbs\nb. James Joule\nc. Sadi Carnot\nd. James Watt\ne. Daniel Bernoulli] Improvements to the steam engine developed by ____ converted it from a machine of marginal efficiency into the mechanical workhorse of the Industrial Revolution. The derived SI unit for power is named after him.",
+            "choices": [
+              "J. Willard Gibbs",
+              "James Joule",
+              "Sadi Carnot",
+              "James Watt",
+              "Daniel Bernoulli"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “James Watt” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 Dartmouth Div C"
+          },
+          {
+            "id": "wb-T043-Q013",
+            "prompt": "How much heat is required to heat a 17 g block of ice from -38 °C to 17 g of steam at 113 °C? Use ΔH(vap)= 40.8 kJ/ mol and ΔH(fus)= 6.0 kJ/ mol and C(ice)= 2.108 J/ (g °C) and C(steam)= 1.996 J/ (g °C).",
+            "choices": [
+              "804.52 kJ",
+              "8.96 kJ",
+              "9.71 kJ",
+              "53.11 kJ"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “53.11 kJ” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T043-Q017",
+            "prompt": "Which one of these is not one of the steps of the Carnot Cycle?",
+            "choices": [
+              "Adiabatic compression",
+              "Isothermal expansion",
+              "Isovolumetric expansion",
+              "None of the above"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “Isovolumetric expansion” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2019 University of Florida Regional Div C"
+          },
+          {
+            "id": "wb-T058-Q001",
+            "prompt": "[Stimulus: Use the following graph to answer questions 1-2:\n\nAn ideal heat engine uses 0.01 mol of gas and operates between a hot reservoir at T_H = 400 K and cold reservoir at T_L = 300 K, in a cycle from a → b → c → d → a. From a → b the gas undergoes an isothermal expansion, changing its volume from Vₐ to 2.5Vₐ. From b → c, the pressure is reduced at a constant volume. From c → d, the gas undergoes an isothermal compression, and from d → a, the pressure is increased at a constant volume until the gas is back at the original condition at a.] How much work is obtained from the engine in each full cycle?",
+            "choices": [
+              "22.9 J",
+              "30.5 J",
+              "7.62 J",
+              "8.31 J",
+              "0.917 J"
+            ],
+            "correctIndex": 2,
+            "explanation": "The workbook key marks “7.62 J” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q002",
+            "prompt": "[Stimulus: Use the following graph to answer questions 1-2:\n\nAn ideal heat engine uses 0.01 mol of gas and operates between a hot reservoir at T_H = 400 K and cold reservoir at T_L = 300 K, in a cycle from a → b → c → d → a. From a → b the gas undergoes an isothermal expansion, changing its volume from Vₐ to 2.5Vₐ. From b → c, the pressure is reduced at a constant volume. From c → d, the gas undergoes an isothermal compression, and from d → a, the pressure is increased at a constant volume until the gas is back at the original condition at a.] How much heat is absorbed in going from a → b?",
+            "choices": [
+              "30.5 J",
+              "7.62 J",
+              "22.9 J",
+              "8.31 J",
+              "0.917 J"
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “30.5 J” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T058-Q023",
+            "prompt": "[Stimulus: A) First to show the quantitative relationship between work and heat.\nB) First to propose the use of an absolute scale of temperature.\nC) Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.\nD) Originated the concept of enthalpy.\nE) In 1843 developed an experiment to determine the mechanical equivalent of heat.] ____ Sadi Carnot",
+            "choices": [
+              "First to show the quantitative relationship between work and heat.",
+              "First to propose the use of an absolute scale of temperature.",
+              "Developed the kinetic theory of gases. The entropy formula is inscribed on his tombstone.",
+              "Originated the concept of enthalpy.",
+              "In 1843 developed an experiment to determine the mechanical equivalent of heat."
+            ],
+            "correctIndex": 0,
+            "explanation": "The workbook key marks “First to show the quantitative relationship between work and heat.” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Forsyth Central Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q024",
+            "prompt": "In a flask, 114.0 g of water is heated using 67.0 W of power, with perfect efficiency. How long will it take to raise the temperature of the water from 15°C to 25°C? The specific heat of water is 4186 J/kg ∙ K.",
+            "choices": [
+              "17 s",
+              "71 s",
+              "320,000 s",
+              "4.1 s"
+            ],
+            "correctIndex": 1,
+            "explanation": "The workbook key marks “71 s” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
+          },
+          {
+            "id": "wb-T077-Q033",
+            "prompt": "The figure shows a pV diagram for a cycle of a heat engine for which Q_H = 59 J. What is the thermal efficiency of the engine?",
+            "choices": [
+              "14%",
+              "8.5%",
+              "34%",
+              "17%"
+            ],
+            "correctIndex": 3,
+            "explanation": "The workbook key marks “17%” as correct. Check the source test for the full solution.",
+            "difficulty": 2,
+            "source": "Practice test bank: scio.ly archive 2018 Tiger Invitational Div C"
           }
         ]
       }

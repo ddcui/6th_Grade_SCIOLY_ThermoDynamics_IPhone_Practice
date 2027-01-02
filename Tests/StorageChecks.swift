@@ -7,7 +7,7 @@ struct StorageChecks {
     static func checkRandomTest(_ study: Study) {
         let competition = study.randomQuestions(from: .competition)
         let ai = study.randomQuestions(from: .ai)
-        precondition(competition.count == 304 && ai.isEmpty)
+        precondition(competition.count == 413 && ai.isEmpty)
         precondition(competition.allSatisfy { $0.source != "HeatLab" && !$0.source.contains("inspired") })
         precondition(study.randomTest(count: 1, from: .ai) == nil)
         precondition(study.randomTest(count: 0, from: .competition) == nil)
@@ -466,7 +466,7 @@ struct StorageChecks {
         let restored = try await upgraded.study(.load, on: date)
         precondition(restored.problems == legacy && restored.dailySteps == 4 && restored.completed && restored.finishedSteps == 2)
         precondition(restored.responses["heat-0"] == [0] && restored.mistakes == ["heat-0"])
-        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 372)
+        precondition(restored.lessons.count == 11 && restored.problemCatalog.count == 481)
         let tomorrow = calendar.date(byAdding: .day, value: 1, to: date)!
         let second = try await upgraded.study(.load, on: tomorrow)
         precondition(second.lessonID == "scales")

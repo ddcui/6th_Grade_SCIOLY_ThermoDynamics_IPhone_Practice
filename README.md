@@ -1,6 +1,6 @@
 # HeatLab
 
-Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 372 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 171 reviewed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice drawn at random from the whole event bank, and due flashcards. The app saves the lesson and five questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
+Science Olympiad study for iPhone with an offline catalog and optional cloud AI generation. The bundled catalog includes 11 thermodynamics units, 26 flashcards and 481 multiple-choice problems, including 165 adapted from or inspired by sample competition tests and 280 keyed questions from the local test workbook. Today links to Learn, Cards, Practice and Progress. Each day offers a rotating lesson, practice drawn at random from the whole event bank, and due flashcards. The app saves the lesson and five questions for that date. Progress counts first attempts by concept and lists missed questions with solutions.
 
 Learn and the curriculum map show an explanation, a worked example and a short summary for each bundled unit. Personalized lessons use the unit summary when the saved text lacks a summary heading.
 
@@ -30,7 +30,7 @@ Profiles are stored only on this device. The name is not sent to the AI tutor or
 
 From Today or Practice, choose a question bank under **Random test**.
 
-- **Real SciOly questions** draws from past tests, including questions adapted for multiple choice. Expand an answer after submitting to see its source. Thermodynamics has 304 questions, Remote Sensing has 22 and Anatomy and Physiology has 11. Other events show an availability message. The 32 original questions inspired by past tests stay outside both random banks.
+- **Real SciOly questions** draws from past tests, including questions adapted for multiple choice. Expand an answer after submitting to see its source. Thermodynamics has 413 questions, Remote Sensing has 22 and Anatomy and Physiology has 11. Other events show an availability message. The 32 original questions inspired by past tests stay outside both random banks.
 - **AI-generated questions** draws from saved Cloud AI questions for the event. Connect the Cloud AI tutor in Progress to generate three more at a time. Each batch uses the event curriculum and topic performance through the daily gateway. New questions stay available until the test page closes. Daily assignments and scores are independent.
 
 Choose a length from one to the number of questions in that bank, then tap **Start test**. Each test draws questions without replacement. Use Previous and Next to change answers. On the last question, **Go to unanswered** finds skipped questions. Submit once all questions have answers, then expand any result to review the solution.
@@ -452,3 +452,15 @@ Commit `5555bc5` adds **Real SciOly questions** and **AI-generated questions** t
 **Verified.** Storage checks across 32 events, both schema tests, 15 simulated gateway tests and the iOS Simulator build passed. HeatLab launched on the iPhone 17e simulator. The screen walkthrough and live AI request are pending.
 
 **Resume here.** Open Thermodynamics from Today and Practice. Start a Real SciOly test, change an answer, submit and expand a result to check its source. Check an event without past questions. Try saved AI questions offline, then generate a batch with a configured gateway. Check retry after a connection failure and confirm that closing the test clears the batch and preserves daily progress.
+
+### 2027-01-01 — Real SciOly questions from the workbook
+
+The Thermodynamics **Real SciOly questions** bank had 304 questions, while the workbook had 360 rows with answer keys. Of those, 171 were already bundled and 109 were new, so the bank now has 413. The new questions come from rows marked Reviewed or Key parsed - check, with multiple-choice, true/false or practice-choice short answers. They keep the workbook's option order and key, and use the prefix `wb-` with the workbook's question ID. Duplicate prompts and 12 rows marked Review were left out.
+
+The bundled catalog now has 481 questions, including 280 workbook questions. New questions are spread across the existing thermodynamics units by keyword. The workbook has no explanations, so each new explanation states the workbook key and points to the source test. Those explanations need a later review before they are used as teaching material.
+
+Other events still show **No past tests available for this event yet**. The workbook has 16,161 rows, but 15,801 have no answer key. The keyed rows are thermodynamics tests. Events without keyed workbook questions cannot show real past questions until their keys are added.
+
+**Verified.** `swift run StorageChecks` passes, including the updated counts of 413 competition and 481 total questions. `docs/test_schema.py` passes. `git diff --check` reports no whitespace errors. The app was not run on a simulator or device in this change.
+
+**Open.** `Source/Storage/topics/heredity.json` had uncommitted edits made outside this change, so it is not included in this commit.
