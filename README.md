@@ -596,3 +596,9 @@ Each badge is granted once, in the event database that earned it, and is dated f
 **Verified.** `swift run StorageChecks` passes, including `checkRewards`. It covers an early-morning finish, a three-day run with Rising Scholar, a 10 PM answer set with Night Owl and Sharp Shooter, a retry with Mistake Mender, extra practice with Extra Mile, a full-marks weekly test with Perfect Ten, reopening, `BadgeBook` reading exactly the expected set, and reset. The version 5 upgrade creates the badge table. The newer-schema check now expects version 9. `xcodebuild` builds for the iOS Simulator.
 
 **Not yet checked.** The profile badges sheet, the Progress grid and the Learn banner were not viewed on a simulator screen, and not at large text sizes. The artwork was checked only as a contact sheet.
+
+### 2027-01-03 — Past-test folder recheck
+
+The test folder was checked again for new or changed competition files. It holds 892 PDFs and 72 Word files, the same files that were read for the 2027-01-01 past-test update, and none was added or modified. The Division B, Division C, and Hylas folders now sit inside `Tests/`; that move does not change any question. The scoresheets, image sheets, slides and spreadsheets in the folder were not read, because they hold no new multiple-choice questions to add. The app bank and the question workbook are unchanged in this commit.
+
+**Verification.** A file list and modification-time comparison against the earlier extraction found no new or changed PDFs or Word files. No app code or catalog changed, so no app checks were rerun.
