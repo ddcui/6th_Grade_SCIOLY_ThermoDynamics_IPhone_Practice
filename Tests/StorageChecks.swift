@@ -347,6 +347,7 @@ struct StorageChecks {
             fatalError("Newer schema accepted")
         } catch StorageError.incompatibleVersion(7) {}
         try await checkRotation(path: path + ".rotation")
+        try await checkRotationSchedule(path: path + ".schedule")
         try await checkDailyTestQuestions(path: path + ".daily-tests")
         for version in [1, 2, 4] {
             try await checkMigrationAndPlanner(path: path + ".legacy-\(version)", version: version)
@@ -379,6 +380,44 @@ struct StorageChecks {
         }
         let testBank = assigned.filter { $0.hasPrefix("wb-") }
         print("Passed daily question rotation: \(assigned.count) questions over 30 days, \(testBank.count) from the test bank.")
+    }
+
+    /// Daily questions change at local midnight and the weekly test changes on Monday, with a countdown for each.
+    static func checkRotationSchedule(path: String) async throws {
+        defer { try? FileManager.default.removeItem(atPath: path) }
+        var utc = Calendar(identifier: .gregorian)
+        utc.timeZone = TimeZone(identifier: "UTC")!
+        var isoUTC = Calendar(identifier: .iso8601)
+        isoUTC.timeZone = TimeZone(identifier: "UTC")!
+        func at(_ year: Int, _ month: Int, _ day: Int, _ hour: Int, _ minute: Int) -> Date {
+            utc.date(from: DateComponents(year: year, month: month, day: day, hour: hour, minute: minute))!
+        }
+        // 2027-01-01 is a Friday, so the next Monday is 2027-01-04.
+        precondition(RotationSchedule.nextDailyChange(after: at(2027, 1, 1, 10, 30), calendar: utc) == at(2027, 1, 2, 0, 0))
+        precondition(RotationSchedule.nextDailyChange(after: at(2027, 1, 1, 23, 59), calendar: utc) == at(2027, 1, 2, 0, 0))
+        precondition(RotationSchedule.nextWeeklyChange(after: at(2027, 1, 1, 10, 30), calendar: isoUTC) == at(2027, 1, 4, 0, 0))
+        precondition(RotationSchedule.nextWeeklyChange(after: at(2027, 1, 3, 23, 0), calendar: isoUTC) == at(2027, 1, 4, 0, 0))
+        precondition(RotationSchedule.nextWeeklyChange(after: at(2027, 1, 4, 0, 0), calendar: isoUTC) == at(2027, 1, 11, 0, 0))
+        precondition(countdownText(90_061) == "1d 01:01:01" && countdownText(3_725) == "01:02:05")
+        precondition(countdownText(-5) == "00:00:00" && countdownText(0.4) == "00:00:00" && countdownText(86_399) == "23:59:59")
+
+        // The stored snapshot carries both boundaries, and the weekly one falls on a Monday at local midnight.
+        let db = try Database.testing(path)
+        let now = Date()
+        let study = try await db.study(.load, on: now)
+        let daily = try unwrapDate(study.nextDailyChange)
+        let weekly = try unwrapDate(study.nextWeeklyChange)
+        precondition(daily > now && daily.timeIntervalSince(now) <= 86_400)
+        precondition(Calendar(identifier: .gregorian).component(.hour, from: daily) == 0)
+        precondition(weekly > now && weekly.timeIntervalSince(now) <= 7 * 86_400)
+        precondition(Calendar(identifier: .gregorian).component(.weekday, from: weekly) == 2)
+        precondition(Calendar(identifier: .gregorian).component(.hour, from: weekly) == 0)
+        print("Passed daily and weekly rotation schedule and countdown checks.")
+    }
+
+    static func unwrapDate(_ date: Date?) throws -> Date {
+        guard let date else { throw StorageError.invalidStore }
+        return date
     }
 
     static func checkRotation(path: String) async throws {

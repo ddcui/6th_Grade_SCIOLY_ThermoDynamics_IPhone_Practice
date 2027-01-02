@@ -368,6 +368,8 @@ extension Database {
             let weekStart = Calendar(identifier: .iso8601).dateInterval(of: .weekOfYear, for: date)?.start ?? date
             let week = Self.dayKey(weekStart)
             if case .startWeekly = action { try createWeekly(week: week, lessonID: state.lessonID) }
+            state.nextDailyChange = RotationSchedule.nextDailyChange(after: date)
+            state.nextWeeklyChange = RotationSchedule.nextWeeklyChange(after: date)
             state.problems = try query("SELECT problem_id FROM daily_item WHERE day=? ORDER BY slot", [today]).map { $0[0] }
             // Saved three-question assignments stay intact on upgrade.
             guard [3, 5].contains(state.problems.count) else { throw StorageError.invalidStore }

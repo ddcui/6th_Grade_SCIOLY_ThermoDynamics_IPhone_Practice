@@ -492,3 +492,13 @@ Students finish a unit by tapping **Finish lesson and review** on Learn. Today t
 **Out of scope for now.** Points, coins, shops, leaderboards, and rewards tied to daily-goal minutes or to correct answers. These would change how learning is scored, so they need a separate decision.
 
 **Phase 1 done.** Learn shows a **Unit complete** panel while the current unit is finished. It names the unit, gives the count of finished units and the next unit, or says all units are finished. Today shows **Unit reward earned** under the tiles. The panel reads from `lesson_completion`, so there is no migration, and it does not affect scoring. `Source/App/HeatLabApp.swift` builds for iPhone Simulator (iPhone 18 Pro) with `xcodebuild`. `swift run StorageChecks` and `docs/test_schema.py` pass. Not yet checked: the panel on a simulator screen and at accessibility text sizes. Phase 2 (reward ledger and migration 7) is next.
+
+### 2027-01-01 — Daily and weekly rotation countdowns
+
+Daily questions already change every local calendar day, and the weekly test already changes every ISO week (Monday to Sunday). This change shows the student when each change happens. Today shows **Today’s questions change in** with a live countdown to the next local midnight. The weekly challenge on Today and the weekly test page show **This week’s test closes in** while a test is open, **New weekly test in** before one is started, and **Next weekly test in** after submission. The countdown shows `HH:MM:SS`, with days first when more than a day remains. When it reaches zero, the app reloads the study plan.
+
+An unsubmitted weekly test is not scored when the week ends, and the page says so. Daily questions that are not answered by midnight are replaced, as before.
+
+**Code.** `RotationSchedule` in `Source/Storage/Pilot.swift` computes the next local midnight and the next ISO Monday. `Study` carries `nextDailyChange` and `nextWeeklyChange`, set on every load. `countdownText` formats the time left. `RotationCountdown` in `Source/App/HeatLabApp.swift` is a one-second `TimelineView` that reloads through `send(.load)`. No schema change was needed.
+
+**Verified.** `swift run StorageChecks` passes, including `checkRotationSchedule` (boundaries across a Friday and a Sunday, the Monday boundary, formatting, and the stored snapshot). `xcodebuild` builds HeatLab for the iOS Simulator. The app launched on the simulator title page. The Today and test-page countdowns were not viewed on screen, because they need a profile and topic first.

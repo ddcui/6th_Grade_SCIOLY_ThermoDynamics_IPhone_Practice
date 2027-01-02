@@ -837,6 +837,7 @@ private struct StudyHome: View {
             ProgressView(value: Double(data.finishedSteps), total: Double(data.dailySteps)).tint(accent)
                 .accessibilityLabel("Today’s progress")
             Text(data.finishedSteps == data.dailySteps ? "Daily study complete!" : "Finish the lesson and answer all \(data.problems.count) daily questions.").font(.subheadline).foregroundStyle(.secondary)
+            rotationNotice(.daily)
             if !data.extraProblems.isEmpty {
                 Button {
                     retry = false
@@ -875,6 +876,7 @@ private struct StudyHome: View {
                     Image(systemName: "chevron.right").foregroundStyle(.secondary)
                 }.panel()
             }.buttonStyle(.plain)
+            rotationNotice(.weekly)
         }
     }
 
@@ -1038,6 +1040,7 @@ private struct StudyHome: View {
         case .daily, .weekly:
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
+                    rotationNotice(test)
                     if test == .weekly { weeklyPractice }
                     else if cloudWorking { cloudPreparation }
                     else { practice }
@@ -1110,6 +1113,24 @@ private struct StudyHome: View {
         }
     }
 
+    /// The countdown to the next change of questions. It reloads the study plan when the change arrives.
+    @ViewBuilder private func rotationNotice(_ test: TestPage) -> some View {
+        switch test {
+        case .daily:
+            if let next = data.nextDailyChange {
+                RotationCountdown(label: "Today’s questions change in", until: next) { send(.load) }
+            }
+        case .weekly:
+            if let next = data.nextWeeklyChange {
+                let label = data.weekly == nil ? "New weekly test in" :
+                    data.weekly?.submitted == true ? "Next weekly test in" : "This week’s test closes in"
+                RotationCountdown(label: label, until: next) { send(.load) }
+            }
+        default:
+            EmptyView()
+        }
+    }
+
     @ViewBuilder private var weeklyPractice: some View {
         Text("Weekly challenge").font(.largeTitle.bold())
         if let test = data.weekly {
@@ -1144,7 +1165,7 @@ private struct StudyHome: View {
                     Button("Next") { weeklySlot += 1 }.primaryAction().disabled(weeklySlot + 1 >= test.problems.count)
                 }
                 Button("Submit test") { send(.submitWeekly) }.primaryAction().disabled(test.responses.count != test.problems.count)
-                Text("Answers and explanations unlock after submission.").font(.footnote).foregroundStyle(.secondary)
+                Text("Answers and explanations unlock after submission. An unsubmitted test is not scored when the week ends.").font(.footnote).foregroundStyle(.secondary)
             }
         } else {
             Text("A fresh assessment each week draws from your completed units and competition sample questions. Your answers and score are saved.").panel()
@@ -1575,5 +1596,32 @@ private enum CloudAccess {
         request[kSecValueData as String] = Data(token.utf8)
         request[kSecAttrAccessible as String] = kSecAttrAccessibleWhenUnlockedThisDeviceOnly
         return SecItemAdd(request as CFDictionary, nil) == errSecSuccess
+    }
+}
+
+/// A live countdown to the next change of questions. It calls `onElapsed` once when the change is due.
+private struct RotationCountdown: View {
+    let label: String
+    let until: Date
+    let onElapsed: () -> Void
+
+    var body: some View {
+        TimelineView(.periodic(from: .now, by: 1)) { context in
+            Label {
+                Text("\(label) \(countdownText(until.timeIntervalSince(context.date)))").monospacedDigit()
+            } icon: {
+                Image(systemName: "timer")
+            }
+            .font(.subheadline)
+            .foregroundStyle(.secondary)
+            .accessibilityElement(children: .combine)
+        }
+        .task(id: until) {
+            // One second of slack so the device clock has passed the boundary before the plan is reloaded.
+            let wait = until.timeIntervalSinceNow + 1
+            if wait > 0 { try? await Task.sleep(for: .seconds(wait)) }
+            guard !Task.isCancelled else { return }
+            onElapsed()
+        }
     }
 }

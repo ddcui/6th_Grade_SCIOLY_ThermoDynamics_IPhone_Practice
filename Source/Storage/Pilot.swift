@@ -96,6 +96,9 @@ public struct Study: Sendable {
     public var generatedLesson: String?
     public var weekly: WeeklyTest?
     public var weeklyHistory: [WeeklyResult] = []
+    /// When the daily questions next change (next local midnight) and when the weekly test next changes (next Monday).
+    public var nextDailyChange: Date?
+    public var nextWeeklyChange: Date?
     public var completedLessons: Int { lessons.filter(\.completed).count }
     public var dailyText: String? { generatedLesson ?? currentLesson?.text }
     public var cards: [String] = []
@@ -211,4 +214,28 @@ public struct WeeklyResult: Sendable, Identifiable {
     public let week: String
     public let correct, total: Int
     public var id: String { week }
+}
+
+/// Calendar rules for when the daily questions and the weekly test change. Daily sets use the local calendar day,
+/// and weekly tests use the ISO week (Monday to Sunday), the same keys the database stores.
+public enum RotationSchedule {
+    /// The next local midnight after `date`.
+    public static func nextDailyChange(after date: Date, calendar: Calendar = Calendar(identifier: .gregorian)) -> Date? {
+        guard let start = calendar.dateInterval(of: .day, for: date)?.end else { return nil }
+        return start
+    }
+
+    /// The next Monday at local midnight after `date`, using the ISO week.
+    public static func nextWeeklyChange(after date: Date, calendar: Calendar = Calendar(identifier: .iso8601)) -> Date? {
+        calendar.dateInterval(of: .weekOfYear, for: date)?.end
+    }
+}
+
+/// Formats the time left until a change: "04:12:09", or "2d 04:12:09" when a day or more remains.
+/// Negative intervals show zero.
+public func countdownText(_ seconds: TimeInterval) -> String {
+    let total = max(0, Int(seconds.rounded(.down)))
+    let days = total / 86_400
+    let clock = String(format: "%02d:%02d:%02d", total % 86_400 / 3_600, total % 3_600 / 60, total % 60)
+    return days > 0 ? "\(days)d \(clock)" : clock
 }
